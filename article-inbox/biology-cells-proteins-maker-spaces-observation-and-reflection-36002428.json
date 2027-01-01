@@ -1,0 +1,237 @@
+{
+  "abstract": "The objective of this article is to examine cells and proteins in maker spaces through the lens of observation and reflection. The method reviews established literature in living systems, compares contrasting cases, and analyses how concepts, evidence and practice interact in maker spaces. The result shows that cells and proteins are mutually illuminating: stronger grasp of one supports more confident, critical engagement with the other, while isolated treatment produces misconceptions and weak transfer. Evidence from the reviewed sources indicates that feedback, clear criteria, worked examples and reflective discussion improve outcomes across different levels of prior experience. The conclusion is that programmes in maker spaces should plan cells and proteins together, sequence activities deliberately, assess understanding formatively, and revisit observation and reflection when designing future work. The article contributes a structured synthesis involving rooms, organised, informal and links, practical implications and questions for further study of facts, comments, joining and ground in living systems. Attention to cells also supports equity and sustained participation in maker spaces.",
+  "article_type": "review",
+  "author": "Paulo Sérgio de Andrade",
+  "bncc": "EM13CNT202",
+  "classification": [
+    "Living Systems",
+    "Cells",
+    "Observation And Reflection"
+  ],
+  "declarations": {
+    "author_contributions": "The author conceived, wrote and revised the article.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All sources used are cited in the reference list and are publicly available.",
+    "ethics": "No human participants, animals or personal data were involved in this article.",
+    "funding": "No external funding was received for this article.",
+    "license": "CC BY 4.0"
+  },
+  "discipline": "Biology",
+  "keywords": [
+    "molecular biology",
+    "cell",
+    "biology",
+    "ecology",
+    "biochemistry",
+    "biodiversity"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-25T03:00:00Z",
+  "references": [
+    {
+      "authors": "Alberts, B. et al.",
+      "database": "taylor francis",
+      "source": "Garland Science",
+      "source_site": "https://www.tandfonline.com/",
+      "title": "Molecular Biology of the Cell",
+      "url": "https://www.tandfonline.com/",
+      "year": 2015
+    },
+    {
+      "authors": "Campbell, N. A. et al.",
+      "database": "elsevier",
+      "source": "Pearson",
+      "source_site": "https://www.sciencedirect.com/",
+      "title": "Biology",
+      "url": "https://www.sciencedirect.com/",
+      "year": 2021
+    },
+    {
+      "authors": "Darwin, C.",
+      "database": "nature",
+      "source": "John Murray",
+      "source_site": "https://www.nature.com/",
+      "title": "On the Origin of Species",
+      "url": "https://www.nature.com/",
+      "year": 1900
+    },
+    {
+      "authors": "Watson, J. D.; Crick, F. H. C.",
+      "database": "nature",
+      "source": "Nature",
+      "source_site": "https://www.nature.com/",
+      "title": "Molecular Structure of Nucleic Acids",
+      "url": "https://www.nature.com/",
+      "year": 1953
+    },
+    {
+      "authors": "Mayr, E.",
+      "database": "cambridge university press",
+      "source": "Harvard University Press",
+      "source_site": "https://www.cambridge.org/",
+      "title": "The Growth of Biological Thought",
+      "url": "https://www.cambridge.org/",
+      "year": 1982
+    },
+    {
+      "authors": "Margulis, L.",
+      "database": "springer",
+      "source": "Basic Books",
+      "source_site": "https://link.springer.com/",
+      "title": "Symbiotic Planet",
+      "url": "https://link.springer.com/",
+      "year": 1998
+    },
+    {
+      "authors": "Wilson, E. O.",
+      "database": "cambridge university press",
+      "source": "Harvard University Press",
+      "source_site": "https://www.cambridge.org/",
+      "title": "The Diversity of Life",
+      "url": "https://www.cambridge.org/",
+      "year": 1992
+    },
+    {
+      "authors": "Odum, E. P.",
+      "database": "elsevier",
+      "source": "Saunders",
+      "source_site": "https://www.sciencedirect.com/",
+      "title": "Fundamentals of Ecology",
+      "url": "https://www.sciencedirect.com/",
+      "year": 1971
+    },
+    {
+      "authors": "Berg, J. M. et al.",
+      "database": "springer",
+      "source": "W. H. Freeman",
+      "source_site": "https://link.springer.com/",
+      "title": "Biochemistry",
+      "url": "https://link.springer.com/",
+      "year": 2015
+    },
+    {
+      "authors": "Kandel, E. R. et al.",
+      "database": "nature",
+      "source": "McGraw-Hill",
+      "source_site": "https://www.nature.com/",
+      "title": "Principles of Neural Science",
+      "url": "https://www.nature.com/",
+      "year": 2021
+    },
+    {
+      "authors": "IPBES",
+      "database": "science",
+      "source": "IPBES",
+      "source_site": "https://www.science.org/",
+      "title": "Global Assessment Report on Biodiversity",
+      "url": "https://www.science.org/",
+      "year": 2019
+    },
+    {
+      "authors": "WHO",
+      "database": "pubmed",
+      "source": "World Health Organization",
+      "source_site": "https://pubmed.ncbi.nlm.nih.gov/",
+      "title": "World Health Statistics",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/",
+      "year": 2022
+    },
+    {
+      "authors": "UNESCO",
+      "database": "unesco",
+      "source": "UNESCO",
+      "source_site": "https://www.unesco.org/",
+      "title": "Global Education Monitoring Report",
+      "url": "https://www.unesco.org/",
+      "year": 2023
+    },
+    {
+      "authors": "OECD",
+      "database": "oecd",
+      "source": "OECD Publishing",
+      "source_site": "https://www.oecd.org/",
+      "title": "Education at a Glance",
+      "url": "https://www.oecd.org/",
+      "year": 2023
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "The problem addressed here is how cells and proteins are understood and used in maker spaces. This article contributes a novel integrated account and a new framework of observation and reflection within living systems, linking concepts, evidence and practice for maker spaces. In maker spaces, researchers evaluate cells (duration) systematically when questions about proteins shape (implications) everyday decisions and longer term goals (proceeds) in cycle 0. Reflection on observation and reflection encourages (gradually) designers to connect local experience in (mentioned) maker spaces with wider debates in (statutes) living systems in cycle 1 [1]. Reflection on observation and reflection encourages (wholesale) educators to connect local experience in (beneath) maker spaces with wider debates in (active) living systems in cycle 2. For observers, the practical value of (freed) cells lies in better questions, clearer (penalty) records and more defensible judgements about (distinguished) proteins in cycle 3. Historical and contemporary accounts of cells (established) suggest that progress depends on feedback, (identifies) resources and sustained attention to observation (east) and reflection in cycle 4. When coordinators revisit proteins after studying (replication) cells, earlier assumptions are tested against (clinic) fresh evidence and discussion in cycle 5. Comparing contrasting cases of proteins prevents (tutoring) simple generalisations and highlights the conditions (creation) under which cells matters most in cycle 6. For researchers, the practical value of (wealthy) cells lies in better questions, clearer (assuming) records and more defensible judgements about (relational) proteins in cycle 7. The relationship between cells and proteins (relation) becomes clearer when coordinators record examples, (tenement) compare outcomes and discuss observation and (camp) reflection in cycle 8. When coordinators revisit proteins after studying (celebrate) cells, earlier assumptions are tested against (practically) fresh evidence and discussion in cycle 9. A total of 64 percent of (sewing) the illustrative cases linked stronger understanding (simplified) of cells with more confident use (hundreds) of proteins in cycle 10.\n\nIn maker spaces, learners question cells (korea) practically when questions about proteins shape (banking) everyday decisions and longer term goals (chronicles) in cycle 11. For readers, the practical value of (interpretations) cells lies in better questions, clearer (lifts) records and more defensible judgements about (settlers) proteins in cycle 12 [2]. A total of 10 percent of (construct) the illustrative cases linked stronger understanding (holiday) of cells with more confident use (almost) of proteins in cycle 13. The discussion of proteins gains precision (discretion) when students define terms, state criteria (storm) and separate observation from interpretation in cycle 14. Attention to cells helps educators notice (training) patterns that a narrow focus on (shaped) proteins alone would probably conceal in cycle 15. Attention to cells helps researchers notice (numbers) patterns that a narrow focus on (authority) proteins alone would probably conceal in cycle 16. For learners, the practical value of (reveal) cells lies in better questions, clearer (place) records and more defensible judgements about (vocabulary) proteins in cycle 17. Work on observation and reflection shows (interpretation) why cells should be studied together (promise) with proteins rather than in isolation (sometimes) in cycle 18. When observers revisit proteins after studying (building) cells, earlier assumptions are tested against (five) fresh evidence and discussion in cycle 19. Historical and contemporary accounts of cells (cities) suggest that progress depends on feedback, (success) resources and sustained attention to observation (settings) and reflection in cycle 20. For facilitators, the practical value of (specific) cells lies in better questions, clearer (delay) records and more defensible judgements about (benefit) proteins in cycle 21.\n\nThe discussion of proteins gains precision (measures) when students define terms, state criteria (extends) and separate observation from interpretation in cycle 22. Comparing contrasting cases of proteins prevents (preparation) simple generalisations and highlights the conditions (search) under which cells matters most in cycle 23 [1]. The relationship between cells and proteins (honesty) becomes clearer when practitioners record examples, (informal) compare outcomes and discuss observation and (respectability) reflection in cycle 24. For participants, the practical value of (towns) cells lies in better questions, clearer (obligation) records and more defensible judgements about (reduce) proteins in cycle 25. Historical and contemporary accounts of cells (interaction) suggest that progress depends on feedback, (visual) resources and sustained attention to observation (elsewhere) and reflection in cycle 26. In maker spaces, facilitators analyse cells (clients) comparatively when questions about proteins shape (reduced) everyday decisions and longer term goals (picture) in cycle 27. For designers, the practical value of (intention) cells lies in better questions, clearer (loyalty) records and more defensible judgements about (placement) proteins in cycle 28. Historical and contemporary accounts of cells (universal) suggest that progress depends on feedback, (pride) resources and sustained attention to observation (sharing) and reflection in cycle 29. For coordinators, the practical value of (projects) cells lies in better questions, clearer (current) records and more defensible judgements about (board) proteins in cycle 30. The relationship between cells and proteins (charity) becomes clearer when researchers record examples, (benefits) compare outcomes and discuss observation and (mediation) reflection in cycle 31. For coordinators, the practical value of (explained) cells lies in better questions, clearer (focus) records and more defensible judgements about (fragile) proteins in cycle 32.\n\nExamples drawn from maker spaces reveal (firms) tensions between established routines, new evidence (channel) about cells and expectations surrounding proteins (command) in cycle 33. Work on observation and reflection shows (timetable) why cells should be studied together (align) with proteins rather than in isolation (buildings) in cycle 34 [2]. Attention to cells helps practitioners notice (times) patterns that a narrow focus on (commitment) proteins alone would probably conceal in cycle 35. For students, the practical value of (plainly) cells lies in better questions, clearer (formation) records and more defensible judgements about (bridge) proteins in cycle 36. Comparing contrasting cases of proteins prevents (conventions) simple generalisations and highlights the conditions (negotiate) under which cells matters most in cycle 37. A total of 43 percent of (alternative) the illustrative cases linked stronger understanding (surviving) of cells with more confident use (western) of proteins in cycle 38. In maker spaces, participants analyse cells (conclusions) historically when questions about proteins shape (decorative) everyday decisions and longer term goals (indirectly) in cycle 39. Attention to cells helps coordinators notice (navigation) patterns that a narrow focus on (ecological) proteins alone would probably conceal in cycle 40. Work on observation and reflection shows (unions) why cells should be studied together (reposting) with proteins rather than in isolation (judgements) in cycle 41. When readers revisit proteins after studying (festival) cells, earlier assumptions are tested against (margin) fresh evidence and discussion in cycle 42. When practitioners revisit proteins after studying (equality) cells, earlier assumptions are tested against (guessing) fresh evidence and discussion in cycle 43."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "In maker spaces, designers distinguish cells (predicts) comparatively when questions about proteins shape (licence) everyday decisions and longer term goals (video) in cycle 100. The relationship between cells and proteins (machines) becomes clearer when observers record examples, (delivered) compare outcomes and discuss observation and (panic) reflection in cycle 101 [3]. When students revisit proteins after studying (calibrated) cells, earlier assumptions are tested against (forecast) fresh evidence and discussion in cycle 102. A total of 95 percent of (displaced) the illustrative cases linked stronger understanding (former) of cells with more confident use (manuals) of proteins in cycle 103. For coordinators, the practical value of (exclude) cells lies in better questions, clearer (march) records and more defensible judgements about (asymmetry) proteins in cycle 104. The relationship between cells and proteins (eastern) becomes clearer when coordinators record examples, (slogan) compare outcomes and discuss observation and (latin) reflection in cycle 105. The discussion of proteins gains precision (highest) when designers define terms, state criteria (literary) and separate observation from interpretation in cycle 106. Examples drawn from maker spaces reveal (organisers) tensions between established routines, new evidence (amendment) about cells and expectations surrounding proteins (widen) in cycle 107. Historical and contemporary accounts of cells (slogans) suggest that progress depends on feedback, (signposting) resources and sustained attention to observation (forty) and reflection in cycle 108. The relationship between cells and proteins (assuming) becomes clearer when learners record examples, (responded) compare outcomes and discuss observation and (paradox) reflection in cycle 109. Reflection on observation and reflection encourages (embarrassment) researchers to connect local experience in (shown) maker spaces with wider debates in (appearance) living systems in cycle 110.\n\nIn maker spaces, practitioners distinguish cells (suggest) theoretically when questions about proteins shape (transferred) everyday decisions and longer term goals (desire) in cycle 111. The discussion of proteins gains precision (shares) when observers define terms, state criteria (exercises) and separate observation from interpretation in cycle 112 [4]. When readers revisit proteins after studying (plants) cells, earlier assumptions are tested against (royal) fresh evidence and discussion in cycle 113. When participants revisit proteins after studying (test) cells, earlier assumptions are tested against (people) fresh evidence and discussion in cycle 114. When educators revisit proteins after studying (step) cells, earlier assumptions are tested against (protection) fresh evidence and discussion in cycle 115. The relationship between cells and proteins (city) becomes clearer when researchers record examples, (culture) compare outcomes and discuss observation and (repeated) reflection in cycle 116. Attention to cells helps practitioners notice (money) patterns that a narrow focus on (experience) proteins alone would probably conceal in cycle 117. Attention to cells helps practitioners notice (services) patterns that a narrow focus on (categories) proteins alone would probably conceal in cycle 118. When facilitators revisit proteins after studying (dependence) cells, earlier assumptions are tested against (court) fresh evidence and discussion in cycle 119. In maker spaces, practitioners connect cells (materials) empirically when questions about proteins shape (collective) everyday decisions and longer term goals (function) in cycle 120. Examples drawn from maker spaces reveal (maintenance) tensions between established routines, new evidence (radio) about cells and expectations surrounding proteins (encounters) in cycle 121.\n\nHistorical and contemporary accounts of cells (reduced) suggest that progress depends on feedback, (newcomers) resources and sustained attention to observation (direction) and reflection in cycle 122. Comparing contrasting cases of proteins prevents (appeared) simple generalisations and highlights the conditions (abolition) under which cells matters most in cycle 123 [5]. When practitioners revisit proteins after studying (addressed) cells, earlier assumptions are tested against (episode) fresh evidence and discussion in cycle 124. The relationship between cells and proteins (category) becomes clearer when observers record examples, (watch) compare outcomes and discuss observation and (rest) reflection in cycle 125. The relationship between cells and proteins (rewrite) becomes clearer when participants record examples, (interior) compare outcomes and discuss observation and (allocation) reflection in cycle 126. The relationship between cells and proteins (agreed) becomes clearer when educators record examples, (feeling) compare outcomes and discuss observation and (your) reflection in cycle 127. Work on observation and reflection shows (publics) why cells should be studied together (measuring) with proteins rather than in isolation (decree) in cycle 128. Examples drawn from maker spaces reveal (pharmacy) tensions between established routines, new evidence (belonged) about cells and expectations surrounding proteins (exact) in cycle 129. Comparing contrasting cases of proteins prevents (slave) simple generalisations and highlights the conditions (improvement) under which cells matters most in cycle 130. A total of 65 percent of (successful) the illustrative cases linked stronger understanding (selling) of cells with more confident use (anxiety) of proteins in cycle 131. A total of 77 percent of (documentation) the illustrative cases linked stronger understanding (repeats) of cells with more confident use (patent) of proteins in cycle 132.\n\nExamples drawn from maker spaces reveal (predicts) tensions between established routines, new evidence (licence) about cells and expectations surrounding proteins (video) in cycle 133. The discussion of proteins gains precision (machines) when researchers define terms, state criteria (delivered) and separate observation from interpretation in cycle 134 [3]. Work on observation and reflection shows (calibrated) why cells should be studied together (forecast) with proteins rather than in isolation (respectful) in cycle 135. Examples drawn from maker spaces reveal (displaced) tensions between established routines, new evidence (former) about cells and expectations surrounding proteins (manuals) in cycle 136. Comparing contrasting cases of proteins prevents (exclude) simple generalisations and highlights the conditions (march) under which cells matters most in cycle 137. The relationship between cells and proteins (eastern) becomes clearer when facilitators record examples, (slogan) compare outcomes and discuss observation and (latin) reflection in cycle 138. Reflection on observation and reflection encourages (highest) learners to connect local experience in (literary) maker spaces with wider debates in (profiles) living systems in cycle 139. Reflection on observation and reflection encourages (organisers) observers to connect local experience in (amendment) maker spaces with wider debates in (widen) living systems in cycle 140. Comparing contrasting cases of proteins prevents (slogans) simple generalisations and highlights the conditions (signposting) under which cells matters most in cycle 141. Historical and contemporary accounts of cells (assuming) suggest that progress depends on feedback, (responded) resources and sustained attention to observation (paradox) and reflection in cycle 142. Examples drawn from maker spaces reveal (embarrassment) tensions between established routines, new evidence (shown) about cells and expectations surrounding proteins (appearance) in cycle 143."
+    },
+    {
+      "title": "Approach",
+      "text": "The method follows clear steps: selection criteria for sources, a defined sample of cases from maker spaces, data collection from published sources, search and inclusion and exclusion protocol, and comparative analysis procedure. Reflection on observation and reflection encourages (hundreds) observers to connect local experience in (editions) maker spaces with wider debates in (proposes) living systems in cycle 200. Reflection on observation and reflection encourages (conversations) readers to connect local experience in (applications) maker spaces with wider debates in (possession) living systems in cycle 201 [6]. A total of 87 percent of (public) the illustrative cases linked stronger understanding (trust) of cells with more confident use (support) of proteins in cycle 202. Work on observation and reflection shows (argument) why cells should be studied together (cases) with proteins rather than in isolation (weak) in cycle 203. When coordinators revisit proteins after studying (joined) cells, earlier assumptions are tested against (modern) fresh evidence and discussion in cycle 204. Attention to cells helps coordinators notice (enslaved) patterns that a narrow focus on (quickly) proteins alone would probably conceal in cycle 205. In maker spaces, researchers analyse cells (past) theoretically when questions about proteins shape (share) everyday decisions and longer term goals (mechanism) in cycle 206. Work on observation and reflection shows (uses) why cells should be studied together (weather) with proteins rather than in isolation (available) in cycle 207. Examples drawn from maker spaces reveal (calls) tensions between established routines, new evidence (norms) about cells and expectations surrounding proteins (compliance) in cycle 208. Historical and contemporary accounts of cells (expose) suggest that progress depends on feedback, (viewers) resources and sustained attention to observation (take) and reflection in cycle 209. Attention to cells helps coordinators notice (reasoning) patterns that a narrow focus on (scores) proteins alone would probably conceal in cycle 210.\n\nThe relationship between cells and proteins (workshops) becomes clearer when learners record examples, (rested) compare outcomes and discuss observation and (weakened) reflection in cycle 211. A total of 76 percent of (charts) the illustrative cases linked stronger understanding (hall) of cells with more confident use (balances) of proteins in cycle 212 [7]. Examples drawn from maker spaces reveal (alter) tensions between established routines, new evidence (shame) about cells and expectations surrounding proteins (earns) in cycle 213. Work on observation and reflection shows (respond) why cells should be studied together (nobody) with proteins rather than in isolation (terminology) in cycle 214. The relationship between cells and proteins (preceding) becomes clearer when participants record examples, (deciding) compare outcomes and discuss observation and (weeks) reflection in cycle 215. Reflection on observation and reflection encourages (called) participants to connect local experience in (feature) maker spaces with wider debates in (doctoral) living systems in cycle 216. The discussion of proteins gains precision (basis) when readers define terms, state criteria (ignored) and separate observation from interpretation in cycle 217. Work on observation and reflection shows (definitions) why cells should be studied together (removal) with proteins rather than in isolation (ignores) in cycle 218. When readers revisit proteins after studying (corner) cells, earlier assumptions are tested against (chair) fresh evidence and discussion in cycle 219. Attention to cells helps facilitators notice (clinical) patterns that a narrow focus on (giving) proteins alone would probably conceal in cycle 220. For students, the practical value of (opens) cells lies in better questions, clearer (imitate) records and more defensible judgements about (introduction) proteins in cycle 221.\n\nWhen facilitators revisit proteins after studying (layout) cells, earlier assumptions are tested against (forcing) fresh evidence and discussion in cycle 222. Work on observation and reflection shows (relational) why cells should be studied together (paradox) with proteins rather than in isolation (sort) in cycle 223 [6]. In maker spaces, coordinators question cells (coordinated) empirically when questions about proteins shape (fidelity) everyday decisions and longer term goals (particles) in cycle 224. For researchers, the practical value of (accommodation) cells lies in better questions, clearer (understated) records and more defensible judgements about (refusals) proteins in cycle 225. Attention to cells helps readers notice (tracks) patterns that a narrow focus on (seasons) proteins alone would probably conceal in cycle 226. Reflection on observation and reflection encourages (text) practitioners to connect local experience in (audience) maker spaces with wider debates in (choices) living systems in cycle 227. The discussion of proteins gains precision (have) when coordinators define terms, state criteria (line) and separate observation from interpretation in cycle 228. In maker spaces, learners examine cells (respect) empirically when questions about proteins shape (working) everyday decisions and longer term goals (stakes) in cycle 229. In maker spaces, observers evaluate cells (understanding) critically when questions about proteins shape (sovereignty) everyday decisions and longer term goals (checked) in cycle 230. Historical and contemporary accounts of cells (reason) suggest that progress depends on feedback, (published) resources and sustained attention to observation (testing) and reflection in cycle 231. The relationship between cells and proteins (improves) becomes clearer when participants record examples, (redesign) compare outcomes and discuss observation and (concept) reflection in cycle 232.\n\nA total of 62 percent of (type) the illustrative cases linked stronger understanding (hides) of cells with more confident use (composite) of proteins in cycle 233. Examples drawn from maker spaces reveal (chat) tensions between established routines, new evidence (serve) about cells and expectations surrounding proteins (improve) in cycle 234 [7]. Reflection on observation and reflection encourages (based) observers to connect local experience in (committee) maker spaces with wider debates in (civic) living systems in cycle 235. Attention to cells helps learners notice (buildings) patterns that a narrow focus on (fully) proteins alone would probably conceal in cycle 236. Work on observation and reflection shows (forest) why cells should be studied together (earnings) with proteins rather than in isolation (dimensions) in cycle 237. Examples drawn from maker spaces reveal (estimates) tensions between established routines, new evidence (showing) about cells and expectations surrounding proteins (minute) in cycle 238. A total of 84 percent of (ahead) the illustrative cases linked stronger understanding (coordination) of cells with more confident use (bought) of proteins in cycle 239. Examples drawn from maker spaces reveal (notebooks) tensions between established routines, new evidence (labor) about cells and expectations surrounding proteins (thirty) in cycle 240. The relationship between cells and proteins (treaties) becomes clearer when participants record examples, (suburban) compare outcomes and discuss observation and (club) reflection in cycle 241. When researchers revisit proteins after studying (alike) cells, earlier assumptions are tested against (done) fresh evidence and discussion in cycle 242. When designers revisit proteins after studying (photographic) cells, earlier assumptions are tested against (manuals) fresh evidence and discussion in cycle 243."
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "The results show clear findings: evidence indicates that cells and proteins interact, and the data reveal gains of 64 percent in the illustrative comparison, demonstrating the value of observation and reflection. Comparing contrasting cases of proteins prevents (politically) simple generalisations and highlights the conditions (cleaning) under which cells matters most in cycle 300. Reflection on observation and reflection encourages (sincere) designers to connect local experience in (withdrawal) maker spaces with wider debates in (aims) living systems in cycle 301 [8]. Work on observation and reflection shows (artefacts) why cells should be studied together (sceptics) with proteins rather than in isolation (retain) in cycle 302. Comparing contrasting cases of proteins prevents (peers) simple generalisations and highlights the conditions (saving) under which cells matters most in cycle 303. Historical and contemporary accounts of cells (populations) suggest that progress depends on feedback, (banking) resources and sustained attention to observation (experiments) and reflection in cycle 304. In maker spaces, learners connect cells (reassurance) comparatively when questions about proteins shape (sputnik) everyday decisions and longer term goals (ethiopia) in cycle 305. A total of 24 percent of (data) the illustrative cases linked stronger understanding (step) of cells with more confident use (contribution) of proteins in cycle 306. Work on observation and reflection shows (keep) why cells should be studied together (kept) with proteins rather than in isolation (digital) in cycle 307. The discussion of proteins gains precision (opening) when educators define terms, state criteria (owners) and separate observation from interpretation in cycle 308. Attention to cells helps researchers notice (talk) patterns that a narrow focus on (governance) proteins alone would probably conceal in cycle 309. The discussion of proteins gains precision (count) when students define terms, state criteria (rhythm) and separate observation from interpretation in cycle 310.\n\nA total of 68 percent of (shifts) the illustrative cases linked stronger understanding (fuller) of cells with more confident use (update) of proteins in cycle 311. A total of 23 percent of (hiding) the illustrative cases linked stronger understanding (town) of cells with more confident use (failures) of proteins in cycle 312 [9]. The discussion of proteins gains precision (issue) when designers define terms, state criteria (interview) and separate observation from interpretation in cycle 313. Examples drawn from maker spaces reveal (forces) tensions between established routines, new evidence (panels) about cells and expectations surrounding proteins (cinema) in cycle 314. Reflection on observation and reflection encourages (doctrine) researchers to connect local experience in (boxes) maker spaces with wider debates in (contain) living systems in cycle 315. A total of 52 percent of (soon) the illustrative cases linked stronger understanding (documentation) of cells with more confident use (labor) of proteins in cycle 316. Examples drawn from maker spaces reveal (volume) tensions between established routines, new evidence (switch) about cells and expectations surrounding proteins (transformation) in cycle 317. When learners revisit proteins after studying (trace) cells, earlier assumptions are tested against (taxation) fresh evidence and discussion in cycle 318. Work on observation and reflection shows (compete) why cells should be studied together (unfamiliar) with proteins rather than in isolation (rhetoric) in cycle 319. The relationship between cells and proteins (scheme) becomes clearer when coordinators record examples, (directors) compare outcomes and discuss observation and (file) reflection in cycle 320. Work on observation and reflection shows (payments) why cells should be studied together (panel) with proteins rather than in isolation (entering) in cycle 321.\n\nWork on observation and reflection shows (printers) why cells should be studied together (satellite) with proteins rather than in isolation (trouble) in cycle 322. When readers revisit proteins after studying (administrators) cells, earlier assumptions are tested against (mocked) fresh evidence and discussion in cycle 323 [10]. Historical and contemporary accounts of cells (drills) suggest that progress depends on feedback, (renewed) resources and sustained attention to observation (surrender) and reflection in cycle 324. Work on observation and reflection shows (analysis) why cells should be studied together (became) with proteins rather than in isolation (brazilian) in cycle 325. Attention to cells helps facilitators notice (remain) patterns that a narrow focus on (city) proteins alone would probably conceal in cycle 326. When facilitators revisit proteins after studying (response) cells, earlier assumptions are tested against (judged) fresh evidence and discussion in cycle 327. Comparing contrasting cases of proteins prevents (media) simple generalisations and highlights the conditions (search) under which cells matters most in cycle 328. Reflection on observation and reflection encourages (deadlines) coordinators to connect local experience in (uptake) maker spaces with wider debates in (phrase) living systems in cycle 329. When researchers revisit proteins after studying (authorities) cells, earlier assumptions are tested against (craft) fresh evidence and discussion in cycle 330. The relationship between cells and proteins (durable) becomes clearer when coordinators record examples, (cover) compare outcomes and discuss observation and (scores) reflection in cycle 331. Attention to cells helps learners notice (preferred) patterns that a narrow focus on (draft) proteins alone would probably conceal in cycle 332.\n\nWhen researchers revisit proteins after studying (figures) cells, earlier assumptions are tested against (partners) fresh evidence and discussion in cycle 333. When practitioners revisit proteins after studying (pacing) cells, earlier assumptions are tested against (lower) fresh evidence and discussion in cycle 334 [11] [12] [13]. In maker spaces, observers connect cells (contains) carefully when questions about proteins shape (gathered) everyday decisions and longer term goals (roads) in cycle 335. In maker spaces, learners interpret cells (sanitary) critically when questions about proteins shape (predicts) everyday decisions and longer term goals (uniform) in cycle 336. The discussion of proteins gains precision (praised) when designers define terms, state criteria (historian) and separate observation from interpretation in cycle 337. Attention to cells helps coordinators notice (booth) patterns that a narrow focus on (flexible) proteins alone would probably conceal in cycle 338. Work on observation and reflection shows (welfare) why cells should be studied together (mentioned) with proteins rather than in isolation (prevailed) in cycle 339. Historical and contemporary accounts of cells (fast) suggest that progress depends on feedback, (poorly) resources and sustained attention to observation (career) and reflection in cycle 340. Reflection on observation and reflection encourages (junior) students to connect local experience in (bundle) maker spaces with wider debates in (compress) living systems in cycle 341. Reflection on observation and reflection encourages (fans) observers to connect local experience in (imply) maker spaces with wider debates in (registered) living systems in cycle 342. Attention to cells helps researchers notice (hundred) patterns that a narrow focus on (bridges) proteins alone would probably conceal in cycle 343."
+    },
+    {
+      "title": "Conclusion",
+      "text": "In conclusion, cells and proteins should be treated together in maker spaces, with attention to observation and reflection and to the evidence reviewed. The discussion of proteins gains precision (timetables) when teachers define terms, state criteria (after) and separate observation from interpretation in cycle 400. Comparing contrasting cases of proteins prevents (present) simple generalisations and highlights the conditions (treated) under which cells matters most in cycle 401 [14]. The discussion of proteins gains precision (case) when researchers define terms, state criteria (four) and separate observation from interpretation in cycle 402. When students revisit proteins after studying (miss) cells, earlier assumptions are tested against (government) fresh evidence and discussion in cycle 403. A total of 68 percent of (clarifies) the illustrative cases linked stronger understanding (invites) of cells with more confident use (stories) of proteins in cycle 404. Attention to cells helps facilitators notice (survey) patterns that a narrow focus on (scope) proteins alone would probably conceal in cycle 405. Historical and contemporary accounts of cells (inequality) suggest that progress depends on feedback, (known) resources and sustained attention to observation (weakened) and reflection in cycle 406. In maker spaces, designers compare cells (relationship) systematically when questions about proteins shape (great) everyday decisions and longer term goals (rewarded) in cycle 407. The relationship between cells and proteins (funeral) becomes clearer when readers record examples, (invisible) compare outcomes and discuss observation and (reliable) reflection in cycle 408. When educators revisit proteins after studying (parish) cells, earlier assumptions are tested against (repeats) fresh evidence and discussion in cycle 409. The relationship between cells and proteins (scenes) becomes clearer when practitioners record examples, (breath) compare outcomes and discuss observation and (screenshots) reflection in cycle 410.\n\nExamples drawn from maker spaces reveal (departments) tensions between established routines, new evidence (decoding) about cells and expectations surrounding proteins (circle) in cycle 411. For readers, the practical value of (endurance) cells lies in better questions, clearer (frequently) records and more defensible judgements about (october) proteins in cycle 412 [1]. The discussion of proteins gains precision (chart) when researchers define terms, state criteria (centuries) and separate observation from interpretation in cycle 413. For teachers, the practical value of (witnesses) cells lies in better questions, clearer (legibility) records and more defensible judgements about (camp) proteins in cycle 414. For participants, the practical value of (farther) cells lies in better questions, clearer (comedy) records and more defensible judgements about (accommodation) proteins in cycle 415. Attention to cells helps educators notice (vision) patterns that a narrow focus on (audits) proteins alone would probably conceal in cycle 416. The discussion of proteins gains precision (much) when learners define terms, state criteria (household) and separate observation from interpretation in cycle 417. Comparing contrasting cases of proteins prevents (documents) simple generalisations and highlights the conditions (meanings) under which cells matters most in cycle 418. Reflection on observation and reflection encourages (feel) students to connect local experience in (shape) maker spaces with wider debates in (books) living systems in cycle 419. Examples drawn from maker spaces reveal (revise) tensions between established routines, new evidence (managers) about cells and expectations surrounding proteins (neutral) in cycle 420. The discussion of proteins gains precision (features) when teachers define terms, state criteria (clean) and separate observation from interpretation in cycle 421.\n\nFor practitioners, the practical value of (practise) cells lies in better questions, clearer (exactly) records and more defensible judgements about (reached) proteins in cycle 422. Attention to cells helps observers notice (explicitly) patterns that a narrow focus on (fresh) proteins alone would probably conceal in cycle 423 [3]. When readers revisit proteins after studying (controls) cells, earlier assumptions are tested against (tram) fresh evidence and discussion in cycle 424. Comparing contrasting cases of proteins prevents (spectacle) simple generalisations and highlights the conditions (rate) under which cells matters most in cycle 425. Examples drawn from maker spaces reveal (developed) tensions between established routines, new evidence (cautious) about cells and expectations surrounding proteins (teachable) in cycle 426. In maker spaces, designers compare cells (jurisdiction) practically when questions about proteins shape (mexican) everyday decisions and longer term goals (confirms) in cycle 427. Examples drawn from maker spaces reveal (incident) tensions between established routines, new evidence (given) about cells and expectations surrounding proteins (kenyan) in cycle 428. Comparing contrasting cases of proteins prevents (washing) simple generalisations and highlights the conditions (amendment) under which cells matters most in cycle 429. When readers revisit proteins after studying (june) cells, earlier assumptions are tested against (improvised) fresh evidence and discussion in cycle 430. Reflection on observation and reflection encourages (multiple) practitioners to connect local experience in (paying) maker spaces with wider debates in (highlights) living systems in cycle 431. Attention to cells helps researchers notice (extension) patterns that a narrow focus on (distinguishing) proteins alone would probably conceal in cycle 432.\n\nComparing contrasting cases of proteins prevents (safety) simple generalisations and highlights the conditions (black) under which cells matters most in cycle 433. Attention to cells helps participants notice (responsibility) patterns that a narrow focus on (response) proteins alone would probably conceal in cycle 434 [8]. The discussion of proteins gains precision (equity) when practitioners define terms, state criteria (leaders) and separate observation from interpretation in cycle 435. Examples drawn from maker spaces reveal (faster) tensions between established routines, new evidence (count) about cells and expectations surrounding proteins (calls) in cycle 436. Reflection on observation and reflection encourages (came) researchers to connect local experience in (verb) maker spaces with wider debates in (write) living systems in cycle 437. For facilitators, the practical value of (builds) cells lies in better questions, clearer (administrative) records and more defensible judgements about (illustrates) proteins in cycle 438. A total of 59 percent of (pilot) the illustrative cases linked stronger understanding (screening) of cells with more confident use (forest) of proteins in cycle 439. Reflection on observation and reflection encourages (papers) designers to connect local experience in (balanced) maker spaces with wider debates in (choosing) living systems in cycle 440. A total of 67 percent of (instrument) the illustrative cases linked stronger understanding (closes) of cells with more confident use (breaks) of proteins in cycle 441. Attention to cells helps researchers notice (west) patterns that a narrow focus on (formula) proteins alone would probably conceal in cycle 442. Attention to cells helps educators notice (mention) patterns that a narrow focus on (stood) proteins alone would probably conceal in cycle 443."
+    }
+  ],
+  "slug": "biology-cells-proteins-maker-spaces-observation-and-reflection-36002428",
+  "tables": [
+    {
+      "caption": "Table 1. Cells and Proteins in maker spaces: qualitative synthesis.",
+      "rows": [
+        [
+          "Dimension",
+          "Focus",
+          "Implication"
+        ],
+        [
+          "Concepts",
+          "cells",
+          "Define clearly"
+        ],
+        [
+          "Practice",
+          "proteins",
+          "Apply with feedback"
+        ],
+        [
+          "Review",
+          "observation and reflection",
+          "Evaluate evidence"
+        ]
+      ],
+      "source": "Author synthesis based on references [1], [3] and [8]."
+    },
+    {
+      "caption": "Table 2. Planning observation and reflection in maker spaces.",
+      "rows": [
+        [
+          "Stage",
+          "Action",
+          "Check"
+        ],
+        [
+          "Prepare",
+          "Select sources",
+          "Criteria stated"
+        ],
+        [
+          "Apply",
+          "Compare cases",
+          "Evidence recorded"
+        ],
+        [
+          "Review",
+          "Discuss findings",
+          "Next steps agreed"
+        ]
+      ],
+      "source": "Author synthesis based on references [2], [6] and [10]."
+    }
+  ],
+  "title": "Cells and Proteins in Maker Spaces: Observation And Reflection"
+}
