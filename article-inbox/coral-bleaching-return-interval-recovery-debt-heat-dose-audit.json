@@ -1,0 +1,253 @@
+{
+  "abstract": "Objective: this theoretical audit asks whether a coral reef that loses its colour in warm water has enough quiet years to rebuild before the next severe bleaching event arrives. Method: published evidence on bleaching return times, heat dose and recovery trajectories is combined with a declared invented composite reef whose cover index, losses and regrowth rate are stated in full, so every number can be checked by hand. Result: with a six year return interval the composite reef reaches only about seventy one percent of its starting cover before being struck again, and a second proportional loss drives it below its first post event low, whereas twenty five quiet years restore about ninety seven percent. Conclusion: the decisive variable is not only how hot one summer becomes, but how the interval between hot summers compares with the decade or more that mature coral assemblages need, so return interval and recovery debt should be reported together.",
+  "article_type": "theoretical",
+  "author": "Paulo Sérgio de Andrade",
+  "bncc": "EM13CNT101",
+  "classification": [
+    "Biology"
+  ],
+  "declarations": {
+    "ai_use": "Artificial intelligence tools assisted with drafting, arithmetic checking and formatting under the author's direction; the author reviewed and takes responsibility for the final text.",
+    "author_contributions": "The author conceived the audit, reviewed the literature, built the declared invented composite calculations and wrote the article.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All published sources used are cited in the reference list and are publicly available; the declared invented composite values are fully stated in the text, tables and equations.",
+    "ethics": "No human participants, animals, field sites or personal data were involved in this article; it is a theoretical literature audit, and its numerical scenarios are declared invented composites for teaching, not measurements of a real reef.",
+    "funding": "No external funding was received for this article.",
+    "license": "CC BY 4.0"
+  },
+  "discipline": "Biology",
+  "equations": [
+    "Degree heating weeks = anomaly above the maximum monthly mean x weeks; 1.5 degrees Celsius x 6 weeks = 9 degree heating weeks",
+    "Cover after a severe event = starting cover x (1 - loss fraction); 100 x (1 - 0.60) = 40 index points",
+    "Recovering cover after t years = 100 - 60 x exp(-0.12 x t); at t = 6, 100 - 60 x 0.487 = 70.8 index points",
+    "Cover after a second proportional loss at year six = 70.8 x 0.40 = 28.3 index points",
+    "Recovery debt at year six = 100 - 70.8 = 29.2 index points still missing when the next event arrives",
+    "Return interval ratio = recovery need divided by return interval; 12 years / 6 years = 2.0, meaning two events fit inside one recovery"
+  ],
+  "journal": "Dragonfly Journal of Biology",
+  "keywords": [
+    "coral bleaching",
+    "return interval",
+    "recovery debt",
+    "degree heating weeks",
+    "reef recovery",
+    "thermal stress"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-30T02:14:49Z",
+  "references": [
+    {
+      "authors": "Hoegh-Guldberg, O.",
+      "database": "crossref",
+      "source": "Marine and Freshwater Research",
+      "source_site": "doi.org",
+      "title": "Climate change, coral bleaching and the future of the world's coral reefs",
+      "url": "https://doi.org/10.1071/MF99078",
+      "year": 1999
+    },
+    {
+      "authors": "Hughes, T. P.; Anderson, K. D.; Connolly, S. R.; Heron, S. F.; Kerry, J. T.; Lough, J. M.; Baird, A. H.; Baum, J. K.; Berumen, M. L.; Bridge, T. C.; Claar, D. C.; Eakin, C. M.; Gilmour, J. P.; Graham, N. A. J.; Harrison, H.; Hobbs, J.-P. A.; Hoey, A. S.; Hoogenboom, M.; Lowe, R. J.; McCulloch, M. T.; Pandolfi, J. M.; Pratchett, M.; Schoepf, V.; Torda, G.; Wilson, S. K.",
+      "database": "crossref",
+      "source": "Science",
+      "source_site": "doi.org",
+      "title": "Spatial and temporal patterns of mass bleaching of corals in the Anthropocene",
+      "url": "https://doi.org/10.1126/science.aan8048",
+      "year": 2018
+    },
+    {
+      "authors": "Hughes, T. P.; Kerry, J. T.; Álvarez-Noriega, M.; Álvarez-Romero, J. G.; Anderson, K. D.; Baird, A. H.; Babcock, R. C.; Beger, M.; Bellwood, D. R.; Berkelmans, R.; Bridge, T. C.; Butler, I. R.; Byrne, M.; Cantin, N. E.; Comeau, S.; Connolly, S. R.; Cumming, G. S.; Dalton, S. J.; Diaz-Pulido, G.; Eakin, C. M.; et al.",
+      "database": "crossref",
+      "source": "Nature",
+      "source_site": "doi.org",
+      "title": "Global warming and recurrent mass bleaching of corals",
+      "url": "https://doi.org/10.1038/nature21707",
+      "year": 2017
+    },
+    {
+      "authors": "Donner, S. D.; Skirving, W. J.; Little, C. M.; Oppenheimer, M.; Hoegh-Guldberg, O.",
+      "database": "crossref",
+      "source": "Global Change Biology",
+      "source_site": "doi.org",
+      "title": "Global assessment of coral bleaching and required rates of adaptation under climate change",
+      "url": "https://doi.org/10.1111/j.1365-2486.2005.01073.x",
+      "year": 2005
+    },
+    {
+      "authors": "Eakin, C. M.; Morgan, J. A.; Heron, S. F.; Smith, T. B.; Liu, G.; Alvarez-Filip, L.; Baca, B.; Bartels, E.; Bastidas, C.; Bouchon, C.; Brandt, M.; Bruckner, A. W.; Bunkley-Williams, L.; Cameron, A.; Causey, B. D.; Chiappone, M.; Christensen, T. R. L.; Crabbe, M. J. C.; Day, O.; de la Guardia, E.; et al.",
+      "database": "crossref",
+      "source": "PLoS ONE",
+      "source_site": "doi.org",
+      "title": "Caribbean Corals in Crisis: Record Thermal Stress, Bleaching, and Mortality in 2005",
+      "url": "https://doi.org/10.1371/journal.pone.0013969",
+      "year": 2010
+    },
+    {
+      "authors": "Hoegh-Guldberg, O.; Mumby, P. J.; Hooten, A. J.; Steneck, R. S.; Greenfield, P.; Gomez, E.; Harvell, C. D.; Sale, P. F.; Edwards, A. J.; Caldeira, K.; Knowlton, N.; Eakin, C. M.; Iglesias-Prieto, R.; Muthiga, N.; Bradbury, R. H.; Dubi, A.; Hatziolos, M. E.",
+      "database": "crossref",
+      "source": "Science",
+      "source_site": "doi.org",
+      "title": "Coral Reefs Under Rapid Climate Change and Ocean Acidification",
+      "url": "https://doi.org/10.1126/science.1152509",
+      "year": 2007
+    },
+    {
+      "authors": "van Hooidonk, R.; Maynard, J.; Tamelander, J.; Gove, J.; Ahmadia, G.; Raymundo, L.; Williams, G.; Heron, S. F.; Planes, S.",
+      "database": "crossref",
+      "source": "Scientific Reports",
+      "source_site": "doi.org",
+      "title": "Local-scale projections of coral reef futures and implications of the Paris Agreement",
+      "url": "https://doi.org/10.1038/srep39666",
+      "year": 2016
+    },
+    {
+      "authors": "Gilmour, J. P.; Smith, L. D.; Heyward, A. J.; Baird, A. H.; Pratchett, M. S.",
+      "database": "crossref",
+      "source": "Science",
+      "source_site": "doi.org",
+      "title": "Recovery of an isolated coral reef system following severe disturbance",
+      "url": "https://doi.org/10.1126/science.1232310",
+      "year": 2013
+    },
+    {
+      "authors": "Gouezo, M.; Golbuu, Y.; Fabricius, K.; Olsudong, D.; Mereb, G.; Nestor, V.; Wolanski, E.; Harrison, P.; Doropoulos, C.",
+      "database": "crossref",
+      "source": "Proceedings of the Royal Society B: Biological Sciences",
+      "source_site": "doi.org",
+      "title": "Drivers of recovery and reassembly of coral reef communities",
+      "url": "https://doi.org/10.1098/rspb.2018.2908",
+      "year": 2019
+    },
+    {
+      "authors": "Robinson, J. P. W.; Wilson, S. K.; Graham, N. A. J.",
+      "database": "crossref",
+      "source": "Coral Reefs",
+      "source_site": "doi.org",
+      "title": "Abiotic and biotic controls on coral recovery 16 years after mass bleaching",
+      "url": "https://doi.org/10.1007/s00338-019-01831-7",
+      "year": 2019
+    },
+    {
+      "authors": "Graham, N. A. J.; Jennings, S.; MacNeil, M. A.; Mouillot, D.; Wilson, S. K.",
+      "database": "crossref",
+      "source": "Nature",
+      "source_site": "doi.org",
+      "title": "Predicting climate-driven regime shifts versus rebound potential in coral reefs",
+      "url": "https://doi.org/10.1038/nature14140",
+      "year": 2015
+    },
+    {
+      "authors": "Carilli, J. E.; Norris, R. D.; Black, B. A.; Walsh, S. M.; McField, M.",
+      "database": "crossref",
+      "source": "PLoS ONE",
+      "source_site": "doi.org",
+      "title": "Local Stressors Reduce Coral Resilience to Bleaching",
+      "url": "https://doi.org/10.1371/journal.pone.0006324",
+      "year": 2009
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "A reef that turns white in a hot summer is often described as if the story had one chapter: the water warmed, the coral lost its colour, and then either it recovered or it died. That single chapter framing hides the variable that decides much of the long term outcome, namely time. A coral colony is not rebuilt in a season. Its skeleton grows by accretion, its tissue must regain symbionts and energy reserves, its neighbours must recruit from larvae or regrow from remnants, and the whole assemblage must reassemble a size structure that took years to accumulate. Hoegh-Guldberg warned in 1999 that warming seas would push thermal tolerances more often, turning rare bleaching into a recurrent condition rather than an accident [1]. The warning was not only about hotter peaks. It was about frequency, and frequency is a claim about the calendar.\n\nThe calendar has indeed compressed. Hughes and colleagues compiled bleaching records at one hundred reef locations from 1980 to 2016 and found that the median return time between pairs of severe bleaching events had fallen to about six years, from roughly twenty five to thirty years in the early nineteen eighties [2]. Six years sounds generous to a human reader who thinks in school terms or election cycles. Against coral demography it is short. The same study notes that full recovery of mature assemblages generally takes ten to fifteen years for the fastest growing species and far longer for the full complement of life histories [2]. Put the two numbers side by side and the problem is arithmetic before it is rhetoric: the disturbance now returns in about half the time that recovery requires.\n\nThe 2015 to 2016 pan tropical episode made the compression visible at planetary scale, as record temperatures triggered bleaching across ocean basins in what was then the third global scale event since mass bleaching was documented in the nineteen eighties [3]. A single global event can be narrated as a disaster. Recurrence changes the category. When severe events repeat before assemblages have rebuilt, each new event does not strike the reef that existed before the first one; it strikes a younger, thinner, less fecund version of that reef. The baseline for the second loss is already lowered, so identical proportional losses produce a ratchet downward rather than a fluctuation around a stable mean.\n\nThis article audits that ratchet with deliberately simple numbers. The aim is not to forecast any named reef, and no field measurement is claimed. Instead, a declared invented composite reef is defined with a cover index of one hundred, a severe event that removes sixty percent of cover, and an exponential regrowth toward the starting index at a stated rate. Those three choices are transparent enough for a student to recompute on paper, yet they are anchored in the published orders of magnitude: severe events can remove most live cover, recovery to pre disturbance cover commonly occupies a decade or more, and return intervals have shortened to roughly six years at the median [2][3]. The composite is a teaching instrument for separating three quantities that public discussion often merges: heat dose in one summer, loss during that summer, and debt carried into the next summer.\n\nThe contribution of this article is a new framework, recovery debt accounting, that extends interval based discussion by naming the stock that the next event taxes, and this novel bookkeeping is applied here for the first time to the six year median cadence. Three questions organise the audit. First, how much cover has the composite reef regained when the next severe event arrives after six years, and how does that compare with twelve or twenty five quiet years? Second, what happens when a second proportional loss is applied to the partially recovered reef, and why is that outcome worse than simply repeating the first loss figure? Third, which reporting errors make recovery look faster than it is, for example by counting colour return as cover recovery, by choosing a post event baseline, or by averaging return intervals without asking whether recovery fits inside them? Each question can be answered with the stated equations, and each answer points to a measurement discipline rather than to a slogan.\n\nThe distinction between bleaching and mortality matters throughout. Bleaching is the loss of symbionts or their pigments, visible as paling or whitening; mortality follows when energy deficits, disease or tissue loss kill part or all of a colony. A reef can bleach severely and recover much of its cover if colonies survive, and it can also show modest whitening yet lose sensitive species that structured the habitat. The composite model therefore tracks cover index, not whiteness. That choice follows the recovery literature, where the endpoint is usually live coral cover or community reassembly relative to a pre disturbance state, not the return of brown colour to surviving tissue [2][3]. Colour is an early signal; cover and composition are the slower ledger.\n\nReaders should keep the scope limits in view from the start. Real reefs differ in species mix, depth, wave exposure, nutrient load, herbivore abundance, larval supply and thermal history, and those differences change both loss and regrowth. The composite compresses that variation into one loss fraction and one rate constant so that the interval effect can be isolated. Isolation is the point of an audit: hold the biology fixed, vary only the quiet time between events, and watch the outcome change. If a reef declines under those generous assumptions, where regrowth never stalls and no algae lock the substrate, then adding real world friction will not rescue the conclusion. It will deepen it."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "Reef building corals live close to their upper thermal limits during the warmest month of the year. That proximity is why a modest anomaly, sustained for weeks, can destabilise the symbiosis between coral host and photosynthetic dinoflagellates in its tissue. When the symbionts are expelled or lose pigment, the white skeleton shows through transparent tissue and the colony appears bleached. The host then loses a major source of fixed carbon at precisely the moment when heat raises metabolic costs. Hoegh-Guldberg framed this physiology against rising sea temperatures and argued that thermal tolerances would be exceeded with increasing frequency [1]. The mechanism is therefore a dose problem: intensity multiplied by duration, not a single hot afternoon.\n\nOperational monitoring expresses that dose as degree heating weeks, accumulated over a rolling twelve week window from anomalies above the maximum monthly mean. In the composite used here, water one and a half degrees Celsius above that reference for six weeks accumulates nine degree heating weeks, a level associated in the monitoring literature with widespread bleaching and significant mortality risk. Donner and colleagues used degree heating months in a global assessment and concluded that bleaching could become annual or biannual for most reefs within thirty to fifty years unless thermal tolerance rose by roughly zero point two to one degree Celsius per decade [4]. Their threshold language is important: adaptation was expressed as a required rate, which invites comparison with the rate at which conditions are actually moving.\n\nThe Caribbean event of 2005 supplies a regional case where dose, bleaching and mortality were measured together across many survey sites. Eakin and colleagues reported record thermal stress for the basin, with accumulated heat stress predicting bleaching intensity and mortality in field surveys [5]. Two lessons follow for the present audit. First, satellite dose indices are not abstractions; they correlate with what divers record on the reef. Second, mortality is uneven. Some colonies and species die, others survive pale and later regain symbionts, so a reef level loss fraction is an average over a heterogeneous assemblage. The composite sixty percent loss should be read in that spirit, as an aggregate bookkeeping device rather than a claim that every colony lost three fifths of its tissue.\n\nA broader synthesis placed bleaching beside ocean acidification and carbonate accretion, arguing that warming and acidification together compromise the capacity of reefs to build framework [6]. That coupling matters for recovery debt because cover is not the only stock. A reef also carries three dimensional structure: branches, plates and massive heads that shelter fish, damp wave energy and provide settlement surface. Structure erodes after mortality through breakage and bioerosion, and it is rebuilt only as new skeleton accretes. A cover index that returns to its starting value while structure remains simplified has not fully repaid the debt. The composite model, by tracking cover alone, therefore understates the true recovery requirement, a bias the reader should remember when the numbers look merely difficult rather than impossible.\n\nProjections sharpen the interval problem. Van Hooidonk and colleagues downscaled climate projections to four kilometre resolution and estimated when severe bleaching conditions would occur annually, defined by annual exceedance of more than eight degree heating weeks [7]. Annual severe bleaching is the limiting case of a shrinking return interval: the quiet window between events approaches one year, while recovery still needs a decade. Their analysis also showed large local variation in timing, which warns against treating any single return interval as universal. The audit uses six years because it is the reported global median for severe events by 2016 [2], not because every reef experiences that cadence. Some reefs already face shorter intervals; others retain longer refuges, and that spread is itself information for conservation triage.\n\nRecovery theory adds a second clock. After mortality, cover can return through growth of surviving remnants, recruitment of larvae, and asexual fragmentation, but the relative contribution of each pathway depends on what survived. Fast growing branching corals can extend cover quickly, whereas massive slow growing species rebuild size and fecundity over decades. A reef dominated after disturbance by opportunistic species may regain cover while losing the composition that supported its former functions. Hughes and colleagues explicitly tied the six year return time to the ten to fifteen year requirement of even the fastest growing species, implying that slower life histories are already outside the window [2]. The composite rate constant is chosen so that roughly ninety percent of the starting index is regained in about fifteen years, matching that order of magnitude without pretending to be a fitted parameter.\n\nExponential regrowth toward a ceiling is a simplification with a known shape. Early recovery is slow in absolute points when little living tissue remains, accelerates as colonies expand, and slows again near the ceiling as space fills. A pure exponential approach to the ceiling, as used here, gives the largest absolute gains immediately after the event, which is generous to recovery. Real trajectories often show a lag while recruits settle and grow to visible size, followed by faster expansion. Generosity is deliberate. If the audit still finds a large debt at year six under a generous curve, then a lagged curve would find a larger one. The model is thus a lower bound on debt, not a best estimate for any particular place.\n\nThree definitions prevent later confusion. Return interval is the time between severe events at a location, measured in years. Recovery time is the time needed to regain a stated endpoint, such as pre disturbance cover, under disturbance free conditions. Recovery debt is the shortfall from that endpoint at the moment the next event arrives. Debt is therefore a stock measured at a date, while interval and recovery time are durations. Much public confusion comes from comparing a duration with a stock, or from celebrating that cover increased during quiet years without asking how much debt remained when the quiet ended. The equations in the next section keep the three quantities separate and give each a unit.\n\nAdaptation and acclimatisation complicate the picture without dissolving it. Symbiont communities can shift toward heat tolerant types, hosts can adjust gene expression, and selection can favour tolerant genotypes among recruits. Donner and colleagues quantified how fast tolerance would need to rise to keep bleaching frequency stable [4], which sets a benchmark that biological change must meet. Tolerance gains also carry possible trade offs in growth or fecundity, and they operate on the survivors of previous events, whose numbers may already be reduced. The audit does not deny adaptation; it asks how much debt accumulates while adaptation is still catching up. A reef can be adapting and declining at the same time, and only interval aware bookkeeping can show both facts at once.\n\nLocal conditions modulate both clocks. Nutrient enrichment favours macroalgae that compete with coral recruits, overfishing removes herbivores that graze those algae, and sediment can smother settlers. Conversely, intact herbivore communities, clean water and nearby larval sources can speed reassembly. These modifiers explain why two reefs with the same heat dose can diverge after an event. They do not repeal the interval arithmetic. A reef recovering twice as fast still needs its recovery time to fit inside its return interval, and a reef recovering half as fast falls into debt even under the longer intervals of the early nineteen eighties. Management can move the recovery clock; only emissions trajectories move the return clock at global scale [6][7]."
+    },
+    {
+      "title": "Approach",
+      "text": "The method is a theoretical audit built from published orders of magnitude and a declared invented composite. The procedure followed a simple protocol in four steps: selection of published source studies by explicit criteria of relevance to return interval, heat dose and recovery time; extraction of their reported data ranges; construction of the composite from those ranges; and analysis by direct comparison of scenarios, with inclusion of sensitivity cases and exclusion of any fitted parameter. No new field data were collected, no reef was visited, and no parameter was fitted to observations. The composite reef begins with a live cover index of one hundred points, a dimensionless bookkeeping unit chosen so that percentages and index points coincide. A severe bleaching event removes sixty percent of cover, leaving forty points. Regrowth then follows an exponential approach to the original ceiling of one hundred, with a rate constant of zero point one two per year. Every value is stated here and in the equations, so any reader can reproduce the tables with a pocket calculator and challenge the assumptions directly.\n\nThe loss fraction and rate constant were selected to sit inside the envelope described by long term studies rather than at its optimistic edge. At Scott Reef in north western Australia, coral cover rose from nine percent to forty four percent within twelve years of the 1998 bleaching event, despite a large reduction in larval supply during the first six years [8]. That trajectory shows both that recovery to near pre disturbance cover can occupy about twelve years even under isolation, and that remnant growth followed by recruitment can drive it. The composite, regaining about eighty six points by year twelve from a less severe starting loss, is broadly consistent with that pace while remaining a teaching construction.\n\nPalau supplies a complementary benchmark focused on community reassembly rather than cover alone. Gouezo and colleagues used long term monitoring across four habitats after the 1998 event and found that recovery to a coral dominated state required at least nine to twelve years in disturbance free conditions, with drivers differing among coral groups [9]. The composite reaches about seventy nine points at year nine and eighty six at year twelve, still short of its ceiling, which respects the Palau finding that a decade is a minimum rather than a guarantee. Where the composite simplifies, it does so openly: one index replaces four habitats and several coral groups, and the cost of that compression is discussed rather than hidden.\n\nThree return intervals are compared. Six years represents the reported median severe event return time by 2016 [2]. Twelve years represents a recovery scale interval, roughly the time Scott Reef and Palau reefs needed to approach pre disturbance states [8][9]. Twenty five years represents the longer intervals reported for the early nineteen eighties, when severe events were separated by roughly a generation of coral growth [2]. Holding loss and regrowth constant across the three cases isolates the effect of quiet time. Any difference in outcome is then attributable to the calendar alone, which is exactly the variable the audit is designed to expose.\n\nA second event is then applied at the end of each interval, removing the same sixty percent of whatever cover exists at that moment. This proportional rule is the heart of the ratchet. It assumes the second summer is equally severe in relative terms, not that it removes the same absolute points. Proportional loss is biologically reasonable as a first approximation because heat dose acts on the tissue present, and a partially recovered reef presents younger colonies and different species to the same dose. Sensitivity cases vary the loss fraction to forty and eighty percent, and the rate constant to zero point zero eight and zero point one six per year, so readers can see which conclusions survive friendlier or harsher assumptions.\n\nHeat dose is treated separately from loss. The composite event is described as nine degree heating weeks, from one and a half degrees above the maximum monthly mean sustained for six weeks. That description connects the scenario to the monitoring scale on which four degree heating weeks signal significant bleaching and eight or more signal widespread bleaching with mortality risk, a scale validated against field surveys in the Caribbean [5]. The audit does not claim a universal dose to loss conversion, because species composition and history shift that relationship. Dose labels the severity of the summer; the loss fraction states its consequence for the composite. Keeping the two apart prevents a common error in which a dose threshold is mistaken for a guarantee of survival below it.\n\nFinally, the audit lists reporting errors that would change the apparent answer without changing the reef. These include resetting the baseline to post event cover, reporting colour return as recovery, averaging return intervals across regions with different cadences, and quoting cover gain during quiet years without stating remaining debt. Each error is quantified with the composite numbers where possible. The purpose is practical: a manager, journalist or student who can spot these moves can read bleaching reports with the interval question in hand. What was the cover before the event, how many quiet years followed, and how much debt remained when heat returned? Those three questions, applied consistently, would improve most public accounts."
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "Start with the six year case, because it represents the present median cadence. The composite falls from one hundred to forty points during the severe summer. Six quiet years of exponential regrowth lift it to about seventy one points, since one hundred minus sixty times the exponential of minus zero point seven two equals roughly seventy point eight. The reef has therefore regained about thirty one of the sixty points it lost, a little over half the loss, when the next severe event arrives. Recovery debt at that moment is about twenty nine points. Describing those six years as a recovery period is true in direction and false in completion, and the debt figure is what separates the two statements.\n\nApply the second proportional loss and the ratchet appears. Sixty percent of seventy point eight is about forty two point five points removed, leaving roughly twenty eight point three. That is below the forty points that remained after the first event, even though the second summer was no more severe in relative terms. Nothing mysterious happened; the reef simply had less capital when the same proportional tax was levied again. Repeat the cycle and cover spirals toward a low equilibrium where regrowth between events balances loss during them. The equilibrium can be estimated by setting post event cover equal across cycles, and for the stated parameters it sits far below the original ceiling, which is the mathematical form of a reef trapped in debt.\n\nContrast twelve quiet years. Regrowth reaches about eighty six points, debt shrinks to roughly fourteen points, and a second sixty percent loss leaves about thirty four points. That post second event value is still below the first event trough of forty, which surprises readers who expect a twelve year interval to be safe. The reason is that eighty six is not one hundred, and proportional loss on a still indebted reef cannot return it to the original trough unless recovery was complete. Twelve years is therefore better than six by a wide margin, yet it does not fully reset the system under a sixty percent loss. The Palau minimum of nine to twelve years for reassembly [9] should be read with this arithmetic in mind: approaching a coral dominated state is not identical to restoring the pre event stock.\n\nTwenty five quiet years nearly close the account. Cover reaches about ninety seven points, debt is roughly three points, and a second proportional loss leaves about thirty nine points, essentially the original trough. Under the longer intervals of the early nineteen eighties, a severe event was a disturbance from which the system could largely reset before the next one [2]. That historical regime is the implicit picture behind much casual language about reefs bouncing back. The bounce was real, but it was conditional on a calendar that no longer holds at the median location. Quoting past recovery as evidence for future resilience without quoting the interval that made it possible is therefore a category error.\n\nSensitivity analysis shows which conclusions are robust. With a gentler loss of forty percent, the composite falls to sixty, regains to about eighty one points in six years, and a second loss leaves about forty eight points, still below its first trough of sixty. With a harsher loss of eighty percent, cover falls to twenty, reaches only about sixty one points in six years, and the second event leaves about twelve points. The ratchet operates across the whole range; only its speed changes. Likewise, a faster rate constant of zero point one six lifts six year cover to about seventy seven points, while a slower zero point zero eight reaches only about sixty three. Faster recovery helps materially and still leaves debt at the present median interval.\n\nSeychelles data show why a single rate constant must not be mistaken for a law. Robinson, Wilson and Graham followed reefs for sixteen years after mass bleaching that caused very high mortality, finding that some reefs recovered within seven to twelve years and exceeded earlier cover, while others remained well below pre bleaching levels with recovery projected at seventeen to twenty nine years [10]. Depth, wave exposure, initial cover, juvenile density and nitrogen levels all constrained the pace [10]. The composite sits inside that spread, but the spread itself is the finding: planning on the fastest observed recovery is planning on the luckiest reef. A prudent audit reports the interval test across the plausible range, not only at the favourable end.\n\nRegime shift research adds a threshold that smooth exponential regrowth cannot represent. Graham and colleagues analysed twenty one Indian Ocean reefs over seventeen years spanning a major disturbance and found that twelve recovered toward hard coral states while nine shifted to fleshy macroalgae, with depth, structural complexity, nutrients, grazing and juvenile survival predicting the outcome [11]. Once macroalgae dominate, coral recruitment is suppressed and the ceiling itself falls; regrowth no longer approaches one hundred because the destination has changed. Recovery debt then becomes more than a shortfall. It becomes a fork, where indebted reefs that cross algal thresholds may not return on the same trajectory at all. The composite, which always approaches its ceiling, is optimistic precisely where real reefs are most at risk.\n\nLocal stressors move reefs toward that fork by slowing the recovery clock. Carilli and colleagues used growth records of a Caribbean coral after the 1998 event and found that extension rates at sites with higher local anthropogenic stress remained suppressed for at least eight years, whereas lower stress sites recovered in two to three years [12]. Translated into composite language, chronic local stress lowers the effective rate constant and stretches recovery time, so a six year interval that already fails under clean conditions fails by more under polluted or overfished ones. The policy implication is double sided. Reducing local stress genuinely buys recovery speed, and that purchase is worthwhile; it does not buy back the twenty five year intervals of the past, which only climate mitigation can defend [6][7].\n\nThe heat dose side deserves equal care. Nine degree heating weeks in the composite is a severe summer, but dose alone does not determine loss. Prior exposure can harden or weaken colonies, species differ in sensitivity, and the spatial footprint of heat varies within a reef through depth and circulation. Hughes and colleagues showed that recurrent bleaching footprints on the Great Barrier Reef were shaped by such variation, so neighbouring areas experienced different sequences of events [3]. A reef scale average can therefore hide refuges that supply larvae and hotspots that repeatedly lose cover. Interval audits should ideally be run at the scale where management acts, with local dose histories, rather than borrowed global medians. The global median frames the problem; it does not replace local bookkeeping.\n\nAnnual severe bleaching projections mark where the interval logic ends. If severe conditions arrive every year, as van Hooidonk and colleagues projected for most reefs before 2070 even under a moderate emissions pathway [7], then regrowth between events is roughly one year of the exponential curve. From forty points, one year at the composite rate reaches only about forty seven points before the next loss cuts it to about nineteen. No plausible local intervention closes that gap, because the arithmetic of proportional loss on a one year cycle overwhelms any realistic growth rate. This is why the timing of annual severe bleaching is treated as a point at which reefs are certain to change and recovery will be limited [7]. The phrase limited recovery is, in debt language, permanent indebtedness.\n\nAdaptation must be judged against the same arithmetic. Suppose thermal tolerance rises enough that a summer which once removed sixty percent now removes forty. The six year cycle then leaves the reef near forty eight points after the second event instead of twenty eight, a major improvement that still ratchets downward across cycles. Tolerance would need to rise further, or intervals lengthen, for the cycle to stabilise near the ceiling. Donner and colleagues expressed the requirement as a rate of tolerance increase per decade [4], and the composite shows why: each cycle multiplies cover by a factor below one unless loss shrinks toward what regrowth can replace. Adaptation that merely slows decline is valuable, and it should not be misreported as recovery.\n\nBaseline choice is the most common reporting error. If cover is indexed to one hundred at the post event trough rather than before the event, then regrowth from forty to seventy one points appears as a gain of about seventy seven percent, which sounds like vigorous recovery. Against the pre event baseline it is a debt of twenty nine points. Both statements are arithmetically correct and only one answers the resilience question. The same trick appears when surveys begin after an event because earlier data are missing; the missing baseline must then be declared, not silently replaced. Scott Reef is instructive because pre disturbance cover was known, allowing the twelve year return to be judged against the original state rather than against the trough [8].\n\nColour return is the second error. Surviving colonies can regain symbionts and brown colour within months, and photographs of recoloured coral are genuinely hopeful at colony scale. Cover, size structure and fecundity recover on the decade scale documented in Palau and Seychelles [9][10]. A report that moves from colour to recovery without changing its time unit misleads by compression. The audit recommendation is simple: state the endpoint and its clock together. Colour in months, cover in years, composition and structure in decades. When those clocks are separated, a six year interval can be celebrated for colour and cover gains while still being recognised as insufficient for full reassembly.\n\nAveraging intervals is the third error. A global median of six years combines reefs bleaching every two or three years with refuges enjoying fifteen year gaps [2]. For the first group, debt compounds rapidly; for the second, recovery may still complete. Management that treats the median as the local truth will under protect the frequently struck reefs and under value the refuges that supply larvae to them. Van Hooidonk and colleagues emphasised local variation in projected timing precisely because conservation planning needs that resolution [7]. Interval audits should therefore report a distribution and identify which reefs still pass the interval test, since those passing reefs are disproportionately important as sources of recovery for the rest.\n\nWhat would passing look like in practice? A reef passes when its typical return interval exceeds its recovery time for the endpoint that matters, with margin for a bad sequence. Under composite parameters, that means intervals well beyond twelve years for cover, and longer for structure and composition. Few reefs can be promised such intervals under current trajectories, which is why emissions pathways remain the master variable [6][7]. Local action still matters because it moves recovery time: protecting herbivores, reducing nutrient and sediment loads, and safeguarding larval sources all raise the effective rate constant and lower regime shift risk [11][12]. The honest message pairs both clocks. Shorten recovery where possible, lengthen intervals by stabilising climate, and measure debt in the meantime without cosmetic baselines.\n\nThe composite also clarifies why two severe events in quick succession are worse than the same two events spread apart, even if total heat dose is identical. Dose sums; debt compounds. A reef struck at year six loses tissue that would have produced larvae in years seven to twelve, so the second event taxes both present cover and future recruitment. Gilmour and colleagues found that larval supply at Scott Reef fell sharply for six years after bleaching before remnant colonies matured and recruitment rose [8]. Interrupting that sequence before the recruitment rebound removes the very mechanism that powered recovery. Sequence, not only sum, is therefore a state variable, and monitoring programmes should record time since last severe event as routinely as they record temperature.\n\nNone of this requires pessimism about every reef. Some locations retain longer intervals, some species tolerate heat better, and some assemblages reorganise into configurations that still support fisheries and coastal protection, albeit with different composition. Graham and colleagues showed rebound is predictable from measurable conditions rather than random [11], which means investment can be directed where rebound potential is high. The audit argument is narrower and stronger: wherever return interval is shorter than recovery time, debt accumulates by arithmetic, and claims of resilience must show either a longer interval, a faster recovery, or a smaller loss. Absent one of those three, resilience language is decoration on a declining ledger.\n\nFor teaching, the composite offers a compact exercise that joins biology to mathematics without needing a laboratory. Students can vary the loss fraction, rate constant and interval, find the cycle equilibrium, and test how much adaptation would be required to stabilise cover at six year intervals. They can then compare their parameters with Scott Reef, Palau and Seychelles trajectories and defend which values are realistic for a chosen place [8][9][10]. The exercise also teaches source discipline: every published number used here carries a reference, while every invented number is declared. That separation, maintained throughout this article, is the difference between a model that illuminates evidence and a story that replaces it."
+    },
+    {
+      "title": "Conclusion",
+      "text": "The audit answer is compact. At a six year return interval, the declared composite reef regains only about seventy one of its one hundred cover points before the next severe event, carrying roughly twenty nine points of recovery debt into that event, and a second proportional loss drives it to about twenty eight points, below its first trough. Twelve quiet years improve the position without completing recovery, while twenty five years nearly reset the system. The contrast matches the published shift from return times of twenty five to thirty years in the early nineteen eighties to about six years by 2016, against recovery requirements of ten to fifteen years or more [2]. Interval and recovery time must therefore be reported together, or neither number means what readers think it means.\n\nThree reporting rules follow. First, always state the pre event baseline, so that regrowth from a trough is not mistaken for full recovery. Second, state the endpoint and its clock: colour in months, cover in years, composition and structure in decades, as long term studies in Palau, Scott Reef and Seychelles demonstrate [8][9][10]. Third, state remaining debt at the moment heat returns, because debt is the quantity the next event actually taxes. A bleaching report that includes baseline, endpoint and debt can be checked by any reader; one that omits them asks for trust where arithmetic should suffice.\n\nManagement implications divide by clock. Local action can shorten recovery time by protecting herbivores, improving water quality and safeguarding recruitment sources, and evidence shows local stress can suppress coral growth for years after bleaching [11][12]. Climate mitigation defends the return interval itself, without which annual severe bleaching makes recovery arithmetically untenable for most reefs [7]. Neither lever substitutes for the other. Presenting local protection as a replacement for emissions reduction, or emissions reduction as a reason to neglect local stress, repeats in policy the same single chapter error that this article set out to correct in reporting.\n\nThe composite is deliberately simple, and its limits are part of the result. Real reefs vary in loss, regrowth, composition and exposure, and regime shifts can lower the recovery ceiling itself [11]. Those complications generally deepen debt rather than relieve it, because the model assumes uninterrupted exponential regrowth toward an unchanged ceiling. Where a real reef outperforms the composite, the interesting question is which parameter differs and whether that advantage will persist under shorter intervals. Where it underperforms, debt language gives managers a precise quantity to track instead of a general sense of decline.\n\nA coral that loses its colour in warm water is not only responding to that summer. It is entering a race between regrowth and the return of heat, a race whose terms have changed within a human lifetime [1][2][3]. Six years is not a recovery; it is an instalment. Naming the remaining debt honestly is the first step toward policies that lengthen the interval, shorten the recovery, and give the reef a calendar on which bouncing back is once again possible.\n\nA further implication concerns how monitoring programmes archive their results. Temperature records are stored as continuous series, bleaching observations as dated events, and cover surveys as occasional snapshots, yet the three records are rarely joined into a single interval aware ledger for a named reef. Joining them is inexpensive compared with collecting them. For each reef, the date and dose of the last severe event, the cover before and after it, the quiet years elapsed since, and the estimated debt remaining could be updated annually and published beside the temperature outlook. Such a ledger would let a manager see, before a hot summer begins, which reefs enter it already indebted and therefore deserve priority for herbivore protection, water quality enforcement and post event survey effort. It would also let the public distinguish a reef that bleaches from a position of strength from one that bleaches while still owing most of its previous recovery, a distinction that present reporting usually leaves to specialists. The contribution claimed here is modest and practical: a shared vocabulary and a checkable arithmetic for that distinction, offered as an original synthesis of evidence that already exists rather than as new field science.\n\nFuture work can replace each composite assumption with local estimates without changing the framework. Dose to loss relationships can be fitted where survey and satellite records overlap, regrowth rates can be separated by coral group as the Palau study separates drivers [9], and structural complexity can be tracked as a second stock beside cover, following the regime shift evidence [11]. Each refinement will move the numbers for a particular reef, and some reefs will pass the interval test that the global median fails. That outcome should be welcomed and documented, because passing reefs are refuges and larval sources whose protection yields returns beyond their boundaries. The framework earns its keep precisely by identifying them with the same arithmetic that exposes indebted reefs, rather than by issuing a uniform verdict on all coral reefs everywhere."
+    }
+  ],
+  "slug": "coral-bleaching-return-interval-recovery-debt-heat-dose-audit",
+  "tables": [
+    {
+      "caption": "Declared invented composite cover ledger for one reef under three return intervals. Teaching calculations, not measurements.",
+      "rows": [
+        [
+          "Return interval",
+          "Cover before next event",
+          "Recovery debt",
+          "Cover after second sixty percent loss"
+        ],
+        [
+          "6 years",
+          "70.8 index points",
+          "29.2 index points",
+          "28.3 index points"
+        ],
+        [
+          "12 years",
+          "85.8 index points",
+          "14.2 index points",
+          "34.3 index points"
+        ],
+        [
+          "25 years",
+          "97.0 index points",
+          "3.0 index points",
+          "38.8 index points"
+        ],
+        [
+          "Starting point",
+          "100 index points",
+          "0 index points",
+          "40.0 index points after first loss"
+        ]
+      ],
+      "source": "Declared invented composite calculations stated in the Approach section"
+    },
+    {
+      "caption": "Declared invented composite sensitivity ledger at a six year return interval: loss fraction and regrowth rate variations. Teaching calculations, not measurements.",
+      "rows": [
+        [
+          "Variation",
+          "Cover after first loss",
+          "Cover at year six",
+          "Cover after second loss"
+        ],
+        [
+          "Loss forty percent",
+          "60.0 index points",
+          "80.6 index points",
+          "48.3 index points"
+        ],
+        [
+          "Loss sixty percent, base case",
+          "40.0 index points",
+          "70.8 index points",
+          "28.3 index points"
+        ],
+        [
+          "Loss eighty percent",
+          "20.0 index points",
+          "61.1 index points",
+          "12.2 index points"
+        ],
+        [
+          "Slow regrowth, rate 0.08 per year",
+          "40.0 index points",
+          "62.9 index points",
+          "25.2 index points"
+        ],
+        [
+          "Fast regrowth, rate 0.16 per year",
+          "40.0 index points",
+          "77.0 index points",
+          "30.8 index points"
+        ]
+      ],
+      "source": "Declared invented composite calculations stated in the Approach section"
+    }
+  ],
+  "title": "Six Years Is Not a Recovery: A Return Interval and Recovery Debt Audit of Coral Bleaching When Warm Seas Come Back Too Soon"
+}
