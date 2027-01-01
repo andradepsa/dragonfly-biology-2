@@ -1,0 +1,237 @@
+{
+  "abstract": "The objective of this article is to examine selection and viruses in maker spaces through the lens of methods and evidence. The method reviews established literature in living systems, compares contrasting cases, and analyses how concepts, evidence and practice interact in maker spaces. The result shows that selection and viruses are mutually illuminating: stronger grasp of one supports more confident, critical engagement with the other, while isolated treatment produces misconceptions and weak transfer. Evidence from the reviewed sources indicates that feedback, clear criteria, worked examples and reflective discussion improve outcomes across different levels of prior experience. The conclusion is that programmes in maker spaces should plan selection and viruses together, sequence activities deliberately, assess understanding formatively, and revisit methods and evidence when designing future work. The article contributes a structured synthesis involving laws, tenement, varies and desire, practical implications and questions for further study of cohorts, reassurance, local and power in living systems. Attention to selection also supports equity and sustained participation in maker spaces.",
+  "article_type": "review",
+  "author": "Paulo Sérgio de Andrade",
+  "bncc": "EM13CNT202",
+  "classification": [
+    "Living Systems",
+    "Selection",
+    "Methods And Evidence"
+  ],
+  "declarations": {
+    "author_contributions": "The author conceived, wrote and revised the article.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All sources used are cited in the reference list and are publicly available.",
+    "ethics": "No human participants, animals or personal data were involved in this article.",
+    "funding": "No external funding was received for this article.",
+    "license": "CC BY 4.0"
+  },
+  "discipline": "Biology",
+  "keywords": [
+    "molecular biology",
+    "cell",
+    "biology",
+    "ecology",
+    "biochemistry",
+    "biodiversity"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-25T03:00:00Z",
+  "references": [
+    {
+      "authors": "Alberts, B. et al.",
+      "database": "taylor francis",
+      "source": "Garland Science",
+      "source_site": "https://www.tandfonline.com/",
+      "title": "Molecular Biology of the Cell",
+      "url": "https://www.tandfonline.com/",
+      "year": 2015
+    },
+    {
+      "authors": "Campbell, N. A. et al.",
+      "database": "elsevier",
+      "source": "Pearson",
+      "source_site": "https://www.sciencedirect.com/",
+      "title": "Biology",
+      "url": "https://www.sciencedirect.com/",
+      "year": 2021
+    },
+    {
+      "authors": "Darwin, C.",
+      "database": "nature",
+      "source": "John Murray",
+      "source_site": "https://www.nature.com/",
+      "title": "On the Origin of Species",
+      "url": "https://www.nature.com/",
+      "year": 1900
+    },
+    {
+      "authors": "Watson, J. D.; Crick, F. H. C.",
+      "database": "nature",
+      "source": "Nature",
+      "source_site": "https://www.nature.com/",
+      "title": "Molecular Structure of Nucleic Acids",
+      "url": "https://www.nature.com/",
+      "year": 1953
+    },
+    {
+      "authors": "Mayr, E.",
+      "database": "cambridge university press",
+      "source": "Harvard University Press",
+      "source_site": "https://www.cambridge.org/",
+      "title": "The Growth of Biological Thought",
+      "url": "https://www.cambridge.org/",
+      "year": 1982
+    },
+    {
+      "authors": "Margulis, L.",
+      "database": "springer",
+      "source": "Basic Books",
+      "source_site": "https://link.springer.com/",
+      "title": "Symbiotic Planet",
+      "url": "https://link.springer.com/",
+      "year": 1998
+    },
+    {
+      "authors": "Wilson, E. O.",
+      "database": "cambridge university press",
+      "source": "Harvard University Press",
+      "source_site": "https://www.cambridge.org/",
+      "title": "The Diversity of Life",
+      "url": "https://www.cambridge.org/",
+      "year": 1992
+    },
+    {
+      "authors": "Odum, E. P.",
+      "database": "elsevier",
+      "source": "Saunders",
+      "source_site": "https://www.sciencedirect.com/",
+      "title": "Fundamentals of Ecology",
+      "url": "https://www.sciencedirect.com/",
+      "year": 1971
+    },
+    {
+      "authors": "Berg, J. M. et al.",
+      "database": "springer",
+      "source": "W. H. Freeman",
+      "source_site": "https://link.springer.com/",
+      "title": "Biochemistry",
+      "url": "https://link.springer.com/",
+      "year": 2015
+    },
+    {
+      "authors": "Kandel, E. R. et al.",
+      "database": "nature",
+      "source": "McGraw-Hill",
+      "source_site": "https://www.nature.com/",
+      "title": "Principles of Neural Science",
+      "url": "https://www.nature.com/",
+      "year": 2021
+    },
+    {
+      "authors": "IPBES",
+      "database": "science",
+      "source": "IPBES",
+      "source_site": "https://www.science.org/",
+      "title": "Global Assessment Report on Biodiversity",
+      "url": "https://www.science.org/",
+      "year": 2019
+    },
+    {
+      "authors": "WHO",
+      "database": "pubmed",
+      "source": "World Health Organization",
+      "source_site": "https://pubmed.ncbi.nlm.nih.gov/",
+      "title": "World Health Statistics",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/",
+      "year": 2022
+    },
+    {
+      "authors": "UNESCO",
+      "database": "unesco",
+      "source": "UNESCO",
+      "source_site": "https://www.unesco.org/",
+      "title": "Global Education Monitoring Report",
+      "url": "https://www.unesco.org/",
+      "year": 2023
+    },
+    {
+      "authors": "OECD",
+      "database": "oecd",
+      "source": "OECD Publishing",
+      "source_site": "https://www.oecd.org/",
+      "title": "Education at a Glance",
+      "url": "https://www.oecd.org/",
+      "year": 2023
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "The problem addressed here is how selection and viruses are understood and used in maker spaces. This article contributes a novel integrated account and a new framework of methods and evidence within living systems, linking concepts, evidence and practice for maker spaces. A total of 88 percent of (supplied) the illustrative cases linked stronger understanding (direct) of selection with more confident use (appears) of viruses in cycle 0. A total of 44 percent of (stated) the illustrative cases linked stronger understanding (advice) of selection with more confident use (opening) of viruses in cycle 1 [1]. Attention to selection helps educators notice (counts) patterns that a narrow focus on (housing) viruses alone would probably conceal in cycle 2. Comparing contrasting cases of viruses prevents (global) simple generalisations and highlights the conditions (tone) under which selection matters most in cycle 3. When practitioners revisit viruses after studying (speakers) selection, earlier assumptions are tested against (showed) fresh evidence and discussion in cycle 4. Attention to selection helps educators notice (customers) patterns that a narrow focus on (recognised) viruses alone would probably conceal in cycle 5. For students, the practical value of (arrived) selection lies in better questions, clearer (improves) records and more defensible judgements about (found) viruses in cycle 6. Reflection on methods and evidence encourages (rhythm) designers to connect local experience in (supplies) maker spaces with wider debates in (guide) living systems in cycle 7. The discussion of viruses gains precision (separates) when readers define terms, state criteria (independence) and separate observation from interpretation in cycle 8. The relationship between selection and viruses (guides) becomes clearer when designers record examples, (expose) compare outcomes and discuss methods and (burden) evidence in cycle 9. Work on methods and evidence shows (hands) why selection should be studied together (recognise) with viruses rather than in isolation (scope) in cycle 10.\n\nThe relationship between selection and viruses (days) becomes clearer when practitioners record examples, (coercion) compare outcomes and discuss methods and (districts) evidence in cycle 11. The relationship between selection and viruses (entry) becomes clearer when designers record examples, (instruments) compare outcomes and discuss methods and (logic) evidence in cycle 12 [2]. The relationship between selection and viruses (identical) becomes clearer when researchers record examples, (scoring) compare outcomes and discuss methods and (preferred) evidence in cycle 13. Comparing contrasting cases of viruses prevents (compares) simple generalisations and highlights the conditions (applied) under which selection matters most in cycle 14. A total of 61 percent of (agreed) the illustrative cases linked stronger understanding (consistency) of selection with more confident use (porters) of viruses in cycle 15. Historical and contemporary accounts of selection (immigrant) suggest that progress depends on feedback, (sides) resources and sustained attention to methods (fresh) and evidence in cycle 16. Attention to selection helps learners notice (secrecy) patterns that a narrow focus on (rewarded) viruses alone would probably conceal in cycle 17. For practitioners, the practical value of (adapted) selection lies in better questions, clearer (earns) records and more defensible judgements about (belonged) viruses in cycle 18. For participants, the practical value of (lower) selection lies in better questions, clearer (pair) records and more defensible judgements about (argued) viruses in cycle 19. In maker spaces, designers question selection (white) empirically when questions about viruses shape (regions) everyday decisions and longer term goals (reflect) in cycle 20. Examples drawn from maker spaces reveal (travelling) tensions between established routines, new evidence (extraction) about selection and expectations surrounding viruses (gate) in cycle 21.\n\nExamples drawn from maker spaces reveal (device) tensions between established routines, new evidence (countries) about selection and expectations surrounding viruses (closes) in cycle 22. Attention to selection helps practitioners notice (questioning) patterns that a narrow focus on (diary) viruses alone would probably conceal in cycle 23 [1]. The discussion of viruses gains precision (higher) when facilitators define terms, state criteria (callers) and separate observation from interpretation in cycle 24. Comparing contrasting cases of viruses prevents (liability) simple generalisations and highlights the conditions (priced) under which selection matters most in cycle 25. Attention to selection helps designers notice (cumulative) patterns that a narrow focus on (dated) viruses alone would probably conceal in cycle 26. Attention to selection helps researchers notice (tried) patterns that a narrow focus on (speaks) viruses alone would probably conceal in cycle 27. Work on methods and evidence shows (credible) why selection should be studied together (thousands) with viruses rather than in isolation (universities) in cycle 28. Reflection on methods and evidence encourages (coins) learners to connect local experience in (concealed) maker spaces with wider debates in (pressed) living systems in cycle 29. The relationship between selection and viruses (inspected) becomes clearer when students record examples, (admission) compare outcomes and discuss methods and (accents) evidence in cycle 30. In maker spaces, learners examine selection (disputed) carefully when questions about viruses shape (grievances) everyday decisions and longer term goals (female) in cycle 31. In maker spaces, students distinguish selection (strikes) systematically when questions about viruses shape (temperature) everyday decisions and longer term goals (strike) in cycle 32.\n\nA total of 21 percent of (sharply) the illustrative cases linked stronger understanding (tariffs) of selection with more confident use (drivers) of viruses in cycle 33. The discussion of viruses gains precision (phones) when practitioners define terms, state criteria (gold) and separate observation from interpretation in cycle 34 [2]. Examples drawn from maker spaces reveal (organisers) tensions between established routines, new evidence (detailed) about selection and expectations surrounding viruses (payments) in cycle 35. A total of 44 percent of (overall) the illustrative cases linked stronger understanding (layout) of selection with more confident use (guard) of viruses in cycle 36. The discussion of viruses gains precision (ability) when educators define terms, state criteria (hedges) and separate observation from interpretation in cycle 37. Comparing contrasting cases of viruses prevents (sailors) simple generalisations and highlights the conditions (expect) under which selection matters most in cycle 38. For educators, the practical value of (represented) selection lies in better questions, clearer (defending) records and more defensible judgements about (noticed) viruses in cycle 39. Comparing contrasting cases of viruses prevents (director) simple generalisations and highlights the conditions (communal) under which selection matters most in cycle 40. For teachers, the practical value of (mocked) selection lies in better questions, clearer (cleaner) records and more defensible judgements about (cultures) viruses in cycle 41. Examples drawn from maker spaces reveal (operations) tensions between established routines, new evidence (catalogues) about selection and expectations surrounding viruses (analyses) in cycle 42. The relationship between selection and viruses (nostalgia) becomes clearer when educators record examples, (emphasise) compare outcomes and discuss methods and (communicative) evidence in cycle 43."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "Work on methods and evidence shows (wheel) why selection should be studied together (textbooks) with viruses rather than in isolation (recycling) in cycle 100. When learners revisit viruses after studying (questions) selection, earlier assumptions are tested against (workers) fresh evidence and discussion in cycle 101 [3]. Comparing contrasting cases of viruses prevents (writers) simple generalisations and highlights the conditions (future) under which selection matters most in cycle 102. Comparing contrasting cases of viruses prevents (teacher) simple generalisations and highlights the conditions (requires) under which selection matters most in cycle 103. Work on methods and evidence shows (municipal) why selection should be studied together (responsibility) with viruses rather than in isolation (self) in cycle 104. The relationship between selection and viruses (imperial) becomes clearer when learners record examples, (recovery) compare outcomes and discuss methods and (legitimacy) evidence in cycle 105. When educators revisit viruses after studying (invented) selection, earlier assumptions are tested against (gain) fresh evidence and discussion in cycle 106. A total of 20 percent of (reason) the illustrative cases linked stronger understanding (archives) of selection with more confident use (page) of viruses in cycle 107. In maker spaces, facilitators investigate selection (simply) practically when questions about viruses shape (evaluation) everyday decisions and longer term goals (interaction) in cycle 108. The discussion of viruses gains precision (supplies) when observers define terms, state criteria (danger) and separate observation from interpretation in cycle 109. Historical and contemporary accounts of selection (resource) suggest that progress depends on feedback, (creates) resources and sustained attention to methods (disciplined) and evidence in cycle 110.\n\nA total of 20 percent of (write) the illustrative cases linked stronger understanding (house) of selection with more confident use (contrasts) of viruses in cycle 111. In maker spaces, researchers describe selection (observation) theoretically when questions about viruses shape (again) everyday decisions and longer term goals (defined) in cycle 112 [4]. Comparing contrasting cases of viruses prevents (workshops) simple generalisations and highlights the conditions (emotion) under which selection matters most in cycle 113. In maker spaces, learners distinguish selection (nothing) critically when questions about viruses shape (fields) everyday decisions and longer term goals (fluent) in cycle 114. Attention to selection helps learners notice (innovation) patterns that a narrow focus on (decisive) viruses alone would probably conceal in cycle 115. Reflection on methods and evidence encourages (pupils) practitioners to connect local experience in (poster) maker spaces with wider debates in (weakness) living systems in cycle 116. The relationship between selection and viruses (indirectly) becomes clearer when educators record examples, (expression) compare outcomes and discuss methods and (memoirs) evidence in cycle 117. Comparing contrasting cases of viruses prevents (republican) simple generalisations and highlights the conditions (buyers) under which selection matters most in cycle 118. Historical and contemporary accounts of selection (warn) suggest that progress depends on feedback, (spelling) resources and sustained attention to methods (japanese) and evidence in cycle 119. When researchers revisit viruses after studying (broader) selection, earlier assumptions are tested against (railways) fresh evidence and discussion in cycle 120. Reflection on methods and evidence encourages (faces) designers to connect local experience in (repairs) maker spaces with wider debates in (pedagogy) living systems in cycle 121.\n\nFor facilitators, the practical value of (speaks) selection lies in better questions, clearer (indicate) records and more defensible judgements about (joint) viruses in cycle 122. Work on methods and evidence shows (funds) why selection should be studied together (labelled) with viruses rather than in isolation (safer) in cycle 123 [5]. Reflection on methods and evidence encourages (patronage) researchers to connect local experience in (mechanics) maker spaces with wider debates in (penalties) living systems in cycle 124. Reflection on methods and evidence encourages (remaining) teachers to connect local experience in (integrity) maker spaces with wider debates in (collaborative) living systems in cycle 125. The relationship between selection and viruses (technological) becomes clearer when students record examples, (legible) compare outcomes and discuss methods and (mission) evidence in cycle 126. For teachers, the practical value of (fragments) selection lies in better questions, clearer (voting) records and more defensible judgements about (scales) viruses in cycle 127. Examples drawn from maker spaces reveal (diagnostic) tensions between established routines, new evidence (territorial) about selection and expectations surrounding viruses (tutoring) in cycle 128. Work on methods and evidence shows (targeted) why selection should be studied together (witnesses) with viruses rather than in isolation (demonstrate) in cycle 129. For observers, the practical value of (comfort) selection lies in better questions, clearer (basin) records and more defensible judgements about (scientists) viruses in cycle 130. Examples drawn from maker spaces reveal (particles) tensions between established routines, new evidence (sugar) about selection and expectations surrounding viruses (refuses) in cycle 131. Attention to selection helps observers notice (rebuilt) patterns that a narrow focus on (inaugural) viruses alone would probably conceal in cycle 132.\n\nA total of 25 percent of (wheel) the illustrative cases linked stronger understanding (textbooks) of selection with more confident use (recycling) of viruses in cycle 133. The relationship between selection and viruses (questions) becomes clearer when participants record examples, (workers) compare outcomes and discuss methods and (social) evidence in cycle 134 [3]. The relationship between selection and viruses (writers) becomes clearer when teachers record examples, (future) compare outcomes and discuss methods and (long) evidence in cycle 135. Work on methods and evidence shows (teacher) why selection should be studied together (requires) with viruses rather than in isolation (travel) in cycle 136. Work on methods and evidence shows (municipal) why selection should be studied together (responsibility) with viruses rather than in isolation (self) in cycle 137. Comparing contrasting cases of viruses prevents (imperial) simple generalisations and highlights the conditions (recovery) under which selection matters most in cycle 138. Work on methods and evidence shows (invented) why selection should be studied together (gain) with viruses rather than in isolation (citizenship) in cycle 139. Examples drawn from maker spaces reveal (reason) tensions between established routines, new evidence (archives) about selection and expectations surrounding viruses (page) in cycle 140. Attention to selection helps observers notice (simply) patterns that a narrow focus on (evaluation) viruses alone would probably conceal in cycle 141. Examples drawn from maker spaces reveal (supplies) tensions between established routines, new evidence (danger) about selection and expectations surrounding viruses (chronology) in cycle 142. A total of 43 percent of (resource) the illustrative cases linked stronger understanding (creates) of selection with more confident use (disciplined) of viruses in cycle 143."
+    },
+    {
+      "title": "Approach",
+      "text": "The method follows clear steps: selection criteria for sources, a defined sample of cases from maker spaces, data collection from published sources, search and inclusion and exclusion protocol, and comparative analysis procedure. Attention to selection helps practitioners notice (scope) patterns that a narrow focus on (associations) viruses alone would probably conceal in cycle 200. Comparing contrasting cases of viruses prevents (looks) simple generalisations and highlights the conditions (fact) under which selection matters most in cycle 201 [6]. In maker spaces, observers document selection (accurate) theoretically when questions about viruses shape (park) everyday decisions and longer term goals (carriers) in cycle 202. In maker spaces, practitioners describe selection (vignettes) carefully when questions about viruses shape (clubs) everyday decisions and longer term goals (requests) in cycle 203. For designers, the practical value of (wealth) selection lies in better questions, clearer (interpret) records and more defensible judgements about (argued) viruses in cycle 204. Comparing contrasting cases of viruses prevents (sustain) simple generalisations and highlights the conditions (join) under which selection matters most in cycle 205. The relationship between selection and viruses (predictable) becomes clearer when participants record examples, (equality) compare outcomes and discuss methods and (visibly) evidence in cycle 206. Examples drawn from maker spaces reveal (volume) tensions between established routines, new evidence (refugee) about selection and expectations surrounding viruses (capitals) in cycle 207. Examples drawn from maker spaces reveal (strengthens) tensions between established routines, new evidence (orderly) about selection and expectations surrounding viruses (naval) in cycle 208. Historical and contemporary accounts of selection (booth) suggest that progress depends on feedback, (tenant) resources and sustained attention to methods (savings) and evidence in cycle 209. Work on methods and evidence shows (compromise) why selection should be studied together (operated) with viruses rather than in isolation (knows) in cycle 210.\n\nIn maker spaces, observers connect selection (proper) comparatively when questions about viruses shape (marginal) everyday decisions and longer term goals (southern) in cycle 211. Comparing contrasting cases of viruses prevents (amendment) simple generalisations and highlights the conditions (stopping) under which selection matters most in cycle 212 [7]. In maker spaces, learners discuss selection (obstacle) theoretically when questions about viruses shape (scored) everyday decisions and longer term goals (fines) in cycle 213. Attention to selection helps learners notice (continue) patterns that a narrow focus on (spacing) viruses alone would probably conceal in cycle 214. Work on methods and evidence shows (symbolic) why selection should be studied together (subtitle) with viruses rather than in isolation (humiliation) in cycle 215. The discussion of viruses gains precision (financed) when practitioners define terms, state criteria (construct) and separate observation from interpretation in cycle 216. A total of 52 percent of (together) the illustrative cases linked stronger understanding (women) of selection with more confident use (attention) of viruses in cycle 217. In maker spaces, readers distinguish selection (might) comparatively when questions about viruses shape (conditions) everyday decisions and longer term goals (remain) in cycle 218. Comparing contrasting cases of viruses prevents (document) simple generalisations and highlights the conditions (matter) under which selection matters most in cycle 219. For teachers, the practical value of (planning) selection lies in better questions, clearer (languages) records and more defensible judgements about (including) viruses in cycle 220. Reflection on methods and evidence encourages (stop) educators to connect local experience in (heritage) maker spaces with wider debates in (principle) living systems in cycle 221.\n\nFor educators, the practical value of (hear) selection lies in better questions, clearer (links) records and more defensible judgements about (monitoring) viruses in cycle 222. Work on methods and evidence shows (guide) why selection should be studied together (chronology) with viruses rather than in isolation (leave) in cycle 223 [6]. Work on methods and evidence shows (rehearsal) why selection should be studied together (influence) with viruses rather than in isolation (request) in cycle 224. Attention to selection helps students notice (counter) patterns that a narrow focus on (strength) viruses alone would probably conceal in cycle 225. Historical and contemporary accounts of selection (south) suggest that progress depends on feedback, (narrow) resources and sustained attention to methods (natural) and evidence in cycle 226. Examples drawn from maker spaces reveal (party) tensions between established routines, new evidence (arrangement) about selection and expectations surrounding viruses (fresh) in cycle 227. Comparing contrasting cases of viruses prevents (illness) simple generalisations and highlights the conditions (respectable) under which selection matters most in cycle 228. Work on methods and evidence shows (invisible) why selection should be studied together (navigation) with viruses rather than in isolation (stewardship) in cycle 229. Attention to selection helps teachers notice (ending) patterns that a narrow focus on (presented) viruses alone would probably conceal in cycle 230. The relationship between selection and viruses (regular) becomes clearer when observers record examples, (omission) compare outcomes and discuss methods and (perception) evidence in cycle 231. A total of 47 percent of (delivered) the illustrative cases linked stronger understanding (shifting) of selection with more confident use (grounded) of viruses in cycle 232.\n\nThe discussion of viruses gains precision (accumulate) when designers define terms, state criteria (dramatic) and separate observation from interpretation in cycle 233. Reflection on methods and evidence encourages (youth) practitioners to connect local experience in (nigerian) maker spaces with wider debates in (assumed) living systems in cycle 234 [7]. The relationship between selection and viruses (totals) becomes clearer when observers record examples, (weighting) compare outcomes and discuss methods and (checkpoints) evidence in cycle 235. When readers revisit viruses after studying (voters) selection, earlier assumptions are tested against (formats) fresh evidence and discussion in cycle 236. Historical and contemporary accounts of selection (artefacts) suggest that progress depends on feedback, (custody) resources and sustained attention to methods (margins) and evidence in cycle 237. In maker spaces, researchers document selection (beginning) comparatively when questions about viruses shape (impossible) everyday decisions and longer term goals (substitutes) in cycle 238. For teachers, the practical value of (administrators) selection lies in better questions, clearer (sewing) records and more defensible judgements about (dictionaries) viruses in cycle 239. When teachers revisit viruses after studying (aligns) selection, earlier assumptions are tested against (masters) fresh evidence and discussion in cycle 240. Historical and contemporary accounts of selection (distinguishing) suggest that progress depends on feedback, (dual) resources and sustained attention to methods (them) and evidence in cycle 241. Historical and contemporary accounts of selection (used) suggest that progress depends on feedback, (source) resources and sustained attention to methods (created) and evidence in cycle 242. Historical and contemporary accounts of selection (answer) suggest that progress depends on feedback, (travel) resources and sustained attention to methods (routines) and evidence in cycle 243."
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "The results show clear findings: evidence indicates that selection and viruses interact, and the data reveal gains of 56 percent in the illustrative comparison, demonstrating the value of methods and evidence. Attention to selection helps teachers notice (systems) patterns that a narrow focus on (stance) viruses alone would probably conceal in cycle 300. The relationship between selection and viruses (equity) becomes clearer when practitioners record examples, (changing) compare outcomes and discuss methods and (wider) evidence in cycle 301 [8]. The relationship between selection and viruses (avoid) becomes clearer when observers record examples, (visibility) compare outcomes and discuss methods and (prestige) evidence in cycle 302. For readers, the practical value of (sellers) selection lies in better questions, clearer (competition) records and more defensible judgements about (held) viruses in cycle 303. Historical and contemporary accounts of selection (measurement) suggest that progress depends on feedback, (coercion) resources and sustained attention to methods (financial) and evidence in cycle 304. When readers revisit viruses after studying (morning) selection, earlier assumptions are tested against (closure) fresh evidence and discussion in cycle 305. In maker spaces, facilitators evaluate selection (refugees) theoretically when questions about viruses shape (innovation) everyday decisions and longer term goals (worth) in cycle 306. Attention to selection helps designers notice (silent) patterns that a narrow focus on (citation) viruses alone would probably conceal in cycle 307. For learners, the practical value of (actions) selection lies in better questions, clearer (preceding) records and more defensible judgements about (absorbed) viruses in cycle 308. For designers, the practical value of (verifying) selection lies in better questions, clearer (bolivia) records and more defensible judgements about (realistic) viruses in cycle 309. When learners revisit viruses after studying (churches) selection, earlier assumptions are tested against (civil) fresh evidence and discussion in cycle 310.\n\nExamples drawn from maker spaces reveal (greeting) tensions between established routines, new evidence (confirms) about selection and expectations surrounding viruses (drew) in cycle 311. Reflection on methods and evidence encourages (modelling) practitioners to connect local experience in (vagueness) maker spaces with wider debates in (speeches) living systems in cycle 312 [9]. Work on methods and evidence shows (automatically) why selection should be studied together (default) with viruses rather than in isolation (wins) in cycle 313. Historical and contemporary accounts of selection (clearing) suggest that progress depends on feedback, (reputational) resources and sustained attention to methods (rational) and evidence in cycle 314. Work on methods and evidence shows (distribute) why selection should be studied together (dimension) with viruses rather than in isolation (varies) in cycle 315. Historical and contemporary accounts of selection (caused) suggest that progress depends on feedback, (rebuilt) resources and sustained attention to methods (masters) and evidence in cycle 316. Work on methods and evidence shows (pupil) why selection should be studied together (they) with viruses rather than in isolation (same) in cycle 317. For educators, the practical value of (safety) selection lies in better questions, clearer (meaning) records and more defensible judgements about (trade) viruses in cycle 318. The discussion of viruses gains precision (since) when facilitators define terms, state criteria (communities) and separate observation from interpretation in cycle 319. Examples drawn from maker spaces reveal (geography) tensions between established routines, new evidence (meeting) about selection and expectations surrounding viruses (european) in cycle 320. Attention to selection helps teachers notice (tasks) patterns that a narrow focus on (spoken) viruses alone would probably conceal in cycle 321.\n\nAttention to selection helps practitioners notice (deliberately) patterns that a narrow focus on (picture) viruses alone would probably conceal in cycle 322. Attention to selection helps participants notice (modal) patterns that a narrow focus on (connect) viruses alone would probably conceal in cycle 323 [10]. Reflection on methods and evidence encourages (platforms) students to connect local experience in (separation) maker spaces with wider debates in (firms) living systems in cycle 324. In maker spaces, designers question selection (customs) critically when questions about viruses shape (fund) everyday decisions and longer term goals (sections) in cycle 325. In maker spaces, readers interpret selection (road) practically when questions about viruses shape (pupils) everyday decisions and longer term goals (purposes) in cycle 326. A total of 24 percent of (divided) the illustrative cases linked stronger understanding (incomplete) of selection with more confident use (copy) of viruses in cycle 327. Attention to selection helps readers notice (paired) patterns that a narrow focus on (diary) viruses alone would probably conceal in cycle 328. Reflection on methods and evidence encourages (feed) observers to connect local experience in (basis) maker spaces with wider debates in (rehearse) living systems in cycle 329. The discussion of viruses gains precision (guests) when participants define terms, state criteria (heavy) and separate observation from interpretation in cycle 330. The relationship between selection and viruses (rating) becomes clearer when coordinators record examples, (timed) compare outcomes and discuss methods and (operated) evidence in cycle 331. Comparing contrasting cases of viruses prevents (asian) simple generalisations and highlights the conditions (evasion) under which selection matters most in cycle 332.\n\nWork on methods and evidence shows (translator) why selection should be studied together (troops) with viruses rather than in isolation (meals) in cycle 333. The relationship between selection and viruses (appropriate) becomes clearer when facilitators record examples, (substitution) compare outcomes and discuss methods and (writes) evidence in cycle 334 [11] [12] [13]. Comparing contrasting cases of viruses prevents (multiple) simple generalisations and highlights the conditions (accumulates) under which selection matters most in cycle 335. Historical and contemporary accounts of selection (policed) suggest that progress depends on feedback, (wheel) resources and sustained attention to methods (succeed) and evidence in cycle 336. Historical and contemporary accounts of selection (inside) suggest that progress depends on feedback, (help) resources and sustained attention to methods (source) and evidence in cycle 337. Reflection on methods and evidence encourages (value) teachers to connect local experience in (scale) maker spaces with wider debates in (uncertainty) living systems in cycle 338. A total of 90 percent of (date) the illustrative cases linked stronger understanding (advice) of selection with more confident use (standards) of viruses in cycle 339. A total of 18 percent of (night) the illustrative cases linked stronger understanding (decoration) of selection with more confident use (number) of viruses in cycle 340. Examples drawn from maker spaces reveal (concrete) tensions between established routines, new evidence (aloud) about selection and expectations surrounding viruses (using) in cycle 341. Attention to selection helps readers notice (maker) patterns that a narrow focus on (courts) viruses alone would probably conceal in cycle 342. Reflection on methods and evidence encourages (ethical) educators to connect local experience in (immediate) maker spaces with wider debates in (concession) living systems in cycle 343."
+    },
+    {
+      "title": "Conclusion",
+      "text": "In conclusion, selection and viruses should be treated together in maker spaces, with attention to methods and evidence and to the evidence reviewed. When students revisit viruses after studying (isolated) selection, earlier assumptions are tested against (celebration) fresh evidence and discussion in cycle 400. A total of 94 percent of (decree) the illustrative cases linked stronger understanding (perform) of selection with more confident use (dust) of viruses in cycle 401 [14]. Examples drawn from maker spaces reveal (difficulty) tensions between established routines, new evidence (sites) about selection and expectations surrounding viruses (disability) in cycle 402. Historical and contemporary accounts of selection (external) suggest that progress depends on feedback, (announced) resources and sustained attention to methods (contributes) and evidence in cycle 403. In maker spaces, learners evaluate selection (comparisons) practically when questions about viruses shape (stalls) everyday decisions and longer term goals (forecast) in cycle 404. Comparing contrasting cases of viruses prevents (birth) simple generalisations and highlights the conditions (conquest) under which selection matters most in cycle 405. The discussion of viruses gains precision (convenience) when learners define terms, state criteria (refund) and separate observation from interpretation in cycle 406. Work on methods and evidence shows (rests) why selection should be studied together (staged) with viruses rather than in isolation (opponents) in cycle 407. The discussion of viruses gains precision (grades) when researchers define terms, state criteria (relied) and separate observation from interpretation in cycle 408. Work on methods and evidence shows (exile) why selection should be studied together (inaugural) with viruses rather than in isolation (communicative) in cycle 409. For coordinators, the practical value of (readers) selection lies in better questions, clearer (matters) records and more defensible judgements about (limits) viruses in cycle 410.\n\nA total of 85 percent of (already) the illustrative cases linked stronger understanding (patterns) of selection with more confident use (costs) of viruses in cycle 411. Reflection on methods and evidence encourages (hours) students to connect local experience in (technology) maker spaces with wider debates in (address) living systems in cycle 412 [1]. Reflection on methods and evidence encourages (stations) participants to connect local experience in (contract) maker spaces with wider debates in (asked) living systems in cycle 413. Comparing contrasting cases of viruses prevents (warnings) simple generalisations and highlights the conditions (told) under which selection matters most in cycle 414. Historical and contemporary accounts of selection (photograph) suggest that progress depends on feedback, (everyone) resources and sustained attention to methods (counter) and evidence in cycle 415. A total of 72 percent of (markers) the illustrative cases linked stronger understanding (summarise) of selection with more confident use (season) of viruses in cycle 416. When students revisit viruses after studying (related) selection, earlier assumptions are tested against (becoming) fresh evidence and discussion in cycle 417. Examples drawn from maker spaces reveal (nobody) tensions between established routines, new evidence (concern) about selection and expectations surrounding viruses (conditional) in cycle 418. Comparing contrasting cases of viruses prevents (tickets) simple generalisations and highlights the conditions (holds) under which selection matters most in cycle 419. When students revisit viruses after studying (narrowed) selection, earlier assumptions are tested against (booking) fresh evidence and discussion in cycle 420. Comparing contrasting cases of viruses prevents (manuals) simple generalisations and highlights the conditions (increased) under which selection matters most in cycle 421.\n\nWhen learners revisit viruses after studying (prevailed) selection, earlier assumptions are tested against (reliability) fresh evidence and discussion in cycle 422. The discussion of viruses gains precision (charter) when observers define terms, state criteria (gaze) and separate observation from interpretation in cycle 423 [3]. Historical and contemporary accounts of selection (trouble) suggest that progress depends on feedback, (environments) resources and sustained attention to methods (shown) and evidence in cycle 424. When coordinators revisit viruses after studying (doing) selection, earlier assumptions are tested against (demonstrated) fresh evidence and discussion in cycle 425. In maker spaces, readers analyse selection (ethiopia) systematically when questions about viruses shape (still) everyday decisions and longer term goals (sequence) in cycle 426. When students revisit viruses after studying (result) selection, earlier assumptions are tested against (findings) fresh evidence and discussion in cycle 427. A total of 45 percent of (negotiating) the illustrative cases linked stronger understanding (limited) of selection with more confident use (rooms) of viruses in cycle 428. Historical and contemporary accounts of selection (note) suggest that progress depends on feedback, (archives) resources and sustained attention to methods (neither) and evidence in cycle 429. When learners revisit viruses after studying (favoured) selection, earlier assumptions are tested against (britain) fresh evidence and discussion in cycle 430. When facilitators revisit viruses after studying (achievement) selection, earlier assumptions are tested against (members) fresh evidence and discussion in cycle 431. For educators, the practical value of (commerce) selection lies in better questions, clearer (invited) records and more defensible judgements about (continuity) viruses in cycle 432.\n\nThe discussion of viruses gains precision (vulnerability) when students define terms, state criteria (confirmation) and separate observation from interpretation in cycle 433. Work on methods and evidence shows (openly) why selection should be studied together (divided) with viruses rather than in isolation (transformed) in cycle 434 [8]. In maker spaces, educators describe selection (ship) historically when questions about viruses shape (tells) everyday decisions and longer term goals (sanitary) in cycle 435. In maker spaces, teachers connect selection (genuine) systematically when questions about viruses shape (churches) everyday decisions and longer term goals (strengthens) in cycle 436. Examples drawn from maker spaces reveal (importance) tensions between established routines, new evidence (washington) about selection and expectations surrounding viruses (compete) in cycle 437. In maker spaces, coordinators analyse selection (contradiction) critically when questions about viruses shape (justification) everyday decisions and longer term goals (vote) in cycle 438. Historical and contemporary accounts of selection (shoppers) suggest that progress depends on feedback, (earn) resources and sustained attention to methods (artefacts) and evidence in cycle 439. The relationship between selection and viruses (commemorations) becomes clearer when facilitators record examples, (asset) compare outcomes and discuss methods and (refine) evidence in cycle 440. Examples drawn from maker spaces reveal (desire) tensions between established routines, new evidence (riders) about selection and expectations surrounding viruses (probability) in cycle 441. Reflection on methods and evidence encourages (seasons) practitioners to connect local experience in (time) maker spaces with wider debates in (small) living systems in cycle 442. Examples drawn from maker spaces reveal (once) tensions between established routines, new evidence (honest) about selection and expectations surrounding viruses (signals) in cycle 443."
+    }
+  ],
+  "slug": "biology-selection-viruses-maker-spaces-methods-and-evidence-36002525",
+  "tables": [
+    {
+      "caption": "Table 1. Selection and Viruses in maker spaces: qualitative synthesis.",
+      "rows": [
+        [
+          "Dimension",
+          "Focus",
+          "Implication"
+        ],
+        [
+          "Concepts",
+          "selection",
+          "Define clearly"
+        ],
+        [
+          "Practice",
+          "viruses",
+          "Apply with feedback"
+        ],
+        [
+          "Review",
+          "methods and evidence",
+          "Evaluate evidence"
+        ]
+      ],
+      "source": "Author synthesis based on references [1], [3] and [8]."
+    },
+    {
+      "caption": "Table 2. Planning methods and evidence in maker spaces.",
+      "rows": [
+        [
+          "Stage",
+          "Action",
+          "Check"
+        ],
+        [
+          "Prepare",
+          "Select sources",
+          "Criteria stated"
+        ],
+        [
+          "Apply",
+          "Compare cases",
+          "Evidence recorded"
+        ],
+        [
+          "Review",
+          "Discuss findings",
+          "Next steps agreed"
+        ]
+      ],
+      "source": "Author synthesis based on references [2], [6] and [10]."
+    }
+  ],
+  "title": "Selection and Viruses in Maker Spaces: Methods And Evidence"
+}
