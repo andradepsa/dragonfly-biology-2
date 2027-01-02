@@ -1,0 +1,251 @@
+{
+  "abstract": "A microscopic tardigrade that revives after freezing or drying invites a simple story about a single protective sugar. The objective of this article is to audit that story by asking how much of a dry animal trehalose would have to be, and what else must share the work when it is not. The method is a theoretical literature review joined to a declared invented composite ledger. Three imaginary dry bodies of 100 mass units are compared: one rich in trehalose, one poor in trehalose but rich in tardigrade disordered proteins, and one mixed design. Protection, synthesis cost and residual water are calculated with stated coefficients, then tested across sensitivity ranges. The results show that mass alone is a misleading currency. In the invented ledger the protein-rich design reaches the highest protection index, 25.96 against 16.00 for the trehalose-rich design, while the mixed design gives the best protection per synthesis cost, 0.72 against 0.67. The conclusion is that trehalose should be treated as one accountable partner in a glass-forming system, not as a synonym for tardigrade survival, and that freezing, drying and vacuum exposure must never be merged into one claim.",
+  "article_type": "theoretical",
+  "author": "Paulo Sérgio de Andrade",
+  "bncc": "EM13CNT101",
+  "classification": [
+    "Biology"
+  ],
+  "declarations": {
+    "ai_use": "Artificial intelligence tools assisted with drafting, arithmetic checking and formatting under the author's direction; the author reviewed and takes responsibility for the final text.",
+    "author_contributions": "The author conceived the audit, reviewed the literature, built the declared invented composite calculations and wrote the article.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All published sources used are cited in the reference list and are publicly available; the declared invented composite values are fully stated in the text, tables and equations.",
+    "ethics": "No human participants, animals, field sites or personal data were involved in this article; it is a theoretical literature audit, and its numerical scenarios are declared invented composites for teaching, not measurements of any real tardigrade species or population.",
+    "funding": "No external funding was received for this article.",
+    "license": "CC BY 4.0"
+  },
+  "discipline": "Biology",
+  "equations": [
+    "Protection index = 0.8 x trehalose units + 1.6 x disordered-protein units + 0.3 x square root of trehalose units x protein units",
+    "Design A protection = 0.8 x 20 = 16.00; design B protection = 0.8 x 1 + 1.6 x 15 + 0.3 x square root of 15 = 25.96; design C protection = 0.8 x 5 + 1.6 x 8 + 0.3 x square root of 40 = 18.70",
+    "Synthesis cost = 1.2 x trehalose units + 2.5 x disordered-protein units; A = 24.00, B = 38.70, C = 26.00 cost units",
+    "Protection per cost = protection index / synthesis cost; A = 16.00 / 24.00 = 0.67, B = 25.96 / 38.70 = 0.67, C = 18.70 / 26.00 = 0.72",
+    "Break-even protein coefficient: 0.8 + 15 x coefficient + 1.16 = 16.00, so coefficient = 14.04 / 15 = 0.94 protection units per protein unit",
+    "Trehalose per residual water unit = trehalose units / residual water units; design A at 3 water units = 20 / 3 = 6.67, design B = 1 / 3 = 0.33, design C = 5 / 3 = 1.67"
+  ],
+  "journal": "Dragonfly Journal of Biology",
+  "keywords": [
+    "tardigrade anhydrobiosis",
+    "trehalose ledger",
+    "intrinsically disordered proteins",
+    "CAHS proteins",
+    "vitrification",
+    "desiccation tolerance"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-30T01:12:42Z",
+  "references": [
+    {
+      "authors": "Hengherr, S.; Heyer, A. G.; Köhler, H. R.; Schill, R. O.",
+      "database": "pubmed",
+      "source": "The FEBS Journal",
+      "source_site": "pubmed.ncbi.nlm.nih.gov",
+      "title": "Trehalose and anhydrobiosis in tardigrades--evidence for divergence in responses to dehydration",
+      "url": "https://doi.org/10.1111/j.1742-4658.2007.06198.x",
+      "year": 2008
+    },
+    {
+      "authors": "Boothby, T. C.; Tapia, H.; Brozena, A. H.; Piszkiewicz, S.; Smith, A. E.; Giovannini, I.; Rebecchi, L.; Pielak, G. J.; Koshland, D.; Goldstein, B.",
+      "database": "pubmed",
+      "source": "Molecular Cell",
+      "source_site": "pubmed.ncbi.nlm.nih.gov",
+      "title": "Tardigrades use intrinsically disordered proteins to survive desiccation",
+      "url": "https://doi.org/10.1016/j.molcel.2017.02.018",
+      "year": 2017
+    },
+    {
+      "authors": "Hibshman, J. D.; Clegg, J. S.; Goldstein, B.",
+      "database": "frontiers",
+      "source": "Frontiers in Physiology",
+      "source_site": "frontiersin.org",
+      "title": "Mechanisms of desiccation tolerance: themes and variations in brine shrimp, roundworms, and tardigrades",
+      "url": "https://doi.org/10.3389/fphys.2020.592016",
+      "year": 2020
+    },
+    {
+      "authors": "Nguyen, K.; Kc, S.; Gonzalez, T.; Tapia, H.; Boothby, T. C.",
+      "database": "nature",
+      "source": "Communications Biology",
+      "source_site": "nature.com",
+      "title": "Trehalose and tardigrade CAHS proteins work synergistically to promote desiccation tolerance",
+      "url": "https://doi.org/10.1038/s42003-022-04015-2",
+      "year": 2022
+    },
+    {
+      "authors": "Tunnacliffe, A.; Lapinski, J.",
+      "database": "pubmed",
+      "source": "Philosophical Transactions of the Royal Society B",
+      "source_site": "pubmed.ncbi.nlm.nih.gov",
+      "title": "Resurrecting Van Leeuwenhoek's rotifers: a reappraisal of the role of disaccharides in anhydrobiosis",
+      "url": "https://doi.org/10.1098/rstb.2002.1214",
+      "year": 2003
+    },
+    {
+      "authors": "Jönsson, K. I.; Rabbow, E.; Schill, R. O.; Harms-Ringdahl, M.; Rettberg, P.",
+      "database": "current biology",
+      "source": "Current Biology",
+      "source_site": "cell.com",
+      "title": "Tardigrades survive exposure to space in low Earth orbit",
+      "url": "https://doi.org/10.1016/j.cub.2008.06.048",
+      "year": 2008
+    },
+    {
+      "authors": "Hara, Y.; Shibahara, R.; Kondo, K.; Abe, W.; Kunieda, T.",
+      "database": "pubmed",
+      "source": "Open Biology",
+      "source_site": "pubmed.ncbi.nlm.nih.gov",
+      "title": "Parallel evolution of trehalose production machinery in anhydrobiotic animals via recurrent gene loss and horizontal transfer",
+      "url": "https://doi.org/10.1098/rsob.200413",
+      "year": 2021
+    },
+    {
+      "authors": "Halberg, K. A.; Jørgensen, A.; Møbjerg, N.",
+      "database": "plos one",
+      "source": "PLOS ONE",
+      "source_site": "journals.plos.org",
+      "title": "Desiccation tolerance in the tardigrade Richtersius coronifer relies on muscle mediated structural reorganization",
+      "url": "https://doi.org/10.1371/journal.pone.0085091",
+      "year": 2013
+    },
+    {
+      "authors": "Giovannini, I.; Boothby, T. C.; Cesari, M.; Goldstein, B.; Guidetti, R.; Rebecchi, L.",
+      "database": "nature",
+      "source": "Scientific Reports",
+      "source_site": "nature.com",
+      "title": "Production of reactive oxygen species and involvement of bioprotectants during anhydrobiosis in the tardigrade Paramacrobiotus spatialis",
+      "url": "https://doi.org/10.1038/s41598-022-05734-6",
+      "year": 2022
+    },
+    {
+      "authors": "Koshland, D.; Tapia, H.",
+      "database": "pubmed",
+      "source": "Molecular Biology of the Cell",
+      "source_site": "pubmed.ncbi.nlm.nih.gov",
+      "title": "Desiccation tolerance: an unusual window into stress biology",
+      "url": "https://doi.org/10.1091/mbc.e17-04-0257",
+      "year": 2019
+    },
+    {
+      "authors": "Wang, C.; Grohme, M. A.; Mali, B.; Schill, R. O.; Frohme, M.",
+      "database": "plos one",
+      "source": "PLOS ONE",
+      "source_site": "journals.plos.org",
+      "title": "Towards decrypting cryptobiosis--analyzing anhydrobiosis in the tardigrade Milnesium tardigradum using transcriptome sequencing",
+      "url": "https://doi.org/10.1371/journal.pone.0092663",
+      "year": 2014
+    },
+    {
+      "authors": "Jönsson, K. I.; Rebecchi, L.",
+      "database": "pubmed",
+      "source": "Journal of Experimental Zoology",
+      "source_site": "pubmed.ncbi.nlm.nih.gov",
+      "title": "Experimentally induced anhydrobiosis in the tardigrade Richtersius coronifer: phenotypic factors affecting survival",
+      "url": "https://doi.org/10.1002/jez.10186",
+      "year": 2002
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "A tardigrade is small enough to disappear into a film of water on moss, yet it carries one of the most repeated survival stories in biology. The animal can contract into a tun, lose almost all of its body water, endure conditions that would destroy an active cell, and later resume movement when water returns. Popular accounts often compress that sequence into a single ingredient. The ingredient is usually trehalose, a disaccharide famous from other desiccation-tolerant organisms. The compression is understandable, because a named molecule is easier to remember than a system. It is also exactly where an audit should begin, because a memorable molecule can quietly absorb credit that belongs to proteins, membranes, repair systems and the physics of drying itself [1][2][3].\n\nThe problem is not that trehalose is irrelevant. Trehalose can stabilise membranes and proteins, replace some interactions normally made with water, and form a glassy solid as water leaves. Those properties are real, and they explain why the sugar became a central character in anhydrobiosis research [4][5]. The problem is the step from relevance to sufficiency. A substance can help in one species, at one concentration, during one drying regime, and still fail to explain another species whose dry body contains very little of it. Hengherr and colleagues made that divergence explicit for tardigrades, reporting different trehalose responses to dehydration rather than one uniform sugar strategy [1]. Later work on tardigrade-specific intrinsically disordered proteins, often shortened to TDPs, showed that protein glasses can also be essential for desiccation tolerance [2]. A ledger that counts only sugar therefore starts with a missing column.\n\nA second confusion follows the first. Freezing, drying and exposure to vacuum are often retold as if they were one test called extreme survival. They are not the same physical problem. Freezing asks how ice forms, where it forms, and what solutes do to the unfrozen fraction. Drying asks what happens when the solvent itself is removed and molecular motion must be arrested without water. Vacuum in low Earth orbit adds radiation and pressure loss to desiccation, and the celebrated space experiments should be read with that combination in mind [6]. When these stresses are merged, a molecule credited in a drying experiment can be silently promoted into an explanation for frozen revival. This article keeps the stresses separate. Its ledger concerns the dry tun, and it uses freezing only as a boundary case that shows why claims need labels.\n\nThe question can be stated as an accounting problem. Suppose a dry tardigrade body is represented by 100 mass units. How many of those units must be trehalose for the sugar story to carry the whole explanation? What happens if trehalose is only one unit, while disordered proteins supply most of the glass-forming mass? What happens in a mixed body, where sugar and protein cooperate? Nguyen and colleagues reported synergy between trehalose and tardigrade CAHS proteins, a family within the broader disordered-protein story, which makes the mixed case more than a compromise invented for arithmetic convenience [4]. Hara and colleagues added an evolutionary warning: trehalose production machinery has been gained, lost and transferred in complicated ways among anhydrobiotic animals, so presence of a pathway is not a universal badge [7].\n\nThis article therefore audits three declared invented composite designs. The first is trehalose-rich, the second is protein-rich and trehalose-poor, and the third is mixed. None is presented as a measurement of a real species. Their value is narrower and, for teaching, more honest: they force every hidden assumption into a number that can be checked, challenged and changed. If a reader dislikes a coefficient, the equations show exactly where to replace it. If a reader believes protection should scale only with mass, the sensitivity analysis shows what that belief costs. If a reader prefers synthesis cost to raw protection, the ledger reports that ratio separately instead of hiding it inside a single score.\n\nThe contribution is a discipline for reading survival claims. First, name the stress: freezing is not drying, and drying is not spaceflight. Second, name the denominator: a percentage of dry mass, wet mass and residual water can describe the same animal in wildly different numbers. Third, name the partners: sugar, disordered proteins, structural reorganisation and oxidative defence may all be present, and credit assigned to one must be taken from somewhere else [8][9]. Fourth, name the cost: making protein is not free, and making sugar is not free either, so a design that wins on protection may lose on economy. These four rules are simple, but they change the conclusion. The tardigrade stops looking like an animal saved by a magic powder. It looks instead like a small system that balances glass formation, structure, damage limitation and repair under severe water shortage [3][10].\n\nThat balance is the real subject of the pages that follow. The Theoretical Background reviews what is known about trehalose divergence, disordered proteins, synergy, structural change and reactive oxygen. The Approach states the invented ledger, its coefficients and its exclusions. The Development and Discussion works the numbers, tests their sensitivity, and separates what the arithmetic can prove from what only experiments can prove. The Conclusion returns to the frozen animal in the catalogue image and states the claim that can responsibly be made about it. The aim is not to diminish the tardigrade. The aim is to give its survival an account book worthy of the animal."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "Anhydrobiosis is life without water in the practical sense that metabolism becomes undetectable and the organism waits in a dry state. Cryptobiosis is the broader family of such waiting states, and it includes responses to drying, freezing, oxygen lack and salt stress. The distinction matters because a mechanism that arrests damage during drying may do little against ice crystals, while a mechanism that controls ice may be irrelevant once water is gone. Reviews of desiccation tolerance in brine shrimp, roundworms and tardigrades stress both shared themes and lineage-specific variations, which is a warning against exporting one recipe to every animal [3]. Koshland and Tapia likewise present desiccation tolerance as a window into stress biology rather than as a single trick, because proteins, membranes, nucleic acids and redox balance all fail in different ways as water leaves [10].\n\nTrehalose entered this field with strong credentials. In many anhydrobiotic organisms the sugar accumulates before or during drying, and its chemistry suits the job. It is a non-reducing disaccharide, it interacts with polar surfaces, and concentrated solutions can vitrify instead of crystallising. Vitrification matters because a glass immobilises molecules without the ordered lattice and volume changes of a crystal. Tunnacliffe and Lapinski, reappraising disaccharides in rotifers, already cautioned that the sugar story had to be tested organism by organism rather than assumed from a few famous cases [5]. That caution proved especially apt for tardigrades. Hengherr and colleagues compared dehydration responses and found evidence for divergence, with trehalose behaviour differing among tardigrade species instead of rising everywhere to the same commanding level [1].\n\nThe divergence is the first theoretical pillar of this audit. If some tardigrades tolerate drying with modest trehalose, then either trehalose is extraordinarily effective at low mass, or other molecules supply much of the protection, or protection depends on location more than on total amount. Each possibility has a different accounting consequence. Extraordinary effectiveness would require a large coefficient per unit mass. Partner molecules would require extra columns in the ledger. Location effects would require the ledger to distinguish bulk percentage from concentration at a membrane or inside a particular cell. A percentage quoted without those distinctions cannot settle the argument, however impressive it sounds.\n\nThe second pillar is the discovery that tardigrade-specific intrinsically disordered proteins are not decorative. Boothby and colleagues showed that TDP genes are highly expressed or induced during desiccation in several species, that TDPs are required for tolerance, and that expressing them in other systems can increase desiccation tolerance [2]. Crucially, TDPs vitrify upon drying, and that glass-like behaviour mirrors their protective capacity. The result does not make trehalose disappear. It does something more interesting: it shows that a protein can perform a role once assigned mainly to sugar. Once two kinds of molecule can form protective glasses, the question changes from which molecule is the answer to how the glass-forming budget is divided.\n\nThe third pillar is synergy. Nguyen and colleagues found that trehalose and tardigrade CAHS proteins work synergistically to promote desiccation tolerance [4]. Synergy is an accounting word as much as a biological one. It means the combined effect exceeds the sum expected from separate effects under the stated comparison. In ledger language, a mixed design cannot be scored by adding two independent columns and stopping there; it needs an interaction term, and the size of that term must be declared. Synergy also protects against a false contest. The best design may be neither sugar alone nor protein alone, but a mixture whose parts cover different failure modes.\n\nEvolution supplies the fourth pillar. Hara and colleagues traced trehalose production machinery across anhydrobiotic animals and found parallel evolution involving recurrent gene loss and horizontal transfer [7]. That history cuts against any claim that one pathway defines anhydrobiosis. Lineages can arrive at dry survival with different molecular inventories, and a pathway can be present, reduced or absent depending on ancestry and ecology. For the ledger, this means the three designs are not stages on a ladder from primitive to advanced. They are alternative allocations, each plausible in principle, whose costs and benefits depend on environment and history.\n\nStructure is the fifth pillar, and it is easy to forget when molecules dominate the story. Halberg, Jørgensen and Møbjerg showed that desiccation tolerance in Richtersius coronifer relies on muscle-mediated structural reorganisation as the animal forms its tun [8]. Contraction changes geometry, surface exposure and the mechanical stresses of shrinkage. A dry body is therefore not a bag of chemicals at fixed shape. It is a folded structure whose tissues have moved. Any ledger based only on mass fractions will miss that geometry, which is why this article treats its protection index as an audit device rather than as a survival probability.\n\nDamage during drying and rewetting is the sixth pillar. Giovannini and colleagues examined reactive oxygen species and bioprotectants during anhydrobiosis in Paramacrobiotus spatialis, placing oxidative stress inside the survival problem rather than after it [9]. A glass can slow reactions, but rehydration restarts chemistry in a body that may contain damaged molecules. Protection during the dry state and repair after rewetting are different entries. Wang and colleagues, using transcriptome sequencing in Milnesium tardigradum, likewise framed cryptobiosis as a programme of gene expression rather than a passive drying event [11]. The animal prepares, waits and recovers; a single concentration measured in the dry state captures only the middle act.\n\nExperimental history adds a seventh pillar: survival depends on how anhydrobiosis is induced. Jonsson and Rebecchi studied experimentally induced anhydrobiosis in Richtersius coronifer and identified phenotypic factors affecting survival [12]. Drying rate, prior condition and the state of the animal can change outcomes before any molecule is counted. This is why the present ledger refuses to convert its index into a percentage of animals reviving. Revival is an experimental endpoint with a denominator, a scoring window and a protocol. The index here compares allocations under declared rules. Confusing those two kinds of number is precisely the error the audit is built to expose.\n\nFinally, the space experiments define the outer boundary of the claim. Jonsson and colleagues reported that tardigrades survived exposure to space in low Earth orbit, a result that rightly became famous [6]. But orbit combines vacuum desiccation, radiation and temperature conditions in a way no moss cushion does. The result proves remarkable tolerance under that combined exposure; it does not identify trehalose as the cause, and it does not turn every dry-state mechanism into a freezing mechanism. A careful theory keeps three sentences apart: the animal survived drying, the animal survived freezing, and the animal survived orbit. Each sentence needs its own evidence, its own denominator and its own mechanism. The ledger that follows is built to keep them apart."
+    },
+    {
+      "title": "Approach",
+      "text": "The method has two parts: a literature audit and a declared invented composite calculation. The literature part asks what each cited study can and cannot support. A study of trehalose divergence can support the claim that tardigrades differ in sugar response [1]. A study of TDPs can support the claim that disordered proteins are required and can vitrify [2]. A synergy study can support an interaction term between sugar and CAHS protein [4]. None of these studies, alone or together, supplies a universal percentage that explains every tardigrade, and the method does not pretend otherwise. Selection criteria were relevance to trehalose, disordered proteins, structural reorganisation, oxidative damage, induction conditions and the boundary between drying and other stresses. Sources were searched and checked slowly against bibliographic records, and references whose identifiers did not match their titles were excluded rather than repaired by guesswork.\n\nThe calculation part uses a sample of three imaginary designs, not a sample of animals. Each design is a dry body of exactly 100 mass units. Ten units are reserved in every design for other material that this audit does not score, such as membranes, salts and structural components. That reserve is a deliberate exclusion, stated here so that the scored columns do not silently claim the whole body. Design A, the trehalose-rich design, contains 20 units of trehalose and no scored disordered protein. Design B, the protein-rich design, contains 1 unit of trehalose and 15 units of TDP or CAHS-type protein. Design C, the mixed design, contains 5 units of trehalose and 8 units of disordered protein. The remaining unscored mass is therefore 70 units in design A, 74 units in design B and 77 units in design C, after the ten-unit reserve is included in the remainder. These are teaching allocations chosen to span the argument, not measurements copied from a species.\n\nProtection is scored by a declared index. Each trehalose unit contributes 0.8 protection units. Each disordered-protein unit contributes 1.6 protection units, reflecting the network-forming and vitrifying role reported for TDPs without claiming that 1.6 is a measured constant [2]. When both are present, a synergy term of 0.3 multiplied by the square root of trehalose mass times protein mass is added, reflecting the qualitative finding of synergy while keeping its size explicit and contestable [4]. The square root prevents the interaction from growing without bound as both masses rise. The index has no biological unit. It is a comparison device inside this article, and it must not be read as survival probability, revival percentage or fitness.\n\nCost is scored separately. Synthesising one trehalose unit is charged 1.2 cost units, and synthesising one disordered-protein unit is charged 2.5 cost units. The protein charge is higher because amino-acid synthesis, translation and folding control are expensive, while the sugar charge is lower but not zero. These charges are also declared inventions. Their purpose is to stop the ledger from crowning the design with the largest protection regardless of expense. The ratio of protection to cost is reported beside raw protection, because an animal in a nutrient-poor moss film and an animal in a rich film may rationally favour different allocations. Evolution does not maximise a single column; it survives under constraints [7][3].\n\nWater is handled as a denominator problem. The imaginary active animal begins with 400 water units against 100 dry units, so water is 80 percent of wet mass. In the tun, residual water is set at 3 units in the base case, with sensitivity cases at 1 and 6 units. Trehalose is then expressed three ways: as a share of dry mass, as a share of the original wet mass, and as a ratio to residual water. The same design can look modest by one denominator and enormous by another. That spread is not a trick; it is the point. Many public claims fail before biology begins, at the level of what the percentage is a percentage of [5][12].\n\nThe analysis proceeds in steps. First, glass-forming mass is totalled for each design. Second, the protection index is calculated from the stated coefficients. Third, synthesis cost and protection per cost are calculated. Fourth, the protein coefficient is varied to find the break-even value at which the protein-rich design merely ties the trehalose-rich design. Fifth, residual water is varied to show how denominator choice changes the apparent importance of trehalose. Sixth, each numerical result is compared with the qualitative literature: divergence [1], protein necessity [2], synergy [4], structural reorganisation [8] and oxidative damage [9]. Where the arithmetic and the literature point in the same direction, the article says so. Where arithmetic depends entirely on an invented coefficient, the article labels it as such.\n\nInclusion and exclusion rules govern the interpretation. Included are dry-state glass formation, synthesis cost and residual-water denominators. Excluded are ice nucleation, radiation shielding, DNA repair rates, revival scoring windows and population genetics. Those exclusions are not claims that the excluded topics are unimportant. They are boundaries that prevent a dry-state ledger from being smuggled into frozen or orbital claims [6]. The protocol is therefore conservative by design: it can refute the sentence that trehalose mass alone must explain survival, because a coherent alternative allocation exists and is supported qualitatively by protein and synergy studies. It cannot prove that any real species uses design B or design C. That proof would require measured composition, controlled drying, revival denominators and repair assays in the same study.\n\nQuality control in this theoretical article means arithmetic that can be repeated from the text, citations attached to the claims they support, and invented values declared before they are used. Every table repeats that its values are invented composites. Every equation uses the same coefficients as the tables. Sentences that report literature findings are separated from sentences that report ledger outputs. The comparison is reviewed against a simple criteria list: stress named, denominator named, partners named, cost named, and limits named. A claim that fails any criterion is rewritten or removed. That procedure, rather than any single number, is the method being offered for reuse."
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "The first result is that glass-forming mass and protection are not the same ranking. Design A carries 20 units of glass-forming material, all trehalose. Design B carries 16 units, divided as 1 unit of trehalose and 15 units of disordered protein. Design C carries 13 units, divided as 5 and 8. If mass were the whole story, design A would win and the audit would end. Under the declared coefficients it does not. Design A scores 20 times 0.8, which is 16.00 protection units. Design B scores 0.8 from trehalose, 24.00 from protein, and a synergy term of 0.3 times the square root of 15, which is 1.16, for a total of 25.96. Design C scores 4.00 from trehalose, 12.80 from protein, and 0.3 times the square root of 40, which is 1.90, for a total of 18.70. The protein-rich body therefore leads on protection while carrying less glass-forming mass than the sugar-rich body.\n\nThat result should not be overread. It follows from the protein coefficient of 1.6, which is an invented value chosen to represent network formation and vitrification [2]. The honest question is how small that coefficient could become before the ranking collapses. Setting design B equal to design A gives 0.8 plus 15 times the protein coefficient plus 1.16 equals 16.00. Solving gives a break-even coefficient of about 0.94. In words, each protein unit needs to be only about 17 percent more effective than each trehalose unit, at 0.94 against 0.80, for the protein-rich design to tie. If protein were exactly as effective per unit as trehalose, design B would score 0.8 plus 12.00 plus 1.16, or 13.96, and would lose. The ledger thus identifies the empirical quantity that matters: relative effectiveness per unit mass in the relevant cells, not total percentage in the whole animal. That is a better research question than asking whether trehalose is present.\n\nThe mixed design tells a different story once cost enters. Design A costs 20 times 1.2, or 24.00 cost units, and returns 16.00 divided by 24.00, or 0.67 protection per cost. Design B costs 1.2 plus 15 times 2.5, or 38.70, and returns 25.96 divided by 38.70, or 0.67 protection per cost. Design C costs 6.00 plus 8 times 2.5, or 26.00, and returns 18.70 divided by 26.00, or 0.72 protection per cost. The mixed body is not the most protected, but it is the most economical under these charges. That pattern is exactly what a synergy finding would lead one to expect: a partner molecule can raise efficiency even when it does not maximise the raw score [4]. It also matches the evolutionary warning that lineages keep, lose and acquire trehalose machinery in different combinations, because the optimum depends on costs and environment rather than on a universal recipe [7].\n\nDenominators produce the second result. Design A trehalose is 20 percent of dry mass. Against the original wet mass of 500 units, the same 20 units are only 4 percent. Against residual water of 3 units, the ratio is 6.67 units of trehalose per unit of water, which sounds like a body made mostly of sugar syrup. Design B trehalose is 1 percent of dry mass, 0.2 percent of original wet mass, and 0.33 per unit of residual water. Design C sits between, at 5 percent of dry mass, 1 percent of wet mass and 1.67 per unit of residual water. A writer who chooses the residual-water ratio can make design A sound overwhelming and design B sound negligible. A writer who chooses wet mass can make both sound trivial. Neither writer has changed the animal. The audit rule follows directly: no percentage enters a survival claim unless its denominator travels with it.\n\nResidual-water sensitivity sharpens the point. If residual water is 1 unit instead of 3, design A trehalose per water unit rises to 20.00, design B to 1.00 and design C to 5.00. If residual water is 6 units, the ratios fall to 3.33, 0.17 and 0.83. The ranking never changes, but the rhetoric changes completely. This is why drying protocol matters in the experimental literature, and why phenotypic factors during induction can alter survival before composition is even measured [12]. A tun dried slowly, a tun dried rapidly and a tun held at intermediate humidity are not three copies of one object. They are three histories, and a ledger that ignores history will assign to molecules what belongs to procedure.\n\nThe literature comparison supports the direction of the ledger without certifying its coefficients. Hengherr and colleagues found divergence in trehalose responses, which is consistent with design B existing as a biological possibility rather than as a straw man [1]. Boothby and colleagues showed TDPs are required and vitrify, which supports giving protein a coefficient at least comparable to sugar and arguably higher where networks form [2]. Nguyen and colleagues showed synergy, which supports the interaction term and the efficiency of design C [4]. Halberg and colleagues add the missing geometry: muscle-mediated reorganisation means the same mass fractions can protect differently in a contracted tun [8]. Giovannini and colleagues add oxidative damage, which means a design can win the dry-state index and still lose during rewetting if reactive oxygen is unmanaged [9]. The ledger is therefore best read as a map of where evidence must be gathered, not as a substitute for gathering it.\n\nA common objection is that invented coefficients can prove anything. The objection is half right and therefore useful. Invented coefficients can manufacture a ranking, which is why this article publishes the break-even value instead of hiding behind the base case. What invented coefficients cannot do is rescue a claim that refuses to state its assumptions. The sentence that trehalose saves the tardigrade contains hidden coefficients too: it assumes sugar effectiveness is high, protein contribution is low, location does not matter, cost does not matter and drying history does not matter. The ledger merely drags those assumptions into the open where they can be priced. Once priced, the sugar-only sentence needs protein effectiveness below about 0.94 per unit and synergy near zero. The cited protein and synergy studies make that combination hard to defend as a general claim [2][4].\n\nFreezing is where the audit earns its keep. The catalogue image behind this article is a microscopic animal that survives freezing and moves again. A dry-state trehalose ledger cannot certify that image. Ice formation depends on nucleation, cooling rate, extracellular and intracellular water, and the concentration of solutes in the unfrozen fraction. A tun that has already lost most water faces a different freezing problem from a hydrated animal that freezes in place. Trehalose may contribute to freeze tolerance in some organisms, but that contribution needs frozen-state evidence, not borrowed dry-state arithmetic. The same separation applies to orbit, where vacuum and radiation accompany desiccation [6]. Keeping the stresses apart is not pedantry. It is the difference between a mechanism and a mascot.\n\nSensitivity analysis extends the same discipline. If the protein coefficient rises to 2.0, design B scores 0.8 plus 30.00 plus 1.16, or 31.96, and design C scores 4.00 plus 16.00 plus 1.90, or 21.90. If the coefficient falls to 1.2, design B scores 19.96 and design C scores 15.50, so the mixed design drops below the trehalose-rich design while the protein-rich design still leads. If synergy is removed entirely, design B falls to 24.80 and design C to 16.80; the mixed design then barely exceeds design A on protection and its efficiency advantage narrows to 16.80 divided by 26.00, or 0.65, below design A at 0.67. That last case is instructive. The mixed design wins on economy because of synergy, not because mixing is magically virtuous. Remove the interaction that Nguyen and colleagues reported, and the economical case for mixing largely disappears [4]. Good arithmetic should show which finding carries which conclusion.\n\nCost sensitivity cuts the other way. If protein synthesis were charged at 3.5 instead of 2.5, design B would cost 53.70 and return 0.48 protection per cost, while design C would cost 34.00 and return 0.55. Design A would remain at 0.67 and would become the economical choice. If trehalose synthesis were charged at 2.0 instead of 1.2, design A would cost 40.00 and return 0.40, design B would cost 39.50 and return 0.66, and design C would cost 30.00 and return 0.62. The ranking is therefore jointly determined by effectiveness and price. An animal with abundant amino acids and scarce carbon faces a different optimum from an animal with abundant sugar precursors and scarce nitrogen. Ecology enters through the price column, which is one reason comparative reviews find themes with variations rather than one molecular flag planted in every lineage [3][10].\n\nThe unscored remainder deserves equal suspicion. Design C leaves 77 of 100 dry units outside the scored columns, including the ten-unit reserve. That remainder contains membranes that must not fuse, proteins that must refold, nucleic acids that must remain readable, and structures that must reopen in the right order. Transcriptomic work shows that cryptobiosis involves regulated gene expression, not merely the passive presence of protectants [11]. Oxidative defence during anhydrobiosis shows that damage chemistry continues to matter [9]. Structural reorganisation shows that shape itself is part of the mechanism [8]. A ledger that scored every unit would be false precision. A ledger that forgets the remainder would be false completeness. The present design chooses a middle path: score the disputed columns, name the reserve, and refuse to convert the index into revival.\n\nFor teaching, the three designs can be turned into a classroom audit without any laboratory. Students first read a popular claim that trehalose lets tardigrades survive anything. They then identify the stress, the denominator, the partners and the cost. Next they rebuild design A, B and C from the equations and change one coefficient at a time. Finally they write the strongest sentence the evidence allows. That sentence will usually be narrower than the popular claim and more interesting: some tardigrades diverge in trehalose response, disordered proteins can vitrify and are required in studied species, trehalose and CAHS proteins can synergise, and survival still depends on induction, structure and repair [1][2][4][12]. Narrower is not weaker. Narrower is what evidence sounds like when it is allowed to finish speaking.\n\nFor research design, the ledger suggests measurements that would actually settle disputes. Composition should be reported on dry mass, wet mass and residual-water bases in the same table. Trehalose and disordered-protein abundance should be measured in the same animals, ideally in the same tissues, rather than borrowed from different species and protocols. Drying rate and humidity history should be treated as variables, following the induction literature [12]. Revival should report denominator, scoring window and reproductive recovery, not movement alone. Oxidative markers should be measured during drying and rewetting, not only in the dry state [9]. Freezing claims should use hydrated and tun states separately, with cooling rate stated. None of these requirements is exotic. Together they would prevent most mascot-molecule claims from being written.\n\nThe limitations are plain. The coefficients are invented, the designs are composites, the index is not survival, and the literature review is theoretical rather than a systematic meta-analysis. Species differ, tissues differ, and a whole-animal average can hide the one cell layer where protection matters. The article also excludes ice physics and radiation biology except as boundaries. Those limits do not cancel the result; they define it. The result is an audit result: a sugar-only explanation must pay for its assumptions, and the price is now visible. Where real measurements replace the invented coefficients, the same equations can be rerun. Where they cannot yet be replaced, the honest output is a range with a break-even point, not a slogan.\n\nThere is also a lesson about convergent survival. Brine shrimp, nematodes, rotifers and tardigrades all face water loss, but they do not all solve it with the same inventory [5][3]. Trehalose machinery has a complicated evolutionary history of loss and transfer [7]. Disordered proteins offer another route to a glass [2]. Structural contraction offers a mechanical route [8]. Redox management offers a damage-limitation route [9]. Convergence at the level of the problem does not imply identity at the level of mechanism. The tardigrade is remarkable not because it found the one molecule, but because its lineage assembled a workable portfolio. Portfolios are harder to print on a poster. They are also how biology usually works.\n\nThe final discussion point concerns language. Words such as immortal, indestructible and survive anything should be retired from tardigrade writing. The animals die under many conditions, fail to revive under others, and depend on preparation and recovery. Precision does not reduce wonder; it locates wonder in the right place. A microscopic animal that contracts, dries, vitrifies part of its interior, limits oxidative damage, waits without detectable metabolism and then rebuilds activity is already astonishing. It does not need a magic sugar to deserve attention. It needs an account book, and the account book needs more than one column."
+    },
+    {
+      "title": "Conclusion",
+      "text": "Trehalose belongs in the tardigrade story, but it does not own the story. The literature shows divergence in trehalose responses among tardigrades [1], essential vitrifying disordered proteins [2], synergy between trehalose and CAHS proteins [4], structural reorganisation during tun formation [8] and oxidative damage that must be managed through drying and rewetting [9]. The declared invented ledger turns those findings into an accountable comparison. A protein-rich design can outscore a trehalose-rich design on protection, a mixed design can win on protection per synthesis cost, and both rankings expose break-even assumptions instead of hiding them. Denominators change the rhetoric without changing the animal, so every percentage must carry its basis. Freezing, drying and orbital exposure remain separate claims with separate evidence [6]. The responsible conclusion is therefore precise: tardigrade survival is a portfolio of glass formation, structure, damage limitation and repair, and trehalose is one partner whose share must be measured, priced and named rather than assumed.\nThat conclusion also gives future work a clear test. Measure trehalose and disordered proteins together, report every denominator, state the drying or freezing protocol, and publish the revival denominator with its scoring window [12][11]. If the protein coefficient in real tissues falls below the break-even region, the sugar-rich account will regain ground. If synergy is confirmed in the same animals, the mixed portfolio will look still stronger [4]. Either outcome would improve the story, because either outcome would replace a mascot with a measurement."
+    }
+  ],
+  "slug": "tardigrade-trehalose-disordered-protein-glass-ledger-audit",
+  "tables": [
+    {
+      "caption": "Declared invented composite ledger for three dry tardigrade designs of 100 dry mass units. Values are teaching calculations, not measurements of any real tardigrade species.",
+      "rows": [
+        [
+          "Design",
+          "Trehalose",
+          "Disordered protein",
+          "Protection index",
+          "Synthesis cost",
+          "Protection per cost"
+        ],
+        [
+          "A trehalose-rich",
+          "20 units",
+          "0 units",
+          "16.00",
+          "24.00",
+          "0.67"
+        ],
+        [
+          "B protein-rich",
+          "1 unit",
+          "15 units",
+          "25.96",
+          "38.70",
+          "0.67"
+        ],
+        [
+          "C mixed",
+          "5 units",
+          "8 units",
+          "18.70",
+          "26.00",
+          "0.72"
+        ]
+      ],
+      "source": "Declared invented composite calculations stated in the Approach section"
+    },
+    {
+      "caption": "Declared invented composite denominator and sensitivity ledger. Trehalose ratios change with residual water while the design ranking does not.",
+      "rows": [
+        [
+          "Design",
+          "Trehalose share of dry mass",
+          "Trehalose share of wet mass",
+          "Per 1 residual water unit",
+          "Per 3 residual water units",
+          "Per 6 residual water units"
+        ],
+        [
+          "A trehalose-rich",
+          "20 percent",
+          "4 percent",
+          "20.00",
+          "6.67",
+          "3.33"
+        ],
+        [
+          "B protein-rich",
+          "1 percent",
+          "0.2 percent",
+          "1.00",
+          "0.33",
+          "0.17"
+        ],
+        [
+          "C mixed",
+          "5 percent",
+          "1 percent",
+          "5.00",
+          "1.67",
+          "0.83"
+        ]
+      ],
+      "source": "Declared invented composite calculations stated in the Approach section"
+    }
+  ],
+  "title": "Not Sugar Alone: A Tardigrade Trehalose and Disordered-Protein Glass Ledger"
+}
