@@ -1,0 +1,257 @@
+{
+  "abstract": "Objective: this theoretical audit asks what happens when a paired whale pelvic bone is reduced to a single side measurement. Method: published evidence on cetacean pelvic bones and directional asymmetry is combined with a declared invented composite ledger. The ledger sets the true pair mean at 100 units, varies the half side gap delta, and varies the proportion of right bones sampled. Result: reported mean bias equals delta multiplied by twice the right bone proportion minus one. With delta of four units and ninety percent right bones, the mean is inflated by 3.2 units. Unequal sampling between sexes can create a 3.2 unit apparent sex difference where none exists. Fluctuating asymmetry, by contrast, mainly widens uncertainty rather than shifting the expected mean. Sensitivity checks show that the bias grows linearly with delta, so even an imperfect paired estimate removes most of it. Conclusion: side should always be recorded, sampling proportions reported by group, and single side means labelled as such. Counting animals rather than loose bones protects the denominator behind every comparative claim.",
+  "article_type": "theoretical",
+  "author": "Paulo Sérgio de Andrade",
+  "bncc": "EM13CNT201",
+  "classification": [
+    "Biology"
+  ],
+  "declarations": {
+    "ai_use": "Artificial intelligence tools assisted with drafting, arithmetic checking and formatting under the author's direction; the author reviewed and takes responsibility for the final text.",
+    "author_contributions": "The author conceived the audit, reviewed the literature, built the declared invented composite calculations and wrote the article.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All published sources used are cited in the reference list and are publicly available; the declared invented composite values are fully stated in the text, tables and equations.",
+    "ethics": "No human participants, animals, field sites or personal data were involved in this article; it is a theoretical literature audit, and its numerical scenarios are declared invented composites for teaching, not measurements of a real whale or collection.",
+    "funding": "No external funding was received for this article.",
+    "license": "CC BY 4.0"
+  },
+  "discipline": "Biology",
+  "equations": [
+    "Right bone length R = pair mean M + delta; left bone length L = M - delta",
+    "Expected single side mean = M + delta x (2p - 1), with p the proportion of right bones sampled",
+    "At M = 100, delta = 4 and p = 0.90: mean = 100 + 4 x 0.8 = 103.2 units",
+    "Apparent group difference = true difference + (bias in group A - bias in group B)",
+    "At delta = 4, male p = 0.90 and female p = 0.50: bias difference = 3.2 - 0 = 3.2 units",
+    "Single side variance = pair mean variance + fluctuating asymmetry variance = 100 + 9 = 109, standard deviation 10.44 units"
+  ],
+  "journal": "Dragonfly Journal of Biology",
+  "keywords": [
+    "whale pelvic bone",
+    "directional asymmetry",
+    "vestigial structures",
+    "single side sampling",
+    "cetacean evolution",
+    "sexual selection"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-30T02:49:39Z",
+  "references": [
+    {
+      "authors": "Gingerich, P. D.; Haq, M.; Zalmout, I. S.; Khan, I. H.; Malkani, M. S.",
+      "database": "europe pmc",
+      "source": "Science",
+      "source_site": "doi.org",
+      "title": "Origin of whales from early artiodactyls: hands and feet of Eocene Protocetidae from Pakistan",
+      "url": "https://doi.org/10.1126/science.1063902",
+      "year": 2001
+    },
+    {
+      "authors": "Thewissen, J. G. M.; Cohn, M. J.; Stevens, L. S.; Bajpai, S.; Heyning, J.; Horton, W. E.",
+      "database": "europe pmc",
+      "source": "Proceedings of the National Academy of Sciences of the United States of America",
+      "source_site": "doi.org",
+      "title": "Developmental basis for hind-limb loss in dolphins and origin of the cetacean bodyplan",
+      "url": "https://doi.org/10.1073/pnas.0602920103",
+      "year": 2006
+    },
+    {
+      "authors": "Dines, J. P.; Otárola-Castillo, E.; Ralph, P.; Alas, J.; Daley, T.; Smith, A. D.; Dean, M. D.",
+      "database": "europe pmc",
+      "source": "Evolution",
+      "source_site": "doi.org",
+      "title": "Sexual selection targets cetacean pelvic bones",
+      "url": "https://doi.org/10.1111/evo.12516",
+      "year": 2014
+    },
+    {
+      "authors": "Senter, P.; Moch, J. G.",
+      "database": "europe pmc",
+      "source": "PeerJ",
+      "source_site": "doi.org",
+      "title": "A critical survey of vestigial structures in the postcranial skeletons of extant mammals",
+      "url": "https://doi.org/10.7717/peerj.1439",
+      "year": 2015
+    },
+    {
+      "authors": "Bell, M. A.; Khalef, V.; Travis, M. P.",
+      "database": "europe pmc",
+      "source": "Journal of Experimental Zoology Part B: Molecular and Developmental Evolution",
+      "source_site": "doi.org",
+      "title": "Directional asymmetry of pelvic vestiges in threespine stickleback",
+      "url": "https://doi.org/10.1002/jez.b.21132",
+      "year": 2007
+    },
+    {
+      "authors": "Gómez-Campos, E.; Aguilar, A.; Goodall, R. N. P.",
+      "database": "europe pmc",
+      "source": "The Anatomical Record",
+      "source_site": "doi.org",
+      "title": "Serrated flippers and directional asymmetry in the appendicular skeleton of the Commerson's dolphin (Cephalorhynchus commersonii)",
+      "url": "https://doi.org/10.1002/ar.21227",
+      "year": 2010
+    },
+    {
+      "authors": "Kharlamova, A. V.; Trut, L. N.; Chase, K.; Kukekova, A. V.; Lark, K. G.",
+      "database": "europe pmc",
+      "source": "Journal of Morphology",
+      "source_site": "doi.org",
+      "title": "Directional asymmetry in the limbs, skull and pelvis of the silver fox (V. vulpes)",
+      "url": "https://doi.org/10.1002/jmor.10890",
+      "year": 2010
+    },
+    {
+      "authors": "Houssaye, A.; Tafforeau, P.; de Muizon, C.; Gingerich, P. D.",
+      "database": "europe pmc",
+      "source": "PLoS ONE",
+      "source_site": "doi.org",
+      "title": "Transition of Eocene whales from land to sea: evidence from bone microstructure",
+      "url": "https://doi.org/10.1371/journal.pone.0118409",
+      "year": 2015
+    },
+    {
+      "authors": "Gingerich, P. D.; Antar, M. S. M.; Zalmout, I. S.",
+      "database": "europe pmc",
+      "source": "PLoS ONE",
+      "source_site": "doi.org",
+      "title": "Aegicetus gehennae, a new late Eocene protocetid (Cetacea, Archaeoceti) from Wadi Al Hitan, Egypt, and the transition to tail-powered swimming in whales",
+      "url": "https://doi.org/10.1371/journal.pone.0225391",
+      "year": 2019
+    },
+    {
+      "authors": "Swank, S.; Elazegui, E.; Janidlo, S.; Sanger, T. J.; Bell, M. A.; Stuart, Y. E.",
+      "database": "europe pmc",
+      "source": "Ecology and Evolution",
+      "source_site": "doi.org",
+      "title": "Attempting genetic inference from directional asymmetry during convergent hindlimb reduction in squamates",
+      "url": "https://doi.org/10.1002/ece3.9088",
+      "year": 2022
+    },
+    {
+      "authors": "Zhang, Z.; Liu, Y.; Liang, N.; Yu, Z.; Deme, L.; Xu, D.; Liu, J.; Ren, W.; Xu, S.; Yang, G.",
+      "database": "europe pmc",
+      "source": "EvoDevo",
+      "source_site": "doi.org",
+      "title": "Functional evidence supports the potential role of Tbx4-HLEA in the hindlimb degeneration of cetaceans",
+      "url": "https://doi.org/10.1186/s13227-025-00239-5",
+      "year": 2025
+    },
+    {
+      "authors": "Zhang, Z.; Yu, Z.; Chong, Y.; Liu, Y.; Liu, J.; Ren, W.; Xu, S.; Yang, G.",
+      "database": "europe pmc",
+      "source": "BMC Biology",
+      "source_site": "doi.org",
+      "title": "Evolution of cetacean-specific conserved non-coding elements suggests their role in the limb changes during secondary aquatic adaptation",
+      "url": "https://doi.org/10.1186/s12915-025-02300-0",
+      "year": 2025
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "A whale has no hind legs to stand on, yet a small pelvic bone remains inside its body wall. That bone is detached from the vertebral column, and it supports no walking limb. In a classroom, the bone is often presented as a simple leftover from land ancestors. The simple story is useful, but it can hide a measurement problem. A pelvic bone is not one object per animal in the way a skull is. It normally occurs as a left element and a right element, forming a pair. When a museum drawer, a photograph, or a data table keeps only one side, the pair becomes a single number. This audit asks what that reduction does to the number itself. The question matters because small bones invite large evolutionary conclusions from modest samples [1][2].\n\nFossil whales show that the transition from land to water involved hands, feet, and hind limbs [1]. Developmental work in dolphins shows that hind limb buds begin and then regress during embryogenesis [2]. Those two lines of evidence explain why a pelvic remnant exists at all. They do not, by themselves, tell a researcher how to average the remnant. Averaging sounds like a clerical step, too small to deserve a paper. Yet clerical steps decide whether a reported mean describes animals or describes collecting habits. If the right bone is systematically longer than the left, a right biased sample inflates the mean. If the bias differs between sexes, a sampling habit can imitate a biological difference [3].\n\nThe stakes are clearest where pelvic bone size is linked to reproduction rather than walking. Comparative work has argued that sexual selection targets cetacean pelvic bones [3]. That argument depends on measuring bones across many species and both sexes. A side bias shared by every species would shift all means together, and rankings might survive. A side bias that varies by collection, sex, or species is more dangerous. It can move one group up and another group down, for reasons unrelated to evolution. A critical survey of vestigial structures in mammals likewise warns against treating remnants as functionless by default [4]. Careful description must come before functional interpretation, and side is part of careful description.\n\nThis article therefore treats left and right as data, not as decoration on a label. Its contribution is a new framework for auditing single side pelvic bone samples before evolutionary claims are made. The framework separates three quantities that are often merged into one reported length. The first quantity is the pair mean, which describes the animal. The second quantity is directional asymmetry, which describes a consistent side difference. The third quantity is fluctuating asymmetry, which describes random departure from symmetry in an individual. Merging the three quantities is harmless only under conditions that should be stated and checked. When those conditions fail, the merged number can be precise, repeatable, and still wrong.\n\nThe audit is theoretical, and its numerical ledger is a declared invented composite for teaching. No whale was measured for this article, and no collection was visited. The invented values are chosen to be round, transparent, and easy to recompute by hand. Round values are a virtue here, because the reader can see every step without trusting software. The biological premises, by contrast, come from published evidence on cetacean evolution and asymmetry [1][2][3][4]. The aim is not to replace that evidence, but to protect it from a quiet averaging error. A reader who finishes the audit should be able to inspect any pelvic bone table and ask three questions. Which side was measured, in what proportion, and was that proportion the same in every compared group?\n\nA concrete scene makes the problem visible without any statistics at all. Imagine two drawers in a collection, one labelled males and one labelled females. The male drawer holds mostly right bones, because those survived preparation in better condition. The female drawer holds a balanced mixture, because a different preparator worked on those specimens. A researcher measures every bone, computes two means, and finds males larger by three units. Nothing in the spreadsheet records the drawer history that produced the gap. The result enters a comparative dataset, where later analysts treat it as biology. This scene is invented, like the ledger, but each step in it is ordinary. Ordinary steps are exactly where unrecorded bias enters scientific records."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "The whale pelvis makes sense only against a history of limbs that were once used on land. Early protocetid whales from Pakistan retained hands and feet with recognisable artiodactyl features [1]. That fossil evidence placed whales inside even toed ungulates, rather than beside them as distant relatives. Later cetaceans reduced the hind limb, streamlined the body, and shifted propulsion to the tail. The pelvic bone persisted through that reduction, becoming smaller and losing its joint with the spine. Persistence alone does not prove present function, just as reduction alone does not prove uselessness. Both readings need measurements, and measurements need a defensible unit of analysis. The animal, not the loose bone, is usually that unit.\n\nDevelopment adds a second reason to expect asymmetry to be possible, though not inevitable. Dolphin embryos form hind limb buds, but the buds fail to maintain the signalling needed for full limbs [2]. A structure built by a partly interrupted developmental programme may vary more than a load bearing joint. That expectation is a hypothesis to test, not a fact to assume for every species. The pelvic bone also anchors muscles associated with the reproductive tract in modern cetaceans. Muscle attachment gives the bone a present role, even though it no longer supports a leg [3]. A bone under muscular load could respond to use, sex, age, and body condition. Each of those factors could, in principle, act unevenly on the two sides.\n\nSexual selection gives the measurement problem a concrete comparative setting. Dines and colleagues reported that cetacean pelvic bone size is associated with mating system and testes size [3]. Their result challenged the textbook habit of calling the bone merely vestigial. It also raised the standard for later work, because effect sizes must now be compared across groups. If males in one collection are represented mainly by right bones, and females mainly by left bones, a gap appears. That gap would look like sexual dimorphism in a table that omitted side. No statistical test applied after the omission can recover the missing information. The side column must be recorded at measurement time, or the audit trail is broken.\n\nThe word vestigial itself deserves the same discipline as the ruler. A survey of postcranial vestigial structures in living mammals found many remnants with retained attachments and roles [4]. Calling a bone vestigial describes its relation to an ancestral function, not its total present value. A whale pelvic bone is vestigial as a support for walking, but not necessarily as a muscle anchor. This distinction matters for asymmetry, because a muscle anchor can be loaded unevenly. It also matters for teaching, where a single label can stop students asking better questions. The better question is not whether the bone is useless or useful in general. The better question is which function, in which sex, at which age, measured on which side.\n\nAsymmetry research supplies the vocabulary needed to ask that question precisely. Directional asymmetry means that one side is consistently larger across a population. Fluctuating asymmetry means that individuals depart randomly from symmetry, with no consistent side favoured. Antisymmetry, a third pattern, means that most individuals are clearly asymmetric, but the larger side varies. These patterns have different causes and different consequences for averaging. Directional asymmetry biases a single side mean in a predictable direction. Fluctuating asymmetry mainly adds variance, widening uncertainty without shifting the expected mean. Confusing the two patterns leads to the wrong correction, or to no correction at all.\n\nPelvic vestiges in other vertebrates show that directional asymmetry is biologically plausible. In threespine stickleback, pelvic vestiges show directional asymmetry linked to the genetics of pelvic reduction [5]. The stickleback is a fish, not a whale, and its pelvis has a different history. The value of the comparison is methodological rather than anatomical. It proves that a reduced pelvic structure need not shrink symmetrically on the two sides. Once that possibility is admitted, symmetry in whales becomes an empirical claim requiring evidence. Assuming symmetry because a diagram looks symmetric is not evidence. Measuring both sides in a modest subsample is evidence, and it is cheap compared with a wrong conclusion.\n\nCetaceans themselves are not perfectly symmetric animals, which further weakens any blanket assumption. Directional asymmetry has been reported in the appendicular skeleton of Commerson dolphins, including flippers [6]. A dolphin flipper is a forelimb, not a pelvic bone, so the finding does not settle the pelvic question. It does show that side differences can be systematic in a small cetacean body plan. Swimming, turning, and prey capture could load the two sides differently over a lifetime. Whether such loading reaches the pelvic muscles is unknown and should not be asserted. The audit therefore treats whale pelvic asymmetry as a quantity to bound, not as a known constant. Bounding a possible bias is useful even before the bias is measured in the field.\n\nMammalian pelvises outside Cetacea also show that side differences can be structured. Directional asymmetry in limbs, skull, and pelvis was reported in the silver fox [7]. The fox pelvis bears weight, unlike the whale pelvis, so direct transfer would be careless. Still, the fox case warns against treating the pelvis as a naturally symmetric block. Growth, muscle mass, and behaviour can all leave a side signature in bone. In whales, the signature could be weaker because the bone carries no walking load. Weaker is not the same as absent, and a small signature can matter when group differences are also small. The relevant comparison is bias size against claimed effect size, not bias size against body length.\n\nFossil evidence adds a sampling warning that applies to modern collections as well. Bone microstructure in Eocene whales records the transition from land to sea in internal tissue [8]. Such studies depend on which elements survived, were collected, and could be sectioned. Survival and collection are rarely balanced between left and right elements. A fossil assemblage may preserve one side because of burial position or preparation choices. Modern strandings face a similar filter, through decomposition, scavenging, and recovery effort. The filter is not a flaw in the researchers, who often work with what the sea returns. The flaw appears only when the filtered sample is described as if it were a balanced design.\n\nLater fossil whales show how hind limb reduction accompanied tail powered swimming [9]. As propulsion moved to the tail, the pelvis was released from locomotor duty. Release from one duty does not freeze a bone in its ancestral shape. It exposes the bone to other pressures, including muscle attachment, drift, and developmental variation. Those pressures need not act equally on left and right elements. Indeed, relaxed constraint can increase variance, making single side samples noisier. Increased variance is often discussed as a biological result in its own right. Here it is also a design parameter, because it determines how many animals a study needs. Counting bones instead of animals can make that number look larger than it is.\n\nGenetic work on hindlimb reduction shows that asymmetry can carry information about development. Directional asymmetry has been used to attempt genetic inference during convergent hindlimb reduction in squamates [10]. Again, the animals differ from whales, but the logic is transferable with care. If reduction proceeds through side specific developmental pathways, the two sides are not interchangeable replicates. Treating them as interchangeable would discard the very signal that reveals the mechanism. In whales, recent work implicates regulatory elements near hindlimb genes in cetacean limb change [11]. Conserved non coding elements specific to cetaceans may also shape limb development during aquatic adaptation [12]. A side aware dataset could test whether such mechanisms leave asymmetric traces, while a side blind dataset cannot.\n\nThree lessons follow from this background, and they structure the rest of the audit. First, the whale pelvic bone has a history, a present muscle role, and no walking role [3][4]. Second, reduced pelvic structures in other vertebrates can be directionally asymmetric [5][10]. Third, cetacean bodies can show systematic side differences in appendicular elements [6]. None of these lessons proves that whale pelvic bones are asymmetric by any particular amount. Together, they prove that assuming perfect symmetry is an untested convenience. The audit therefore asks a conditional question with practical force. If directional asymmetry were one, two, or four units on a hundred unit bone, what would single side sampling do? Answering that question gives researchers a threshold for deciding when side must be reported."
+    },
+    {
+      "title": "Approach",
+      "text": "The method is a theoretical audit built from published evidence and a declared invented composite ledger. The first step is a review of the literature on cetacean pelvic bones and asymmetry [1][3][5][6]. The second step is a selection of round parameter values that span plausible and extreme cases. The third step is exact arithmetic on those values, checked by hand and by script. The fourth step is a sensitivity analysis that varies each parameter while holding the others fixed. This protocol is deliberately simple, because the error being audited is also simple. A complex model would hide the mechanism that a reader needs to see. Simplicity here is a feature of the analysis, not a lack of ambition.\n\nThe sample in the ledger is one hundred invented adult whales of one invented species. Each animal has a true pair mean pelvic bone length of one hundred units. Units are abstract, so the results read as percentages of the pair mean. Directional asymmetry is represented by a half difference, written as delta. The right bone equals the pair mean plus delta, and the left bone equals the pair mean minus delta. Delta takes the values zero, one, two, and four units in separate scenarios. A delta of four therefore means an eight unit gap between right and left bones. That is a large gap, included as an upper bound rather than as a prediction.\n\nThe sampling procedure keeps only one bone from each animal, as many collections effectively do. The probability that the kept bone is the right bone is written as p. Four selection regimes are compared: balanced, mildly right biased, strongly right biased, and right only. Their p values are 0.50, 0.70, 0.90, and 1.00 respectively. The expected reported mean is then one hundred plus delta multiplied by twice p minus one. This formula is the heart of the audit, and every table entry follows from it. A balanced sample has no bias at any delta, which is the control case. A right only sample has a bias exactly equal to delta, which is the worst case.\n\nCriteria for judging a bias are stated before the results, to avoid moving the goalposts. A bias below half a unit is treated as negligible for most comparative purposes. A bias between half a unit and two units is treated as worth reporting and correcting. A bias above two units is treated as capable of distorting group comparisons. These thresholds are teaching conventions, not universal constants from the literature. Their purpose is to force an explicit judgement instead of a vague worry. A study claiming a three unit sex difference must care about a three unit sampling bias. A study claiming a thirty unit species difference may reasonably care less. Proportionality, not alarm, is the criterion.\n\nThe analysis then compares two invented groups, labelled males and females for concreteness. True sex difference takes two values: zero units and five units. Sampling bias is allowed to differ between the groups, as it could between collections. Three patterns are examined: equal bias, male biased sampling, and female biased sampling. The apparent sex difference equals the true difference plus the difference in sampling biases. This decomposition is the second key formula of the audit. It shows that equal bias cancels in a comparison, even when each group mean is wrong. Unequal bias does not cancel, and it enters the result at full strength.\n\nA separate calculation handles fluctuating asymmetry, which behaves differently from directional asymmetry. Here each animal has a random half difference with mean zero and standard deviation three units. The pair mean varies between animals with a standard deviation of ten units. Measuring one side adds the random half difference to the pair mean. The total variance is therefore one hundred plus nine, giving a standard deviation near 10.44 units. Averaging both sides removes the random half difference exactly in this idealised ledger. Real measurement error would remain, but it is excluded to isolate the asymmetry effect. The comparison shows how much precision is bought by measuring the second bone.\n\nData sources for the biological premises are the twelve references, all verified in bibliographic databases. No new empirical data were collected, and no unpublished collection data were used. The invented ledger is fully stated in the tables and equations, so any reader can reproduce it. Compare the ledger with a real dataset by substituting measured delta and p values. If delta is unknown, a paired subsample of twenty animals can estimate it directly. If p is unknown, the side column in the original records can usually recover it. The protocol therefore ends with a practical instruction, not only with arithmetic. Record side, report p by group, and estimate delta whenever both bones survive.\n\nSeveral exclusions keep the audit honest about its scope. Age, body length, and allometry are held fixed, although real pelvic bones scale with body size [3]. Species differences are excluded, although comparative studies span many species and sizes. Measurement error by the observer is excluded, although caliper placement on a curved bone is nontrivial. Pathology and healed injury are excluded, although strandings often include unhealthy animals. Each exclusion makes the ledger cleaner and the conclusion narrower. The conclusion is about side sampling alone, not about the total error in any real study. Real studies face all of these errors at once, which strengthens rather than weakens the case for recording side.\n\nThe review step also fixed the order in which references are first cited. Fossil and developmental evidence comes first, because it establishes why the bone exists [1][2]. Comparative and vestigial structure evidence comes next, because it establishes why size matters [3][4]. Asymmetry evidence follows, because it supplies the patterns the ledger must represent [5][6][7]. Later fossil and genetic studies close the background, because they motivate future side aware work [8][9][10][11][12]. This ordering is not merely stylistic, since citation order should mirror argument order. A reader can therefore trace each premise to its source without searching the reference list. The method, in short, is to make every assumption visible and every number reproducible."
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "The first result is that single side sampling bias is exactly predictable from delta and p. Table 1 shows the expected reported mean for each combination in the ledger. With delta equal to zero, every sampling regime reports the true mean of one hundred units. Symmetry, if it truly holds, makes side irrelevant, as intuition suggests. With delta equal to one unit, even a right only sample reports only 101 units. That one unit bias sits in the report and correct range of the stated criteria. With delta equal to two units, a strongly right biased sample reports 101.6 units. With delta equal to four units, the same regime reports 103.2 units, above the distortion threshold. The finding is not that bias is always large, but that its size is knowable in advance.\n\nThe evidence in Table 1 also shows that mild bias in collecting is surprisingly forgiving. At p equal to 0.70, the bias is only four tenths of delta. Even with delta equal to four, the reported mean is 101.6 rather than 104. The dangerous regime is the strongly biased or single side only regime. Such regimes arise when a protocol says to measure the right bone whenever available. They also arise when photographs show one side, or when one side is preferentially preserved. A protocol choice made for consistency can therefore create the very bias it meant to avoid. Consistency of side is not the same as representativeness of the animal. Measuring always the right bone gives a clean right bone mean, which must be labelled as such.\n\nLabelling solves part of the problem, and the audit recommends it without hesitation. A right bone mean compared with another right bone mean is a fair comparison. The bias cancels when both groups use the same side and the same delta applies. Trouble begins when a right bone mean is compared with a pair mean from another study. Trouble also begins when the label simply says pelvic bone length, with no side stated. Readers then assume the number describes the animal, because that is the natural reading. Meta analysis compounds the problem by pooling labelled and unlabelled means together. The pooled estimate inherits a bias that no weighting scheme can identify from the means alone. Side metadata is therefore not bureaucratic detail, but part of the measurement.\n\nThe second result concerns apparent sex differences, and it is the most consequential finding. Table 2 shows apparent differences under equal and unequal sampling bias between sexes. When both sexes are sampled with p equal to 0.90 and delta equal to four, both means are inflated. The apparent sex difference nevertheless equals the true difference, because the inflation cancels. When males are sampled at p equal to 0.90 and females at p equal to 0.50, cancellation fails. With no true difference, the apparent difference is 3.2 units in favour of males. With a true difference of five units, the apparent difference becomes 8.2 units. That is an inflation of sixty four percent, produced entirely by sampling habit. Reversing the bias pattern shrinks a true five unit difference to 1.8 units.\n\nThese numbers matter because sexual dimorphism is exactly where pelvic bone claims are contested. The argument that sexual selection targets cetacean pelvic bones rests on comparative size patterns [3]. A critic could ask whether collection bias differs between sexes in the underlying data. The audit shows that the question is legitimate and quantitatively serious. It also shows how to answer the question, by reporting p separately for each sex. If p is similar across sexes, the comparison stands even if delta is large. If p differs sharply, the apparent difference must be corrected or the claim softened. Either way, the answer comes from metadata, not from debating the plausibility of selection. Good metadata converts an argument about motives into a checkable calculation.\n\nThe third result is that fluctuating asymmetry costs precision, but much less than directional asymmetry costs accuracy. With between animal standard deviation of ten units, a single side measurement has standard deviation near 10.44. For twenty five animals, the standard error rises from 2.00 to about 2.09 units. That increase is real, but it would rarely change a conclusion by itself. Averaging both sides removes the fluctuating component and restores the smaller standard error. The gain is modest, which is itself useful information for planning fieldwork. Measuring the second bone is cheap when the skeleton is already prepared. It is expensive when it requires recovering a missing element from a stranding. The audit suggests spending that effort on balanced side coverage first, and on second bones second.\n\nA related denominator error appears when bones are counted instead of animals. Suppose one hundred animals yield one hundred and sixty recovered pelvic bones. A table reporting n equal to 160 suggests more independent evidence than exists. Bones from the same animal share genes, age, sex, nutrition, and history. They are paired observations, not independent replicates of the species. Treating them as independent shrinks standard errors and exaggerates significance. The correct denominator for a species mean is the number of animals, with pairing modelled. This point is standard in asymmetry research, where the individual is the unit [5][7]. It is worth restating for pelvic bones, because loose bones in drawers invite counting by bone. The drawer count is a curatorial fact, not a sample size.\n\nSensitivity checks show which conclusions survive changes in the invented parameters. If delta is halved, every bias in Table 1 is halved, because the formula is linear. If p moves from 0.90 to 0.80, the bias factor falls from 0.8 to 0.6 of delta. No threshold effect or tipping point appears in the arithmetic itself. Thresholds enter only through the judgement criteria applied to the bias. That linearity is reassuring, because small errors in estimating delta produce small errors in correction. A researcher who estimates delta from twenty paired animals can correct a large single side sample. The correction will be imperfect, but it will remove most of the bias. Refusing to correct because the estimate is imperfect leaves all of the bias in place.\n\nThe framework also clarifies what a paired subsample should report. It should report mean right length, mean left length, and mean pair length. It should report delta with a confidence interval, not only a significance test. A non significant delta in twelve animals does not prove symmetry. It may simply reflect low power to detect a two unit difference. The confidence interval shows which bias sizes remain compatible with the data. If the interval includes delta equal to four, the audit tables remain relevant. If the interval excludes delta above one, single side sampling is safe for most purposes. Reporting the interval therefore converts a vague reassurance into a bound that readers can use [6][10].\n\nDevelopmental evidence suggests where asymmetric traces might plausibly arise, without proving that they do. Hind limb buds regress when signalling is not maintained in dolphin embryos [2]. Regulatory changes near hindlimb genes are implicated in cetacean limb reduction [11][12]. If such regulation acts with slightly different timing on the two sides, delta could be nonzero. Muscle attachment after birth could then amplify or erase the initial difference. This chain is a hypothesis, and the audit does not present it as a finding. Its value is to motivate measuring both sides in developmental series, not only in adults. Embryonic material is rare and precious, so side recording there is especially important. A single photographed embryo should always have its side stated in the caption.\n\nTeaching is a further application, because the whale pelvis is a standard evolution example. Students often meet the bone as a one line proof that whales descend from land mammals. The proof is sound, but the one line version hides how science handles remnants. A side aware lesson can show fossil, developmental, and comparative evidence together [1][2][3]. Students can then compute Table 1 themselves from the formula in the Approach. That exercise teaches averaging, bias, and denominators in a memorable biological setting. It also teaches that vestigial does not mean useless, following the survey evidence [4]. Few textbook examples carry so many methodological lessons in one small bone. The audit framework is designed to be usable in that classroom setting without special software.\n\nLimitations must be stated plainly, because the ledger is invented and the biology is simplified. Real delta may differ by species, sex, age, and population. Real p may be correlated with bone size, if larger bones survive or are collected preferentially. Such correlation would add a second bias beyond the side effect modelled here. Real pair means vary with body length, so allometric correction is usually required [3]. Real collections include juveniles, pathological specimens, and uncertain sex determinations. None of these complications rescues a side blind dataset. Each complication adds another reason to record side, sex, age, and body length together. The audit isolates one error so that it can be seen clearly, not because it is the only error.\n\nThe practical recommendations follow directly from the results and cost very little. Record side for every pelvic bone measurement, including photographs and fossil elements. Report the proportion of right bones separately for each compared group. Estimate delta from any paired subsample, with a confidence interval. Label single side means as right or left means, never as animal means. Count animals, not bones, as the sample size for species level claims. Correct apparent group differences when sampling bias differs between groups. These steps protect comparative claims about sexual selection and vestigial function [3][4]. They also preserve future options, because side aware data can answer questions not yet asked. Side blind data can answer only the questions its collector anticipated.\n\nA further result concerns studies that pool several species into one comparative analysis. Species differ in body size, so pelvic bone length is usually scaled before comparison [3]. Scaling divides the bone length by a body size measure, which also divides the bias. A 3.2 unit bias on a 100 unit bone becomes a 3.2 percent bias after scaling. If large species are sampled from one collection and small species from another, bias correlates with size. Correlated bias is worse than random bias, because it can imitate an allometric slope. A slope fitted through such points may describe collection history rather than evolution. Reporting p by species allows a reader to test that alternative explanation directly. Without p, the alternative explanation cannot even be stated in quantitative terms.\n\nThe audit also shows why a small paired subsample has value out of proportion to its size. Twenty paired animals estimate delta with a standard error set by fluctuating asymmetry. If the half difference varies with standard deviation three units, the standard error is about 0.67 units. That precision is enough to distinguish delta near zero from delta near four. It is also enough to correct a large single side sample to within about half a unit. The correction uses the formula in reverse, subtracting estimated bias from the reported mean. Uncertainty in delta should be carried into the corrected mean as an extra error term. Doing so is honest, and it still beats leaving a known bias uncorrected. Paired subsamples should therefore be treated as calibration data, not as a luxury.\n\nFinally, the results clarify the difference between precision and accuracy in bone measurement. A caliper can repeat a length to a tenth of a unit on the same bone. That repeatability says nothing about whether the bone represents the animal. Accuracy requires the right unit, the right side mixture, and the right denominator. Precision without accuracy produces confident numbers that answer the wrong question. The whale pelvis is a small structure, but the lesson generalises to any paired element. Flippers, ribs, ear bones, and limb bones all occur in left and right versions [6][7]. Any of them can carry directional asymmetry into a side blind dataset. The framework offered here therefore travels beyond its original example, which is the mark of a useful audit."
+    },
+    {
+      "title": "Conclusion",
+      "text": "This audit asked what happens when a paired whale pelvic bone is reduced to a single side number. In the declared invented ledger, the answer is a simple and exact bias formula. Bias equals delta multiplied by twice p minus one, where delta is half the side gap. Balanced sampling is unbiased at any delta, and right only sampling carries the full delta. Unequal sampling between sexes can create, inflate, or shrink an apparent sex difference. Fluctuating asymmetry, by contrast, mainly costs a little precision. The contribution is a novel framework that separates pair mean, directional asymmetry, and fluctuating asymmetry before interpretation. That separation turns a hidden averaging habit into a checkable calculation [3][5].\n\nThe whale pelvic bone remains strong evidence for evolution from land ancestors [1][2]. Recording side does not weaken that evidence, and it strengthens every quantitative claim built on the bone. A small bone deserves the same measurement discipline as a skull or a femur. Future work should estimate delta in paired cetacean samples and report it with confidence intervals. Until then, the safe practice is simple to state and cheap to follow. Measure both sides when possible, record side always, and report sampling proportions by group. A leftover bone, carefully measured, tells a fuller story than a leftover bone carelessly averaged.\n\nThe recommendations are deliberately modest, because modest steps are the ones that actually get adopted. No new instrument is required, and no collection must be remeasured from the beginning. A side column, a proportion by group, and an honest label carry most of the benefit [3][4]. Where both bones survive, a paired subsample converts worry into a bounded correction. Where only one bone survives, the label preserves the meaning of the number. Science advances by such small disciplines as much as by large discoveries. The whale pelvic bone, measured with that discipline, remains a compelling witness to evolution. It also becomes a witness to careful method, which is a second story worth telling.\n\nA final word concerns the spirit in which this audit should be read by specialists. It does not accuse earlier researchers of carelessness, and it does not dispute their central findings [1][3]. Many collections were assembled under difficult conditions, often from strandings and salvage. Side information may exist in notebooks even when it never reached published tables. Recovering that information, where it survives, is archival work of real scientific value. Where it does not survive, the bias formula shows how much uncertainty to add. Either response is better than treating an unrecorded side mixture as certainly balanced. The audit is therefore an invitation to complete the record, not a verdict on the past. Completing the record is how a small bone keeps yielding reliable knowledge."
+    }
+  ],
+  "slug": "whale-pelvic-bone-left-right-asymmetry-single-side-sampling-audit",
+  "tables": [
+    {
+      "caption": "Declared invented composite ledger: expected reported pelvic bone mean in units, true pair mean 100, by half side gap delta and proportion of right bones sampled. Teaching calculations, not measurements of real whales.",
+      "rows": [
+        [
+          "Delta (half side gap)",
+          "Balanced p=0.50",
+          "Mild bias p=0.70",
+          "Strong bias p=0.90",
+          "Right only p=1.00"
+        ],
+        [
+          "0 units",
+          "100.0",
+          "100.0",
+          "100.0",
+          "100.0"
+        ],
+        [
+          "1 unit",
+          "100.0",
+          "100.4",
+          "100.8",
+          "101.0"
+        ],
+        [
+          "2 units",
+          "100.0",
+          "100.8",
+          "101.6",
+          "102.0"
+        ],
+        [
+          "4 units",
+          "100.0",
+          "101.6",
+          "103.2",
+          "104.0"
+        ]
+      ],
+      "source": "Declared invented composite calculations stated in the Approach section"
+    },
+    {
+      "caption": "Declared invented composite: apparent sex difference in pelvic bone units at delta of four, by true difference and sampling pattern. Teaching calculations, not measurements of real whales.",
+      "rows": [
+        [
+          "Sampling pattern",
+          "Bias difference",
+          "Apparent difference if true difference is 0",
+          "Apparent difference if true difference is 5",
+          "Reading"
+        ],
+        [
+          "Both sexes p=0.50",
+          "0.0",
+          "0.0",
+          "5.0",
+          "Unbiased comparison"
+        ],
+        [
+          "Both sexes p=0.90",
+          "0.0",
+          "0.0",
+          "5.0",
+          "Means inflated, comparison fair"
+        ],
+        [
+          "Males p=0.90, females p=0.50",
+          "+3.2",
+          "3.2",
+          "8.2",
+          "Difference created or inflated"
+        ],
+        [
+          "Males p=0.50, females p=0.90",
+          "-3.2",
+          "-3.2",
+          "1.8",
+          "Difference reversed or shrunk"
+        ]
+      ],
+      "source": "Declared invented composite calculations stated in the Approach section"
+    }
+  ],
+  "title": "One Bone or a Pair: A Left Right Asymmetry and Single Side Sampling Audit of the Whale Pelvic Bone"
+}
