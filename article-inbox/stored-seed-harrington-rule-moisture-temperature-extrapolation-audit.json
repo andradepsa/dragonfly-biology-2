@@ -1,0 +1,283 @@
+{
+  "abstract": "Objective: this theoretical audit asks when two familiar storage rules stop being useful guides to seed longevity. Method: published evidence on seed storage, moisture content and temperature is combined with a declared invented composite ledger. The ledger starts from ten years at fourteen percent moisture and thirty degrees Celsius. It then applies the doubling rules step by step. Result: drying to six percent moisture alone claims two thousand five hundred and sixty years. Combining four percent moisture with minus twenty degrees claims more than one million years. Such numbers expose extrapolation, not a measured promise for any real seed lot. Conclusion: the rules remain useful inside their stated orthodox-seed range. Outside that range, storage behaviour, moisture floors, freezing risk and species constants must replace simple doubling. The novel contribution is a boundary audit that separates a teaching rule from a conservation decision. It gives teachers and seed-bank staff a shared language for checking storage claims before those claims guide real accessions.",
+  "article_type": "theoretical",
+  "author": "Paulo Sérgio de Andrade",
+  "bncc": "EM13CNT101",
+  "classification": [
+    "Biology"
+  ],
+  "declarations": {
+    "ai_use": "Artificial intelligence tools assisted with drafting, arithmetic checking and formatting under the author's direction; the author reviewed and takes responsibility for the final text.",
+    "author_contributions": "The author conceived the audit, reviewed the literature, built the declared invented composite calculations and wrote the article.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All published sources used are cited in the reference list and are publicly available; the declared invented composite values are fully stated in the text, tables and equations.",
+    "ethics": "No human participants, animals, field sites or personal data were involved in this article; it is a theoretical literature audit, and its numerical scenarios are declared invented composites for teaching, not measurements of a real seed lot or collection.",
+    "funding": "No external funding was received for this article.",
+    "license": "CC BY 4.0"
+  },
+  "discipline": "Biology",
+  "equations": [
+    "Moisture multiplier = 2 raised to (14 - m), with m the moisture content in percent",
+    "Temperature multiplier = 2 raised to ((30 - T) / 5), with T the storage temperature in degrees Celsius",
+    "Claimed life = 10 years x moisture multiplier x temperature multiplier, from the declared invented baseline",
+    "At m = 6 and T = 30: claimed life = 10 x 256 x 1 = 2560 years",
+    "At m = 4 and T = -20: claimed life = 10 x 1024 x 1024 = 1048576 years",
+    "Audit reading: a claim is rule-consistent only if behaviour is orthodox, 5 <= m <= 14 and 0 <= T <= 50"
+  ],
+  "journal": "Dragonfly Journal of Biology",
+  "keywords": [
+    "seed longevity",
+    "seed storage",
+    "moisture content",
+    "Harrington rules",
+    "orthodox seeds",
+    "seed bank"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-30T03:00:15Z",
+  "references": [
+    {
+      "authors": "Harrington, J.",
+      "database": "crossref",
+      "source": "Seed Biology, Vol. III",
+      "source_site": "doi.org",
+      "title": "Seed storage and longevity",
+      "url": "https://doi.org/10.1016/B978-0-12-395605-7.50009-0",
+      "year": 1972
+    },
+    {
+      "authors": "Ellis, R. H.; Roberts, E. H.",
+      "database": "europe pmc",
+      "source": "Annals of Botany",
+      "source_site": "doi.org",
+      "title": "Improved equations for the prediction of seed longevity",
+      "url": "https://doi.org/10.1093/oxfordjournals.aob.a085797",
+      "year": 1980
+    },
+    {
+      "authors": "Vertucci, C. W.; Roos, E. E.",
+      "database": "europe pmc",
+      "source": "Plant Physiology",
+      "source_site": "doi.org",
+      "title": "Theoretical basis of protocols for seed storage",
+      "url": "https://doi.org/10.1104/pp.94.3.1019",
+      "year": 1990
+    },
+    {
+      "authors": "Vertucci, C. W.; Roos, E. E.",
+      "database": "europe pmc",
+      "source": "Seed Science Research",
+      "source_site": "doi.org",
+      "title": "Theoretical basis of protocols for seed storage. II. The influence of temperature on optimal moisture levels",
+      "url": "https://doi.org/10.1017/S0960258500001793",
+      "year": 1993
+    },
+    {
+      "authors": "Vertucci, C. W.",
+      "database": "crossref",
+      "source": "Annals of Botany",
+      "source_site": "doi.org",
+      "title": "Theoretical basis of protocols for seed storage III. Optimum moisture contents for pea seeds stored at different temperatures",
+      "url": "https://doi.org/10.1006/anbo.1994.1151",
+      "year": 1994
+    },
+    {
+      "authors": "Mead, A.; Gray, D.",
+      "database": "europe pmc",
+      "source": "Seed Science Research",
+      "source_site": "doi.org",
+      "title": "Prediction of seed longevity: a modification of the shape of the Ellis and Roberts seed survival curves",
+      "url": "https://doi.org/10.1017/S0960258599000070",
+      "year": 1999
+    },
+    {
+      "authors": "Walters, C.",
+      "database": "europe pmc",
+      "source": "Seed Science Research",
+      "source_site": "doi.org",
+      "title": "Understanding the mechanisms and kinetics of seed aging",
+      "url": "https://doi.org/10.1017/S096025850000413X",
+      "year": 1998
+    },
+    {
+      "authors": "Ellis, R.; Mai-Hong, T.; Hong, T.; Tan, T.; Xuan-Chuong, N.; Hung, L.",
+      "database": "crossref",
+      "source": "Seed Science and Technology",
+      "source_site": "doi.org",
+      "title": "Comparative analysis by protocol and key of seed storage behaviour of sixty Vietnamese tree species",
+      "url": "https://doi.org/10.15258/sst.2007.35.2.20",
+      "year": 2007
+    },
+    {
+      "authors": "Nagel, M.; Börner, A.",
+      "database": "europe pmc",
+      "source": "Seed Science Research",
+      "source_site": "doi.org",
+      "title": "The longevity of crop seeds stored under ambient conditions",
+      "url": "https://doi.org/10.1017/S0960258509990213",
+      "year": 2010
+    },
+    {
+      "authors": "Hay, F. R.; Probert, R. J.",
+      "database": "europe pmc",
+      "source": "Conservation Physiology",
+      "source_site": "doi.org",
+      "title": "Advances in seed conservation of wild plant species: a review of recent research",
+      "url": "https://doi.org/10.1093/conphys/cot030",
+      "year": 2013
+    },
+    {
+      "authors": "Davies, R.; Newton, R.; Hay, F.; Probert, R.",
+      "database": "crossref",
+      "source": "Seed Science and Technology",
+      "source_site": "doi.org",
+      "title": "150-seed comparative longevity protocol: a reduced seed number screening method for identifying short-lived seed conservation collections",
+      "url": "https://doi.org/10.15258/sst.2016.44.3.13",
+      "year": 2016
+    },
+    {
+      "authors": "Li, D. Z.; Pritchard, H. W.",
+      "database": "europe pmc",
+      "source": "Trends in Plant Science",
+      "source_site": "doi.org",
+      "title": "The science and economics of ex situ plant conservation",
+      "url": "https://doi.org/10.1016/j.tplants.2009.09.005",
+      "year": 2009
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "A seed kept dry for centuries and then returned to water can still germinate. That striking fact invites a simple question. How much longer does each further step of drying or cooling really buy? Harrington gathered the classic storage guidance into rules of thumb for seed longevity [1]. One rule says that each one percent fall in seed moisture content doubles storage life. The other says that each five degree Celsius fall in temperature also doubles storage life. Both rules were presented with limits, not as laws without edges [1].\n\nThe problem studied here is the quiet removal of those limits. A rule remembered without its range becomes a machine for producing enormous numbers. Drying a little more always doubles the answer. Cooling a little more always doubles it again. Repeated often enough, an ordinary seed lot appears to outlive civilisations. The arithmetic is correct, yet the biological reading may be false. This audit separates the arithmetic from the claim it is asked to carry.\n\nEllis and Roberts replaced loose expectation with equations for predicting seed longevity [2]. Their framework made moisture and temperature act through fitted species constants. It also treated survival as a distribution through time, not as one expiry date. That change matters because a seed lot does not die all at once. Individual seeds lose viability at different times within the same store. A single doubled number hides that spread completely.\n\nLater work on storage protocols asked how dry is dry enough [3]. Vertucci and Roos linked optimum moisture to the physical state of water in seed tissues [3]. Their sequel showed that the optimum moisture level shifts with temperature [4]. Work on pea seeds then tested optimum moisture contents at different storage temperatures [5]. Together, these studies warn against treating moisture as a dial with one direction. Below some point, extra drying stops helping and may begin to harm.\n\nThe contribution of this article is a boundary audit, a novel framework for reading doubling rules. It asks four questions of every claimed gain. Is the seed orthodox, meaning tolerant of drying to low moisture? Is the moisture value inside the range where the rule was stated? Is the temperature inside its stated range as well? Does a species-specific model support the size of the claimed gain? A claim failing any question is reclassified as extrapolation.\n\nAn invented composite ledger makes the boundary visible in numbers. The scenario is declared invented and is not a measurement of any real collection. It begins with a round baseline of ten years of storage life. That baseline sits at fourteen percent moisture and thirty degrees Celsius. From there, moisture and temperature move in clean steps. The claimed life is recomputed after every step, exactly as the simple rules direct.\n\nThe audit matters beyond arithmetic because seed banks make real choices [5]. Drying and refrigeration cost money, energy and handling time. Overdrying can damage the very accessions a bank exists to protect. Underdrying can waste a cold room on seeds that age quickly anyway. A rule that always rewards more drying and more cooling cannot guide that trade-off. The boundary audit restores the trade-off to view.\n\nCenturies-old seeds that germinate after receiving water prove possibility, not probability. One living seed says nothing about the fraction that died beside it. Newspapers report the survivor and ignore the silent majority. Storage science must count both groups with equal care. The doubling rules were built for that counting, within limits [1][2]. This audit asks what happens when the limits are forgotten.\n\nPlant ecology gives the question a wider setting. A seed bank in soil faces fluctuating moisture, temperature, predators and pathogens. A seed bank in a building faces chosen moisture and chosen temperature. The building removes fluctuation but adds responsibility for every setting. Each setting can be defended or challenged with evidence. Rules of thumb are the first defence most people reach for.\n\nA further distinction separates storage life from useful life. A lot may retain some living seeds long after it stops serving its purpose. Farmers need high germination, and conservationists need genetic breadth. Regeneration is usually triggered well before the last seed dies [5]. A doubled claim about total survival can therefore mislead twice. It overstates both the years and the usefulness of those years.\n\nThe audit also speaks to home seed savers and community banks. A jar in a cool cupboard is a storage decision too. Drying seeds on a tray and sealing them warm can trap moisture. Refrigerating a damp jar can condense water on cold seeds. Small stores fail by the same boundaries as large ones. Scale changes the budget, not the biology [3][4]."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "Harrington's rules are best read as compressed experience from stored crop seeds [1]. The moisture rule applies roughly between five and fourteen percent moisture content. The temperature rule applies roughly between zero and fifty degrees Celsius. Inside those bands, each step roughly doubles the time to a chosen viability loss. Outside those bands, the original guidance does not promise the same doubling. The bands are part of the rule, not decoration around it.\n\nOrthodox seeds tolerate drying to low moisture without losing viability. Most familiar crop seeds and many wild species behave this way. Recalcitrant seeds are killed or badly damaged by drying below a high threshold. Intermediate seeds tolerate some drying but remain sensitive to cold or further drying. The same drying step therefore has opposite meanings in different groups. For an orthodox lot it slows ageing, while for a recalcitrant lot it ends life.\n\nEllis and Roberts expressed longevity through the standard deviation of seed deaths in time [2]. In their improved equations, the logarithm of that spread depends on moisture and temperature. Species constants capture how strongly each factor acts for a given kind of seed. A quadratic temperature term also bends the response at temperature extremes. The model therefore refuses the straight doubling line at the edges. It was built from survival curves, not from a slogan.\n\nMead and Gray later modified the shape of those seed survival curves [6]. Their work is a reminder that even the fitted model carries assumptions. The shape chosen for deaths through time changes predicted life at low viability. Two models can agree near the middle of a curve and disagree at the tail. Conservation decisions often care exactly about that tail. A doubled headline number gives no hint of this model dependence.\n\nWater inside a seed is not all equally available for chemistry. Vertucci and Roos argued that storage protocols should respect water binding states [3]. Tightly bound water behaves differently from loosely held water. Removing the last bound water can destabilise membranes and proteins. This gives a physical reason for a moisture floor. Drier is better only until the remaining water is doing structural work.\n\nTemperature changes where that floor sits. Vertucci and Roos showed that optimal moisture levels depend on storage temperature [4]. A moisture content that is safe in a warm store may be excessive in a cold one. The reverse can also hold for very dry seeds held warm. Moisture and temperature therefore cannot be audited as independent dials. The pair must be read together, as one storage condition.\n\nThe pea seed study made that interaction concrete in one species [5]. Optimum moisture contents were compared across different storage temperatures. The result supports a moving optimum rather than a universal driest target. It also shows why a single percentage cannot be copied between species. Seed composition, especially oil content, changes how moisture percentage relates to water activity. Two lots at eight percent moisture may not be equally dry in effect.\n\nWalters reviewed the mechanisms and kinetics of seed ageing itself [7]. Ageing involves chemical damage accumulating in dry tissues over time. Molecular mobility rises with moisture and temperature, speeding damaging reactions. At very low moisture, however, protective structures can be lost. The kinetics therefore predict an optimum region, not endless improvement. This mechanistic picture agrees with the protocol studies above [3][4].\n\nStorage behaviour must be determined before any rule is applied. Ellis and colleagues compared protocol and key approaches across sixty Vietnamese tree species [8]. Their comparison shows that classifying a species takes deliberate testing. A wrong classification sends a species into exactly the wrong store. Tropical tree seeds are especially likely to break crop-seed assumptions. The boundary audit therefore begins with behaviour, not with arithmetic.\n\nAmbient storage studies show how wide real longevity differences can be. Nagel and Börner examined crop seeds stored under ambient conditions over long periods [9]. Species differed greatly in how long viability survived without cold storage. Initial seed quality and production conditions also left lasting marks. A doubling rule applied to a weak lot doubles a small number. The same rule applied to a strong lot doubles a large one.\n\nSeed conservation reviews place these details inside a wider practice [10]. Hay and Probert surveyed advances in conserving wild plant species as seeds. They emphasised testing, monitoring viability and regenerating accessions before loss. A predicted life is useful only when paired with a testing schedule. Without monitoring, even a sound prediction becomes an untested hope. The audit therefore treats monitoring as part of the storage claim.\n\nComparative longevity protocols exist because species cannot be assumed equal. Davies and colleagues described a reduced-seed screening method for short-lived collections [11]. Screening identifies accessions that need earlier attention than the bank average. This is the opposite of one rule for every lot. It accepts that some collections age fast despite good storage. Boundary thinking and screening point in the same direction.\n\nThe economics of ex situ conservation sharpen the point further [12]. Li and Pritchard discussed the science and costs of conserving plants outside habitats. Cold, dry storage is powerful but not free, and capacity is finite. Spending extreme drying on a tolerant lot may starve a sensitive one. A rule that always says drier and colder cannot allocate scarce capacity. Decisions need marginal gains, and marginal gains vanish beyond the optimum.\n\nThree ideas from this background carry into the audit. First, doubling rules have stated ranges and a stated seed type. Second, moisture has a floor and temperature moves that floor. Third, species constants and initial quality set the baseline being doubled. Any claimed longevity that ignores these ideas is incomplete. The Approach section turns them into explicit audit criteria.\n\nSeed moisture content is usually expressed on a fresh-weight basis. The same percentage can hide different amounts of available water. Equilibrium relative humidity captures that availability more directly. Seeds exchange water with surrounding air until they equilibrate. A sealed container therefore protects a chosen moisture only if it truly seals. Permeable packaging quietly returns the lot to room humidity.\n\nSorption isotherms describe how moisture content follows relative humidity. The curve differs between starchy, protein-rich and oily seeds. Oil repels water, so oily seeds read drier at the same humidity. Comparing percentages across species without isotherms invites error [3][5]. The boundary audit treats percentage as a local measure, not a universal one. Humidity-based targets travel better between species.\n\nAt low moisture, seed tissues can enter a glassy state. Molecular movement slows dramatically inside that glass. Ageing reactions that need mobility nearly stop [7]. Warming or wetting can push tissues out of the glass. The transition depends on both moisture and temperature together. This physical picture again refuses independent dials.\n\nDamage accumulated in storage is partly repaired at germination. DNA and membranes are restored when water returns and metabolism restarts. Young, vigorous seeds repair more effectively than aged ones. A germination test therefore measures damage minus repair. Two lots with equal damage can score differently. Longevity claims inherit this hidden variable.\n\nAccelerated ageing tests exploit the same moisture and temperature logic. Seeds are held hot and humid for days, then germinated. Controlled deterioration tests use chosen moisture at high temperature. Both rank lots quickly instead of waiting decades [11]. Their rankings are comparative, not calendar predictions. Confusing a ranking with a lifespan repeats the extrapolation error.\n\nCryopreservation extends storage for seeds that tolerate drying and freezing. Liquid nitrogen temperatures nearly halt chemical ageing. The method suits some orthodox and intermediate seeds after careful drying. It does not rescue recalcitrant seeds that drying already killed [8]. Extreme cold is a specialised tool, not a universal doubling. Cost and handling also limit its routine use [12].\n\nSeed production conditions set the starting line for storage. Mother plants under stress produce smaller, weaker seeds. Harvest timing decides maturity and initial moisture. Drying speed after harvest can injure immature seeds. These early events echo through decades of storage [9]. No later doubling can erase a poor beginning.\n\nLongevity also varies within a single seed lot. Seeds from different positions on the plant mature differently. A lot is therefore a population, not a uniform substance. Survival curves describe that population through time [2][6]. The first deaths and the last deaths tell different stories. Conservation cares about the middle, where breadth is lost."
+    },
+    {
+      "title": "Approach",
+      "text": "The method is a theoretical audit with a declared invented composite ledger. No seeds were stored, dried, frozen or germinated for this article. Every number in the ledger is a teaching calculation, stated in full. The sample is a set of storage scenarios, not a set of seed lots. The source of the rules is the published literature cited here [1][2][3]. The procedure is to apply the rules exactly, then test each result against boundaries.\n\nStep one fixes the baseline scenario. The invented lot is orthodox, with ten years of life at fourteen percent moisture. Its storage temperature is thirty degrees Celsius. Ten years is a round teaching value, not a measured species value. Fourteen percent sits at the wet edge of the moisture rule range [1]. Thirty degrees sits comfortably inside the temperature rule range.\n\nStep two applies the moisture rule in one percent steps. Each step down in moisture doubles the claimed life. The ledger runs from fourteen percent down to two percent. Values below five percent deliberately leave the stated range. They are included to show what unchecked extrapolation claims. The criteria for flagging a value are stated before the results are read.\n\nStep three applies the temperature rule in five degree steps. Each step down doubles the claimed life again. The ledger runs from thirty degrees to minus twenty degrees. Values below zero leave the stated temperature range. Combined scenarios then multiply the moisture and temperature gains together. This multiplication is exactly what casual use of both rules implies.\n\nStep four compares each claimed value with four boundary criteria. The first criterion is storage behaviour, orthodox or not [8]. The second is whether moisture stays within five to fourteen percent [1]. The third is whether temperature stays within zero to fifty degrees [1]. The fourth is whether species constants could plausibly support the gain [2]. A scenario passing all four is read as rule-consistent, not as proven.\n\nStep five adds two failure scenarios that arithmetic alone cannot see. One dries a recalcitrant lot as if it were orthodox. The other freezes a moist lot as if cold were always protective. Both receive large claimed lives from the doubling rules. Both would in reality lose viability quickly. These scenarios test whether the audit catches category errors, not just large numbers.\n\nThe analysis also records what the ledger cannot decide. It cannot give a real longevity for any named species. It cannot replace viability testing or comparative screening [10][11]. It cannot price drying equipment or cold-room energy [12]. Its data are scenario values, and its protocol is fully reproducible from the equations. Any reader can rebuild every table entry from the stated baseline.\n\nSelection of references followed the exact theme of seed storage longevity. Sources cover the original rules, fitted equations and protocol theory [1][2][3]. They also cover ageing mechanisms, storage behaviour and conservation practice [7][8][10]. Each reference is cited where its claim is used. The review element is therefore tied to the audit steps, not appended afterwards. This method keeps evidence, calculation and judgement in one chain.\n\nStep six checks the claim against measurement practice. Moisture content is measured destructively on a sample of seeds. Oven methods drive off water and weigh the loss. The sample must represent the lot, including its driest and wettest corners. A single percentage from an unmixed lot can misstate the whole. The audit therefore asks how moisture was measured, not only its value.\n\nStep seven checks the container and the room, not only the seed. Hermetic packaging holds moisture steady through humid seasons. A leaking seal turns a dry lot into a room-humidity lot. Temperature records matter for the same reason. A cold room with warm weekends is not the temperature on its label. Boundary claims assume the stated condition actually held.\n\nStep eight separates three kinds of number that are often confused. A rule-based number comes from doubling arithmetic [1]. A model-based number comes from fitted species constants [2][6]. A monitored number comes from repeated viability tests [10][11]. The audit labels every claim with its kind. Mixing kinds without labels is treated as a reporting failure.\n\nThe criteria were fixed before the ledger was computed. This order prevents choosing boundaries to flatter a result. Each scenario was scored against the same four criteria. Failure scenarios were included by design, not discovered afterwards. The protocol can be repeated by any reader with the equations. Reproducibility here means arithmetic transparency, not laboratory replication.\n\nStep nine records the viability threshold behind each claim. A claim to fifty percent germination is a median lifespan. A claim to eighty-five percent is a regeneration deadline. A claim to the last seed is a curiosity, not a plan. The audit refuses to compare claims with different thresholds. Threshold labels travel with every number in the tables.\n\nThe audit deliberately avoids naming a real species as its example. A named species would invite readers to copy the numbers. The invented lot blocks that copying by design. Readers must instead test their own accessions [10][11]. This restraint is part of the method, not a missing detail. General rules guide questions; local tests give answers."
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "The first result is the moisture ladder at a fixed warm temperature. Drying from fourteen to twelve percent multiplies the claimed life by four. The baseline ten years becomes forty years. Drying to ten percent multiplies the claim by sixteen, giving one hundred and sixty years. Drying to eight percent gives six hundred and forty claimed years. Each step is modest, yet the product grows very fast.\n\nAt six percent moisture, the claimed life reaches two thousand five hundred and sixty years. That value still sits inside the stated moisture range [1]. The finding shows that even rule-consistent arithmetic can outrun evidence. No storage experiment has watched one lot for two millennia. The number is an extrapolation in time, even when moisture stays in range. Range compliance alone does not prove a claim.\n\nAt five percent moisture, the claim doubles again to five thousand one hundred and twenty years. Five percent is the dry edge of the stated range. Below it, four percent claims ten thousand two hundred and forty years. Two percent claims forty thousand nine hundred and sixty years. These last values fail the moisture criterion outright. The evidence from water binding theory explains why they should fail [3].\n\nThe moisture floor is therefore not a pedantic detail. Removing bound water can damage the structures that keep a seed alive [3][7]. A lot dried to two percent may age faster, not slower. The doubling rule predicts the opposite with complete confidence. This is the clearest case where drier stops meaning longer. The audit reading replaces the claim with a warning.\n\nTemperature produces the same pattern in the other dial. Cooling from thirty to twenty degrees multiplies the claim by four. Cooling to ten degrees multiplies it by sixteen. Cooling to zero degrees multiplies it by sixty-four. At zero, the baseline ten years already claims six hundred and forty years. That value remains inside the stated temperature range [1].\n\nBelow zero, the rule leaves its stated band. Minus ten degrees claims a multiplier of two hundred and fifty-six. Minus twenty degrees claims a multiplier of one thousand and twenty-four. Real seed banks do store orthodox seeds near minus twenty degrees. Their practice rests on fitted models and monitoring, not on this rule [2][10]. The audit therefore flags the justification, not necessarily the practice.\n\nCombining both dials shows how quickly claims become absurd. Ten percent moisture at twenty degrees claims six hundred and forty years. Six percent moisture at zero degrees claims sixteen thousand three hundred and eighty-four years. Four percent moisture at minus twenty degrees claims over one million years. The multiplication is internally consistent at every step. The result demonstrates that consistency is not the same as truth.\n\nThis million-year figure is the audit's central exhibit. It required only two familiar rules and a round baseline. Nothing in the arithmetic announced that a boundary had been crossed. The crossing happened silently, one doubling at a time. A reader shown only the final number cannot see where trust ended. The ladder format exists to make that crossing visible.\n\nThe recalcitrant scenario fails before arithmetic even begins. Drying such a lot to six percent claims two thousand five hundred and sixty years. In reality, drying itself destroys viability in recalcitrant seeds. The claimed gain and the real outcome have opposite signs. Storage behaviour testing exists precisely to prevent this error [8]. No moisture ladder should be climbed before behaviour is known.\n\nThe moist freezing scenario fails in the opposite direction. A lot at fourteen percent moisture cooled to minus twenty degrees claims over ten thousand years. Free water in moist tissues can form damaging ice crystals. Cold protects dry orthodox seeds, not wet ones. Temperature and moisture must therefore pass their criteria together. Passing one dial never excuses failing the other.\n\nSpecies constants explain why one ladder cannot serve every lot [2]. The moisture exponent differs between kinds of seed. Oil-rich seeds and starchy seeds respond differently to the same percentage. Initial quality shifts the whole curve before storage begins [9]. Two lots following the same ladder can end centuries apart in reality. The ladder compares scenarios, never species.\n\nSurvival shape adds a further caution to every claimed year [6]. A claim must state which viability level it describes. Time to ninety percent germination differs from time to fifty percent. Time to the last living seed differs from both. Doubling rules rarely carry that specification with them. Without it, two honest users can quote different lives for one lot.\n\nAmbient storage evidence keeps the audit honest about baselines [9]. Some crop seeds survived decades without refrigeration. Others lost viability far sooner under similar conditions. A ten-year invented baseline is therefore only a teaching anchor. Real baselines come from testing the actual accession [10][11]. Doubling an untested baseline merely doubles the uncertainty.\n\nScreening protocols offer the practical alternative to blind doubling [11]. A reduced-seed comparative test ranks collections by relative longevity. Short-lived accessions can then be monitored or regenerated sooner. This uses a modest number of seeds to buy decision-grade information. It also respects the fact that some lots will always age fast. The audit and the screen agree that averages mislead.\n\nConservation economics decide how much boundary respect a bank can afford [12]. Drying to a safe optimum and holding a stable cold temperature costs resources. Chasing extra doublings beyond the optimum wastes those resources. Worse, overdrying can convert a living accession into a dead one. The cheapest storage is the storage that keeps seeds alive. Marginal thinking beats maximal thinking in a finite budget.\n\nWild species add one more complication that crop rules never faced [10]. Many wild seeds carry dormancy that mimics death in a germination test. A viable but dormant seed may be scored as lost. Longevity estimates then shrink for reasons unrelated to ageing. Testing protocols must break dormancy before judging viability. The audit flags this as a measurement boundary, beside the storage ones.\n\nThe results support a simple reporting standard for storage claims. State the storage behaviour and how it was determined [8]. State moisture, temperature and whether each sits inside the rule range [1]. State the viability level that the claimed life describes [2][6]. State whether the number comes from a rule, a fitted model or monitoring [10]. A claim carrying those five items can be audited by any reader.\n\nUnder that standard, the teaching ladder remains useful. Inside its range, it shows why dry and cold storage works. It gives students a feel for exponential gains from small steps. It also shows, at its edges, why exponentials demand respect. The rule is a good servant inside the boundary and a bad master outside it. That distinction is the finding this audit set out to prove.\n\nLimitations must be stated as plainly as results. The ledger is invented, so its years are illustrations, not estimates. Real optima vary by species, lot and storage history [4][5][9]. The audit also simplifies moisture into percentage alone. Water activity and equilibrium humidity would refine a real protocol [3]. None of these limits weaken the boundary argument itself.\n\nThe equilibrium humidity angle changes how the ladder should be read. Two species at eight percent moisture may sit at different humidities. The oilier species is effectively wetter where chemistry happens. Its true position on the ladder is higher than eight percent suggests. Percentage-only reporting therefore misplaces oily seeds [3][5]. Humidity reporting would place both species on one scale.\n\nPackaging failure produces a quieter version of the same error. A lot dried to six percent in a permeable bag reabsorbs moisture. Within a humid season it may return to twelve percent. The ledger still claims two thousand five hundred and sixty years. The seeds experience the forty-year condition instead. The gap between claimed and experienced storage is sixty-four-fold.\n\nTemperature records create an identical gap in cold storage. A room labelled minus twenty degrees may warm during defrost cycles. Door openings and loading days add further warm hours. Ageing responds to the experienced temperature history, not the label. Short warm periods contribute disproportionately because ageing is exponential. Averaging temperature therefore understates accumulated damage.\n\nInitial viability shifts every rung of the ladder [2][9]. A lot starting at ninety-eight percent germination has far to fall. A lot starting at eighty percent is already near regeneration thresholds. Doubling rules describe relative change, not absolute standing. The same storage condition is safe for one lot and late for another. Baseline testing is thus part of the storage decision [10].\n\nGenetic breadth adds a conservation-specific boundary. Regenerating from few surviving seeds narrows the gene pool. Waiting for a doubled lifespan can therefore destroy diversity. The accession survives as a name while its variation drains away. Monitoring schedules protect breadth, not only life [10]. A longevity claim that ignores breadth answers the wrong question.\n\nIntermediate seeds expose another gap in simple rules. Coffee and citrus seeds tolerate some drying but dislike cold. Drying them like orthodox seeds harms them slowly. Freezing them like orthodox seeds harms them quickly. Their safe region is a narrow window, not a direction. The boundary audit handles windows; doubling rules cannot [8].\n\nDormancy can make a sound store look like a failing one. Fresh wild seeds may refuse to germinate for months. Testing too early records dormancy as death. The lot is then regenerated unnecessarily, wasting resources [12][10]. Dormancy-breaking treatments belong in every viability protocol. Without them, longevity data measure sleep, not survival.\n\nThe glassy-state picture explains why small excursions matter [7]. A dry seed in cold storage sits deep inside its glass. A warm, humid week can soften that glass locally. Damage done then is not undone by returning to cold. Storage history is cumulative and partly irreversible. Ledger arithmetic assumes reversible, history-free conditions.\n\nRepair at germination complicates the final reading of any test. Vigorous seeds fix storage damage when water returns. Weak seeds carry the same damage into failed germination. The test score blends storage history with repair capacity. Breeding and production conditions influence that capacity [9]. Longevity is therefore partly decided before storage begins.\n\nAccelerated ageing rankings must not be converted into years. A lot surviving ten days of hot humidity is relatively robust. It has not promised any specific decade in a cold room. The conversion would need species constants and validation [2][6]. Screening buys ranking cheaply and honestly [11]. Pretending it buys a calendar repeats the original sin.\n\nCryopreservation shows the boundary logic at its most extreme. Near minus one hundred and ninety-six degrees, ageing nearly stops. Yet only seeds surviving drying and cooling can enter that state. The preparation steps, not the cold, decide success [8]. Doubling rules would claim astronomical lives at such temperatures. Practice instead asks a categorical question: does this species tolerate the protocol?\n\nCost completes the picture that arithmetic leaves blank [12]. Each extra drying step needs equipment, time and quality control. Each colder room needs energy every day for decades. Beyond the optimum, spending rises while survival falls. The boundary audit identifies that crossing point. A bank that finds it can redirect funds to untested accessions.\n\nTeaching remains a legitimate use of the doubling rules. Students grasp exponential change from the moisture ladder quickly. The same ladder then teaches why exponentials need boundaries. Few classroom examples show both lessons in one table. The rule should be taught with its range attached [1]. Detached ranges are how extrapolation begins.\n\nHome storage illustrates every boundary at kitchen scale. Seeds sealed while still warm release moisture into the jar. The jar then holds a humid microclimate around them. Moving the jar to a refrigerator adds condensation risk. The owner believes the seeds are dry and cold. The seeds experience damp and fluctuating conditions instead.\n\nCommunity seed banks face the same physics with higher stakes. A shared collection may hold locally adapted varieties found nowhere else. Losing them to overdrying or damp storage erases local adaptation. Simple moisture checks and hermetic jars prevent most losses [3][10]. Expensive cold rooms matter less than honest measurement. The boundary audit scales down as well as up.\n\nWithin-lot variation explains why monitoring samples must be generous. Testing twenty seeds cannot estimate a survival curve. Small samples swing wildly between test dates. Apparent sudden death may be sampling noise. Comparative screening uses enough seeds to rank reliably [11]. Monitoring design is therefore part of longevity evidence.\n\nThreshold choice quietly decides regeneration budgets. A bank regenerating at eighty-five percent viability spends earlier. It also preserves more genetic breadth per accession. A bank waiting for fifty percent spends later and loses breadth. Doubling rules say nothing about this choice [12][10]. The audit forces the threshold into the open.\n\nProduction history can outweigh storage refinement. A vigorous lot in a modest store may outlive a weak lot in a perfect one. Investment in seed production is thus storage investment [9]. Growers, collectors and banks share one longevity chain. Auditing only the final link misallocates effort. The boundary view follows the whole chain."
+    },
+    {
+      "title": "Conclusion",
+      "text": "Drier is not always longer, and colder is not always safer. The doubling rules work inside stated ranges for orthodox seeds [1]. Outside those ranges, moisture floors, freezing risk and storage behaviour take over [3][8]. The invented ledger shows claims passing one million years without any arithmetic error. That result demonstrates why boundaries must travel with the rules.\n\nThe novel contribution is the boundary audit itself. It checks behaviour, moisture range, temperature range and species plausibility together. It also demands the viability level and evidence type behind any claim [2][10]. Applied routinely, it would stop most silent extrapolations at the first step. Seed banks would keep the rule's teaching power without its false promises.\n\nFuture work should test the audit against real accession records. Predicted and monitored viability could be compared across many collections [10][11]. Such a test would show where rule-consistent claims still mislead. Until then, the safe reading is modest and clear. Dry to the optimum, cool within reason, test on schedule, and never let a doubling rule speak beyond its boundary [1][12].\n\nThree practical habits follow from the audit. Report moisture with its measurement method and container type. Report temperature as experienced history, not as a label. Report every longevity number with its kind: rule, model or monitoring [2][10]. These habits cost little and prevent most silent extrapolation.\n\nFor plant ecology, the message connects the building to the soil. Buried seeds survive by enduring fluctuation, not by escaping it. Stored seeds survive by chosen conditions, defended with evidence. Both cases reward counting the dead beside the living. A single germinating ancient seed is a beginning for questions. It is never, by itself, a storage policy [1][10].\n\nThe final recommendation is a sentence that can travel with the rules. Dry orthodox seeds to their optimum, cool them steadily, seal them hermetically, test them on schedule, and quote no lifespan beyond the evidence. That sentence keeps Harrington's insight and refuses its misuse [1]. Boundaries, once attached, turn a slogan back into science."
+    }
+  ],
+  "slug": "stored-seed-harrington-rule-moisture-temperature-extrapolation-audit",
+  "tables": [
+    {
+      "caption": "Declared invented composite ledger: claimed storage life in years by moisture content at thirty degrees Celsius, baseline ten years at fourteen percent moisture. Teaching calculations, not measurements of real seed lots.",
+      "rows": [
+        [
+          "Moisture content",
+          "Moisture multiplier",
+          "Claimed life (years)",
+          "Audit reading"
+        ],
+        [
+          "14 percent",
+          "1",
+          "10",
+          "Baseline, inside range"
+        ],
+        [
+          "12 percent",
+          "4",
+          "40",
+          "Inside stated range"
+        ],
+        [
+          "10 percent",
+          "16",
+          "160",
+          "Inside stated range"
+        ],
+        [
+          "8 percent",
+          "64",
+          "640",
+          "Inside stated range"
+        ],
+        [
+          "6 percent",
+          "256",
+          "2560",
+          "In range, beyond direct evidence"
+        ],
+        [
+          "5 percent",
+          "512",
+          "5120",
+          "Dry edge of stated range"
+        ],
+        [
+          "4 percent",
+          "1024",
+          "10240",
+          "Below range, extrapolation"
+        ],
+        [
+          "2 percent",
+          "4096",
+          "40960",
+          "Below range, moisture floor risk"
+        ]
+      ],
+      "source": "Declared invented composite calculations stated in the Approach section"
+    },
+    {
+      "caption": "Declared invented composite: combined moisture and temperature scenarios and their audit reading. Teaching calculations, not measurements of real seed lots.",
+      "rows": [
+        [
+          "Scenario",
+          "Claimed life (years)",
+          "Boundary check",
+          "Audit reading"
+        ],
+        [
+          "Orthodox, 14 percent, 30 degrees",
+          "10",
+          "All criteria pass",
+          "Baseline"
+        ],
+        [
+          "Orthodox, 10 percent, 20 degrees",
+          "640",
+          "All criteria pass",
+          "Rule-consistent claim"
+        ],
+        [
+          "Orthodox, 6 percent, 0 degrees",
+          "16384",
+          "Edges of both ranges",
+          "In range, unproven span"
+        ],
+        [
+          "Orthodox, 4 percent, -20 degrees",
+          "1048576",
+          "Both dials outside range",
+          "Extrapolation, not a promise"
+        ],
+        [
+          "Recalcitrant, dried to 6 percent",
+          "2560",
+          "Behaviour criterion fails",
+          "Drying destroys viability"
+        ],
+        [
+          "Moist lot, 14 percent, -20 degrees",
+          "10240",
+          "Moisture and cold combined",
+          "Ice damage risk, claim invalid"
+        ]
+      ],
+      "source": "Declared invented composite calculations stated in the Approach section"
+    }
+  ],
+  "title": "Drier Is Not Always Longer: A Harrington Rule Moisture and Temperature Extrapolation Audit for Stored Seed Longevity"
+}
