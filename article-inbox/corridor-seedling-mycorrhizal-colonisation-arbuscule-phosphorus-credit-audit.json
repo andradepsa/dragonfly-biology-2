@@ -1,0 +1,283 @@
+{
+  "abstract": "Objective: this theoretical audit asks how much phosphorus credit a planted corridor seedling deserves when its roots are highly colonised by arbuscular mycorrhizal fungi. Method: published mechanisms were organised into five sequential gates, namely colonisation, arbuscule share, soil phosphorus need, partner match and hyphal continuity, and declared invented composite scenarios were multiplied through those gates. Result: the highest colonisation scenario, at 0.92 with few arbuscules, earned only about 10.95 of one hundred units, while whole-soil inoculation from a fragment earned about 45.57 units with lower colonisation. The balanced low-phosphorus corridor earned about 39.02 units, fertilisation about 5.04 units, and isolation without inoculation about 4.57 units, showing that different gates can throttle the same pathway. The limiting gate should guide spending on inoculant, fertiliser, soil transfer and corridor maintenance. Conclusion: colonisation percentage alone can overstate phosphorus service severalfold, so corridor reporting should separate arbuscules, soil phosphorus status, partner identity and hyphal continuity before claiming a nutrient benefit for seedlings.",
+  "article_type": "theoretical",
+  "author": "Paulo Sérgio de Andrade",
+  "bncc": "EM13CNT203",
+  "classification": [
+    "Biology"
+  ],
+  "declarations": {
+    "ai_use": "Artificial intelligence tools assisted with drafting, arithmetic checking and formatting under the author's direction; the author reviewed and takes responsibility for the final text.",
+    "author_contributions": "The author conceived the audit, reviewed the literature, built the declared invented composite calculations and wrote the article.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All published sources used are cited in the reference list and are publicly available; the declared invented composite values are fully stated in the text, tables and equations.",
+    "ethics": "No human participants, animals, field sites or personal data were involved in this article; it is a theoretical literature audit, and its numerical scenarios are declared invented composites for teaching, not measurements.",
+    "funding": "No external funding was received for this article.",
+    "license": "CC BY 4.0"
+  },
+  "discipline": "Biology",
+  "equations": [
+    "Phosphorus credit = 100 x colonisation x arbuscule share x soil phosphorus need x partner match x hyphal continuity",
+    "Balanced low-phosphorus corridor = 100 x 0.80 x 0.75 x 0.90 x 0.85 x 0.85 = about 39.02 units",
+    "High colonisation few arbuscules = 100 x 0.92 x 0.25 x 0.85 x 0.70 x 0.80 = about 10.95 units",
+    "Fertilised planting pit = 100 x 0.70 x 0.60 x 0.20 x 0.75 x 0.80 = 5.04 units; exotic inoculant mismatch = 100 x 0.85 x 0.65 x 0.85 x 0.35 x 0.75 = about 12.33 units",
+    "Compacted road edge = 100 x 0.75 x 0.70 x 0.85 x 0.80 x 0.30 = 10.71 units; isolated corridor = 100 x 0.35 x 0.55 x 0.88 x 0.60 x 0.45 = about 4.57 units",
+    "Whole-soil inoculation from fragment = 100 x 0.82 x 0.78 x 0.88 x 0.92 x 0.88 = about 45.57 units"
+  ],
+  "journal": "Dragonfly Journal of Biology",
+  "keywords": [
+    "arbuscular mycorrhizal fungi",
+    "corridor seedlings",
+    "arbuscule share",
+    "phosphorus credit",
+    "soil inoculation",
+    "forest restoration"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-30T04:45:45Z",
+  "references": [
+    {
+      "authors": "Smith, S. E.; Smith, F. A.",
+      "database": "crossref",
+      "source": "Annual Review of Plant Biology",
+      "source_site": "doi.org",
+      "title": "Roles of Arbuscular Mycorrhizas in Plant Nutrition and Growth: New Paradigms from Cellular to Ecosystem Scales",
+      "url": "https://doi.org/10.1146/annurev-arplant-042110-103846",
+      "year": 2011
+    },
+    {
+      "authors": "McGonigle, T. P.; Miller, M. H.; Evans, D. G.; Fairchild, G. L.; Swan, J. A.",
+      "database": "europepmc",
+      "source": "New Phytologist",
+      "source_site": "doi.org",
+      "title": "A new method which gives an objective measure of colonization of roots by vesicular-arbuscular mycorrhizal fungi",
+      "url": "https://doi.org/10.1111/j.1469-8137.1990.tb00476.x",
+      "year": 1990
+    },
+    {
+      "authors": "Johnson, N. C.; Graham, J. H.; Smith, F. A.",
+      "database": "europepmc",
+      "source": "New Phytologist",
+      "source_site": "doi.org",
+      "title": "Functioning of mycorrhizal associations along the mutualism-parasitism continuum",
+      "url": "https://doi.org/10.1046/j.1469-8137.1997.00729.x",
+      "year": 1997
+    },
+    {
+      "authors": "Treseder, K. K.",
+      "database": "crossref",
+      "source": "New Phytologist",
+      "source_site": "doi.org",
+      "title": "A meta-analysis of mycorrhizal responses to nitrogen, phosphorus, and atmospheric CO2 in field studies",
+      "url": "https://doi.org/10.1111/j.1469-8137.2004.01159.x",
+      "year": 2004
+    },
+    {
+      "authors": "Hoeksema, J. D.; Chaudhary, V. B.; Gehring, C. A.; Johnson, N. C.; Karst, J.; Koide, R. T.; Pringle, A.; Zabinski, C.; Bever, J. D.; Moore, J. C.; Wilson, G. W. T.; Klironomos, J. N.; Umbanhowar, J.",
+      "database": "crossref",
+      "source": "Ecology Letters",
+      "source_site": "doi.org",
+      "title": "A meta-analysis of context-dependency in plant response to inoculation with mycorrhizal fungi",
+      "url": "https://doi.org/10.1111/j.1461-0248.2009.01430.x",
+      "year": 2010
+    },
+    {
+      "authors": "Klironomos, J. N.",
+      "database": "openalex",
+      "source": "Ecology",
+      "source_site": "doi.org",
+      "title": "Variation in plant response to native and exotic arbuscular mycorrhizal fungi",
+      "url": "https://doi.org/10.1890/02-0413",
+      "year": 2003
+    },
+    {
+      "authors": "van der Heijden, M. G. A.; Klironomos, J. N.; Ursic, M.; Moutoglis, P.; Streitwolf-Engel, R.; Boller, T.; Wiemken, A.; Sanders, I. R.",
+      "database": "crossref",
+      "source": "Nature",
+      "source_site": "doi.org",
+      "title": "Mycorrhizal fungal diversity determines plant biodiversity, ecosystem variability and productivity",
+      "url": "https://doi.org/10.1038/23932",
+      "year": 1998
+    },
+    {
+      "authors": "Walder, F.; van der Heijden, M. G. A.",
+      "database": "crossref",
+      "source": "Nature Plants",
+      "source_site": "doi.org",
+      "title": "Regulation of resource exchange in the arbuscular mycorrhizal symbiosis",
+      "url": "https://doi.org/10.1038/nplants.2015.159",
+      "year": 2015
+    },
+    {
+      "authors": "Bennett, A. E.; Groten, K.",
+      "database": "crossref",
+      "source": "Annual Review of Plant Biology",
+      "source_site": "doi.org",
+      "title": "The Costs and Benefits of Plant-Arbuscular Mycorrhizal Fungal Interactions",
+      "url": "https://doi.org/10.1146/annurev-arplant-102820-124504",
+      "year": 2022
+    },
+    {
+      "authors": "Wubs, E. R. J.; van der Putten, W. H.; Bosch, M.; Bezemer, T. M.",
+      "database": "crossref",
+      "source": "Nature Plants",
+      "source_site": "doi.org",
+      "title": "Soil inoculation steers restoration of terrestrial ecosystems",
+      "url": "https://doi.org/10.1038/nplants.2016.107",
+      "year": 2016
+    },
+    {
+      "authors": "Koziol, L.; Bever, J. D.",
+      "database": "crossref",
+      "source": "Journal of Applied Ecology",
+      "source_site": "doi.org",
+      "title": "The missing link in grassland restoration: arbuscular mycorrhizal fungi inoculation increases plant diversity and accelerates succession",
+      "url": "https://doi.org/10.1111/1365-2664.12843",
+      "year": 2016
+    },
+    {
+      "authors": "Karst, J.; Jones, M. D.; Hoeksema, J. D.",
+      "database": "crossref",
+      "source": "Nature Ecology & Evolution",
+      "source_site": "doi.org",
+      "title": "Positive citation bias and overinterpreted results lead to misinformation on common mycorrhizal networks in forests",
+      "url": "https://doi.org/10.1038/s41559-023-01986-1",
+      "year": 2023
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "A planted corridor can look successful long before it works as a forest connection. Rows of native seedlings survive the first dry season, crowns begin to touch, and a root sample stained in the laboratory shows fungal structures in most of the root length examined. From that single percentage, a project report may claim that the young trees are now fed by mycorrhizal fungi. The claim sounds biological, yet it skips the step that matters. Colonisation records presence inside a root. It does not, by itself, record how much phosphorus crossed from soil to plant, nor whether the plant needed that phosphorus, nor what carbon the plant paid for the service.\n\nArbuscular mycorrhizal fungi live in two places at once. Inside the root cortex they form branched arbuscules within plant cells, while outside the root their hyphae extend into soil pores that root hairs cannot enter. That geometry is the heart of the symbiosis, because phosphorus moves slowly in soil and is quickly depleted around an absorbing surface [1]. A hyphal network can therefore reach beyond the depleted shell around a root. Still, geometry only creates an opportunity for exchange. Whether exchange happens at a useful rate depends on living interfaces, on soil nutrient status, and on the partners involved.\n\nThe measurement problem begins with a microscope. The magnified intersections method gave researchers an objective way to score colonisation, and it can distinguish hyphae, vesicles and arbuscules when the observer records them separately [2]. In many summaries, however, those categories collapse into one headline figure for total colonisation. A root full of storage vesicles and internal hyphae then receives the same credit as a root rich in arbuscules. That collapse is convenient for a table. It is much less convenient for a seedling, because the structures being counted do different jobs.\n\nContext makes the collapse harder to defend. The same fungal association can help a plant under one nutrient regime and burden it under another, which is why the mutualism to parasitism continuum remains a useful warning against automatic benefit [3]. A corridor seedling planted into a fertilised pit is not in the same position as a seedling in weathered, phosphorus-poor soil. Nor is a seedling beside an intact forest fragment in the same position as one isolated by compacted road edges. Treating every colonised root as an equal phosphorus receipt erases those differences at exactly the point where restoration decisions need them.\n\nThis article develops a novel contribution for that decision point: an arbuscule ledger for corridor seedlings. The new framework credits phosphorus service only after five gates are passed in sequence. Roots must be colonised, a meaningful share of that colonisation must be arbuscules, the soil must actually be short of phosphorus, the fungal partner must match the host and site, and external hyphae must remain connected to soil beyond the root. Each gate is scored between zero and one in declared invented composite scenarios. The contribution is not a new measurement. It is an accounting discipline that stops a presence count from masquerading as a nutrient flux.\n\nThe question is therefore narrow and practical. How much phosphorus credit should a corridor seedling receive when colonisation is high but one of the later gates is nearly closed? The answer matters because inoculant purchase, fertiliser placement, soil transfer and corridor maintenance all compete for the same restoration budget. If colonisation alone decides the budget, money flows toward whatever raises the microscope percentage fastest. If the ledger decides, money flows toward the gate that is actually limiting exchange. Those two spending rules can point in opposite directions, and the scenarios below show how large the difference can become.\n\nCorridors make this accounting problem sharper than ordinary planting does. A wide restoration block has interior soil that buffers roots from wind, heat and neighbouring land use. A corridor is mostly edge. Seedlings grow beside pasture grass, fence lines, access tracks or road verges, where soil is compacted, fertiliser drifts, and dry air penetrates. Their roots may meet fungi quickly while their external hyphae meet hostile soil just as quickly. That asymmetry is precisely what a colonisation percentage cannot express, because the sample comes from inside the root while the service depends on conditions outside it [1][2].\n\nReporting incentives push in the wrong direction. Colonisation is comparatively cheap to measure, produces a clean percentage, and usually rises after inoculation. Arbuscule share requires more careful scoring, soil phosphorus requires a laboratory, and partner match requires knowing which fungi are present and whether they help the planted hosts. A project rewarded for quick indicators will naturally prefer the cheapest number. The continuum warning applies here with force: a symbiosis that can range from mutualism to parasitism cannot be summarised by presence alone [3]. Cheap indicators are useful only when they track the outcome that matters.\n\nThe ledger therefore follows the phosphorus, not the fungus. It begins where the microscope begins, with colonisation, but refuses to stop there. Each later gate asks a question that a sceptical funder, ecologist or corridor manager should ask before accepting a nutrient claim. Are exchange structures present? Does the seedling need phosphorus? Is the partner effective? Can hyphae reach undepleted soil? A novel framework built from ordinary questions can still change practice, because it forces those questions into the same arithmetic as the headline percentage."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "Phosphorus is the nutrient that most often justifies the arbuscular mycorrhizal story, and for a sound physical reason. Phosphate ions bind to soil particles and diffuse over very short distances, so roots quickly create depletion zones around themselves. External hyphae are thinner than roots and can explore smaller pores, shortening the distance phosphate must travel before capture [1]. This is a genuine advantage in soils where phosphorus is present but poorly mobile. It is not an advantage that creates phosphorus where none exists. A fungus can improve access to a scarce resource, but it cannot repeal the chemistry of an empty soil.\n\nThe arbuscule is where access becomes exchange. These finely branched structures sit inside cortical cells, surrounded by a plant membrane across which nutrients and carbon compounds are transferred. Because arbuscules are short-lived and continuously replaced, their abundance at sampling time is closer to current exchange capacity than a count of durable structures. Vesicles, by contrast, are mainly storage organs. Internal hyphae show that the fungus occupies the root, but occupation alone says little about transfer rate. A scoring method that separates these structures therefore carries more information than a single total, even when both come from the same stained root sample [2].\n\nSoil nutrient status can close the gate from the plant side. When phosphorus is already plentiful, a plant has less reason to allocate carbon to a fungal partner, and colonisation or benefit often falls. A meta-analysis of field studies found that mycorrhizal responses shifted with nitrogen, phosphorus and carbon dioxide availability rather than following one fixed rule [4]. That result should not surprise anyone who treats the symbiosis as trade. A buyer with a full storehouse pays less for deliveries. In a fertilised planting pit, high colonisation may persist for a while, yet the marginal value of fungal phosphorus delivery can be small because roots already sit in abundance.\n\nHost and fungal identity form the next gate. Plant responses to inoculation are context dependent across studies, with outcomes ranging from strong growth promotion to weak or negative effects [5]. Part of that variation reflects which fungus meets which plant. Native and exotic arbuscular mycorrhizal fungi can produce different plant responses, so a commercial inoculant that performs well in one setting may disappoint in another [6]. For corridor planting, this means the word inoculated is not a result. The relevant question is whether the introduced or resident fungi are effective partners for the planted species in that soil, under that rainfall regime, against that background community.\n\nDiversity adds a further layer that a single percentage cannot capture. Experimental work showed that mycorrhizal fungal diversity can influence plant diversity, ecosystem variability and productivity [7]. A corridor is not planted to maximise one seedling in isolation. It is planted so that many species establish, persist and eventually move genes and organisms between fragments. A fungal community that favours one fast-growing host while suppressing others could raise average colonisation and still weaken the corridor. Conversely, a diverse resident community may support a broader set of hosts at moderate colonisation levels. The ledger therefore treats partner match as a gate, not as a decorative detail.\n\nExchange is also regulated, not automatic. Plants and fungi adjust resource transfer in response to what each partner provides, and that regulation shapes whether cooperation remains stable [8]. This matters for interpretation because a colonised root may be negotiating, restricting or subsidising its partner at different moments. A single harvest date freezes that negotiation into one number. Seedlings sampled after rain, during drought, or just after fertilisation may show similar colonisation with very different exchange. Any honest credit system must leave room for timing, even when a simple ledger cannot model every fluctuation.\n\nCosts complete the theoretical picture. Arbuscular mycorrhizal fungi receive plant carbon, and the balance of costs and benefits depends on nutrient limitation, light, host demand and fungal behaviour [9]. A shaded seedling under a closing corridor canopy may have little carbon to spare. If phosphorus is not limiting, the carbon payment buys little. If phosphorus is limiting and light is adequate, the same payment can be well spent. Colonisation percentage contains none of that information. It tells us the fungus is present in the root, not whether the trade was worth making for the tree that must survive the dry season.\n\nHyphal continuity is the final theoretical gate, and the easiest to break without noticing. External hyphae must connect the root to soil volumes beyond the depletion zone if they are to deliver their geometric advantage [1]. Compaction, repeated disturbance, dry surface layers and severing during planting can all reduce that connection. A root sample taken from inside a planting pit may look well colonised while the surrounding soil remains effectively out of reach. The corridor setting makes this especially likely, because corridors are narrow, edge-dominated and often planted beside roads, fences or pasture. Presence inside the root and reach outside the root are different variables, and the ledger keeps them apart.\n\nRoot architecture explains why the fungal contribution can matter even when roots look abundant. Fine roots and root hairs absorb phosphorus from a thin shell of soil, and that shell is soon depleted because phosphate diffuses slowly. Hyphae extend the absorbing surface into soil volumes the root has not yet drained [1]. The benefit is therefore spatial before it is biochemical. Where soil phosphorus is uniformly high, extra reach adds little. Where phosphorus sits in scattered, poorly mobile pools, extra reach can decide whether a seedling grows or stalls. The same root system can thus need its fungi urgently in one corridor segment and barely at all in the next.\n\nArbuscule turnover adds a time dimension to the spatial story. Individual arbuscules live briefly, collapse, and are replaced while colonisation persists. A sample taken on one date captures the standing crop of exchange interfaces, not the cumulative flux of a season. That limitation argues for repeated sampling in real monitoring, but it does not rescue total colonisation as a proxy. Vesicles and internal hyphae persist longer and can dominate a score after exchange has slowed. Structure-specific scoring at least separates the short-lived interface from durable occupation [2], which is the minimum distinction a phosphorus claim requires.\n\nSoil chemistry further separates presence from delivery. In strongly weathered tropical soils, phosphate binds to iron and aluminium oxides, so total phosphorus can coexist with severe plant shortage. Hyphae help mainly by reaching more soil and shortening diffusion paths, not by unlocking every bound pool at will [1]. In fertilised or naturally rich soils, the constraint relaxes and plant demand for fungal delivery falls. Field responses shifting with nutrient availability are therefore expected, not anomalous [4]. A ledger that ignores soil phosphorus need treats these opposite chemistries as identical, which no corridor manager would accept for fertiliser planning.\n\nCarbon supply can turn a helpful partner into an expensive one. The fungus is fed by the plant, and shaded seedlings have limited photosynthate to spend. Costs and benefits must be weighed together, especially where light competition inside a closing corridor is intense [9]. A seedling under nurse trees may show excellent colonisation while growing slowly for reasons that have nothing to do with phosphorus. Crediting that colonisation as nutrient service would misdiagnose the limiting factor. The correct intervention might be thinning, gap creation or species rearrangement, none of which appears in a root stain.\n\nFungal diversity provides insurance across hosts and seasons. Different fungi may serve different tree species, soil patches or moisture conditions, so a diverse community can stabilise function when conditions change [7]. Regulation of exchange also means partners respond to one another rather than delivering at a fixed rate [8]. Together, these mechanisms predict variable outcomes from similar colonisation scores. That prediction is not a counsel of despair. It is a reason to measure the gates that create the variation, instead of averaging the variation away and calling the average a service."
+    },
+    {
+      "title": "Approach",
+      "text": "The approach is a theoretical audit, not a field experiment. No corridor was sampled, no seedling was harvested, and no fungus was identified for this article. Published mechanisms supply the gates, while declared invented composite scenarios supply the numbers used to test the accounting. That separation is stated plainly so that no reader mistakes a teaching calculation for a measurement. The method asks a narrower question than a field trial would ask. It asks what happens to phosphorus credit when each necessary condition is scored explicitly instead of being assumed from colonisation alone.\n\nThe first step in the protocol was to define the unit of account. One hundred units represent the phosphorus service a corridor seedling could receive if every gate were fully open. Each scenario then multiplies five fractions: colonisation, arbuscule share, soil phosphorus need, partner match and hyphal continuity. Multiplication is the correct operation for this audit because the gates are sequential and necessary. A near-zero value at any gate should pull the total toward zero, however impressive the other fractions look. Addition would allow a high colonisation score to compensate for absent arbuscules, which is precisely the error under examination.\n\nSelection criteria for the scenarios came from restoration practice rather than from a single site. Soil inoculation can steer restoration outcomes, which supports treating whole-soil transfer from a fragment as a distinct scenario [10]. Inoculation with arbuscular mycorrhizal fungi can also increase plant diversity and accelerate succession in grassland restoration, which supports separating partner match from mere fungal presence [11]. The remaining scenarios were built as contrasts that a corridor manager might actually face. They include a fertilised planting pit, an exotic commercial inoculant, a compacted road edge, and an isolated corridor without inoculation.\n\nThe data source for each fraction is therefore declared rather than hidden. Colonisation and arbuscule share are the kinds of values a stained root sample could provide if structures were scored separately [2]. Soil phosphorus need is the inverse of abundance, so a fertilised pit receives a low fraction even when roots look healthy. Partner match summarises the context dependence reported across inoculation studies [5] and the difference between native and exotic fungi [6]. Hyphal continuity summarises whether external hyphae plausibly reach beyond the planting pit. None of these fractions is presented as a universal constant.\n\nAnalysis proceeded by comparison against simpler accounting rules. The first comparison credits colonisation alone, as a headline percentage would. The second credits colonisation adjusted only by arbuscule share. The third applies the full five-gate ledger. This procedure makes overstatement visible in units rather than in adjectives. It also shows which gate causes the largest loss in each scenario, which is the information a manager needs before spending money. A review of the published mechanisms was then used to check that no scenario violated a known constraint, such as benefit without nutrient limitation [3][4].\n\nTwo safeguards limit what the audit can claim. First, the fractions are invented composites, so the outputs rank accounting rules and expose sensitivity; they do not estimate phosphorus uptake at any real site. Second, the ledger is deliberately static, while real exchange changes with season, root growth and carbon supply [8][9]. Those limits are acceptable for the stated purpose because the target is a reporting habit, not a physiological model. If a simple ledger already shows that colonisation alone overstates credit severalfold, then field reporting should at minimum separate arbuscules, soil phosphorus status and partner identity before claiming a nutrient service.\n\nThe sample unit in this audit is one representative corridor seedling in each scenario, not a plot mean. That choice keeps the arithmetic transparent and matches the level at which phosphorus service is actually received. A plot average could hide a mixture of well-served and starved seedlings behind one respectable percentage. Scenario selection therefore favoured contrasts in mechanism over contrasts in geography. Each scenario changes a different gate most strongly, so the reader can see which condition drives the loss of credit. The criteria for including a scenario were that it be plausible in corridor practice and that published evidence identify the relevant gate [5][10][11].\n\nSensitivity analysis formed part of the procedure. After computing each scenario, the weakest gate was raised mentally toward the level of the others, and the resulting credit was compared with the gain from raising colonisation alone. This step tests whether management attention should follow the headline percentage or the limiting condition. Because multiplication penalises the smallest fraction most, the comparison is decisive even with invented values. The method does not require the fractions to be exact. It requires only that they be honestly ordered, so that a nearly closed gate is not scored as though it were open.\n\nInterpretation bands were kept deliberately coarse. Credit above forty units indicates a pathway with no severe blockage, though still far from the theoretical maximum. Credit between ten and fifteen units indicates a service that exists but is throttled by one weak gate. Credit below six units indicates that phosphorus delivery through fungi should not be claimed as a project outcome without new evidence. These bands are audit conventions declared for this article, not thresholds from the literature. Their purpose is to stop small numerical differences from being dressed up as ecological discoveries, while still separating blocked pathways from functioning ones.\n\nReproducibility is simple by design. Every fraction appears in the table, every product appears in the equations, and any reader can recompute the credit with a pocket calculator. That transparency is the point of the exercise. A field programme that adopts the ledger would replace invented fractions with measured colonisation, arbuscule share, soil phosphorus, partner identity and a continuity proxy such as bulk density or disturbance history. The arithmetic would remain the same, which makes the audit a template for reporting rather than a claim about any particular corridor."
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "The first result is that the best corridor scenario still earns less than half of the theoretical maximum. In the balanced low-phosphorus scenario, colonisation of 0.80 and an arbuscule share of 0.75 combine with strong soil need, good partner match and good hyphal continuity. The ledger credits about 39.02 units from one hundred. That finding is not a failure of the fungi. It shows that sequential necessary conditions discount one another even when every condition looks favourable. Evidence of this kind is exactly what a single percentage hides, because eighty percent colonisation sounds close to complete while the full pathway to phosphorus delivery is not.\n\nWhole-soil inoculation from an intact fragment performs best in the audit, at about 45.57 units. Its advantage does not come from the highest colonisation, which is 0.82 rather than 0.92. It comes from partner match and hyphal continuity, the two gates that whole-soil transfer plausibly improves together. This result aligns with evidence that soil inoculation can steer restoration trajectories rather than merely adding organisms [10]. It also fits the finding that appropriate fungal inoculation can raise plant diversity and speed succession [11]. The ledger demonstrates why transferring a community may beat adding a single product, even before any field measurement is taken.\n\nThe sharpest contrast is the high-colonisation scenario with few arbuscules. Colonisation reaches 0.92, the highest value in the table, yet the arbuscule share is only 0.25. The ledger credits about 10.95 units. A report based on colonisation alone would claim ninety-two units, overstating the ledger result by about 8.4 times. Even adjusting only for arbuscule share gives twenty-three units, still about 2.1 times the full ledger. This shows that structure-specific scoring is necessary but not sufficient. Soil need, partner match and hyphal continuity continue to discount the credit after the microscope work has been done properly.\n\nFertilisation produces the second-lowest credit, about 5.04 units, despite respectable colonisation of 0.70. The reason is the soil phosphorus need fraction of 0.20, which reflects a planting pit where roots already encounter abundant phosphorus. This finding follows the trade logic of the symbiosis: delivery has low marginal value when the buyer is already supplied [3][4]. It also carries a management warning. Fertiliser and inoculant are sometimes applied together as insurance, yet the ledger shows they can work against each other in accounting terms. If phosphorus is supplied directly, the project should claim a fertiliser effect, not a mycorrhizal phosphorus service.\n\nPartner mismatch tells a similar story from the biological side. The exotic inoculant scenario reaches colonisation of 0.85 with a reasonable arbuscule share, but partner match is only 0.35. Credit falls to about 12.33 units. That result is consistent with context-dependent inoculation outcomes [5] and with different plant responses to native and exotic fungi [6]. The evidence does not show that commercial inoculants are useless. It shows that a label claim cannot substitute for match with host, soil and resident community. A corridor planted with many native tree species is a demanding test for any single fungal product.\n\nThe compacted road edge scenario credits about 10.71 units, almost the same as the few-arbuscules scenario, but for a completely different reason. Colonisation, arbuscule share, soil need and partner match are all moderately good. Hyphal continuity is 0.30, and that single gate pulls the total down. This demonstrates the diagnostic value of keeping gates separate. Two corridors can receive nearly identical credit while needing opposite interventions: one needs better fungal partnership inside the root, the other needs soil conditions that let hyphae reach beyond the pit. A single colonisation percentage would rank the road edge as healthy and miss the limiting factor entirely.\n\nIsolation without inoculation is the weakest scenario, at about 4.57 units. Low colonisation starts the discount, and poor continuity and moderate partner match deepen it. This result matters because corridors are often planted precisely where the original soil community has been removed or degraded. Expecting resident fungi to appear unaided may be reasonable beside an intact fragment. It is much less reasonable after topsoil loss, long pasture use or repeated disturbance. The ledger makes that expectation explicit as a number that can be challenged, rather than leaving it as optimism inside a planting plan.\n\nA broader caution concerns language about fungal networks. Claims that common mycorrhizal networks routinely transfer resources between trees have been overinterpreted in parts of the literature, with positive citation bias amplifying weak evidence [12]. The present audit does not need those claims. Its credit runs from soil to one seedling through that seedling's own fungal partners. That narrower claim is better supported by the exchange mechanisms reviewed earlier [1][8]. Corridor reports should follow the same discipline. They should claim phosphorus service only where arbuscules, nutrient need and partner match are documented, and treat network benefits as a separate hypothesis requiring separate evidence.\n\nThe practical consequence is a change in what gets measured and what gets bought. Root scoring should report arbuscules separately from total colonisation, following the structure-specific possibility in the classic scoring method [2]. Soil phosphorus should be reported beside colonisation, because need determines the value of delivery [4]. Inoculant decisions should state expected partner match for the planted species mix, not only propagule counts on a label [5][6]. Planting design should protect hyphal continuity by limiting compaction and considering whole-soil transfer where donor fragments can spare it [10]. Each of these steps is cheaper than discovering, years later, that green corridors were credited for a nutrient service that never arrived.\n\nSensitivity is the final point the scenarios demonstrate. Because the gates multiply, improving the weakest gate yields more credit than polishing the strongest one. Raising colonisation from 0.92 to a perfect 1.00 in the few-arbuscules scenario would still leave credit near twelve units. Raising arbuscule share from 0.25 to 0.60 would more than double it. That arithmetic is the audit in miniature. Restoration money should follow the limiting gate, and reporting should name that gate openly. Colonisation is a beginning of the story, never its receipt.\n\nThe interpretation bands make the scenario pattern easier to act on. Only whole-soil inoculation and the balanced corridor rise above thirty-nine units, and neither approaches the maximum. The middle group, between about ten and thirteen units, contains three different failures wearing similar totals. The lowest group contains fertilisation and isolation, where claiming fungal phosphorus service would be misleading. This grouping shows why totals alone are not enough either. Managers need the gate profile behind the total, because the remedy for few arbuscules differs from the remedy for compacted soil or a mismatched inoculant [5][6].\n\nWhole-soil transfer deserves both its first place and a warning. Moving soil from an intact fragment moves fungi, but it can also move pathogens, weed seeds, and soil fauna that the corridor may not want. Donor fragments can be damaged by careless extraction, and the transferred community may not survive a very different recipient soil. Evidence that soil inoculation steers restoration supports the mechanism, not unlimited extraction [10]. The ledger credit should therefore be read as a reason to test small, careful transfers with donor protection, not as a licence to strip fragments. A high score in an audit never abolishes ecological side effects.\n\nFertiliser timing creates a subtler version of the same warning. A seedling may need phosphorus at planting to survive transplant shock, even if later fungal delivery becomes valuable as the fertiliser pulse fades. The ledger scores the fertilised pit low for fungal service at that moment, which is correct accounting, not a claim that fertiliser harmed the tree. As roots grow beyond the pit and phosphorus need rises, the same seedling could earn more fungal credit without any change in colonisation. Static scenarios freeze that trajectory. Real monitoring should rescore the gates as the pit effect decays, rather than treating an early percentage as a permanent property.\n\nInoculant quality control is another place where the ledger exposes hidden assumptions. A product label may state propagule numbers, yet viability after storage, transport heat and mixing with fertiliser can vary. Even viable propagules must colonise, form arbuscules, and match the host species planted. Context-dependent outcomes across studies warn against assuming that chain completes itself [5]. Native and exotic fungi differing in plant response sharpen the warning for diverse native plantings [6]. A corridor contract that pays for inoculant by volume, without checking arbuscules and growth response, buys an input and calls it an outcome.\n\nMonitoring design follows directly from the gates. Root samples should be scored for arbuscules separately, using the structure-specific capacity of the classic method [2]. Soil phosphorus should be measured in the rooting zone, not inferred from regional maps. Partner match should be assessed by growth response or fungal identification where budgets allow, and continuity by compaction and disturbance records. Sampling should repeat across seasons because arbuscules turn over and carbon supply changes [8][9]. That protocol costs more than one colonisation percentage. It costs far less than replanting a corridor that was certified as fed while its seedlings were starving.\n\nSpecies mixture complicates the average in a way the audit deliberately simplifies. One tree species may form abundant arbuscules with resident fungi while its neighbour barely responds. Fungal diversity can support plant diversity, but it can also favour particular hosts [7]. A corridor judged by mean colonisation could therefore be drifting toward a few winners while target species fade. Scoring the ledger by species group would reveal that drift early. The extra bookkeeping is justified because the corridor exists to connect communities, not to maximise the growth of whichever seedling happens to partner best with the local fungi.\n\nDrought interacts with every gate at once. Dry surface soil breaks hyphal continuity, slows phosphate diffusion, reduces photosynthesis and therefore carbon available to fungi, and may shift exchange regulation [1][8][9]. A corridor sampled after rain could earn respectable credit that collapses in the dry season when seedlings actually die. This is the strongest argument against one-off certification. The ledger should be scored for the limiting season, or at least reported with the season attached. A phosphorus receipt dated in the wet season does not guarantee delivery when the seedling needs it most.\n\nThe framework is falsifiable in a useful way. If field studies repeatedly showed that total colonisation predicted phosphorus uptake and seedling growth as well as the five gates together, the ledger would be unnecessary complication. Current evidence points the other way, with context dependence, partner differences and nutrient status all modifying outcomes [4][5][6]. Network claims require even stronger evidence, as recent criticism of overinterpretation shows [12]. Until such evidence arrives, the burden of proof belongs on the simple percentage. Presence is easy to count, but delivery is what the seedling lives on.\n\nCorridor width changes the gate profile in ways planting density alone cannot. A narrow strip has no interior, so every seedling grows within reach of edge drying, grass competition and soil disturbance from the neighbouring land use. Hyphal continuity suffers first, because the soil volume beyond each root is also the soil most exposed to compaction and heat. Partner match can suffer next, as edge conditions favour a narrow set of fungi and hosts. Widening a corridor, even modestly, therefore buys more than extra trees. It buys interior soil where hyphae persist, litter accumulates, and a broader fungal community can support a broader set of seedlings [7][10]. Judged by colonisation alone, a narrow and a wide corridor can look identical in the first year. Judged by the ledger, their phosphorus pathways already differ, and so does the probability that either strip still functions as a connection after a decade of dry seasons, grass invasion and edge disturbance."
+    },
+    {
+      "title": "Conclusion",
+      "text": "Colonised roots are evidence of fungal presence, not proof of phosphorus delivery. The arbuscule ledger developed here shows how quickly credit falls when arbuscule share, soil phosphorus need, partner match and hyphal continuity are scored as sequential gates. In the declared invented composite scenarios, the highest colonisation produced only about 10.95 units of credit, while whole-soil inoculation from a fragment produced about 45.57 units with lower colonisation. That contrast is the central result, and it is consistent with context-dependent inoculation outcomes in the published literature [5][11].\n\nFor corridor practice, the recommendation is modest and testable. Report arbuscules separately from total colonisation [2], report soil phosphorus beside root scores, and state why a chosen inoculant should match the planted species and site [6]. Protect the soil volume that external hyphae must explore, especially at compacted edges. Treat claims about resource transfer between trees through shared networks with the caution that recent criticism demands [12]. None of these steps requires new technology. They require refusing to let one convenient percentage stand in for a chain of necessary conditions.\n\nThe ledger is a theoretical audit with invented composite values, so its numbers must not be quoted as field measurements. Its value lies in the accounting discipline it enforces before money is spent. A corridor deserves credit for the phosphorus service its seedlings plausibly receive, gate by gate, and for nothing more. When the limiting gate is named, managers can fix it. When it is hidden inside a colonisation percentage, everyone can celebrate a receipt that the seedling never received.\n\nA practical reporting standard follows from the audit. Every corridor claim of mycorrhizal phosphorus service should state colonisation, arbuscule share, soil phosphorus status, the basis for expecting partner match, and the condition of the soil hyphae must explore. Missing gates should be reported as missing, not silently assumed to be open. That standard would immediately improve inoculant purchasing, fertiliser decisions and soil transfer trials, because each intervention would be judged by the gate it is meant to open [10][11]. It would also protect honest projects, whose moderate percentages may conceal a genuinely functioning pathway. The seedling does not live on percentages. It lives on phosphorus delivered, carbon spent, and time survived, and corridor accounting should finally count the same things."
+    }
+  ],
+  "slug": "corridor-seedling-mycorrhizal-colonisation-arbuscule-phosphorus-credit-audit",
+  "tables": [
+    {
+      "caption": "Declared invented composite arbuscule ledger scenarios for corridor seedlings. Colonisation, arbuscule share, soil phosphorus need, partner match and hyphal continuity multiply against one hundred units of potential phosphorus credit.",
+      "rows": [
+        [
+          "Scenario",
+          "Colonisation",
+          "Arbuscule share",
+          "Soil P need",
+          "Partner match",
+          "Hyphal continuity",
+          "Units credited"
+        ],
+        [
+          "Balanced low-phosphorus corridor",
+          "0.80",
+          "0.75",
+          "0.90",
+          "0.85",
+          "0.85",
+          "39.02"
+        ],
+        [
+          "High colonisation few arbuscules",
+          "0.92",
+          "0.25",
+          "0.85",
+          "0.70",
+          "0.80",
+          "10.95"
+        ],
+        [
+          "Fertilised planting pit",
+          "0.70",
+          "0.60",
+          "0.20",
+          "0.75",
+          "0.80",
+          "5.04"
+        ],
+        [
+          "Exotic inoculant mismatch",
+          "0.85",
+          "0.65",
+          "0.85",
+          "0.35",
+          "0.75",
+          "12.33"
+        ],
+        [
+          "Compacted road edge",
+          "0.75",
+          "0.70",
+          "0.85",
+          "0.80",
+          "0.30",
+          "10.71"
+        ],
+        [
+          "Whole-soil inoculation from fragment",
+          "0.82",
+          "0.78",
+          "0.88",
+          "0.92",
+          "0.88",
+          "45.57"
+        ],
+        [
+          "Isolated corridor no inoculation",
+          "0.35",
+          "0.55",
+          "0.88",
+          "0.60",
+          "0.45",
+          "4.57"
+        ]
+      ],
+      "source": "Declared invented composite calculations stated in the Approach section"
+    },
+    {
+      "caption": "Declared invented composite accounting comparison for the high colonisation few arbuscules scenario. Simpler accounting methods overstate phosphorus credit because they ignore later gates in the ledger. Teaching calculation only.",
+      "rows": [
+        [
+          "Accounting method",
+          "Basis",
+          "Units credited",
+          "Overstatement versus ledger"
+        ],
+        [
+          "Colonisation only credit",
+          "Headline root colonisation percentage",
+          "92.00",
+          "about 8.4 times"
+        ],
+        [
+          "Arbuscule adjusted credit",
+          "Colonisation x arbuscule share",
+          "23.00",
+          "about 2.1 times"
+        ],
+        [
+          "Full arbuscule ledger",
+          "All five sequential gates multiplied",
+          "10.95",
+          "reference for comparison"
+        ]
+      ],
+      "source": "Declared invented composite calculations stated in the Approach section"
+    }
+  ],
+  "title": "Colonised Roots Are Not a Phosphorus Receipt: An Arbuscule Ledger for Corridor Seedlings"
+}
