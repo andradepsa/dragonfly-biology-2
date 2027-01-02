@@ -1,0 +1,292 @@
+{
+  "abstract": "The objective of this article is to audit the octopus systemic heart pause during jet swimming against crawling, using a per-metre oxygen ledger rather than a per-minute slogan. The method is a theoretical comparison for a declared invented composite octopus of one kilogram, anchored in published measurements of blood flow, oxygen debt, crawling cost, hemocyanin transport and cutaneous uptake. Resting, crawling, jetting and recovery states receive explicit oxygen demand, delivery, speed and debt values, so every result can be recalculated by hand. The results show that crawling ten metres costs about 4.29 millilitres of oxygen per kilogram in total, whereas jetting the same distance would accumulate about 33 millilitres per kilogram of debt. That jetting debt exceeds the declared 22 millilitre budget by one half, limiting the composite burst to roughly 6.67 metres. The conclusion is that the paused systemic heart makes jetting a short escape tool, while crawling remains the sustainable transport mode for an octopus with copper-based hemocyanin.",
+  "article_type": "theoretical",
+  "author": "Paulo Sérgio de Andrade",
+  "bncc": "EM13CNT202",
+  "classification": [
+    "Biology"
+  ],
+  "declarations": {
+    "ai_use": "Artificial intelligence tools assisted with drafting, arithmetic checking and formatting under the author's direction; the author reviewed and takes responsibility for the final text.",
+    "author_contributions": "The author conceived the audit, reviewed the literature, built the declared invented composite calculations and wrote the article.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All published sources used are cited in the reference list and are publicly available; the declared invented composite values are fully stated in the text, tables and equations.",
+    "ethics": "No human participants, animals, field sites or personal data were involved in this article; it is a theoretical literature audit, and its numerical scenarios are declared invented composites for teaching, not measurements of any real octopus.",
+    "funding": "No external funding was received for this article.",
+    "license": "CC BY 4.0"
+  },
+  "discipline": "Biology",
+  "equations": [
+    "Crawling demand = 60 + 253 x 0.34 = 146.02 ml O2 kg-1 h-1",
+    "Crawling ten metres = 146.02 x 10 / 340 = 4.29 ml O2 kg-1",
+    "Net jet debt rate = 100 - 1 = 99 ml O2 kg-1 min-1 = 1.65 ml O2 kg-1 s-1",
+    "Jet debt per metre = 1.65 / 0.50 = 3.30 ml O2 kg-1 m-1",
+    "Maximum jet distance = 22 / 3.30 = 6.67 m",
+    "Jet debt over ten metres = 3.30 x 10 = 33 ml O2 kg-1, exceeding the 22 ml O2 kg-1 budget by 11",
+    "Recovery time = 22 ml O2 kg-1 / 1 ml O2 kg-1 min-1 = 22 min"
+  ],
+  "journal": "Dragonfly Journal of Biology",
+  "keywords": [
+    "octopus",
+    "systemic heart",
+    "jet propulsion",
+    "crawling",
+    "oxygen debt",
+    "hemocyanin"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-29T17:51:09Z",
+  "references": [
+    {
+      "authors": "Wells, M. J.; Duthie, G. G.; Houlihan, D. F.; Smith, P. J. S.; Wells, J.",
+      "database": "crossref",
+      "source": "Journal of Experimental Biology",
+      "source_site": "journals.biologists.com",
+      "title": "Blood flow and pressure changes in exercising octopuses (Octopus vulgaris)",
+      "url": "https://doi.org/10.1242/jeb.131.1.175",
+      "year": 1987
+    },
+    {
+      "authors": "Johansen, K.; Martin, A. W.",
+      "database": "elsevier",
+      "source": "Comparative Biochemistry and Physiology",
+      "source_site": "sciencedirect.com",
+      "title": "Circulation in the cephalopod, Octopus dofleini",
+      "url": "https://doi.org/10.1016/0010-406X(62)90102-0",
+      "year": 1962
+    },
+    {
+      "authors": "Wells, M. J.; Smith, P. J. S.",
+      "database": "springer",
+      "source": "Experientia",
+      "source_site": "link.springer.com",
+      "title": "The performance of the octopus circulatory system: a triumph of engineering over design",
+      "url": "https://doi.org/10.1007/BF02143577",
+      "year": 1987
+    },
+    {
+      "authors": "Oellermann, Michael; Lieb, Bernhard; Pörtner, Hans-O; Semmens, Jayson M.; Mark, Felix C.",
+      "database": "frontiers",
+      "source": "Frontiers in Zoology",
+      "source_site": "frontiersin.org",
+      "title": "Blue blood on ice: modulated blood oxygen transport facilitates cold compensation and eurythermy in an Antarctic octopod",
+      "url": "https://doi.org/10.1186/s12983-015-0097-x",
+      "year": 2015
+    },
+    {
+      "authors": "Zielinski, S.; Sartoris, Franz Josef; Pörtner, H. O.",
+      "database": "pubmed",
+      "source": "The Biological Bulletin",
+      "source_site": "pubmed.ncbi.nlm.nih.gov",
+      "title": "Temperature effects on hemocyanin oxygen binding in an Antarctic cephalopod",
+      "url": "https://doi.org/10.2307/1543086",
+      "year": 2001
+    },
+    {
+      "authors": "Katsanevakis, S.; Stephanopoulou, S.; Miliou, H.; Moraitou-Apostolopoulou, M.; Verriopoulos, G.",
+      "database": "springer",
+      "source": "Marine Biology",
+      "source_site": "link.springer.com",
+      "title": "Oxygen consumption and ammonia excretion of Octopus vulgaris (Cephalopoda) in relation to body mass and temperature",
+      "url": "https://doi.org/10.1007/s00227-004-1473-9",
+      "year": 2005
+    },
+    {
+      "authors": "Wells, M. J.; O'Dor, R. K.; Mangold, K.; Wells, J.",
+      "database": "taylor francis",
+      "source": "Marine Behaviour and Physiology",
+      "source_site": "tandfonline.com",
+      "title": "Oxygen consumption in movement by octopus",
+      "url": "https://doi.org/10.1080/10236248309378599",
+      "year": 1983
+    },
+    {
+      "authors": "Wells, M. J.",
+      "database": "crossref",
+      "source": "Canadian Journal of Zoology",
+      "source_site": "cdnsciencepub.com",
+      "title": "Oxygen extraction and jet propulsion in cephalopods",
+      "url": "https://doi.org/10.1139/z90-117",
+      "year": 1990
+    },
+    {
+      "authors": "Madan, J. J.; Wells, M. J.",
+      "database": "pubmed",
+      "source": "Journal of Experimental Biology",
+      "source_site": "pubmed.ncbi.nlm.nih.gov",
+      "title": "Cutaneous respiration in Octopus vulgaris",
+      "url": "https://doi.org/10.1242/jeb.199.11.2477",
+      "year": 1996
+    },
+    {
+      "authors": "Coates, Christopher J.; Nairn, Jacqueline",
+      "database": "elsevier",
+      "source": "Developmental and Comparative Immunology",
+      "source_site": "sciencedirect.com",
+      "title": "Diverse immune functions of hemocyanins",
+      "url": "https://doi.org/10.1016/j.dci.2014.01.021",
+      "year": 2014
+    },
+    {
+      "authors": "Sonner, Sofie C.; Onthank, Kirt L.",
+      "database": "pubmed",
+      "source": "Proceedings of the National Academy of Sciences",
+      "source_site": "pnas.org",
+      "title": "High energetic cost of color change in octopuses",
+      "url": "https://doi.org/10.1073/pnas.2408386121",
+      "year": 2024
+    },
+    {
+      "authors": "Davies, James G.; Platts, James A.; Young, Mark T.; Menzies, Georgina E.",
+      "database": "royal society of chemistry",
+      "source": "RSC Advances",
+      "source_site": "pubs.rsc.org",
+      "title": "Increased functional unit flexibility and solvent accessibility favours oxygen capture in molluscan hemocyanin",
+      "url": "https://doi.org/10.1039/d5ra03248b",
+      "year": 2025
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "An octopus carries three hearts, yet its fastest escape temporarily silences the largest pump. Two branchial hearts push oxygen-poor blood through the gills, one beside each respiratory surface. The systemic heart then receives oxygen-rich blood and drives it toward arms, brain, mantle and viscera [1]. This arrangement looks redundant until pressure losses across fine gill vessels are considered. A pump before the gills and another after them divide a difficult hydraulic task. The puzzle is why such an elaborate circulation fails precisely during jet swimming.\n\nClassic recordings from freely moving common octopuses gave the problem sharp empirical edges. Mean aortic pressure, pulse amplitude and blood flow roughly doubled when animals moved about [1]. Heartbeat frequency changed little, so increased stroke volume supplied most extra cardiac output. Jet propulsion, however, was accompanied by cardiac arrest rather than a further rise. Mantle pressure apparently prevented venous blood from returning against the squeeze. The same study estimated a sustainable oxygen debt near 22 millilitres per kilogram [1].\n\nPopular accounts often compress those findings into a memorable sentence about three hearts. Compression hides the denominator that decides whether a claim is biologically meaningful. A pause lasting thirteen seconds sounds trivial when judged against a clock. The same pause becomes decisive when distance, speed and oxygen debt share one ledger. Conversely, crawling looks slow beside a jet, yet it may win over ten metres. This article therefore asks a narrower question with a checkable answer. Which transport mode delivers distance without exhausting a small oxygen credit?\n\nThe problem matters because levels of biological organization meet inside one behaviour. Molecules of copper-bearing hemocyanin set how much oxygen each litre of blood carries. Organs divide pumping between gill and body circuits under changing pressure. The whole animal chooses between arm crawling and mantle jetting in a habitat. A school explanation that stops at counting hearts misses those interactions. An audit that follows oxygen from pigment to movement keeps them connected.\n\nEarlier pressure recordings in a large Pacific octopus established the two-circuit layout. Johansen and Martin measured aorta, branchial vessels and vena cava in unrestrained animals [2]. Their traces showed substantial pressures before and after the gills. They also showed coordination rather than three independent pumps beating at random. Later synthesis described the system as an engineering triumph over molluscan constraints [3]. Accessory pumps, pulsatile veins and high systemic pressure compensate for dissolved pigment.\n\nThat compensation has a ceiling, and the ceiling shapes ordinary octopus behaviour. Crawling keeps mantle pressure moderate enough for venous return to continue. Jetting converts the mantle cavity into a pressure vessel for thrust. The pressure that expels water also opposes refilling of the hearts. Escape therefore spends stored oxygen and creates a debt for later repayment. A short burst can still be worth that price when a predator strikes.\n\nThe contribution here is novel in framing, not in claiming new animal measurements. A new model separates oxygen demand, oxygen delivery, net debt rate and distance. It then tests how sensitive the verdict is to budget, demand and speed. Declared invented composite values make the arithmetic transparent for teaching and criticism. Published anchors prevent the composite from floating free of known physiology. Readers can replace any assumption and immediately see which conclusion survives.\n\nThree cautions govern every number that follows in this theoretical audit. First, species, temperature, body mass and motivation alter real octopus performance. Second, cardiac arrest during forceful jetting need not describe every gentle swim. Third, oxygen debt is a useful accounting device, not a literal bank account. Anaerobic metabolites, acid-base shifts and tissue stores complicate repayment in living animals. The ledger is nevertheless valuable because it exposes inconsistent popular claims quickly.\n\nA benthic octopus spends much of its life solving local problems at walking pace. It probes crevices, tastes surfaces with arm suckers and manipulates shells or stones. Camouflage, posture and patience often matter more than outright speed. Jetting interrupts that measured existence with a brief, violent relocation. The contrast between routine exploration and emergency escape frames the audit. Physiology must fund both behaviours from the same oxygen income [1].\n\nTextbooks sometimes present closed circulation as an unqualified advance over open systems. Pressure, directed flow and regional control certainly expand aerobic possibilities. Yet every pump placement creates vulnerabilities when surrounding pressures change. The mantle is simultaneously respiratory bellows, protective cavity and jet engine. Coupling those functions saves anatomical complexity while creating operational conflict. Evolution often produces such compromises rather than isolated optimal parts [3].\n\nThe question also exposes how easily units can mislead biological interpretation. Twenty-two millilitres per kilogram sounds generous beside resting demand. It equals twenty-two minutes of resting oxygen use in the composite. During a jet, however, net debt rises almost one hundred times faster. Context transforms an apparently large reserve into a few seconds of escape. Denominators and rates must therefore travel with every quoted quantity [1].\n\nDistance gives the animal-centred denominator that time alone cannot provide. A predator does not care whether escape lasted thirteen or twenty seconds. It cares whether prey reached a crevice, crossed a boundary or vanished. Likewise, a foraging octopus gains food by covering ground between shelters. Per-metre cost connects physiology to those ecological outcomes directly. That connection is the central reason for constructing the ledger.\n\nThe audit follows the catalogue theme of life organized across interacting levels. Pigment molecules, gill surfaces, hearts, mantle muscles and behaviour form one chain. Environmental temperature and oxygen availability set boundary conditions for that chain. A change at any level can alter the distance available during escape. Systems thinking becomes concrete when each link carries a measurable rate. The octopus offers an unusually vivid example for secondary-school biology."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "Cephalopod circulation is closed, meaning blood remains inside vessels through most of its circuit. Venous blood collects from tissues and reaches the paired branchial hearts. Each branchial heart drives blood through one gill, where oxygen loading occurs. Efferent branchial vessels then carry oxygenated blood toward the systemic heart. Its ventricle ejects blood into arteries supplying the body. This serial arrangement restores pressure after the resistance of gill lamellae [2][3].\n\nThe systemic heart is therefore not a spare copy of the branchial pumps. It handles oxygenated blood and supports the high-pressure body circuit. Branchial hearts handle venous blood and protect flow through delicate respiratory surfaces. Contractile veins assist return, especially where gravity and posture would otherwise matter. Nervous control coordinates filling, ejection and redistribution during activity. When filling fails, a stronger ventricle alone cannot create output from nothing.\n\nHemocyanin explains both the blue colour and part of the transport constraint. Oxygen binds between two copper atoms in each functional unit of the protein. Oxygenated hemocyanin appears blue, while deoxygenated hemocyanin is much paler. Unlike haemoglobin, hemocyanin normally floats dissolved in plasma rather than inside cells. Raising its concentration increases viscosity and colloidal osmotic pressure. Cephalopod blood consequently carries less oxygen per volume than many vertebrate bloods [3][4].\n\nTemperature changes how readily hemocyanin loads and unloads its oxygen cargo. Antarctic octopods combine high pigment concentration with altered binding properties in cold water [4]. Warm-water species face different trade-offs as metabolic demand rises with temperature. Binding affinity that helps loading at the gill can hinder release in tissues. Acidification during activity can assist unloading through Bohr-type effects. Pigment chemistry thus links climate, habitat depth and sustainable activity.\n\nExperimental work on Antarctic and temperate octopods illustrates that linkage clearly. Oellermann and colleagues compared haemocyanin function across climatic regions and species [4]. The Antarctic animal unloaded poorly near zero degrees despite compensating concentration. Warmer conditions allowed much greater fractional release from its pigment. Zielinski and colleagues likewise found unusual thermal sensitivity in an Antarctic cephalopod [5]. Cold adaptation is therefore a negotiated settlement, not a simple improvement.\n\nOxygen demand also varies with mass, temperature, feeding state and spontaneous activity. Katsanevakis and colleagues modelled routine consumption in common octopuses across sizes and temperatures [6]. Their equations remind readers that a single resting rate cannot describe every octopus. A digesting animal in a den differs from a hungry animal crossing sand. Night activity can dominate daily expenditure even when daytime observations look quiet. Any ledger must declare its state instead of pretending to be universal.\n\nCrawling has a measured locomotor cost that anchors the sustainable side of comparison. Wells and colleagues forced octopuses to walk in an annular respirometer [7]. They reported about 253 millilitres of oxygen per kilogram per kilometre. Their animals travelled near 0.34 kilometres per hour at twenty-two degrees. Maximum uptake during crawling reached roughly 2.4 times routine uptake. A modest debt near nineteen millilitres per kilogram could also accumulate [7].\n\nVentilation creates another coupling between breathing and jet propulsion in cephalopods. The mantle moves water across gills during ordinary respiratory pumping. A jet uses a much larger and faster expulsion through the funnel. Wells argued that octopuses minimise ventilatory volume and extract oxygen efficiently [8]. Extraction fractions around thirty-five to fifty percent were reported for Octopus. High extraction suits a benthic animal that usually crawls rather than cruises.\n\nSkin provides a supplementary route that simple gill-only diagrams often omit. Madan and Wells measured substantial oxygen uptake across octopus skin [9]. They estimated that cutaneous uptake might satisfy about forty-one percent at rest. During exercise, the proportional contribution could fall near thirty-three percent. Boundary layers, posture and exposed surface strongly influence those estimates. Skin uptake may soften a pause, but it cannot replace systemic distribution.\n\nHemocyanin also participates in immune defence beyond its respiratory role. Coates and Nairn reviewed phenoloxidase-like activity and antimicrobial fragments from hemocyanins [10]. That multifunctionality warns against treating pigment concentration as a single-purpose dial. More pigment could affect viscosity, immunity, osmotic balance and oxygen capacity together. Evolution negotiates those coupled effects across the whole organism. The present ledger isolates transport while acknowledging the wider biological context.\n\nGill structure imposes resistance because exchange requires enormous surface area in limited space. Thin lamellae shorten diffusion distances between seawater and blood. Narrow blood channels increase friction as hemocyanin-rich plasma moves through them. Branchial hearts supply pressure specifically for that respiratory bottleneck [2]. Without them, systemic pressure would be spent before reaching body tissues. Their placement is thus a hydraulic necessity, not decorative duplication.\n\nSystemic arteries must then distribute blood across a soft, deformable body. Arms bend, twist and compress vessels during crawling and prey handling. The mantle changes shape with every respiratory cycle. Elastic vessel walls can smooth pulses between heartbeats. Regional resistance changes as muscles recruit during activity. Control systems must protect brain and viscera while supplying working arms [3].\n\nVenous return is the quiet half of circulation that popular diagrams neglect. Blood ejected by the systemic heart must eventually refill the branchial hearts. Low-pressure veins are vulnerable to external compression inside the mantle. Peristaltic contractions of great veins help move blood centrally. During jetting, mantle pressure overwhelms those modest return forces [1]. Output fails because input fails, even if cardiac muscle remains capable.\n\nOxygen content difference between arterial and venous blood has limited scope. Tissues already extract a large fraction of delivered oxygen at rest. Exercise therefore requires greater flow rather than simply deeper extraction. Wells and colleagues drew exactly that conclusion from aortic recordings [1]. Stroke volume rose while heartbeat frequency changed comparatively little. The systemic heart works harder per beat during ordinary movement.\n\nHemocyanin concentration cannot rise indefinitely to solve delivery limits. Dissolved protein increases plasma viscosity, raising the work of every pump. Osmotic effects also constrain how much pigment blood can contain. Packaging pigment inside cells, as vertebrates do, avoids some costs. Cephalopods instead evolved high pressures, accessory pumps and efficient extraction [3][8]. Their solution is impressive precisely because the starting material is constrained.\n\nEnvironmental oxygen adds another boundary that laboratory ledgers can overlook. Warm, stagnant water may contain less dissolved oxygen than cool, mixed water. Octopuses can increase ventilation stroke volume as oxygen tension falls. Regulation eventually fails when environmental supply becomes too low. A jet begun in hypoxic water would create debt under worse repayment conditions. Habitat quality therefore influences escape capacity before any predator appears [6][8].\n\nNeural control adds timing to the hydraulic arrangement described above. Heartbeat can pause during startle, feeding changes or mantle hyperinflation. Such pauses show that circulation is regulated, not mechanically constant. Yet regulation has limits when venous filling is physically obstructed. Distinguishing controlled pauses from pressure-forced arrest matters for interpretation [1][3]. A single observation of stillness cannot identify its cause alone."
+    },
+    {
+      "title": "Approach",
+      "text": "The method is a theoretical audit with declared invented composite values. No animal was handled, observed, sampled or exposed to any experimental procedure. Published studies supply anchors for debt, crawling cost, extraction and skin uptake. Invented values fill only the gaps needed for a transparent comparison. Each invented value is labelled composite where it first enters the argument. Sensitivity cases then show whether conclusions depend on fragile assumptions.\n\nThe composite animal has a mass of exactly one kilogram for arithmetic clarity. Its resting oxygen demand is set at sixty millilitres per kilogram per hour. That equals one millilitre per kilogram per minute at rest. The value sits within a plausible routine range for a warm-water octopus [6]. It is not presented as a measurement of any named individual. Changing mass would require new scaling rather than simple proportional multiplication.\n\nCrawling speed is set at 0.34 kilometres per hour from respirometer work [7]. That speed equals 340 metres per hour, or about 5.67 metres per minute. Incremental locomotor cost is 253 millilitres per kilogram per kilometre [7]. Multiplying cost by speed gives 86.02 millilitres per kilogram per hour. Adding resting demand gives total crawling demand of 146.02 units hourly. The ratio to resting demand is about 2.43, matching reported scope.\n\nDelivery during crawling is assumed sufficient to meet total demand continuously. That assumption follows the observed doubling of flow during movement [1]. It does not mean every crawl is fully aerobic in nature. Steep climbs, prey struggles and repeated starts could add anaerobic components. The base case deliberately gives crawling its sustainable, well-perfused form. A hostile sensitivity case later asks what happens if delivery falls short.\n\nJetting speed in the composite is an invented 0.50 metres per second. That equals thirty metres per minute, roughly five times crawling speed. Jet oxygen demand is an invented 100 millilitres per kilogram per minute. The figure represents intense mantle work, not a directly measured metabolic rate. Residual delivery during the systemic pause is set at one unit per minute. Skin uptake and stored oxygenated blood justify a small nonzero allowance [9].\n\nNet debt rate is demand minus residual delivery during the pause. The base jet therefore accumulates ninety-nine millilitres per kilogram each minute. Dividing by sixty gives 1.65 millilitres per kilogram per second. Dividing again by speed gives 3.30 millilitres per kilogram per metre. The debt budget is twenty-two millilitres per kilogram from published work [1]. Maximum jet distance is budget divided by debt per metre.\n\nRecovery is modelled as repayment from a declared surplus oxygen uptake. The composite can take up sixty millilitres per kilogram per hour above rest. That surplus equals one millilitre per kilogram per minute. Repaying a full twenty-two unit debt would require twenty-two minutes. Real repayment may be faster, slower or incomplete between repeated escapes. The recovery row exists to prevent debt from disappearing from the story.\n\nFour denominators are compared throughout the Development and Discussion section. Per-minute accounting highlights how violent jet demand appears during the pause. Per-metre accounting asks what distance the animal buys with its credit. Per-burst accounting reveals whether a ten-metre escape fits the budget. Per-hour accounting exposes recovery time hidden behind a few seconds of motion. A claim can sound true under one denominator and false under another.\n\nCriteria for accepting a conclusion were fixed before sensitivity cases were examined. A mode is sustainable only if delivery meets demand without growing debt. A burst is feasible only if accumulated debt stays within budget. A result is robust only if its direction survives plausible parameter changes. Exact distances are treated as illustrations, never as species-wide constants. This protocol separates arithmetic certainty from biological uncertainty throughout the audit.\n\nAnchor selection favoured measurements made in freely moving or exercising animals. Anaesthetised preparations can reveal mechanisms while distorting behaviour and pressures. The debt and cardiac-arrest anchors come from unrestrained common octopuses [1]. Crawling cost comes from respirometry during enforced but sustained walking [7]. Skin uptake estimates combine excised tissue with intact-animal reasoning [9]. Each anchor carries uncertainty that the sensitivity analysis acknowledges.\n\nInvented values were chosen to be round, visible and biologically discussable. Jet demand of one hundred units per minute is deliberately stark. It represents mantle work far above sustainable aerobic delivery. Residual delivery of one unit prevents an unrealistic claim of absolute zero. Skin uptake, stored blood oxygen and local diffusion justify that allowance [9]. Readers who prefer other values can substitute them into identical equations.\n\nArithmetic uses millilitres of oxygen per kilogram throughout the comparison. That unit matches the published debt and crawling-cost anchors. Hourly rates describe rest, crawling and recovery states. Per-minute and per-second rates describe the brief jetting state. Conversions are shown explicitly so unit changes cannot hide magnitude changes. No hidden spreadsheet or proprietary model is required for verification.\n\nThe base case excludes digestion, reproduction, injury and chromatophore activation. Those exclusions are simplifications, not claims that such costs are absent. Feeding can raise oxygen consumption for many hours after a meal [6]. Colour change can rival resting metabolism when fully activated [11]. Adding either term would shorten sustainable activity or delay recovery. The base ledger therefore gives jetting a comparatively generous hearing.\n\nComparison cases were also checked for internal dimensional consistency. Speed multiplied by time must return the distance being discussed. Debt rate multiplied by time must return accumulated oxygen debt. Debt per metre multiplied by distance must return the same debt. Recovery surplus multiplied by time must return the amount repaid. These cross-checks catch arithmetic slips before biological interpretation begins.\n\nThe audit also records what would count as a failed prediction. If measured jet debt per metre were far below 3.30 units, distance would expand. If crawling delivery repeatedly failed, crawling would accumulate debt as well. If recovery surplus were much larger, repeated jets would become cheaper. Those alternatives are stated before interpretation to avoid moving goalposts. Transparent failure conditions distinguish an audit from a persuasive story."
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "The first result is that crawling wins the ten-metre comparison by a wide margin. Ten metres at 340 metres per hour requires about 1.76 minutes. Incremental locomotor oxygen equals 253 multiplied by 0.010 kilometres. That product is 2.53 millilitres per kilogram above resting demand. Total oxygen use, including rest, is 146.02 multiplied by ten over 340. The total equals approximately 4.29 millilitres per kilogram [7].\n\nJetting covers ten metres much faster but buys distance with unsustainable debt. At 0.50 metres per second, ten metres requires twenty seconds. Net debt accumulates at 1.65 millilitres per kilogram per second. Twenty seconds therefore creates thirty-three millilitres per kilogram of debt. That exceeds the twenty-two unit budget by eleven units. The excess is exactly one half of the available budget [1].\n\nMaximum feasible jet distance follows directly from the per-metre debt rate. Twenty-two divided by 3.30 gives approximately 6.67 metres. Time to reach that point is twenty-two divided by 1.65. The resulting burst lasts about 13.3 seconds in the composite. Those figures echo the published warning about only a few metres [1]. They should not be read as a universal limit for every octopus.\n\nSpeed alone gives the opposite impression from the oxygen ledger. Jetting moves about 5.3 times faster than the composite crawl. A predator encounter may reward that speed more than energetic efficiency. Six metres can separate an octopus from a beak, jaw or net. The audit therefore does not call jetting useless or poorly designed. It identifies jetting as emergency transport purchased with scarce credit.\n\nThe paused systemic heart is central to that purchase price. During crawling, doubled flow can support working arm and mantle muscles [1]. During jetting, mantle pressure blocks venous return and filling collapses. Oxygen already in tissues and blood must cover the brief effort. Branchial pumping cannot distribute oxygen if systemic ejection has stopped. Skin uptake may help locally, yet it cannot perfuse the whole body [9].\n\nA common misconception says the heart stops to save energy during swimming. The evidence points instead to a mechanical filling problem under pressure. Wells and colleagues linked arrest to gradients opposing venous return [1]. Saving cardiac work would be a strange strategy during maximal escape. The heart pause is better interpreted as a constraint than a chosen economy. Behaviour then evolves around the constraint through crawling and short jets.\n\nSensitivity analysis shows which assumptions control the maximum distance. Halving the debt budget to eleven units halves distance to 3.33 metres. Raising the budget to thirty-three units extends distance to ten metres. Reducing net debt rate to sixty-six units per minute also reaches ten metres. Increasing net debt rate to 132 units shortens distance to five metres. Distance is therefore proportional to budget and inversely proportional to debt rate.\n\nSpeed changes distance without changing the time needed to exhaust credit. At 0.25 metres per second, the same 13.3 seconds covers 3.33 metres. At 1.00 metre per second, it covers about 13.3 metres. Faster jetting probably raises demand, so speed cannot be varied freely. The sensitivity row isolates geometry rather than predicting a real faster animal. Honest modelling must state when variables are artificially uncoupled.\n\nTemperature could shift both demand and hemocyanin unloading in opposing directions. Warmer water generally raises metabolic demand in an ectothermic octopus [6]. Warmer pigment may release oxygen more readily in some species [4][5]. Colder water lowers demand but can impair unloading from hemocyanin. Antarctic compensation raises pigment concentration and alters binding properties [4]. No single temperature slogan captures the resulting activity window.\n\nBody size creates another reason to avoid universal distance claims. Mass-specific metabolic rate usually declines as animals grow larger. Mantle volume, arm length, blood volume and predator context also change. A juvenile escaping across sand faces different geometry from a large adult. The one-kilogram composite is a teaching instrument with visible assumptions. Field prediction would require species-specific measurements under relevant conditions.\n\nRecent work on skin colour change adds a competing oxygen expense. Sonner and Onthank found chromatophore activation nearly as costly as resting metabolism [11]. Camouflage during crawling or recovery could therefore consume substantial oxygen. An octopus hiding after a jet may still pay heavily for concealment. Recovery is not simply motionless waiting with all systems idle. The ledger could be extended by adding a chromatophore demand term.\n\nMolecular studies continue to refine how hemocyanin captures and releases oxygen. Davies and colleagues modelled flexibility and solvent access in molluscan hemocyanin [12]. Their work suggests that protein motion helps regulate oxygen entry. Such mechanisms operate far below the level of hearts and behaviour. Yet they influence the same delivery chain that limits a jet. Levels of organization are connected by rates, not merely by diagrams.\n\nThe comparison also clarifies why extraction efficiency matters before activity begins. An octopus extracting much oxygen from a slow ventilatory stream saves pumping work [8]. That economy suits benthic life, ambush hunting and arm-based exploration. Squid specialising in cruising solve the ventilation problem differently. Neither design is globally superior outside its ecological setting. The octopus ledger reflects a benthic predator with emergency jet capacity.\n\nSeveral findings would falsify or revise the composite conclusion. Direct measurements could show much lower jet demand than assumed here. Venous return might persist during moderate jets in some species. Debt capacity might exceed twenty-two units under particular temperatures. Skin uptake might contribute more during vigorous water flow than allowed. Each possibility changes parameters, but the accounting structure remains useful.\n\nPer-hour accounting reveals another hidden cost behind the brief jet. A full debt requires twenty-two minutes of surplus uptake in the composite. During recovery, the animal may hide rather than forage or explore. Lost feeding time is an ecological cost beyond oxygen molecules themselves. Repeated disturbance could keep an octopus in chronic repayment. Aquarium handling and fisheries capture may impose similar repeated emergencies.\n\nCrawling also permits continuous sensory sampling while the animal moves. Arms contact substrate, detect chemical cues and test potential shelter. A jet sacrifices that information for rapid displacement through open water. The oxygen ledger therefore aligns with an information ledger. Slow movement gathers data and oxygen simultaneously. Fast movement spends both certainty and physiological credit at once.\n\nPredator geometry can nevertheless make a short jet overwhelmingly worthwhile. Six metres may place rock, kelp or darkness between hunter and prey. Ink, posture change and arm autotomy can further alter pursuit outcomes. Natural selection evaluates survival probability, not energetic elegance alone. A costly escape that works once can outweigh many economical crawls. The audit explains rationing, not avoidance, of jet propulsion.\n\nRepeated jets present a harder problem than a single escape burst. A second jet begun before repayment starts with a smaller remaining budget. If half the debt remains, only eleven units of credit are available. Maximum distance then falls from 6.67 to about 3.33 metres. Behavioural pauses between bursts are therefore physiologically meaningful. Apparent hesitation may reflect repayment rather than indecision.\n\nCrawling after a jet could either help or hinder recovery. Gentle movement maintains water flow over skin and gills. It also adds locomotor demand that competes with debt repayment. Remaining hidden reduces demand but may limit ventilation in a confined den. Optimal recovery depends on shelter geometry and predator persistence. The composite recovery row simplifies that behavioural negotiation.\n\nComparisons with squid sharpen the ecological interpretation of octopus design. Squid specialised for cruising move large ventilatory volumes with lower extraction [8]. Their mantle and circulation support sustained jet swimming more effectively. Octopuses extract oxygen efficiently from smaller ventilatory volumes. That specialisation suits benthic crawling, ambush and exploration. Different cephalopod lifestyles produce different settlements with the same basic anatomy.\n\nComparisons with fish show why pigment packaging matters for endurance. Fish haemoglobin inside red cells carries more oxygen per blood volume. Their single heart receives blood after gill pressure losses, yet delivery remains effective. Octopuses compensate with three hearts, high pressure and pulsatile veins [3]. Compensation narrows the gap without erasing the underlying constraint. Jetting exposes the remaining gap under extreme mantle pressure.\n\nThe ledger also warns against averaging activity over an entire day. A daily mean could hide a thirteen-second interval that determines survival. Conversely, a dramatic jet could hide hours of economical crawling. Time budgets and oxygen budgets need matching temporal resolution. Behavioural categories should separate rest, crawl, jet and recovery. Otherwise, physiologically opposite states cancel inside a misleading average [6][7].\n\nUncertainty in jet demand is the largest weakness of the composite. Direct respirometry during brief jets is technically difficult to interpret. Oxygen uptake measured afterward mixes repayment with ongoing metabolism. Muscle metabolites could provide an independent estimate of anaerobic work. Implanted flow probes could refine delivery during the pause. Those measurements would turn teaching assumptions into species-specific parameters.\n\nDespite that uncertainty, the qualitative verdict is difficult to reverse. Jet demand would need to fall dramatically for ten metres to fit. Net debt rate must drop from ninety-nine to sixty-six units per minute. Alternatively, debt budget must rise from twenty-two to thirty-three units. Either change is possible in principle but requires evidence. Until such evidence arrives, short-burst rationing remains the supported interpretation [1].\n\nAquarium enrichment could use the ledger without turning it into a rulebook. Shelter spacing, current, temperature and disturbance frequency all affect oxygen budgets. An animal forced to jet repeatedly may need longer undisturbed recovery. Providing nearby refuges reduces the distance each escape must cover. Welfare assessment should therefore observe behaviour after disturbance, not only during it. Physiology gives keepers a reason to protect quiet intervals [6][11].\n\nFisheries handling raises a related concern outside controlled aquaria. Capture, crowding and air exposure can impose oxygen debt before release. An octopus returned to water may still face predators while repaying. Survival measured at release could overstate survival hours later. Ledger thinking encourages follow-up beyond the moment of obvious stress. That lesson applies broadly to catch-and-release practice across taxa."
+    },
+    {
+      "title": "Conclusion",
+      "text": "The objective was to audit the octopus systemic heart pause with explicit denominators. The method compared resting, crawling, jetting and recovery in a declared composite. Published anchors supplied debt, crawling cost, extraction and skin uptake values. Invented jet demand and speed were stated rather than hidden inside prose. That transparency lets readers recalculate, challenge and improve every result.\n\nThe main result is a clear separation between speed and sustainability. Crawling ten metres costs about 4.29 millilitres of oxygen per kilogram. Jetting ten metres would create about thirty-three units of debt. The declared budget is twenty-two, so the feasible burst is 6.67 metres. A thirteen-second pause is short on a clock but long in oxygen accounting.\n\nThe conclusion is not that three hearts represent failed design. Branchial and systemic pumps solve pressure problems created by gills and dissolved hemocyanin [2][3]. Their arrangement supports an active benthic predator with remarkable behaviour. The weakness appears when mantle pressure blocks venous return during jetting [1]. Emergency speed is therefore rationed by oxygen credit and recovery time.\n\nFor teaching, the per-metre ledger prevents two opposite misunderstandings. Students should not imagine that a paused heart makes jetting impossible. Neither should they imagine that three hearts grant unlimited swimming endurance. Distance, debt rate, budget and recovery must appear together. That habit transfers to fish, birds, mammals and human exercise physiology.\n\nFuture work could replace composite jet demand with species-specific measurements. Simultaneous pressure, flow, oxygen and metabolite records would test the ledger directly. Temperature, mass, chromatophore activity and repeated bursts deserve separate terms [6][11]. Molecular hemocyanin properties could refine delivery during recovery [4][12]. Until then, the audit offers a bounded explanation rather than a universal constant.\n\nAn octopus crawls because its circulation can pay as it goes. It jets because survival sometimes requires spending before repayment is possible. The systemic heart pause marks the boundary between those two economies. Blue hemocyanin, three hearts and eight arms belong in one explanation. Counting organs starts the story, but following oxygen finishes it.\n\nThe systemic heart pause should be taught as a pressure-and-filling event. It is not evidence that octopuses switch off circulation to save energy. Mantle contraction creates thrust while obstructing venous return to the hearts [1]. That mechanical coupling explains why escape distance is rationed so tightly. Mechanism and arithmetic reinforce each other in the final account.\n\nCrawling emerges as the octopus solution for sustainable transport. It keeps circulation running, gathers sensory information and costs little per metre. Jetting remains the solution for immediate survival under attack. Recovery then restores the oxygen credit spent during those seconds. Behavioural choice reflects state, context and remaining physiological budget.\n\nHemocyanin sets the background constraint for every one of those choices. Copper-based pigment carries oxygen, colours the blood and supports immune functions [10]. Its dissolved state limits capacity and demands compensating pumps. Temperature and molecular flexibility alter loading and unloading rates [4][12]. Blue blood is therefore part of the transport equation, not a curiosity.\n\nThe declared composite should be reused only with its assumptions attached. Changing species, temperature, mass or motivation requires new parameter values. The equations, however, provide a durable framework for asking better questions. Students can test claims by inserting measured values and checking units. That practice is the broader scientific contribution of this audit.\n\nThree hearts do not grant an octopus unlimited speed or endurance. They organise pressure across gills and body with remarkable effectiveness. When the mantle becomes a jet engine, filling of those hearts falters. Oxygen debt then converts a few seconds into a strict distance budget. The paused pump is where anatomy, chemistry and behaviour meet."
+    }
+  ],
+  "slug": "octopus-systemic-heart-pause-swimming-crawling-oxygen-ledger-audit",
+  "tables": [
+    {
+      "caption": "Declared invented composite oxygen ledger for a one-kilogram octopus. Crawling speed and incremental cost and the debt budget are published anchors; jet demand, jet speed, residual delivery and recovery surplus are invented teaching values, not measurements of any real animal.",
+      "rows": [
+        [
+          "State",
+          "Speed",
+          "Oxygen demand",
+          "Delivery",
+          "Net debt rate",
+          "Ten-metre outcome"
+        ],
+        [
+          "Resting",
+          "0 m/min",
+          "60 ml/kg/h",
+          "60 ml/kg/h",
+          "0 ml/kg/min",
+          "No distance travelled"
+        ],
+        [
+          "Crawling",
+          "5.67 m/min",
+          "146.02 ml/kg/h",
+          "146.02 ml/kg/h",
+          "0 ml/kg/min",
+          "4.29 ml/kg total in 1.76 min"
+        ],
+        [
+          "Jetting",
+          "30 m/min",
+          "100 ml/kg/min",
+          "1 ml/kg/min residual",
+          "99 ml/kg/min",
+          "33 ml/kg debt in 20 s"
+        ],
+        [
+          "Recovery",
+          "0 m/min",
+          "60 ml/kg/h at rest",
+          "120 ml/kg/h uptake",
+          "-1 ml/kg/min repayment",
+          "22 ml/kg repaid in 22 min"
+        ]
+      ],
+      "source": "Declared invented composite calculations stated in the Approach section, anchored in references [1] and [7]"
+    },
+    {
+      "caption": "Declared invented composite sensitivity ledger for maximum jet distance. Each row changes one parameter from the base case of 22 ml/kg budget, 99 ml/kg/min net debt rate and 0.50 m/s speed. Values are teaching calculations, not field observations.",
+      "rows": [
+        [
+          "Case",
+          "Budget (ml/kg)",
+          "Net debt rate (ml/kg/min)",
+          "Speed (m/s)",
+          "Burst time (s)",
+          "Maximum distance (m)"
+        ],
+        [
+          "Base case",
+          "22",
+          "99",
+          "0.50",
+          "13.3",
+          "6.67"
+        ],
+        [
+          "Half budget",
+          "11",
+          "99",
+          "0.50",
+          "6.7",
+          "3.33"
+        ],
+        [
+          "Larger budget",
+          "33",
+          "99",
+          "0.50",
+          "20.0",
+          "10.00"
+        ],
+        [
+          "Lower net debt rate",
+          "22",
+          "66",
+          "0.50",
+          "20.0",
+          "10.00"
+        ],
+        [
+          "Higher net debt rate",
+          "22",
+          "132",
+          "0.50",
+          "10.0",
+          "5.00"
+        ],
+        [
+          "Slower jet, same debt rate",
+          "22",
+          "99",
+          "0.25",
+          "13.3",
+          "3.33"
+        ],
+        [
+          "Faster jet, same debt rate",
+          "22",
+          "99",
+          "1.00",
+          "13.3",
+          "13.33"
+        ]
+      ],
+      "source": "Declared invented composite calculations stated in the Approach section"
+    }
+  ],
+  "title": "The Paused Pump: A Per-Metre Oxygen Ledger for Octopus Jetting Versus Crawling"
+}
