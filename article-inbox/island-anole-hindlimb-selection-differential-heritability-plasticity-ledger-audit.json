@@ -1,0 +1,277 @@
+{
+  "abstract": "The objective of this article is to audit claims that island anole hindlimbs become shorter or longer within only a few generations. The method is a theoretical ledger that separates survivor bias, inherited response, developmental plasticity, sampling noise and changing sample composition. Declared invented composite values make every step recalculable, while published island lizard studies supply the biological setting. The results show that a strong selection differential can coexist with a modest evolutionary response when heritability is low or selection reverses. They also show that perch-driven plasticity and a changed sex ratio can imitate inherited change in a simple before-and-after mean. Therefore, the conclusion is that rapid hindlimb change should be reported as a partitioned ledger, not as one dramatic difference. This novel contribution offers a new framework for reading island lizard evolution without confusing selection, plasticity and inheritance. Island anole hindlimb length, perch diameter, natural selection, heritability and phenotypic plasticity are treated as distinct quantities throughout. The audit therefore distinguishes a rapid phenotypic shift from a demonstrated evolutionary response across generations.",
+  "article_type": "theoretical",
+  "author": "Paulo Sérgio de Andrade",
+  "bncc": "EM13CNT201",
+  "classification": [
+    "Biology"
+  ],
+  "declarations": {
+    "ai_use": "Artificial intelligence tools assisted with drafting, arithmetic checking and formatting under the author's direction; the author reviewed and takes responsibility for the final text.",
+    "author_contributions": "The author conceived the audit, reviewed the literature, built the declared invented composite calculations and wrote the article.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All published sources used are cited in the reference list and are publicly available; the declared invented composite values are fully stated in the text, tables and equations.",
+    "ethics": "No human participants, animals, field sites or personal data were involved in this article; it is a theoretical literature audit, and its numerical scenarios are declared invented composites for teaching, not measurements of any real island, lizard population or storm.",
+    "funding": "No external funding was received for this article.",
+    "license": "CC BY 4.0"
+  },
+  "discipline": "Biology",
+  "equations": [
+    "Selection differential S = survivor mean - initial mean; broad perch: S = 103.2 - 100 = +3.2",
+    "Standardised selection = S / standard deviation = 3.2 / 6 = 0.53",
+    "Inherited response R = heritability x S; moderate case: R = 0.4 x 3.2 = +1.28",
+    "Observed shift = R + plasticity + residual; narrow perch: -1.04 - 0.80 - 0.16 = -2.00",
+    "Sex-composition mean = 0.65 x 104 + 0.35 x 96 = 101.2",
+    "Standard error of one mean = 6 / sqrt(40) = 0.95; difference standard error = 1.34",
+    "Reversal net response = 0.4 x (3.0 - 2.4) = +0.24"
+  ],
+  "journal": "Dragonfly Journal of Biology",
+  "keywords": [
+    "island lizard",
+    "Anolis hindlimb",
+    "perch diameter",
+    "natural selection",
+    "phenotypic plasticity",
+    "rapid evolution morphology"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-29T20:20:24Z",
+  "references": [
+    {
+      "authors": "Losos, Jonathan B.; Warheit, Kenneth I.; Schoener, Thomas W.",
+      "database": "nature",
+      "source": "Nature",
+      "source_site": "nature.com",
+      "title": "Adaptive differentiation following experimental island colonization in Anolis lizards",
+      "url": "https://doi.org/10.1038/387070a0",
+      "year": 1997
+    },
+    {
+      "authors": "Losos, Jonathan B.; Schoener, Thomas W.; Langerhans, R. Brian; Spiller, David A.",
+      "database": "science",
+      "source": "Science",
+      "source_site": "science.org",
+      "title": "Rapid temporal reversal in predator-driven natural selection",
+      "url": "https://doi.org/10.1126/science.1133584",
+      "year": 2006
+    },
+    {
+      "authors": "Donihue, Colin M.; Herrel, Anthony; Fabre, Anne-Claire; Kamath, Ambika; Geneva, Anthony J.; Schoener, Thomas W.; Kolbe, Jason J.; Losos, Jonathan B.",
+      "database": "nature",
+      "source": "Nature",
+      "source_site": "nature.com",
+      "title": "Hurricane-induced selection on the morphology of an island lizard",
+      "url": "https://doi.org/10.1038/s41586-018-0352-3",
+      "year": 2018
+    },
+    {
+      "authors": "Losos, Jonathan B.",
+      "database": "wiley",
+      "source": "Evolution",
+      "source_site": "onlinelibrary.wiley.com",
+      "title": "The evolution of form and function: morphology and locomotor performance in West Indian Anolis lizards",
+      "url": "https://doi.org/10.2307/2409282",
+      "year": 1990
+    },
+    {
+      "authors": "Losos, Jonathan B.; Irschick, Duncan J.",
+      "database": "elsevier",
+      "source": "Animal Behaviour",
+      "source_site": "sciencedirect.com",
+      "title": "The effect of perch diameter on escape behaviour of Anolis lizards: laboratory predictions and field tests",
+      "url": "https://doi.org/10.1006/anbe.1996.0063",
+      "year": 1996
+    },
+    {
+      "authors": "Losos, Jonathan B.; Jackman, Todd R.; Larson, Allan; de Queiroz, Kevin; Rodriguez-Schettino, Lourdes",
+      "database": "science",
+      "source": "Science",
+      "source_site": "science.org",
+      "title": "Contingency and determinism in replicated adaptive radiations of island lizards",
+      "url": "https://doi.org/10.1126/science.279.5359.2115",
+      "year": 1998
+    },
+    {
+      "authors": "Losos, Jonathan B.; Creer, Douglas A.; Glossip, Danielle; Goellner, Ron; Hampton, Aaron; Roberts, Glenn; Haskell, Norman; Taylor, Peter; Ettling, Jeff",
+      "database": "wiley",
+      "source": "Evolution",
+      "source_site": "onlinelibrary.wiley.com",
+      "title": "Evolutionary implications of phenotypic plasticity in the hindlimb of the lizard Anolis sagrei",
+      "url": "https://doi.org/10.1111/j.0014-3820.2000.tb00032.x",
+      "year": 2000
+    },
+    {
+      "authors": "Kolbe, Jason J.; Losos, Jonathan B.",
+      "database": "bioone",
+      "source": "Journal of Herpetology",
+      "source_site": "bioone.org",
+      "title": "Hind-limb length plasticity in Anolis carolinensis",
+      "url": "https://doi.org/10.1670/87-05N.1",
+      "year": 2005
+    },
+    {
+      "authors": "Langford, Gabriel J.; Macedonia, Joseph M.; Bessette, Christopher W.; Matey, Jennifer L.; Raboin, Brittany A.; Schiffmacher, Ashley E.; Reynolds, Brett J.",
+      "database": "bioone",
+      "source": "Journal of Herpetology",
+      "source_site": "bioone.org",
+      "title": "Phenotypic plasticity in the relative hind-limb growth of lab-reared Anolis sagrei: replication of experimental results and a test of perch diameter preference",
+      "url": "https://doi.org/10.1670/12-198",
+      "year": 2014
+    },
+    {
+      "authors": "Stuart, Yoel E.; Campbell, Todd S.; Hohenlohe, Paul A.; Reynolds, R. Graham; Revell, Liam J.; Losos, Jonathan B.",
+      "database": "science",
+      "source": "Science",
+      "source_site": "science.org",
+      "title": "Rapid evolution of a native species following invasion by a congener",
+      "url": "https://doi.org/10.1126/science.1257008",
+      "year": 2014
+    },
+    {
+      "authors": "Donihue, Colin M.; Kowaleski, Alex M.; Losos, Jonathan B.; Algar, Adam C.; Baeckens, Simon; Buchkowski, Robert W.; Fabre, Anne-Claire; Frank, Hannah K.; Geneva, Anthony J.; Reynolds, R. Graham; Stroud, James T.; Velasco, Julian A.; Kolbe, Jason J.; Mahler, D. Luke; Herrel, Anthony",
+      "database": "pnas",
+      "source": "Proceedings of the National Academy of Sciences",
+      "source_site": "pnas.org",
+      "title": "Hurricane effects on Neotropical lizards span geographic and phylogenetic scales",
+      "url": "https://doi.org/10.1073/pnas.2000801117",
+      "year": 2020
+    },
+    {
+      "authors": "Nicholson, Daniel J.; Knell, Robert J.; Folfas, Edita; Neel, Lauren K.; Degon, Zachariah; DuBois, Madeline; Ortiz-Ross, Xochitl; Chung, Albert K.; Curlis, John David; Thurman, Timothy J.; McMillan, W. Owen; Garner, Trenton W. J.; Cox, Christian L.; Logan, Michael L.",
+      "database": "springer",
+      "source": "Evolutionary Ecology",
+      "source_site": "link.springer.com",
+      "title": "Island colonisation leads to rapid behavioural and morphological divergence in Anolis lizards",
+      "url": "https://doi.org/10.1007/s10682-023-10248-2",
+      "year": 2023
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "An island lizard can look transformed after a surprisingly short interval. Its hindlimbs may appear shorter on narrow shrubs. They may appear longer where broad trunks dominate the habitat. Such contrasts invite a simple story about rapid evolution. The story may be right, but the evidence needs careful separation. A changed mean is not automatically an inherited change. Survivors can differ from the animals that died. Juveniles can also grow differently on different perches. Samples can shift in sex, age or body size. This article audits those rival explanations with one transparent ledger. The central problem is therefore accounting, not enthusiasm. How much change belongs to selection, inheritance and development? That question guides every calculation below.\n\nExperimental island colonisation made the problem famous. Brown anoles introduced to small Bahamian islands later differed in relative hindlimb length. Their descendants matched local perch diameter in the predicted direction [1]. The result supported adaptive differentiation after colonisation. Yet a population difference alone cannot identify its mechanism. Genetic response, developmental plasticity and founder composition can push means together. They can also oppose one another and hide real selection. A careful audit must therefore name each component. It must also state what observation would separate them. Common-garden offspring test inheritance more directly. Repeated individual measurements test growth responses. Marked survivors test selection before reproduction begins.\n\nPredators add a sharper twist to the island story. When a larger predatory lizard arrived, longer hindlimbs first helped brown anoles escape. After prey shifted into vegetation, shorter hindlimbs became advantageous on narrow supports [2]. Selection thus reversed direction within a short period. This reversal matters for any few-generation claim. Adding selection across generations requires signs, not just strengths. Two strong episodes can partly cancel each other. A final mean may look modest despite intense mortality. Conversely, one episode can look dramatic before reproduction. The ledger must preserve timing and direction. Otherwise, speed becomes a headline rather than a measurement.\n\nHurricanes create another abrupt selective filter. After severe storms, surviving anoles had larger toepads and altered limb proportions [3]. Forelimbs were relatively longer, whereas hindlimbs were relatively shorter. That pattern fits clinging during violent wind. Still, a post-storm sample is not yet the next generation. It records who remained available for capture. Some animals may have died, dispersed or become harder to find. Offspring measurements are needed for evolutionary response. The distinction is elementary but often blurred in summaries. Selection describes differential survival or reproduction. Evolution requires transmitted change across generations. Keeping those verbs apart is the first audit rule.\n\nThe contribution of this article is a novel accounting framework. It treats an observed hindlimb shift as a sum of parts. Inherited response is one part. Plastic growth is another part. Sampling error and compositional change are explicit residual parts. The framework is deliberately simple enough for hand calculation. Simplicity exposes assumptions that complex models can bury. It also prevents invented numbers from masquerading as field data. Every composite value here is declared as invented. Published studies anchor mechanisms, directions and plausible contrasts. They do not supply the exact ledger values. That separation protects both teaching clarity and scientific honesty.\n\nThree common shortcuts receive special scrutiny. The first equates survivor difference with evolutionary response. The second divides a trait change by calendar years alone. The third ignores perch diameter during juvenile growth. Each shortcut can produce a confident but wrong rate. A selection differential must be multiplied by heritability. Calendar time must be converted into generations. Growth environment must be recorded beside adult morphology. Body size correction also needs explicit reporting. Relative hindlimb length can change through the denominator. A longer body can lower a ratio without shorter legs. The audit therefore tracks absolute and relative measures together.\n\nThe article proceeds from mechanism to arithmetic. Theoretical background explains ecomorphs, performance and plasticity. Approach defines the invented composite population and its rules. Development and Discussion applies the ledger to contrasting scenarios. Conclusion restates the reporting standard for rapid change. Citations appear throughout the argument. Numbers remain modest, explicit and reproducible. No new field claim is made about any real island. The aim is better inference from familiar island evidence. If the ledger seems strict, that is intentional. Extraordinary speed deserves ordinary bookkeeping, done completely.\n\nA useful analogy is a household account with several income streams. The final balance does not reveal which stream supplied the money. Wages, gifts, interest and an accounting error can produce the same total. Likewise, a hindlimb mean can rise through inheritance or development. It can rise because larger males were easier to capture. It can rise because bodies became smaller while legs stayed constant. Each route has different implications for future generations. Inherited change persists when environments are equalised. Plastic change may reverse in the next cohort. Compositional change may vanish with better sampling. The ledger keeps those futures separate from the start [1].\n\nSpeed itself also needs a denominator. A trait may change during one storm, one season or one generation. Those intervals are not interchangeable. Mortality during a storm is selection within a cohort. Offspring divergence after breeding is evolutionary response. Growth during juvenile life is developmental change. A headline saying limbs changed in weeks may describe survivors only. A headline saying limbs evolved needs transmitted change. Precision about clocks prevents category errors. It also makes studies comparable across islands and species. The same numerical shift can be fast demographically but slow genetically [3].\n\nIsland systems are valuable because perturbations are visible. Colonists encounter vegetation unlike their source habitat. Predators arrive on previously safe cays. Competitors displace residents into higher perches. Hurricanes strip vegetation and impose violent clinging demands. Each event creates a before-and-after contrast. Replication across islands can separate chance from mechanism. Yet small populations also magnify drift and founder effects. Isolation limits gene flow but increases sampling variance. The audit therefore treats islands as powerful and treacherous evidence. Their clarity comes with unusually strong confounding risks [2].\n\nA final distinction concerns adaptation itself. A trait can change rapidly without being adaptive. Drift, founder sampling and plastic stress responses can all shift means. Adaptation requires a fitness advantage in the relevant environment. Performance trials, survival data and reproductive success test that advantage. Perch diameter supplies the functional context for hindlimbs. Broad and narrow supports impose different locomotor demands. The audit therefore asks three questions in order. Did the phenotype change, what mechanism produced the change, and did the change improve fitness? Keeping those questions separate prevents circular reasoning [4]."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "Caribbean anoles form a classic adaptive radiation. Species repeatedly evolved similar ecomorphs on different islands. Trunk-ground, trunk-crown, twig and grass-bush specialists differ in body proportions. Hindlimb length is closely tied to substrate use. Longer hindlimbs favour rapid sprinting on broad surfaces. Shorter hindlimbs favour careful movement on narrow supports. Losos linked morphology with locomotor performance across West Indian anoles [4]. That functional relationship gives selection a plausible target. It does not prove that every local difference is genetic. Performance, behaviour and development intervene between habitat and morphology. The audit begins with that causal chain, not with a mean.\n\nPerch diameter changes what a limb can do. Sprint speed falls as supports become narrower. Jumping is less sensitive to the same diameter change. Anoles consequently alter escape behaviour across perch sizes [5]. This behaviour can weaken or redirect morphological selection. An animal may jump instead of running along a twig. It may choose a broader branch before fleeing. Habitat availability therefore differs from habitat actually used. Field audits should record perch diameter at capture. They should also record height, inclination and escape route. A vegetation average alone can misstate the selective surface.\n\nRepeated ecomorph evolution suggests deterministic pressures. Similar habitats on separate islands produced similar lizard forms [6]. Such replication strengthens an adaptive interpretation. It still operates over evolutionary timescales far beyond one experiment. Contemporary studies ask how quickly divergence can begin. Colonisation, predation, competition and storms supply natural perturbations. Each perturbation changes behaviour before morphology necessarily changes. Behavioural shifts expose animals to new supports. New supports then alter performance and survival. This sequence explains why selection can reverse quickly. It also explains why plastic growth may precede genetic response.\n\nPhenotypic plasticity is central to hindlimb interpretation. Hatchling brown anoles raised on broad surfaces developed relatively longer hindlimbs. Siblings raised on narrow surfaces developed relatively shorter hindlimbs [7]. The direction matched differences among natural populations. Plasticity can therefore imitate adaptive divergence. It can also help colonists survive until selection acts. Those possibilities are not mutually exclusive. A plastic response may be adaptive in its own right. It may later become genetically assimilated under persistent selection. The ledger nevertheless records it separately. Calling every adaptive phenotype evolution would erase the distinction.\n\nPlasticity is not unique to one anole species. Green anoles also showed hindlimb responses to perch size during growth [8]. The magnitude differed from brown anoles. Species, sex and habitat specialisation can modify the response. This variation warns against universal correction factors. A plasticity estimate from one species cannot simply repair another study. Reaction norms should be measured in the focal population. Split-clutch designs are especially informative. Siblings distributed across perch treatments control family background. Food, temperature and enclosure size must also match. Otherwise, nutrition or activity can mimic a perch effect.\n\nLater replication strengthened the developmental evidence. Lab-reared brown anoles on broad dowels showed greater relative hindlimb growth by fifteen weeks [9]. Early measurements did not yet reveal the treatment difference. Timing therefore matters in growth studies. Measuring too soon can miss plasticity. Measuring only adults can confuse growth with survival. Longitudinal records solve part of this problem. They follow the same juvenile through changing proportions. They also reveal whether perch choice changes with age. A single adult census cannot reconstruct that pathway.\n\nHeritability connects selection to transmitted response. In the simplest breeder equation, response equals heritability multiplied by selection differential. Narrow-sense heritability concerns additive genetic variance. It is population and environment specific. It is not a fixed property of hindlimbs. Gene flow, inbreeding and environmental variance can change it. Correlated traits can also constrain the response. Selection on toepads, body size or behaviour may drag hindlimbs along. A univariate ledger is thus a starting audit. It identifies missing quantities before multivariate modelling begins.\n\nDrift and founder effects deserve equal respect. Small island populations can change through sampling of parents. A few prolific families can shift the next mean. Colonists may already differ from the source population. Such effects can align accidentally with habitat predictions. Replication across islands reduces that ambiguity. Pedigrees or genomic relatedness can separate drift from selection. Without them, uncertainty should remain visible. The theoretical standard is therefore comparative and mechanistic. Functional prediction, replicated divergence, survivor data and offspring data should converge. One dramatic mean difference cannot carry the whole conclusion.\n\nEcomorph labels summarise repeated solutions to structural habitats. Twig anoles move cautiously among narrow terminal branches. Trunk-ground anoles sprint across broad lower surfaces. Crown specialists use higher and often smoother supports. These categories help formulate predictions about limb proportions. They should not be treated as fixed essences. Individuals move among perch types during a single day. Juveniles may occupy lower vegetation than adults. Males may display from exposed trunks while females forage elsewhere. A species average can hide this behavioural mosaic. Selection acts on actual encounters, not on labels [4].\n\nPerformance is an intermediate trait, not fitness itself. Faster sprinting may help escape one predator. It may hinder turning on a narrow branch. Longer limbs may improve stride length on trunks. They may increase exposure to wind during a hurricane. The same morphology can therefore help and harm. Fitness depends on the sequence of challenges. Behaviour can choose which challenge matters most. An anole that jumps early avoids a sprint contest. An anole that hides avoids both sprinting and jumping. Morphological selection is filtered through these decisions [5].\n\nGenetic architecture adds another layer of constraint. Hindlimb length may share developmental pathways with forelimbs and toes. Selection for clinging could alter several traits together. Selection for sprinting could change muscle mass or body size. A univariate response may then be partly indirect. Quantitative genetics represents such links with covariances. The simple ledger cannot estimate those covariances. It can flag when correlated change is plausible. Hurricane survivors differing in toepads and both limb pairs illustrate the issue [3]. Multivariate measurement is preferable whenever specimens allow it.\n\nEnvironmental maternal effects can blur generation boundaries. Egg size, yolk composition and incubation temperature affect hatchling phenotype. A storm-stressed mother may produce smaller offspring. Those offspring may differ in relative limb length without genetic change. Common-garden designs should therefore follow more than one generation when possible. Cross-fostering is difficult in wild anoles. Split clutches across controlled incubation conditions can help. Pedigree models can separate maternal from additive effects. Ignoring maternal pathways can inflate apparent heritability. It can also create a false transgenerational signal [7]."
+    },
+    {
+      "title": "Approach",
+      "text": "The approach is a theoretical audit with declared invented composite data. No animals were measured for this article. No island, population or storm is represented by the numbers. The method follows six explicit steps. First, define a relative hindlimb index with mean one hundred. Second, state its standard deviation as six index units. Third, impose contrasting selection differentials. Fourth, convert selection into response using alternative heritabilities. Fifth, add plastic growth and compositional effects. Sixth, compare the partitioned total with sampling uncertainty. Each step can be checked with elementary arithmetic.\n\nSelection criteria are stated before scenarios are compared. A broad-perch sprint scenario gives survivors a mean of 103.2. Its selection differential is therefore plus 3.2 units. A narrow-perch manoeuvre scenario gives survivors a mean of 97.4. Its differential is minus 2.6 units. A hurricane clinging scenario gives survivors a mean of 98.1. Its differential is minus 1.9 units. These values are teaching inputs, not estimates from cited studies. Their signs reflect mechanisms reported in the literature. Their magnitudes test whether conclusions survive reasonable variation.\n\nSample composition receives a separate protocol. Males are assigned an index mean of 104. Females are assigned an index mean of 96. An even sex ratio produces the baseline mean of 100. A later sample with sixty-five percent males produces 101.2. That apparent increase requires no growth or inheritance. Age classes could create a similar illusion. So could unequal capture probability across perch heights. Inclusion rules must therefore specify sex, maturity and capture method. Exclusion of juveniles must be consistent across censuses. Data tables should report subgroup counts beside pooled means.\n\nThe analysis compares four heritability values. Zero represents no additive genetic response. Values of 0.2, 0.4 and 0.6 span weak to strong transmission. They are sensitivity settings, not claimed anole estimates. Response equals heritability multiplied by the selection differential. Plasticity is then added as a separate developmental term. Broad-perch growth contributes plus 0.7 units in one scenario. Narrow-perch growth contributes minus 0.8 units in another. Residual change captures drift, migration and measurement error. This partition prevents double counting selection and growth.\n\nSource selection for the literature was thematic rather than exhaustive. Inclusion required island anoles, hindlimb morphology, perch use or rapid selection. Exclusion removed general evolution texts without the focal mechanism. Search terms combined Anolis, hindlimb, perch, plasticity, hurricane and colonisation. The review favoured experiments, replicated comparisons and transgenerational evidence. Stuart and colleagues documented larger toepads after invasion and perch shifts [10]. Donihue and colleagues later tested hurricane effects across broader scales [11]. Nicholson and colleagues examined colonisation across two generations [12]. Together, these sources discipline the scenarios without supplying invented values.\n\nUncertainty is calculated from simple sampling theory. With standard deviation six and forty animals, one mean has standard error near 0.95. Two independent means differ with standard error near 1.34. An approximate ninety-five percent interval spans plus or minus 2.63 units. With 160 animals per census, the interval narrows to about 1.31 units. These calculations assume independent, comparable samples. Clustered families or repeated captures would widen uncertainty. The audit therefore treats small shifts cautiously. Statistical significance alone cannot identify mechanism. A precise bias remains a bias.\n\nCompare-and-review rules complete the procedure. A claim of inherited rapid evolution needs offspring evidence. A claim of plasticity needs controlled growth environments. A claim of selection needs pre-selection and survivor distributions. A claim about rate needs generation time and episode timing. A claim about adaptation needs performance or fitness evidence. Failure to meet one rule does not make the observation worthless. It changes the correct label for the finding. Survivor bias, plastic divergence and evolutionary response are all interesting. Precision about which one occurred is the scientific contribution.\n\nThree evidence grades organise the audit verdicts. Grade one is a phenotypic difference between samples. Grade two adds a demonstrated selective mechanism or plastic pathway. Grade three adds transmitted offspring divergence under comparable conditions. Only grade three supports a direct claim of evolutionary response. Grade two can support adaptive phenotypic change. Grade one supports a pattern needing explanation. This grading avoids dismissing incomplete studies. It assigns each result the strongest justified label. It also identifies the next measurement that would raise the grade [10].\n\nReplication rules are equally explicit. One island can reveal a mechanism but not generality. Several islands with similar vegetation test repeatability. Islands with contrasting vegetation test directional prediction. Source populations provide the ancestral reference. Unmanipulated control islands estimate background change. Without controls, regional weather can mimic treatment effects. With controls, difference-in-differences logic becomes possible. The audit asks whether treated and control populations changed differently. It does not merely ask whether one final mean differs [1].\n\nMeasurement protocol begins before capture. Observers should record perch diameter, height and substrate type. They should note whether the animal was displaying, foraging or fleeing. Capture order can bias samples toward conspicuous males. Time of day can bias activity and perch choice. Weather can alter which animals are visible. Standardised transects reduce these risks. Repeated visits estimate detection probability. Mark-recapture data separate survival from emigration and missed detection. A survivor sample without detection modelling remains provisional [12].\n\nLaboratory growth assays require their own controls. Perch diameter should vary without changing enclosure volume. Food quantity and thermal opportunity should be equal. Siblings should be split across treatments. Observers measuring limbs should be blind to treatment. Repeated measurements should estimate observer error. Activity levels should be recorded because exercise may affect growth. Final analysis should model family as a random effect. These details decide whether plasticity is demonstrated or merely suggested [9]."
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "The first result concerns survivor bias. Broad-perch survivors average 103.2 against an initial mean of 100. The selection differential is plus 3.2 index units. Divided by the standard deviation of six, it equals 0.53 standard deviations. That is strong selection in the invented scenario. It is not yet a 3.2-unit evolutionary response. Offspring inherit only part of the parental advantage. At heritability 0.4, expected response is 1.28 units. The next generation mean becomes 101.28 before plasticity. Reporting 103.2 as the evolved mean would overstate change. The error would exceed the true response itself.\n\nHeritability sensitivity changes the conclusion materially. With no additive variance, response is zero despite strong mortality. At heritability 0.2, broad-perch response is 0.64 units. At heritability 0.6, response reaches 1.92 units. The same survivor distribution supports three different forecasts. This range is not a defect in the ledger. It reveals which missing measurement matters most. Parent-offspring regression or genomic relatedness could narrow it. Common-garden breeding could test transmitted differences directly. Until then, a single rate estimate hides a major assumption. Sensitivity tables make that assumption visible to readers.\n\nNarrow perches produce the opposite sign. Survivors average 97.4, giving a differential of minus 2.6 units. At heritability 0.4, inherited response is minus 1.04 units. Plastic growth on narrow supports adds minus 0.8 units. A residual of minus 0.16 units completes an observed shift of minus 2.0. The partition is arithmetically exact. It shows how development can deepen an inherited trend. It also shows why adult divergence may exceed genetic divergence. Removing juveniles from narrow perches could erase part of the pattern. That reversibility is diagnostic evidence, not a nuisance.\n\nThe broad-perch scenario can be partitioned similarly. Inherited response contributes plus 1.28 units at heritability 0.4. Plastic growth contributes plus 0.7 units. A residual of minus 0.18 units gives an observed increase of 1.8. Selection was strong, yet the observed generational shift is smaller. Plasticity helps, while residual processes slightly oppose it. This example counters two opposite exaggerations. Strong selection does not guarantee equally strong evolution. Modest observed change does not prove weak selection. Components can reinforce, cancel or lag behind one another. A ledger preserves those possibilities instead of forcing one cause.\n\nReversal is the next major finding. Suppose predators first favour longer hindlimbs with differential plus 3.0. Behaviour then shifts into shrubs, favouring shorter hindlimbs with differential minus 2.4. The summed differential is only plus 0.6 units. At heritability 0.4, net response is plus 0.24 units. Two dramatic episodes leave a small inherited trace. Timing could complicate the calculation further. Reproduction between episodes would transmit part of the first response. Overlapping generations would blur episode boundaries. The correct model depends on life history. Calendar summaries that average selection lose this structure.\n\nHurricane selection illustrates an acute filter. Survivors average 98.1, so the differential is minus 1.9 units. At heritability 0.4, expected response is minus 0.76 units. That response applies only if survivors reproduce representatively. It also assumes the trait difference is additive and transmitted. Post-storm immigrants could dilute the response. Eggs laid before the storm could reintroduce earlier genotypes. Sperm storage and overlapping cohorts could have similar effects. Donihue and colleagues found transgenerational toepad effects after hurricanes [11]. Such offspring evidence is exactly what an audit requires. Without it, storm survival remains selection, not proven evolution.\n\nSampling noise can rival the partitioned effects. A two-unit observed shift sounds substantial beside a mean of 100. With forty animals per census, its uncertainty interval is wider than the shift. The approximate interval extends 2.63 units in both directions. A researcher could therefore mistake noise for rapid divergence. Increasing each census to 160 animals halves the standard error. The interval then spans about 1.31 units. Replication across islands adds another layer of protection. Consistent direction across independent populations is stronger than one precise census. Sample size, replication and mechanism must be judged together.\n\nSex composition creates a purely arithmetic mirage. Males average 104 and females average 96 in the composite. An even sample averages exactly 100. A sample containing sixty-five percent males averages 101.2. The pooled mean rises by 1.2 units without any biological change. That mirage approaches the inherited response in several scenarios. Age structure can do the same. Larger adults may survive capture or storms differently. Gravid females may use different perches. Reporting subgroup means is therefore not bureaucratic detail. It is a direct guard against false evolutionary inference.\n\nBody size correction can also manufacture change. Relative hindlimb length often divides limb length by snout-vent length. If bodies grow while limbs stay constant, the ratio falls. If bodies shrink through poor nutrition, the ratio rises. Neither pattern necessarily means limb evolution. Residuals from allometric regression are usually preferable. They still depend on the reference population and slope. Sex-specific allometry may be needed. Absolute limb length, body length and residuals should be reported together. Readers can then see which component moved. A ratio alone hides the moving part.\n\nGeneration counting changes every rate statement. A shift over ten calendar years may span many anole generations. It may also include overlapping cohorts and repeated selection. Dividing by years gives a calendar rate. Dividing by generations gives an evolutionary rate. Both can be useful, but they answer different questions. Nicholson and colleagues found morphological shifts after one generation following colonisation [12]. That design makes timing unusually clear. Longer studies need demographic reconstruction. Age at first reproduction and adult survival determine generation length. Without those data, few generations is an unsupported phrase.\n\nCompetition can redirect morphology through behaviour. Stuart and colleagues found native anoles perching higher after invasion by a congener [10]. Larger toepads evolved over about twenty generations. The mechanism began with habitat displacement. It then imposed new clinging demands. Hindlimb claims should follow the same causal discipline. Researchers should show perch shifts before invoking limb adaptation. They should measure performance on relevant diameters. They should test whether behaviour buffers selection. A trait difference beside an invader is not self-explaining. Ecological pathway and inherited response both need evidence.\n\nThe evidence standard emerging from the ledger is demanding but practical. Report initial and survivor distributions, not only final means. Report offspring raised under common conditions. Report perch diameter during growth and adult capture. Report sex, age, body size and sample counts. Report generation time and selection episode timing. Partition observed change into response, plasticity and residual terms. Show sensitivity to heritability and sampling error. These practices would make rapid island evolution claims comparable. They would also honour the real speed that anoles can display. Careful accounting does not diminish the phenomenon. It shows which part is genuinely evolutionary.\n\nControl islands can rescue an otherwise ambiguous contrast. Suppose treated islands shift by minus 2.0 units. Control islands shift by minus 1.6 units during the same drought. The treatment-associated difference is only minus 0.4 units. Most change may reflect regional nutrition or sampling. Suppose controls instead shift by plus 0.5 units. The contrast becomes minus 2.5 units. Identical treated change then carries stronger evidence. Before-and-after designs without controls cannot make this distinction. Island experiments gain power from replicated controls [1].\n\nFounder composition can imitate adaptation after colonisation. Imagine colonists averaging 98.5 while the source averages 100. Their descendants later average 98.0 on narrow shrubs. The total difference from source is minus 2.0 units. Only minus 0.5 units arose after arrival. The remaining minus 1.5 units were imported by founders. If founders were not measured, selection receives undeserved credit. Measuring colonists before release prevents this error. Genetic assignment can sometimes reconstruct founder composition later. Nicholson and colleagues tracked colonisation from its beginning [12]. That timing is a major evidentiary advantage.\n\nGene flow can either erase or create divergence. Immigrants from broad-perch islands may carry longer-limb genotypes. Their arrival can offset local selection for shorter limbs. Immigrants from narrow-perch islands can accelerate the same trend. A closed-population ledger would misread both cases. Mark-recapture and genetic assignment can estimate movement. Even rare migrants matter in tiny populations. They also introduce new additive variance for future response. Isolation should be measured, not assumed from water distance. Rafting, swimming and human transport can connect cays [6].\n\nOverlapping generations complicate response timing. Adults surviving a hurricane may breed beside younger cohorts. Eggs laid before the storm may hatch afterward. Some offspring therefore carry pre-storm parental genotypes. Others carry survivor genotypes. The first post-storm census mixes these pathways. A smaller response in that census does not refute selection. A larger response may reflect age composition instead. Cohort marking separates the mixture. Donihue and colleagues used offspring evidence to test transmission [11]. That design answers the question a survivor census cannot.\n\nBehavioural compensation can hide morphological selection. Short-limbed anoles may choose broader perches after predators arrive. Long-limbed anoles may remain on trunks and sprint effectively. Each phenotype then experiences a different microhabitat. Survival differences shrink because behaviour sorts animals. Morphology may change little despite strong performance differences. Conversely, forced perch shifts can expose hidden variation. Competition that pushes residents upward creates new clinging demands [10]. Behaviour is therefore both shield and engine. Audits should measure habitat use before and after perturbation.\n\nPublication summaries often compress these distinctions. A title may say lizards evolved shorter legs. The underlying data may show survivor differences only. Another summary may say plasticity explains divergence. The underlying experiment may use one species and artificial dowels. Neither compression is necessarily dishonest. Both can mislead readers about certainty. Abstracts should name the evidence grade explicitly. Survivor selection, plastic divergence and inherited response deserve separate verbs. That linguistic discipline would improve public understanding. It would also make rapid evolution claims easier to trust [2]."
+    },
+    {
+      "title": "Conclusion",
+      "text": "The objective was to audit rapid island anole hindlimb change. The ledger separates selection, inherited response, plasticity, composition and noise. Its central result is simple. A survivor mean cannot be read as the next generation mean. Heritability scales the transmitted response. Perch-driven growth can imitate or amplify divergence. Sample composition can create a shift from arithmetic alone. Therefore, rapid change needs partitioned evidence before it needs a dramatic label.\n\nThe novel contribution is a new framework for that partition. It extends familiar breeder-equation reasoning with explicit developmental and sampling terms. The framework is intentionally transparent rather than statistically elaborate. Hand-checkable scenarios expose which assumptions drive a conclusion. They also show when strong selection leaves little net evolution. Reversals, storms, predators and colonisation all fit the same accounting. That common structure helps compare unlike island studies.\n\nFuture field reports should state the ledger in full. Initial distributions, survivor distributions and offspring means belong together. Perch diameter during growth deserves the same prominence as adult habitat. Sex and age composition should accompany every pooled mean. Generation time should accompany every rate. Sensitivity to heritability should accompany every forecast. These details convert a striking difference into a testable explanation.\n\nIsland anoles remain powerful evidence for contemporary evolution. Their limbs respond to predators, competitors, storms and vegetation structure. Plasticity may help colonists persist while selection sorts inherited variation. That interplay is more interesting than a single-cause story. It reveals evolution as a sequence of behaviour, development and transmission. Careful bookkeeping protects that insight from overstatement.\n\nIn conclusion, shorter or longer hindlimbs within a few generations are plausible. Plausibility is not proof for any particular population. The proof lies in the partition. When selection, heritability, plasticity and sampling are separated, rapid evolution can be believed. When they are merged, speed is only an appearance. The ledger therefore contributes both caution and confidence.\n\nThe objective, method and results therefore converge on one reporting rule. State the selection differential separately from inherited response. State plasticity separately from both. State sample composition and uncertainty beside every mean. The conclusion follows from arithmetic as much as from natural history. A partitioned ledger cannot manufacture evidence. It can prevent available evidence from being overread.\n\nFor island anole hindlimbs, perch diameter is the ecological thread. Broad supports reward sprinting and longer limbs. Narrow supports reward manoeuvre and shorter limbs. Hurricanes reward clinging and alter limb proportions. Competitors and predators move animals among supports. Development responds to the supports juveniles actually use. Inheritance transmits only part of survivor advantage. Those linked processes explain both speed and ambiguity.\n\nThis contribution is novel because it makes the partition the main result. The new framework can be applied before complex modelling begins. It tells researchers which missing quantity would most change inference. Sometimes that quantity is heritability. Sometimes it is founder composition or sex ratio. Sometimes it is simply a control island. Knowing the decisive gap is progress. It turns a dramatic claim into a research plan.\n\nReaders should also retain the numerical lesson. A selection differential of 3.2 units became a response of 1.28 units. Plasticity added 0.7 units in the broad-perch scenario. A changed sex ratio alone created 1.2 units. Sampling uncertainty with small censuses exceeded 2.6 units. These magnitudes are comparable, so none can be ignored safely. The largest number in a summary is not always the evolutionary number. Often it is the survivor difference or the uncertainty interval. Reporting all components lets readers judge speed honestly. That is the standard this audit recommends for island lizard research. Colonisation experiments, plasticity assays and transgenerational hurricane evidence show why each component needs its own test [1][7][11]."
+    }
+  ],
+  "slug": "island-anole-hindlimb-selection-differential-heritability-plasticity-ledger-audit",
+  "tables": [
+    {
+      "caption": "Declared invented composite hindlimb ledger. The initial relative hindlimb index mean is 100 with standard deviation 6. Response uses heritability 0.4. Values are teaching calculations, not measurements of any real island, species or population.",
+      "rows": [
+        [
+          "Scenario",
+          "Survivor mean",
+          "Selection differential",
+          "Inherited response",
+          "Plasticity",
+          "Observed shift"
+        ],
+        [
+          "Broad perch sprint",
+          "103.2",
+          "+3.2",
+          "+1.28",
+          "+0.70",
+          "+1.80 with residual -0.18"
+        ],
+        [
+          "Narrow perch manoeuvre",
+          "97.4",
+          "-2.6",
+          "-1.04",
+          "-0.80",
+          "-2.00 with residual -0.16"
+        ],
+        [
+          "Hurricane clinging",
+          "98.1",
+          "-1.9",
+          "-0.76",
+          "0.00",
+          "-0.76 before residual effects"
+        ],
+        [
+          "Predator reversal sequence",
+          "not applicable",
+          "+0.6 net",
+          "+0.24",
+          "0.00",
+          "+0.24 before residual effects"
+        ]
+      ],
+      "source": "Declared invented composite calculations stated in the Approach section"
+    },
+    {
+      "caption": "Declared invented composite sensitivity ledger for heritability and census size. Sampling intervals assume independent comparable samples with standard deviation 6.",
+      "rows": [
+        [
+          "Case",
+          "Heritability or census",
+          "Broad response",
+          "Narrow response",
+          "Difference uncertainty"
+        ],
+        [
+          "No additive response",
+          "h2 = 0.0",
+          "0.00",
+          "0.00",
+          "not applicable"
+        ],
+        [
+          "Weak transmission",
+          "h2 = 0.2",
+          "+0.64",
+          "-0.52",
+          "not applicable"
+        ],
+        [
+          "Moderate transmission",
+          "h2 = 0.4",
+          "+1.28",
+          "-1.04",
+          "not applicable"
+        ],
+        [
+          "Strong transmission",
+          "h2 = 0.6",
+          "+1.92",
+          "-1.56",
+          "not applicable"
+        ],
+        [
+          "Small censuses",
+          "40 animals each",
+          "not applicable",
+          "not applicable",
+          "about plus or minus 2.63"
+        ],
+        [
+          "Large censuses",
+          "160 animals each",
+          "not applicable",
+          "not applicable",
+          "about plus or minus 1.31"
+        ]
+      ],
+      "source": "Declared invented composite calculations stated in the Approach section"
+    }
+  ],
+  "title": "Shorter Legs in a Few Generations? A Selection, Heritability and Plasticity Ledger for Island Anole Hindlimbs"
+}
