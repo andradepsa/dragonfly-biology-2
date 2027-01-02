@@ -1,0 +1,262 @@
+% Dragonfly article - professional LaTeX, compiled to article.pdf.
+% Journal: Dragonfly Journal of Biology (no author name in the paper; ORCID only).
+% Dragonfly code: Dragonfly-njALrR20mkFe
+% Published: 30 December 2026, 02:23 UTC (GMT) (2026-12-30T02:23:30Z)
+% ORCID: https://orcid.org/0009-0007-6299-2008
+\documentclass[11pt,a4paper]{article}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[english]{babel}
+\usepackage{amsmath}
+\usepackage{iftex}
+\ifPDFTeX
+  \usepackage{mathptmx}\usepackage[scaled=0.92]{helvet}\usepackage{courier}
+\else
+  \usepackage{fontspec}
+  \setmainfont{texgyretermes}[Extension=.otf,UprightFont=*-regular,BoldFont=*-bold,ItalicFont=*-italic,BoldItalicFont=*-bolditalic]
+  \setsansfont{texgyreheros}[Extension=.otf,UprightFont=*-regular,BoldFont=*-bold,ItalicFont=*-italic,BoldItalicFont=*-bolditalic]
+  \setmonofont{texgyrecursor}[Extension=.otf,UprightFont=*-regular,BoldFont=*-bold,ItalicFont=*-italic,BoldItalicFont=*-bolditalic,Scale=0.88]
+\fi
+\usepackage[a4paper,top=22mm,bottom=24mm,left=24mm,right=24mm,headheight=14pt]{geometry}
+\usepackage{microtype}
+\usepackage{setspace}\setstretch{1.08}
+\usepackage{parskip}\setlength{\parskip}{0.45em}\setlength{\parindent}{0pt}
+\usepackage[table]{xcolor}
+\definecolor{dgnavy}{HTML}{14213D}
+\definecolor{dggold}{HTML}{B7791F}
+\definecolor{dggray}{HTML}{5A6472}
+\definecolor{dglight}{HTML}{F2F0E9}
+\usepackage{titlesec}
+\titleformat{\section}{\normalfont\large\bfseries\color{dgnavy}}{\thesection}{0.7em}{}
+\titlespacing*{\section}{0pt}{1.5em}{0.55em}
+\titleformat{\paragraph}[runin]{\normalfont\normalsize\bfseries\color{dgnavy}}{}{0pt}{}
+\titlespacing*{\paragraph}{0pt}{0.7em}{0.6em}
+\usepackage{fancyhdr}
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\small\sffamily\color{dggray}DRAGONFLY JOURNAL OF BIOLOGY}
+\fancyhead[R]{\small\sffamily\color{dggray}Theoretical}
+\fancyfoot[L]{\footnotesize\color{dggray}Dragonfly Journal of Biology \textperiodcentered{} ORCID 0009-0007-6299-2008}
+\fancyfoot[R]{\footnotesize\color{dggray}\thepage}
+\renewcommand{\headrulewidth}{0.6pt}\renewcommand{\footrulewidth}{0pt}
+\fancypagestyle{firstpage}{\fancyhf{}
+  \fancyfoot[L]{\footnotesize\color{dggray}Dragonfly Journal of Biology \textperiodcentered{} ORCID 0009-0007-6299-2008 \textperiodcentered{} CC BY 4.0}
+  \fancyfoot[R]{\footnotesize\color{dggray}\thepage}
+  \renewcommand{\headrulewidth}{0pt}}
+\usepackage{graphicx}\usepackage{booktabs}\usepackage{tabularx}\usepackage{caption}
+\captionsetup{font=small,labelfont={bf,color=dgnavy},margin=6pt}
+\usepackage{tcolorbox}
+\usepackage{enumitem}
+\usepackage{url}\usepackage{xurl}
+\usepackage[colorlinks=true,linkcolor=dgnavy,citecolor=dgnavy,urlcolor=dggold,
+  pdftitle={The Hip Bone Is the Last Page, Not the Whole Book: A Fossil Hindlimb Reduction and Dating Gap Audit of Whale Evolution},pdfauthor={Dragonfly Journal of Biology},
+  pdfsubject={Dragonfly Journal of Biology},pdfkeywords={whale evolution, fossil hindlimb, pelvic bone, archaeocete, dating gap, vestigial structure}]{hyperref}
+\usepackage{bookmark}
+\widowpenalty=10000\clubpenalty=10000
+\begin{document}
+\thispagestyle{firstpage}
+\begin{center}
+{\sffamily\bfseries\color{dgnavy}\fontsize{13}{16}\selectfont DRAGONFLY JOURNAL OF BIOLOGY\par}
+\vspace{2pt}
+{\small\sffamily\color{dggray}A science communication journal \textperiodcentered{} Theoretical\par}
+\vspace{6pt}
+{\color{dggold}\rule{\linewidth}{1.6pt}\par}
+\vspace{14pt}
+{\LARGE\bfseries\color{dgnavy}The Hip Bone Is the Last Page, Not the Whole Book: A Fossil Hindlimb Reduction and Dating Gap Audit of Whale Evolution\par}
+\vspace{12pt}
+{\small ORCID: \href{https://orcid.org/0009-0007-6299-2008}{https://orcid.org/0009-0007-6299-2008}\par}
+\vspace{3pt}
+{\small\sffamily\color{dggray}Published: 30 December 2026, 02:23 UTC (GMT)\par}
+\vspace{3pt}{\small\color{dggray}BNCC EM13CNT201 · Biology\par}
+\end{center}
+\vspace{8pt}
+\begin{tcolorbox}[colback=dglight,colframe=dggold,boxrule=0.9pt,
+  arc=1.5mm,left=10pt,right=10pt,top=8pt,bottom=8pt]
+{\sffamily\bfseries\color{dgnavy}Abstract\par}\vspace{4pt}
+Objective: this theoretical audit asks whether the small hip bone of a modern whale, read alone, can carry the whole story of hindlimb reduction in whale evolution. Method: published fossil evidence on archaeocete whales is combined with a declared invented composite ledger whose stage ages, external hindlimb index values and dating gaps are stated in full. Result: in the composite ledger the external hindlimb index falls from 100 to 16 across 14 million years, with 52 of the 84 lost points disappearing in the first 7 million years. The same ledger shows that a two million year dating shift can move one reduction rate from 4.6 to 6.4 or 3.6 points per million years. Sensitivity tests also show that short early gaps amplify dating uncertainty more than long late gaps, while counting the pelvic remnant as a small leg understates external loss by 37.5 percent in the composite. Conclusion: the hip bone is the last page of the sequence, not the whole book, because fossil hindlimb reduction, dating gaps and the separate pelvic remnant must be reported together.
+\par\vspace{7pt}
+{\small\textbf{Keywords:} whale evolution, fossil hindlimb, pelvic bone, archaeocete, dating gap, vestigial structure}
+\end{tcolorbox}
+\vspace{6pt}
+\begin{tcolorbox}[colback=white,colframe=dgnavy!45,boxrule=0.5pt,arc=1.5mm,
+  left=10pt,right=10pt,top=7pt,bottom=7pt]
+\footnotesize\raggedright
+\textbf{Article identifiers}\\[2pt]
+Dragonfly code: \texttt{Dragonfly-njALrR20mkFe} (\url{https://andradepsa.github.io/dragonfly-biology-2/articles/whale-pelvis-fossil-hindlimb-reduction-sequence-dating-gap-audit/})\\[3pt]
+\textbf{Published:} 30 December 2026, 02:23 UTC (GMT)\\[3pt]
+\textbf{How to cite:} The Hip Bone Is the Last Page, Not the Whole Book: A Fossil Hindlimb Reduction and Dating Gap Audit of Whale Evolution. Dragonfly Journal of Biology. Published 30 December 2026, 02:23 UTC (GMT). \texttt{Dragonfly-njALrR20mkFe}\\[3pt]
+\textbf{License:} CC BY 4.0 (\url{https://creativecommons.org/licenses/by/4.0/})
+\end{tcolorbox}
+
+\section{Introduction}
+A modern whale carries a small pelvic bone deep inside the body wall. The bone does not support a leg, and it is not joined to the backbone. In a classroom the bone is often shown as a single decisive clue. The clue is real, but a single bone can also mislead. It shows that something was reduced, yet it hides when the reduction happened. It also hides how fast each stage changed, and which parts kept a later function.
+
+The problem is therefore a problem of sequence, not only of anatomy. Early fossil whales still had limbs that could bear weight or paddle. Ambulocetus was interpreted from its skeleton as an animal able to move on land and swim \cite{ref1}. Rodhocetus, a later protocetid, was presented as evidence for a more committed swimming life \cite{ref2}. Between those animals and a modern dolphin lies a long series of losses, retentions and repurposings. A verdict based only on the final pelvis compresses that series into one gesture.
+
+Dating is the second hidden variable in the familiar story. Bajpai and Gingerich used a new Eocene archaeocete from India to discuss the time of origin of whales \cite{ref3}. Their paper is a reminder that a fossil stage is also a date with uncertainty. If two stages are separated by three million years, a given anatomical loss looks rapid. If the same stages are separated by seven million years, the identical loss looks gradual. The bone does not change, but the rate inferred from the bone changes completely.
+
+This article asks a narrow question with wide teaching consequences. How much of the whale hindlimb story survives when the final hip bone is separated from the fossil sequence that produced it? The contribution is a novel audit framework with three ledgers kept apart. The first ledger tracks the external hindlimb, meaning thigh, shin, ankle and toes. The second ledger tracks time gaps between dated stages. The third ledger tracks the pelvic remnant after external legs have vanished. Keeping those ledgers apart is the new framework proposed here.
+
+The audit is theoretical and uses a declared invented composite for its arithmetic. No new fossil was measured, and no museum specimen was handled for this article. The composite stages use rounded ages and index points chosen for transparent hand calculation. They are teaching values, not measurements of Pakicetus, Ambulocetus or Basilosaurus. Published studies supply the anatomical direction of travel, while the composite supplies checkable numbers. That division is stated openly so that no invented value can masquerade as a fossil measurement.
+
+The argument proceeds in four moves. First, the theoretical background explains homology, vestigial structure and mosaic change in early cetaceans. Second, the approach defines stage selection, index construction and sensitivity tests. Third, the development compares early, middle and late reduction rates under alternative dating gaps. Finally, the conclusion restates why the hip bone should be taught as an endpoint. The endpoint matters, but only the sequence explains how the endpoint became possible.
+
+A useful analogy comes from reading a novel through its final page alone. The final page may reveal who survived, yet it cannot reveal the plot. Likewise, the modern pelvis reveals that hindlimbs were reduced, yet it cannot reveal the order of events. Did legs shrink before tail propulsion dominated, or afterwards? Did reproduction keep animals ashore while feeding moved offshore? Did the pelvis lose one role before gaining another? Those questions need the middle chapters, and the middle chapters are fossils.
+
+The Eocene setting makes those middle chapters especially rich. Warm shallow seas bordered the closing Tethys ocean and the margins of South Asia. Rivers delivered sediment that buried carcasses in deltas, lagoons and coastal plains. Such settings preserve exactly the shoreline animals that a land to sea transition predicts. Later, Egyptian and Peruvian deposits added other coasts and other faunas. The record is incomplete, as every fossil record must be. It is nevertheless dense enough to order the main anatomical grades.
+
+Students often meet this material through a row of silhouettes. A land mammal stands at one end and a dolphin swims at the other. Intermediate silhouettes fill the space between them in equal steps. Equal spacing on a page quietly suggests equal spacing in time. It also suggests equal anatomical change at each step. Neither suggestion is guaranteed by the fossils. The present audit replaces equal spacing with explicit ages, explicit losses and explicit rates. Visual neatness then stops masquerading as evidence.
+
+There is also a linguistic trap in the word vestigial. In ordinary speech, a vestige sounds like a useless scrap left behind. In evolutionary biology, the term marks reduction from an ancestral condition. It does not by itself settle present function. A reduced pelvis can anchor muscles, influence reproduction and still testify to legged ancestors. The audit therefore separates historical testimony from current utility. Confusing those two questions produces both bad biology and bad philosophy of science.
+
+Finally, the audit speaks to how evidence should be displayed in public. Museums, textbooks and videos compress research into captions and arrows. Compression is necessary, but it should preserve denominators. A rate without a time gap, a loss without a starting value and a bone without its sequence all hide denominators. Restoring those denominators costs only a few extra words. The gain is a claim that a sceptical reader can actually check.
+
+\section{Theoretical Background}
+Homology is the claim that structures in different animals descend from a shared ancestral structure. A whale flipper and a bat wing differ in function, yet their internal bones correspond. The same logic applies to the pelvis and hindlimb of early whales. Correspondence does not require identical size, identical use or identical position. It requires a pattern of parts that is best explained by common descent. Reduction is therefore not disappearance without trace, but transformation across generations.
+
+Vestigial does not mean absolutely useless, despite a common classroom shortcut. A reduced structure may lose its ancestral role while retaining or gaining another role. That distinction matters greatly for the cetacean pelvis. The external hind leg of a modern whale is absent as a locomotor organ. The pelvic bone nevertheless remains as an anchor for muscles of the body wall and reproductive tract. Calling the whole complex useless would erase that second fact. Calling it a leg would erase the first fact. Precision requires naming the part under discussion.
+
+Terrestrial cetaceans changed the evidential basis of the story. Thewissen and colleagues described skeletons of early cetaceans with limbs suited to life on land \cite{ref4}. Pakicetus and its relatives placed whale origins among land mammals rather than among reptiles or fishes. The skull and ear region carried cetacean signatures, while the limbs still told a terrestrial story. That mixture is exactly what an evolutionary transition should look like. No single organ had to change first, and no organ changed in isolation from the rest.
+
+Ambulocetus supplied a different mixture, closer to the water margin. Its name is often translated as walking whale, although the animal was no modern whale in shape. Thewissen, Hussain and Arif argued from fossil evidence that its locomotion combined terrestrial movement with aquatic propulsion \cite{ref1}. Large hind feet could push against water, while the backbone and tail also contributed. The animal therefore resists a simple before and after cartoon. It was neither a failed land mammal nor an unfinished dolphin. It was a functioning animal in a particular shoreline niche.
+
+Protocetids widened the map and complicated the timetable. Rodhocetus from Pakistan was used to infer more effective swimming in the Eocene \cite{ref2}. Later, Gingerich and colleagues reported hands and feet of protocetids with features linking whales to early artiodactyls \cite{ref5}. The ankle evidence was especially important because it tied cetaceans to even toed ungulates. Hindlimbs in these animals were still substantial, even as aquatic habits deepened. Reduction had begun, but the legs had not yet become mere internal remnants.
+
+Maiacetus adds behaviour and reproduction to the anatomical sequence. Gingerich and colleagues described a protocetid interpreted as giving birth on land, with a precocial calf \cite{ref6}. A head first birth position was taken to favour delivery out of water, unlike modern cetaceans. Whether every detail of that interpretation stands, the broader point is secure. An animal can be strongly aquatic in feeding and still return to land for a critical life event. Hindlimb reduction must therefore be read against the whole life cycle, not only against swimming speed.
+
+Bone microstructure gives an independent window on the land to sea transition. Houssaye and colleagues compared inner bone organisation across Eocene whales of differing habits \cite{ref7}. Compactness and remodelling can reflect buoyancy control, loading and growth in ways external shape cannot. Such evidence warns against a one trait ladder from leg to no leg. While limbs shrank, ribs, vertebrae, ears, nostrils and teeth were also changing. The transition was mosaic, with each system moving at its own pace. A dating gap audit must respect that mosaic rather than flatten it.
+
+Developmental biology adds a mechanism beneath the fossil pattern. Limb buds form through signalling between embryonic tissues, including pathways shared across tetrapods. In dolphin embryos, hindlimb buds appear and then regress during development. That transient bud is not a fossil, yet it echoes the ancestral limb programme. Genetic changes can shorten the period of bud growth or alter downstream patterning. Small developmental shifts, accumulated over generations, can produce large anatomical reduction. The fossil sequence shows the outcome, while embryology hints at how variation was generated.
+
+Natural selection in water does not simply punish every protrusion. A limb can steer, brake, stabilise or push, depending on size and position. Early cetaceans likely used hindlimbs in several of those roles at different times. As tail oscillation strengthened, the balance of benefits shifted. A smaller limb reduced drag while contributing less thrust. Relaxed selection may also have permitted reduction once the limb mattered less. Distinguishing active selection from relaxed constraint is difficult in fossils. The audit therefore describes tempo without claiming one exclusive cause.
+
+Buoyancy and body density changed alongside locomotion. Dense bones can act as ballast for shallow water animals that feed near the bottom. Later pelagic whales need different solutions for trim, diving and speed. Bone microstructure evidence captures part of that hidden transition \cite{ref7}. External limb size alone would miss it entirely. A whale could look similar in silhouette while differing greatly in internal architecture. Mosaic evolution is thus not a slogan, but a warning about single trait histories.
+
+The ear region tells a parallel story of early commitment to water. Cetaceans possess a distinctive thickened ear bone, the involucrum, even in early forms. Hearing underwater imposes demands unlike hearing in air. Pakicetus already carried cetacean ear features while retaining land mammal limbs \cite{ref4}. That combination shows that sensory adaptation preceded full locomotor transformation. An animal may hear like a whale before it swims like one. Sequence matters because different systems answer different environmental pressures.
+
+Teeth and feeding show another asynchronous pattern. Early archaeocetes retained varied teeth suited to catching fish and other prey. Later baleen whales evolved filter feeding, while toothed whales refined echolocation. Those feeding revolutions came long after hindlimbs had shrunk. Linking every whale trait to one moment of entering water would therefore be wrong. The Eocene transition concerned locomotion, reproduction and habitat first. Crown whale specialisations layered onto that older foundation much later. Keeping timescales apart prevents a single origin story from swallowing later evolution.
+
+Stratigraphy supplies the clock, but the clock has uneven ticks. Fossil ages come from rock layers, index fossils, magnetic reversals and radiometric dates in associated strata. Each method carries error bars that rarely survive into textbook diagrams. A stage dated near 47 million years may reasonably shift by a million years or more. That shift matters little for a 38 million year interval. It matters greatly for a 3 million year interval between early grades. Error bars are therefore part of the anatomical argument, not technical decoration.
+
+Preservation bias further shapes which grades look common or rare. Coastal sediments preserve shoreline animals better than open ocean animals. Small delicate limb bones may scatter, dissolve or be scavenged before burial. A missing pelvis in a specimen does not prove a missing pelvis in life. Conversely, a beautifully complete skeleton may represent an unusual burial event. Denominators of preservation should accompany claims about absence. The composite ledger cannot correct that bias, but it can refuse to hide it.
+
+Isotope evidence can complement anatomy by tracing habitat and diet. Carbon and oxygen ratios in tooth enamel may distinguish freshwater, coastal and marine feeding. Such chemical signals would test whether legged grades already fed offshore. They would also separate habitat shifts from locomotor shifts in time. A whale ancestor might eat in the sea long before it lived there permanently. That possibility reinforces the mosaic theme running through every ledger. Chemistry, bones and stratigraphy each answer a different question, and none should be forced to answer all three.
+
+\section{Approach}
+The method follows five explicit steps, each stated before any result is drawn. Step one selects published fossil stages that bracket hindlimb reduction in early cetaceans. Step two assigns each stage a rounded composite age in millions of years. Step three assigns an external hindlimb index from 100 down to 0. Step four divides index loss by the dating gap between consecutive stages. Step five repeats the division after shifting selected ages by two million years. The protocol is deliberately simple so that any reader can audit every operation.
+
+Selection criteria favour stages with named fossils and a clear anatomical direction. Terrestrial and amphibious archaeocetes anchor the early end of the sample. Protocetids anchor the middle, where swimming improved while legs remained evident. Basilosaurids anchor the late Eocene stage with tiny external hindlimbs. Modern cetaceans anchor the endpoint, with no external hind leg. The sample is a teaching sample, not a census of every archaeocete species. Exclusion criteria remove isolated teeth and skull only taxa, because they cannot score a hindlimb index honestly.
+
+Two recent discoveries test whether the selected sequence is geographically parochial. Lambert and colleagues reported an amphibious quadrupedal cetacean from the middle Eocene of Peru \cite{ref8}. That animal shows that four legged cetaceans reached the South Pacific far from the classic Pakistan and India localities. Gohar and colleagues described Phiomicetus from Egypt and discussed biogeography and feeding ecology in early cetacean evolution \cite{ref9}. Together, the Peruvian and Egyptian records widen the source base. A sequence built only from one basin could mistake local preservation for global tempo.
+
+The data source for anatomy is the cited literature, while the numerical index is invented and declared. Stage A sits at 52 million years with index 100, representing a fully external hindlimb. Stage B sits at 49 million years with index 76. Stage C sits at 45 million years with index 48. Stage D sits at 38 million years with index 16, representing a tiny external limb. The modern endpoint sits at the present with external index 0. A separate pelvic remnant index of 6 is recorded, but it is never added to the external index.
+
+Analysis compares three quantities that textbooks often merge. The first quantity is absolute loss, measured in index points between stages. The second quantity is rate, measured in index points per million years. The third quantity is share, measured as a percentage of total loss or total time. A review of sensitivity then asks how rates move when dating gaps widen or narrow. This compare and review procedure is the core method of the article. It cannot recover true fossil measurements, and it does not pretend to do so. It can expose which conclusions depend on dates rather than bones.
+
+A worked example shows how the arithmetic should be read. Suppose a student claims that hindlimbs shrank steadily throughout the Eocene. The ledger answers with three rates, namely 8.0, 7.0 and 4.6 points per million years. Those rates decline across the composite sequence, so steady shrinkage fails the test. Suppose another student claims that most loss happened late. The share calculation answers that 62 percent of loss occurred in the first half of the interval. Each claim meets a number that can be recomputed on paper.
+
+The index itself needs defence, because invented numbers can smuggle in conclusions. Index points combine limb length, joint completeness and locomotor contribution into one teaching score. That combination is transparent but admittedly coarse. A real morphometric study would measure femur length against body length for each specimen. It would also score sacral attachment, ankle mobility and toe development separately. The composite sacrifices that resolution for clarity. Its conclusions are therefore about ledger logic, not about exact millimetres of fossil bone.
+
+Robustness checks vary the index values as well as the dates. If stage C scored 58 instead of 48, early loss would total 42 points rather than 52. The front loaded share would fall from 62 percent to about 50 percent of a smaller total. If stage C scored 38, early loss would reach 62 points and dominate even more strongly. The qualitative claim thus depends on how reduced protocetid limbs truly were. Published anatomy supports substantial reduction by that grade \cite{ref5}\cite{ref6}. Still, the sensitivity check marks where better measurements would matter most.
+
+Reporting rules complete the protocol and guard against selective quotation. Every rate must appear with its loss and its dating gap. Every percentage must name its denominator, whether total loss or total time. The pelvic remnant must never be added to the external hindlimb index. Invented composite values must be labelled wherever tables or equations repeat them. Those rules sound elementary, yet each one blocks a familiar textbook error. An audit that cannot be quoted honestly has failed its purpose.
+
+\section{Development and Discussion}
+The first result is that most external reduction happens early in the composite ledger. Stage A to stage B loses 24 index points across 3 million years, giving 8.0 points per million years \cite{ref1}. Stage B to stage C loses 28 points across 4 million years, giving 7.0 points per million years \cite{ref2}. By stage C, the index has fallen from 100 to 48. The evidence shows a hindlimb already halved while protocetids still possessed recognisable legs \cite{ref5}. The finding contradicts any image of legs staying intact until a sudden final loss.
+
+The second result concerns the long late interval. Stage C to stage D loses 32 points across 7 million years, giving about 4.6 points per million years. The absolute loss is the largest single step in the ledger. The rate, however, is slower than either early step. A reader who reports only absolute loss will call the late step dramatic. A reader who reports only rate will call it gradual. Both statements describe the same numbers, which is why the audit insists on reporting loss, gap and rate together.
+
+Across stages A to D, the composite index falls by 84 points in 14 million years. The average rate is therefore 6.0 points per million years. The first 7 million years contribute 52 of those 84 points. That is about 62 percent of the loss in exactly half of the time. This result demonstrates front loading, not uniform shrinkage. It also matches the fossil direction, in which amphibious and protocetid whales already show major locomotor reorganisation \cite{ref4}\cite{ref6}. The composite numbers are invented, but the qualitative pattern they encode is the published one.
+
+Dating sensitivity changes the late rate more than many readers expect. If stage D were dated 2 million years earlier, the C to D gap would shrink from 7 to 5 million years. The same 32 point loss would then give 6.4 points per million years. If stage D were dated 2 million years later, the gap would widen to 9 million years. The rate would fall to about 3.6 points per million years. No bone changed in either scenario, yet the inferred tempo moved by nearly a factor of two. That is the dating gap effect in its clearest form.
+
+Early rates are even more fragile because their gaps are short. The A to B loss of 24 points over 3 million years gives 8.0 points per million years. A one million year error in either date could make the gap 2 or 4 million years. The rate would become 12.0 or 6.0 points per million years respectively. Short gaps therefore amplify dating uncertainty, while long gaps dilute it. Bajpai and Gingerich framed origin timing as a problem precisely because early stages carry such leverage \cite{ref3}. The audit turns that warning into arithmetic that students can test.
+
+The modern endpoint exposes a different error, namely mixing two denominators. External hindlimb index falls from 16 at stage D to 0 today, a loss of 16 points across 38 million years. The average rate is only about 0.42 points per million years. If the pelvic remnant index of 6 were wrongly counted as remaining hindlimb, the apparent loss would be only 10 points. The apparent rate would drop to about 0.26 points per million years, understating external loss by 37.5 percent. The pelvis persists, but it is not a small external leg, and the ledger must not score it as one.
+
+Aegicetus helps explain why late external limbs could become so small. Gingerich and colleagues described this late Eocene protocetid in connection with the transition to tail powered swimming \cite{ref10}. Once propulsion shifts decisively to the tail and flukes, hindlimbs contribute little thrust and may add drag. Selection can then favour reduction, while developmental pathways shrink the limb field. The tiny hindlimbs of basilosaurids fit that functional setting. They are evidence of a locomotor system already reorganised around the axial column, not legs waiting for a final push.
+
+Geography also disciplines the sequence, because preservation is uneven across basins. The Peruvian quadrupedal cetacean shows that amphibious forms dispersed widely while still four legged \cite{ref8}. Phiomicetus from Egypt adds a protocetid from another sea margin with its own feeding ecology \cite{ref9}. A gap in Pakistan need not mean a gap everywhere, and a rich Egyptian deposit need not set the global tempo. The audit therefore treats stage ages as brackets, not as birthdays of anatomical states. That caution is a finding in itself, since many textbook arrows imply false precision.
+
+Phylogeny prevents the stage ledger from becoming a ladder of ancestors. Gatesy and colleagues built a phylogenetic blueprint for a modern whale from combined evidence \cite{ref11}. In a branching tree, a fossil stage is a cousin sampling a grade of organisation, not necessarily a direct ancestor. Pakicetus, Ambulocetus and Rodhocetus illustrate grades through which the lineage passed. They need not form a single file line of grandparents. The composite stages in this article are grades in that sense. Reading them as literal ancestors would repeat the very error the audit criticises.
+
+The pelvic remnant finally demands its own explanation, separate from leg loss. Dines and colleagues showed that cetacean pelvic bone size and shape correlate with mating system and testes size \cite{ref12}. That result indicates sexual selection acting on a bone once dismissed as a useless leftover. Muscle attachment for reproductive anatomy gives the pelvis a current role. The bone is vestigial with respect to walking, yet functional with respect to reproduction. Both clauses belong in an honest sentence, and omitting either one distorts the biology.
+
+For teaching, the practical consequence is a change of caption rather than a change of fossil. A caption saying useless hip bone proves whales had legs invites two mistakes. Students may think useless means functionless, and they may think one bone proves a whole transition. A better caption names the sequence, the dates and the separate pelvic role. It would say that fossil whales show external hindlimbs shrinking across the Eocene, while the pelvis persisted and was repurposed. That sentence is longer, but it is the shortest sentence that remains true under the audit.
+
+The early interval deserves closer anatomical reading. Between terrestrial and amphibious grades, the hindlimb remained a working structure. Feet could push against mud, water or both during a single excursion. Reduction from index 100 to 76 therefore need not mean weakness. It may reflect shorter proximal segments, altered posture or greater reliance on spinal undulation. Ambulocetus illustrates that ambiguity, since its skeleton supports both walking and swimming interpretations \cite{ref1}. A falling index records reorganisation, not simple decay. That distinction protects the audit from a progress narrative in reverse.
+
+Protocetids complicate any claim that legs became irrelevant once swimming improved. Maiacetus apparently returned to land to give birth, if the published interpretation is correct \cite{ref6}. A limb useless for thrust might still matter for hauling out, mating or birth. Selection acts on the whole life cycle, including rare but critical events. One birth ashore each year can maintain structures that daily swimming would discard. The index decline from 76 to 48 thus occurred under competing demands. Compromise, rather than optimisation for one task, shaped the intermediate animal.
+
+Bone microstructure evidence aligns with that compromise reading. Houssaye and colleagues found internal bone patterns tracking the land to sea transition \cite{ref7}. Such patterns suggest changing buoyancy and loading before external form fully modernised. An animal could therefore be physiologically aquatic while still visibly legged. Conversely, a sleek outline could hide terrestrial habits ashore. The ledger stages should be read as bundles of traits moving at different speeds. No single index, however transparent, captures that full bundle. Naming the limitation strengthens rather than weakens the result.
+
+The Peruvian discovery also changes the geography of the middle grades. A quadrupedal cetacean in South America implies dispersal across marine barriers while legs persisted \cite{ref8}. Swimming ability sufficient for coastal dispersal preceded complete hindlimb loss. That order matters for biogeography, because legs did not prevent ocean crossing. It also matters for sampling, since distant basins may preserve grades missing elsewhere. A global sequence assembled from several coasts is stronger than a local column. It is also more honest about gaps between basins.
+
+Egyptian material adds a second geographic control. Phiomicetus came from a sea margin far from both Pakistan and Peru \cite{ref9}. Its feeding ecology suggests protocetids occupied varied niches, not one shoreline stereotype. Aegicetus, also Egyptian, marks a later stage near tail powered swimming \cite{ref10}. Two Egyptian taxa at different grades show that one basin can record real temporal change. Comparing within basin and across basin patterns guards against mistaking place for time. The audit uses both comparisons, at least qualitatively, before trusting the ledger order.
+
+A common objection says that invented index values prove nothing about real whales. The objection is half right and therefore useful. Composite arithmetic cannot establish that a femur shortened by a particular amount. It can establish that rate claims depend on dating gaps and denominators. It can also show which empirical measurements would most change the conclusion. That is the proper role of a theoretical audit. It disciplines interpretation while leaving measurement to palaeontologists with specimens, calipers and stratigraphic sections.
+
+Another objection treats the pelvis as proof enough and asks why complicate the story. The answer is that proof of ancestry and explanation of tempo are different achievements. The pelvis, ear bone, ankle and fossil grades together establish whale ancestry beyond reasonable doubt \cite{ref4}\cite{ref5}\cite{ref11}. Tempo, function and repurposing require the longer sequence. A student who memorises only proof may still misunderstand evolution as a single transformation. A student who works through ledgers learns that evolution is a population process across time. The extra complexity buys conceptual accuracy.
+
+Sexual selection on the pelvis also warns against adaptationist storytelling in both directions. Dines and colleagues linked pelvic variation to mating system across cetaceans \cite{ref12}. That finding does not mean the pelvis exists in order to impress mates. It means current variation is shaped partly by reproductive competition. Historical origin, current maintenance and present utility remain separate questions. The hindlimb was reduced under locomotor change, while the pelvis persisted under other pressures. One bone can therefore carry two histories at once. The ledger format keeps those histories visible side by side.
+
+Future empirical work could replace every composite value with measured data. Femur length, tibia length and pelvic area could be normalised by estimated body mass. Sacral contact could be scored as present, partial or absent for each specimen. Stratigraphic ages could enter as probability ranges rather than point dates. A Bayesian model could then estimate reduction rates with credible intervals. Until such a synthesis exists, the composite audit offers a transparent stand-in. Its numbers invite replacement, which is exactly what teaching numbers should do.
+
+Numerical comparison with other transitions could test whether front loading is unusual. Flightless birds, burrowing mammals and cave fishes all show reduction of ancestral structures. Their tempos differ because selection pressures and developmental constraints differ. Whale hindlimbs shrank while body size, tail propulsion and sensory systems transformed. That simultaneity may explain rapid early reorganisation in the composite. A comparative audit would need the same denominator discipline in each lineage. Without shared ledgers, cross lineage tempo claims remain rhetorical rather than quantitative.
+
+Public misunderstanding often focuses on missing links, as if one fossil must bridge land and sea. The cetacean record instead offers many links, each partial and each dated with uncertainty. Pakicetus, Ambulocetus, Rodhocetus, Maiacetus and basilosaurids form a graded series of grades \cite{ref1}\cite{ref2}\cite{ref4}\cite{ref6}. No single specimen carries the whole transition, and none needs to. Demanding one perfect intermediate misunderstands how populations change. The ledger approach replaces that demand with rates, shares and gaps that many fossils jointly constrain.
+
+\section{Conclusion}
+The objective was to test whether the modern whale hip bone, read alone, can carry the story of hindlimb reduction. The method combined published fossil evidence with a declared invented composite ledger of stage ages, external hindlimb index values and dating gaps. The result was front loaded reduction, with the index falling from 100 to 16 across 14 million years. The conclusion follows directly from that result. The hip bone is the last page of whale evolution, not the whole book.
+
+Dating gaps proved as important as anatomy in every rate calculation. A two million year shift moved one reduction rate between 3.6 and 6.4 points per million years. Short early gaps amplified uncertainty even more strongly. Reporting a loss without its gap therefore hides the denominator that gives the loss meaning. Future textbook figures should print stage ages beside limb drawings, with uncertainty visible. That single design change would teach tempo as well as form.
+
+The separate pelvic ledger also survived the audit as an essential distinction. External hindlimbs reached zero, while the pelvic remnant persisted and acquired reproductive importance \cite{ref12}. Quadrupedal fossils from Peru and protocetids from Egypt show that the sequence was geographically broad \cite{ref8}\cite{ref9}. Ambulocetus and its relatives show that locomotion changed in mosaics, not in one leap \cite{ref1}. The contribution of this article is that three ledger discipline, offered as a novel framework for teaching vestigial structures honestly.
+
+The front loaded pattern also revises the moral usually drawn from vestigial organs. Reduction was not a late tidying up after whales became fully aquatic. Major hindlimb change accompanied the earliest experiments with shoreline life. By the protocetid grade, the external limb had already lost about half its composite index. Later evolution refined a system whose main direction was set early. That timing aligns with ear, bone and locomotor evidence for an Eocene reorganisation \cite{ref1}\cite{ref4}\cite{ref7}. The pelvis inherited the outcome of that early upheaval.
+
+For curriculum design, the audit suggests a simple three column exercise. Students first list anatomical loss between two fossil grades. They then list the dating gap and compute a rate. Finally, they state whether the pelvis is being counted as leg, remnant or reproductive anchor. The exercise takes minutes, yet it exposes denominator errors immediately. It also turns a memorised slogan into a testable claim. Few classroom activities offer so much conceptual return for so little arithmetic.
+
+For museum display, the same discipline would change labels without changing specimens. A label could give the fossil age range beside each limb drawing. It could distinguish external limb reduction from pelvic persistence in one sentence. It could avoid the word useless altogether, since the pelvis retains reproductive function \cite{ref12}. Visitors would still grasp the headline that whales descend from legged ancestors. They would additionally grasp that descent unfolded across millions of years. Accuracy and wonder are allies here, not competitors.
+
+Limitations remain clear and should accompany any quotation of the numbers. The index is invented, the stage ages are rounded and the grades are not direct ancestors. Real morphometric data could shift shares, rates and even the front loaded verdict. Dating revisions could widen or narrow the early gaps that carry most leverage. Those limitations do not rescue single bone storytelling, however. They point toward better ledgers, built from measured specimens and explicit uncertainty.
+
+The broader lesson extends beyond whales to every vestigial structure in biology. A reduced wing, a blind eye or a pelvic spur each sits at the end of a sequence. Asking only whether the structure is useless wastes most of its evidence. Better questions ask when reduction occurred, how fast it proceeded and what role remained. Those questions turn remnants into historical documents with dates, rates and functions. Whale evolution, read through three ledgers, models that richer way of asking.
+
+A small bone inside a whale remains a beautiful clue, and nothing here diminishes it. The audit only refuses to let the clue speak beyond its evidence. Sequence explains reduction, dating gaps explain tempo, and the pelvic remnant explains persistence after loss. Together, those three ledgers turn a classroom slogan into an evolutionary argument. That is the standard the hip bone deserves, because the fossil record behind it is richer than the slogan.
+
+\begin{table}[htbp]\centering\small\setlength{\tabcolsep}{4pt}\caption{Declared invented composite external hindlimb ledger for whale evolution stages. Teaching calculations, not fossil measurements. Source: Declared invented composite calculations stated in the Approach section}\begin{tabularx}{\linewidth}{>{\hsize=0.871\hsize\raggedright\arraybackslash}X>{\hsize=0.871\hsize\raggedright\arraybackslash}X>{\hsize=1.339\hsize\raggedright\arraybackslash}X>{\hsize=0.989\hsize\raggedright\arraybackslash}X>{\hsize=0.931\hsize\raggedright\arraybackslash}X}\toprule Stage & Composite age & External hindlimb index & Loss from previous stage & Rate per million years \\ A terrestrial grade & 52 million years ago & 100 & not applicable & not applicable \\ B amphibious grade & 49 million years ago & 76 & 24 points & 8.0 points \\ C protocetid grade & 45 million years ago & 48 & 28 points & 7.0 points \\ D basilosaurid grade & 38 million years ago & 16 & 32 points & 4.6 points \\ Modern endpoint & present & 0 external, 6 pelvic remnant separate & 16 external points & 0.42 points \\ \bottomrule\end{tabularx}\end{table}
+\begin{table}[htbp]\centering\small\setlength{\tabcolsep}{4pt}\caption{Declared invented composite dating sensitivity ledger: the same anatomical loss under different dating gaps. Teaching calculations, not measurements. Source: Declared invented composite calculations stated in the Approach section}\begin{tabularx}{\linewidth}{>{\hsize=0.880\hsize\raggedright\arraybackslash}X>{\hsize=0.865\hsize\raggedright\arraybackslash}X>{\hsize=1.029\hsize\raggedright\arraybackslash}X>{\hsize=1.057\hsize\raggedright\arraybackslash}X>{\hsize=1.169\hsize\raggedright\arraybackslash}X}\toprule Interval & Index loss & Short gap rate & Base gap rate & Long gap rate \\ A to B & 24 points & 12.0 over 2 million years & 8.0 over 3 million years & 6.0 over 4 million years \\ C to D & 32 points & 6.4 over 5 million years & 4.6 over 7 million years & 3.6 over 9 million years \\ D to modern external & 16 points & not applicable & 0.42 over 38 million years & 0.26 if pelvis wrongly counted \\ \bottomrule\end{tabularx}\end{table}
+\begin{equation}Early reduction rate A to B = (100 - 76) / 3 million years = 8.0 index points per million years\end{equation}
+\begin{equation}Middle reduction rate B to C = (76 - 48) / 4 million years = 7.0 index points per million years\end{equation}
+\begin{equation}Late reduction rate C to D = (48 - 16) / 7 million years = 4.6 index points per million years\end{equation}
+\begin{equation}Total A to D rate = (100 - 16) / 14 million years = 6.0 index points per million years\end{equation}
+\begin{equation}Front loaded share = 52 / 84 x 100 = 61.9 percent of loss in the first 7 of 14 million years\end{equation}
+\begin{equation}Pelvis conflation error = (16 - 10) / 16 x 100 = 37.5 percent understatement of external hindlimb loss\end{equation}
+
+\section*{Declarations}
+\addcontentsline{toc}{section}{Declarations}
+\paragraph{Ethics} No human participants, animals, field sites or personal data were involved in this article; it is a theoretical literature audit, and its numerical scenarios are declared invented composites for teaching, not measurements of real fossils.
+\paragraph{Funding} No external funding was received for this article.
+\paragraph{Conflict of Interest} The author declares no conflict of interest.
+\paragraph{Data Availability} All published sources used are cited in the reference list and are publicly available; the declared invented composite values are fully stated in the text, tables and equations.
+\paragraph{Author Contributions} The author conceived the audit, reviewed the literature, built the declared invented composite calculations and wrote the article.
+\paragraph{License} CC BY 4.0
+
+\small\raggedright
+\renewcommand{\refname}{References}
+\begin{thebibliography}{99}
+\setlength{\itemsep}{3pt}\setlength{\parskip}{0pt}
+\bibitem{ref1} Thewissen, J. G. M.; Hussain, S. T.; Arif, M. (1994). Fossil Evidence for the Origin of Aquatic Locomotion in Archaeocete Whales. \textit{Science}. \url{https://doi.org/10.1126/science.263.5144.210}
+\bibitem{ref2} Gingerich, P. D.; Raza, S. M.; Arif, M.; Anwar, M.; Zhou, X. (1994). New whale from the Eocene of Pakistan and the origin of cetacean swimming. \textit{Nature}. \url{https://doi.org/10.1038/368844a0}
+\bibitem{ref3} Bajpai, S.; Gingerich, P. D. (1998). A new Eocene archaeocete (Mammalia, Cetacea) from India and the time of origin of whales. \textit{Proceedings of the National Academy of Sciences}. \url{https://doi.org/10.1073/pnas.95.26.15464}
+\bibitem{ref4} Thewissen, J. G. M.; Williams, E. M.; Roe, L. J.; Hussain, S. T. (2001). Skeletons of terrestrial cetaceans and the relationship of whales to artiodactyls. \textit{Nature}. \url{https://doi.org/10.1038/35095005}
+\bibitem{ref5} Gingerich, P. D.; Haq, M. U.; Zalmout, I. S.; Khan, I. H.; Malkani, M. S. (2001). Origin of Whales from Early Artiodactyls: Hands and Feet of Eocene Protocetidae from Pakistan. \textit{Science}. \url{https://doi.org/10.1126/science.1063902}
+\bibitem{ref6} Gingerich, P. D.; ul-Haq, M.; von Koenigswald, W.; Sanders, W. J.; Smith, B. H.; Zalmout, I. S. (2009). New Protocetid Whale from the Middle Eocene of Pakistan: Birth on Land, Precocial Development, and Sexual Dimorphism. \textit{PLoS ONE}. \url{https://doi.org/10.1371/journal.pone.0004366}
+\bibitem{ref7} Houssaye, A.; Tafforeau, P.; de Muizon, C.; Gingerich, P. D. (2015). Transition of Eocene whales from land to sea: evidence from bone microstructure. \textit{PLoS ONE}. \url{https://doi.org/10.1371/journal.pone.0118409}
+\bibitem{ref8} Lambert, O.; Bianucci, G.; Salas-Gismondi, R.; Di Celma, C.; Steurbaut, E.; Urbina, M.; de Muizon, C. (2019). An Amphibious Whale from the Middle Eocene of Peru Reveals Early South Pacific Dispersal of Quadrupedal Cetaceans. \textit{Current Biology}. \url{https://doi.org/10.1016/j.cub.2019.02.050}
+\bibitem{ref9} Gohar, A. S.; Antar, M. S.; Boessenecker, R. W.; Sabry, D. A.; El-Sayed, S.; Seiffert, E. R.; Zalmout, I. S.; Sallam, H. M. (2021). A new protocetid whale offers clues to biogeography and feeding ecology in early cetacean evolution. \textit{Proceedings of the Royal Society B: Biological Sciences}. \url{https://doi.org/10.1098/rspb.2021.1368}
+\bibitem{ref10} Gingerich, P. D.; Antar, M. S. M.; Zalmout, I. S. (2019). Aegicetus gehennae, a new late Eocene protocetid (Cetacea, Archaeoceti) from Wadi Al Hitan, Egypt, and the transition to tail-powered swimming in whales. \textit{PLoS ONE}. \url{https://doi.org/10.1371/journal.pone.0225391}
+\bibitem{ref11} Gatesy, J.; Geisler, J. H.; Chang, J.; Buell, C.; Berta, A.; Meredith, R. W.; Springer, M. S.; McGowen, M. R. (2013). A phylogenetic blueprint for a modern whale. \textit{Molecular Phylogenetics and Evolution}. \url{https://doi.org/10.1016/j.ympev.2012.10.012}
+\bibitem{ref12} Dines, J. P.; Otarola-Castillo, E.; Ralph, P.; Alas, J.; Daley, T.; Smith, A. D.; Dean, M. D. (2014). Sexual selection targets cetacean pelvic bones. \textit{Evolution}. \url{https://doi.org/10.1111/evo.12516}
+\end{thebibliography}
+\end{document}
