@@ -1,0 +1,243 @@
+{
+  "abstract": "Objective: this theoretical audit asks when fertiliser nitrogen added to common bean truly adds to crop nitrogen, and when it merely substitutes for nitrogen fixed in root nodules. Method: published evidence on nitrate suppression of nodulation is combined with declared invented composite scenarios in a substitution ledger that separates mineral uptake, fixation and total crop nitrogen across doses and application timings. Result: in the scenarios, twenty kilograms of fertiliser slightly reduced total crop nitrogen, forty kilograms added only about two kilograms net, and splitting forty kilograms gained about eight kilograms without extra fertiliser. Conclusion: legume nitrogen advice should pass a substitution test, protect the early nodulation window and compare fertilised crops against well nodulated controls before calling a dose additional. Sensitivity analysis shows the substitution valley shallowing under weak suppression and deepening sharply under strong suppression, so recommendations must be conditional on cultivar, residual soil nitrogen and nodulation status rather than blanket doses applied alike to every field.",
+  "article_type": "theoretical",
+  "author": "Paulo Sérgio de Andrade",
+  "bncc": "EM13CNT105",
+  "classification": [
+    "Biology"
+  ],
+  "declarations": {
+    "ai_use": "Artificial intelligence tools assisted with drafting, arithmetic checking and formatting under the author's direction; the author reviewed and takes responsibility for the final text.",
+    "author_contributions": "The author conceived the audit, reviewed the literature, built the declared invented composite calculations and wrote the article.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All published sources used are cited in the reference list and are publicly available; the declared invented composite values are fully stated in the text, tables and equations.",
+    "ethics": "No human participants, animals, field sites or personal data were involved in this article; it is a theoretical literature audit, and its numerical scenarios are declared invented composites for teaching, not measurements.",
+    "funding": "No external funding was received for this article.",
+    "license": "CC BY 4.0"
+  },
+  "discipline": "Biology",
+  "equations": [
+    "Fixed nitrogen = 80 / (1 + exposure / 60); at zero fertiliser, exposure = 20, fixation = 80 / 1.333 = 60 kilograms per hectare",
+    "Mineral uptake = 0.55 x (25 + fertiliser dose); at forty kilograms dose, uptake = 0.55 x 65 = about 36 kilograms per hectare",
+    "Total crop nitrogen at forty kilograms dose = fixation 40 + uptake 36 = about 76 kilograms per hectare, only about 2 above the zero dose total of about 74",
+    "Substitution ratio at forty kilograms dose = fixation lost 20 / fertiliser added 40 = 0.50",
+    "Split timing effective exposure = 20 + 10 + 0.35 x 30 = 40.5; fixation = 80 / (1 + 40.5 / 60) = about 48 kilograms per hectare",
+    "Strong suppression sensitivity at forty kilograms dose = 80 / (1 + 60 / 30) = about 27 kilograms fixed, giving total crop nitrogen of about 62 kilograms per hectare"
+  ],
+  "journal": "Dragonfly Journal of Biology",
+  "keywords": [
+    "common bean",
+    "root nodulation",
+    "nitrate suppression",
+    "biological nitrogen fixation",
+    "fertiliser substitution",
+    "nitrogen budget"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-30T04:02:15Z",
+  "references": [
+    {
+      "authors": "Graham, P. H.; Vance, C. P.",
+      "database": "europepmc",
+      "source": "Plant Physiology",
+      "source_site": "doi.org",
+      "title": "Legumes: importance and constraints to greater use",
+      "url": "https://doi.org/10.1104/pp.017004",
+      "year": 2003
+    },
+    {
+      "authors": "Mus, F.; Crook, M. B.; Garcia, K.; Garcia Costas, A.; Geddes, B. A.; Kouri, E. D.; Paramasivan, P.; Ryu, M. H.; Oldroyd, G. E. D.; Poole, P. S.; Udvardi, M. K.; Voigt, C. A.; Ané, J. M.; Peters, J. W.",
+      "database": "europepmc",
+      "source": "Applied and Environmental Microbiology",
+      "source_site": "doi.org",
+      "title": "Symbiotic Nitrogen Fixation and the Challenges to Its Extension to Nonlegumes",
+      "url": "https://doi.org/10.1128/aem.01055-16",
+      "year": 2016
+    },
+    {
+      "authors": "Carroll, B.; Gresshoff, P.",
+      "database": "crossref",
+      "source": "Zeitschrift für Pflanzenphysiologie",
+      "source_site": "doi.org",
+      "title": "Nitrate Inhibition of Nodulation and Nitrogen Fixation in White Clover",
+      "url": "https://doi.org/10.1016/s0044-328x(83)80218-9",
+      "year": 1983
+    },
+    {
+      "authors": "Udvardi, M.; Poole, P. S.",
+      "database": "europepmc",
+      "source": "Annual Review of Plant Biology",
+      "source_site": "doi.org",
+      "title": "Transport and metabolism in legume-rhizobia symbioses",
+      "url": "https://doi.org/10.1146/annurev-arplant-050312-120235",
+      "year": 2013
+    },
+    {
+      "authors": "Nishida, H.; Suzaki, T.",
+      "database": "europepmc",
+      "source": "Current Opinion in Plant Biology",
+      "source_site": "doi.org",
+      "title": "Nitrate-mediated control of root nodule symbiosis",
+      "url": "https://doi.org/10.1016/j.pbi.2018.04.006",
+      "year": 2018
+    },
+    {
+      "authors": "Rahmat, Z.; Sohail, M. N.; Perrine-Walker, F.; Kaiser, B. N.",
+      "database": "europepmc",
+      "source": "Planta",
+      "source_site": "doi.org",
+      "title": "Balancing nitrate acquisition strategies in symbiotic legumes",
+      "url": "https://doi.org/10.1007/s00425-023-04175-3",
+      "year": 2023
+    },
+    {
+      "authors": "Harper, J.; Gibson, A.",
+      "database": "crossref",
+      "source": "Advances in Nitrogen Fixation Research",
+      "source_site": "doi.org",
+      "title": "Nitrate Inhibition of Nodulation among Soybean Cultivar X Rhizobium Strain Combinations",
+      "url": "https://doi.org/10.1007/978-94-009-6923-0_272",
+      "year": 1984
+    },
+    {
+      "authors": "Rosas, J.; Bliss, F.",
+      "database": "crossref",
+      "source": "HortScience",
+      "source_site": "doi.org",
+      "title": "Host Plant Traits Associated with Estimates of Nodulation and Nitrogen Fixation in Common Bean",
+      "url": "https://doi.org/10.21273/hortsci.21.2.287",
+      "year": 1986
+    },
+    {
+      "authors": "Liu, J.; Bisseling, T.",
+      "database": "europepmc",
+      "source": "Genes",
+      "source_site": "doi.org",
+      "title": "Evolution of NIN and NIN-like Genes in Relation to Nodule Symbiosis",
+      "url": "https://doi.org/10.3390/genes11070777",
+      "year": 2020
+    },
+    {
+      "authors": "Oladzad, A.; González, A.; Macchiavelli, R.; de Jensen, C. E.; Beaver, J.; Porch, T.; McClean, P.",
+      "database": "europepmc",
+      "source": "Frontiers in Plant Science",
+      "source_site": "doi.org",
+      "title": "Genetic Factors Associated With Nodulation and Nitrogen Derived From Atmosphere in a Middle American Common Bean Panel",
+      "url": "https://doi.org/10.3389/fpls.2020.576078",
+      "year": 2020
+    },
+    {
+      "authors": "Salvagiotti, F.; Specht, J. E.; Cassman, K. G.; Walters, D. T.; Weiss, A.; Dobermann, A.",
+      "database": "europepmc",
+      "source": "Agronomy Journal",
+      "source_site": "doi.org",
+      "title": "Growth and Nitrogen Fixation in High-Yielding Soybean: Impact of Nitrogen Fertilization",
+      "url": "https://doi.org/10.2134/agronj2008.0173x",
+      "year": 2009
+    },
+    {
+      "authors": "Ladha, J. K.; Peoples, M. B.; Reddy, P. M.; Biswas, J. C.; Bennett, A.; Jat, M. L.; Krupnik, T. J.",
+      "database": "europepmc",
+      "source": "Field Crops Research",
+      "source_site": "doi.org",
+      "title": "Biological nitrogen fixation and prospects for ecological intensification in cereal-based cropping systems",
+      "url": "https://doi.org/10.1016/j.fcr.2022.108541",
+      "year": 2022
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "A bean root dug up at flowering carries small round nodules along its upper roots. Each nodule is a bargain between plant and bacteria. The plant supplies sugars made in the leaves. The bacteria convert inert nitrogen gas from the air into forms the plant can use. This bargain is one reason legumes matter so much in farming systems. Legumes feed people, improve rotations and reduce dependence on manufactured fertiliser [1]. The same bargain is also fragile. It depends on signals, timing, soil conditions and the nitrogen already present in the ground [2].\n\nThe fragility has a specific and well documented form. When mineral nitrogen, especially nitrate, is abundant around the roots, many legumes form fewer nodules. They also fix less nitrogen in the nodules they do form. This response was demonstrated experimentally decades ago in white clover [3]. It has since been described across legume species and production systems. The plant is not being wasteful when it does this. Fixation is energetically expensive, so using ready mineral nitrogen can be rational for the plant. The problem appears at the level of the field budget. A farmer who adds fertiliser nitrogen to a bean crop may not be adding that full amount to the crop. Part of the dose may simply replace nitrogen the bacteria would have supplied for free.\n\nThis substitution effect is easy to miss in ordinary advice. Fertiliser recommendations often treat each kilogram of applied nitrogen as a kilogram gained. Yield responses are then read as proof that the dose was needed. But a yield response can hide a quieter exchange underneath. The crop may take up more mineral nitrogen while fixing less atmospheric nitrogen. The total nitrogen in the plant may rise only slightly, stay flat, or even fall at low doses. Meanwhile the farmer has paid for nitrogen that displaced a biological supply. The ecological cost also changes, because manufactured nitrogen carries energy and emission costs that fixation does not [1][2].\n\nThe contribution of this article is a substitution ledger for that exchange. The ledger separates three quantities that are often merged into one. The first quantity is mineral nitrogen taken up from soil and fertiliser. The second quantity is nitrogen fixed in root nodules. The third quantity is the total nitrogen the crop actually obtains. By tracking all three quantities across fertiliser doses, the ledger shows where added nitrogen is truly additional. It also shows where added nitrogen mostly substitutes for fixation. A new framework of this kind does not replace field trials. It disciplines how field results should be read and how recommendations should be justified.\n\nThe setting is a declared invented composite common bean hectare. No field was measured for this article and no farm is described. The numbers are teaching calculations built from stated assumptions. Their purpose is to make the substitution logic visible and checkable. Common bean is a fitting case because its fixation is real but often modest and variable [1]. Bean crops frequently receive starter nitrogen in practice. That practice makes the substitution question practical rather than academic. If a small early dose suppresses nodulation strongly, the crop may pay twice. It pays for the fertiliser and then loses part of the free supply.\n\nThree questions organise the audit. First, how much fixation is lost for each kilogram of fertiliser nitrogen added? Second, at which dose does total crop nitrogen actually begin to rise? Third, can the timing of the same dose change the answer? The third question matters because nodulation has a sensitive early window. Nitrate present during infection and nodule initiation may matter more than nitrate arriving later. If timing changes suppression, then dose alone is an incomplete recommendation. The audit therefore compares dose levels and also compares early and split application of the same total dose.\n\nThe argument proceeds in four steps. The theoretical background explains the symbiosis, the nitrate signal and the evidence for suppression. The approach states the ledger equations, the criteria for judging substitution and the declared invented scenarios. The development section reports the numerical results and tests their sensitivity. The conclusion converts the findings into decision rules for advice, trials and teaching. Throughout, the central claim is modest but consequential. Nitrogen added to a nodulating legume should be audited as a substitution before it is celebrated as an addition [3].\n\nA note on language will prevent misunderstanding later. Substitution does not mean fertiliser is useless or that fixation is always sufficient. It means the two nitrogen sources are not independent. Adding one can shrink the other, so the sum must be audited rather than assumed. Farmers already understand this logic in other contexts. Irrigation that raises humidity can change disease pressure. A herbicide that removes weeds can also remove ground cover. Nitrogen sources deserve the same systems thinking. The nodule is part of the fertiliser decision, whether the recommendation mentions it or not [3]."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "Biological nitrogen fixation begins with recognition between root and rhizobia. Root exudates attract compatible bacteria toward the root surface. Bacterial signals then trigger root hair curling and infection thread growth. Cortical cells divide and form the nodule organ that houses the bacteria. Inside nodule cells, bacteria differentiate into bacteroids and express nitrogenase. Nitrogenase reduces atmospheric dinitrogen to ammonia at a high energy cost. The plant assimilates that ammonia into amino acids for growth. In exchange, photosynthate flows from leaves to nodules to fuel the process [4].\n\nThe exchange is regulated at several levels. The plant controls nodule number through systemic signalling between root and shoot. It also controls nodule activity through oxygen supply and carbon allocation. These controls protect the plant from supporting more symbionts than it can feed. They also allow the plant to favour mineral nitrogen when it is cheap and abundant. Symbiotic fixation is therefore not a fixed subsidy. It is a variable supply that responds to the plant nitrogen status [2][4]. Any budget that treats fixation as constant across fertiliser doses ignores this regulation.\n\nNitrate acts on this system through both local and systemic routes. Locally, nitrate near the root can inhibit infection and early nodule development. Systemically, nitrate taken up and assimilated signals that nitrogen demand is already met. Molecular work shows that nitrate signalling intersects directly with the transcription factors that initiate nodulation. The result is fewer infection events, smaller nodules and lower fixation activity [5]. This is not a toxic effect in the usual sense. It is a regulatory decision by the plant, executed through conserved signalling pathways [5][6].\n\nRecent reviews emphasise that legumes balance two acquisition strategies. One strategy is direct uptake of nitrate and ammonium from soil. The other strategy is symbiotic fixation in nodules. The balance shifts with soil nitrogen, carbon supply, water and developmental stage [6]. A plant with abundant nitrate invests less in the symbiotic strategy. A plant in poor soil invests more, provided compatible rhizobia are present. The substitution ledger in this article is simply that balance expressed in kilograms. It asks how the two strategies trade against each other as fertiliser dose rises.\n\nThe classic experimental evidence is unambiguous about the direction of the effect. Carroll and Gresshoff showed that nitrate inhibited nodulation and nitrogen fixation in white clover [3]. Harper and Gibson found that nitrate inhibition varied among soybean cultivar and rhizobium strain combinations [7]. That variation is important for the audit. Suppression is a general phenomenon, but its strength is not a universal constant. Genotype, strain, soil and climate all move the response curve. A single suppression coefficient should therefore never be presented as a law. It must be treated as a scenario parameter and tested across a range.\n\nCommon bean adds its own complications to this picture. Bean is often described as a modest fixer compared with soybean or forage legumes. Its nodules can be numerous yet short lived, and fixation varies widely among cultivars. Early work linked host plant traits to estimates of nodulation and fixation in common bean [8]. The nodulation transcription factor NIN and its relatives link nitrate sensing to nodule initiation [9]. Genetic studies continue to find loci associated with nodulation and nitrogen derived from atmosphere [10]. This variability means the substitution risk is also variable. A cultivar that fixes little has little to lose from fertiliser. A cultivar that fixes well has much more to lose.\n\nThe distinction between nodule presence and nitrogen contribution deserves emphasis. Counting nodules is not the same as measuring fixed nitrogen. A root can carry many small, ineffective nodules and still fix little. Conversely, fewer large pink nodules may fix a great deal. The pink colour reflects leghemoglobin, which manages oxygen inside the nodule [4]. Field assessment should therefore combine nodule number, nodule mass and plant nitrogen status. The ledger uses fixed nitrogen directly, because that is the quantity fertiliser substitutes for. Nodule counts alone cannot settle the substitution question.\n\nTiming is the second major variable after dose. Infection and nodule initiation occur early, soon after germination. Nitrate present in that window can prevent nodules from forming at all. Nitrate arriving after nodules are established mainly reduces their activity. Activity can recover when nitrate falls, whereas missing nodules cannot be replaced instantly. This asymmetry gives split application a theoretical advantage. A small starter dose may cover early hunger while sparing the infection window. A later dose can then support pod filling when demand peaks. Whether that advantage is large enough to matter is a quantitative question [5][6].\n\nThe early hunger gap is the strongest argument for starter nitrogen. Young bean plants need nitrogen before nodules become fully active. In poor soil, seedlings may yellow and lose growth that later fixation cannot repay. Starter nitrogen is meant to bridge that gap. The audit does not deny the gap exists. It asks whether the bridge is priced correctly. If the starter dose suppresses the very nodules meant to take over, the bridge may extend the gap. The crop then needs further fertiliser because fixation never reached its potential. A practice designed as insurance can become a dependency.\n\nSoil mineral nitrogen before sowing also belongs in the ledger. Residual nitrate from a previous crop or manure acts like an uncounted fertiliser dose. It can suppress nodulation before any bag is opened. Recommendations that ignore residual nitrogen therefore misstate the true exposure. The scenarios below include a baseline mineral pool for exactly this reason. The baseline represents soil supply that the crop can take up and that roots can sense. Two fields receiving the same fertiliser dose may thus sit at different points on the substitution curve. Soil testing is not an optional refinement in this framework. It is part of the dose.\n\nThe wider stakes extend beyond one bean hectare. Biological fixation supplies a large share of nitrogen in many cropping systems [2]. Ecological intensification strategies try to expand that biological supply rather than replace it [2]. Every kilogram of fixation displaced by fertiliser works against that strategy. It also transfers cost from sunlight and bacteria to industry and the farmer. None of this implies that fertiliser nitrogen is never justified on legumes. It implies that justification must pass a substitution test. The dose must add total nitrogen, yield or reliability beyond what fixation would have provided.\n\nThree theoretical expectations follow for the numerical audit. First, fixation should fall as fertiliser dose rises, with the steepest losses at low doses. Second, total crop nitrogen should rise more slowly than mineral uptake, and may dip initially. Third, delaying part of the dose should protect fixation and raise total nitrogen at the same total dose. If the declared invented scenarios reproduce these patterns, they are consistent with the literature [3][5][6]. If sensitivity analysis shows the patterns vanish under weak suppression, that limit must be stated plainly. The audit is designed to reveal conditions, not to force a verdict.\n\nCarbon cost explains why the plant prefers mineral nitrogen when it is available. Fixation consumes a substantial share of photosynthate, often estimated in grams of carbon per gram of nitrogen. Nitrate uptake and assimilation also cost energy, but usually less than maintaining nodules. From the plant perspective, shutting down fixation under nitrate abundance is efficient. From the farm perspective, the calculation differs. The carbon spent on nodules is renewable and produced on site. The fertiliser that replaces fixation must be manufactured, transported and purchased. Plant efficiency and farm efficiency are not the same ledger. Confusing them is one root of substitution blindness [2][4].\n\nRhizobium survival between seasons adds another layer. Effective strains persist in soil, but populations decline without host plants. A rotation that starves rhizobia of hosts weakens future fixation. Heavy fertiliser use can contribute indirectly by reducing host dependence on symbiosis. The effect is slow and rarely attributed to any single dose. Yet it compounds the substitution problem across years. Each season of suppressed nodulation leaves the next season with a weaker biological supply. The ledger in this article covers one season only. A multi season ledger would likely show larger substitution costs [1][2]."
+    },
+    {
+      "title": "Approach",
+      "text": "The method is a theoretical audit built on declared invented composite scenarios. No new field data were collected and no experiment was performed. The sample is a single invented common bean hectare followed for one season. The data source for mechanisms is the published literature cited throughout. The numerical source is a small set of explicit equations stated below. Every parameter is declared so that any reader can repeat the calculation. This transparency is the protocol of the audit. A result that cannot be recomputed from stated inputs is not accepted as a finding.\n\nSelection criteria for the literature were relevance and directness. Sources had to address legume fixation, nitrate suppression, common bean nodulation or nitrogen budgeting. Classic experimental papers were included alongside recent reviews. Each reference was verified against a bibliographic database before inclusion. The review step compared claims across species, since bean specific evidence is thinner. Soybean and clover evidence was used for mechanism, not for bean parameter values. Bean sources were used for the variability and modesty of bean fixation [8][9][10]. This separation prevents borrowed numbers from masquerading as local measurements.\n\nThe ledger has three core quantities, all in kilograms of nitrogen per hectare. Mineral uptake is the nitrogen the crop obtains from soil and fertiliser. Fixed nitrogen is the nitrogen obtained from nodule symbiosis. Total crop nitrogen is the sum of the two. Fertiliser dose is the decision variable that the farmer controls. Baseline soil mineral nitrogen is included in the mineral pool. Uptake efficiency converts the mineral pool into actual crop uptake. Suppression converts mineral exposure into lost fixation. The analysis compares these quantities across doses and timings.\n\nThe suppression equation is a simple saturating function. Fixed nitrogen equals eighty divided by one plus exposure over sixty. Exposure is baseline sensed nitrogen of twenty plus the fertiliser dose. At zero fertiliser, exposure is twenty and fixation is sixty kilograms. The eighty kilogram ceiling represents fixation potential under negligible mineral nitrogen. The sixty kilogram constant controls how strongly exposure suppresses fixation. A smaller constant means stronger suppression. A larger constant means weaker suppression. Sensitivity analysis varies this constant between thirty and one hundred and twenty.\n\nThe uptake equation is equally explicit. Mineral uptake equals fifty five percent of the mineral pool. The pool is twenty five kilograms of baseline soil supply plus the fertiliser dose. At zero fertiliser, uptake is about fourteen kilograms. Each additional fertiliser kilogram adds fifty five hundredths of a kilogram to uptake. The remaining fraction represents losses, immobilisation and nitrogen left in soil. This efficiency is a declared assumption, not a measurement. It is held constant across doses to isolate the substitution effect. Real efficiency varies with rainfall, placement and soil texture [11].\n\nFour dose scenarios form the main comparison. The doses are zero, twenty, forty and eighty kilograms of fertiliser nitrogen per hectare. These values span starter practice through generous application. For each dose, the audit computes fixation, mineral uptake and total crop nitrogen. It also computes fixation lost relative to the zero dose scenario. The substitution ratio divides fixation lost by fertiliser added. A ratio near one means fertiliser mostly replaced fixation. A ratio near zero means fertiliser was mostly additional. Net gain divides the change in total nitrogen by fertiliser added.\n\nTiming scenarios hold the total dose at forty kilograms. In the early scenario, all forty kilograms are applied at sowing. In the split scenario, ten kilograms are applied at sowing and thirty later. Late nitrogen is assumed to expose nodulation at only thirty five percent weight. The reason is that nodules are already established when the late dose arrives. Uptake efficiency is held equal in both timing scenarios. This choice isolates the suppression benefit of delay. It may understate split application if late uptake is also more efficient. It may overstate it if late nitrogen misses peak demand.\n\nCriteria for judging a dose are stated before results are examined. A dose passes the substitution test if net gain exceeds zero point three. That threshold means each fertiliser kilogram adds at least a third of a kilogram to total crop nitrogen. A dose fails if net gain is zero or negative. Between zero and zero point three, the dose is judged marginal. These criteria are declared audit conventions, not agronomic standards. Their purpose is to prevent post hoc storytelling. Readers who prefer other thresholds can rejudge the same ledger numbers.\n\nSeveral limitations are built into the design and must be kept in view. The model omits the early hunger gap and any yield penalty from seedling nitrogen stress. It omits phosphorus, water and rhizobium population limits on fixation. It treats suppression as a smooth function of exposure, without thresholds or recovery dynamics. It assumes one cultivar, one strain and one season. Each omission is a reason to treat outputs as teaching scenarios. None of them removes the substitution logic itself. The logic follows from regulated fixation, which the literature establishes firmly [5][6].\n\nThe compare step closes the approach. Results are compared against three literature expectations stated earlier. Fixation should fall with dose, total nitrogen should lag uptake, and timing should matter. Agreement with those expectations supports the scenario design. Disagreement would require revising parameters or assumptions. The audit also compares its conclusions with nitrogen budgeting practice in soybean research [11]. Finally, it asks what the ledger implies for ecological intensification [12]. A method that cannot state its own failure conditions is not an audit. This one can, and the development section applies them.\n\nRounding follows a declared rule throughout the analysis. Kilogram values are reported to the nearest whole kilogram in prose and tables. Ratios are reported to two decimal places. Small discrepancies between prose totals and table totals come from this rounding. They do not affect any judgement against the declared criteria. The equations retain full precision so readers can verify each step. This convention mirrors good nitrogen budgeting practice in the literature [11]. Precision beyond the nearest kilogram would be false confidence in invented scenarios. The audit prefers honest rounding over decorative decimals."
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "The result of the main dose comparison is a substitution valley. At zero fertiliser, fixation supplies sixty kilograms of nitrogen per hectare. Mineral uptake adds about fourteen kilograms. Total crop nitrogen is therefore about seventy four kilograms. At twenty kilograms of fertiliser, fixation falls to forty eight kilograms. Mineral uptake rises to about twenty five kilograms. Total crop nitrogen is about seventy three kilograms, slightly below the zero dose total. The first twenty kilograms of fertiliser bought no additional crop nitrogen in this scenario. They replaced twelve kilograms of fixation and added eleven kilograms of uptake.\n\nAt forty kilograms of fertiliser, the ledger begins to turn. Fixation falls further to forty kilograms. Mineral uptake rises to about thirty six kilograms. Total crop nitrogen reaches about seventy six kilograms. That is only two kilograms above the zero dose total. Forty kilograms of purchased nitrogen produced a net gain of two kilograms in the crop. The substitution ratio at this dose is zero point five. Half of every fertiliser kilogram was offset by lost fixation. Net gain per fertiliser kilogram is zero point zero five. By the declared criteria, this dose fails the substitution test clearly.\n\nAt eighty kilograms of fertiliser, total crop nitrogen finally rises substantially. Fixation falls to thirty kilograms, half its zero dose value. Mineral uptake rises to about fifty eight kilograms. Total crop nitrogen reaches about eighty eight kilograms. The net gain over zero dose is about fourteen kilograms. Net gain per fertiliser kilogram is about zero point one eight. Even this generous dose remains marginal by the declared criteria. The crop is better supplied, but at a high substitution cost. Thirty kilograms of free fixation were surrendered along the way.\n\nThe pattern shows why yield response alone can mislead. A crop receiving eighty kilograms may look greener and yield more than an unfertilised crop. That visible response invites the conclusion that fertiliser was essential. The ledger shows a more complicated truth. Much of the response replaced a biological supply that the unfertilised crop already had. The relevant comparison is not fertilised against starved. It is fertilised against well nodulated. Trials that lack a well nodulated control cannot measure substitution. They measure only the difference between two incomplete systems [11].\n\nMarginal analysis sharpens the finding. Between zero and twenty kilograms, each fertiliser kilogram lost zero point six kilograms of fixation. Uptake gained zero point five five kilograms per kilogram applied. The exchange was therefore slightly negative at the margin. Between twenty and forty kilograms, fixation loss per kilogram fell to zero point four. The margin turned weakly positive. Between forty and eighty, fixation loss per kilogram fell to zero point two five. The margin improved further, but from a depleted fixation base. Early kilograms are the most substitution prone. This is exactly where starter dose practice operates.\n\nThat last point deserves emphasis because starter doses feel harmless. A small dose is often defended as mere insurance for seedlings. In the ledger, the small dose is where substitution is strongest. Nodulation is being established precisely when starter nitrogen arrives. The insurance premium is paid in nodules that never form. If seedlings truly face a hunger gap, some premium may still be worth paying. But the premium should be acknowledged and minimised. It should not be described as free because the dose is small. Small doses at sensitive moments can have disproportionate regulatory effects [5].\n\nTiming changes the result at the same total dose. Forty kilograms applied entirely at sowing gave total crop nitrogen of about seventy six kilograms. The split application, ten early and thirty late, protects fixation. Effective exposure falls from sixty to about forty one kilograms. Fixation rises from forty to about forty eight kilograms. Mineral uptake is unchanged by assumption at about thirty six kilograms. Total crop nitrogen reaches about eighty four kilograms. The timing gain is about eight kilograms of crop nitrogen. No extra fertiliser was purchased to obtain it.\n\nThe split result demonstrates that dose recommendations are incomplete without timing. Two farmers applying forty kilograms can obtain different nitrogen supplies. The difference comes from respecting the nodulation window. This finding aligns with the mechanistic literature on infection sensitivity [5][6]. It also suggests a practical redesign of starter practice. Keep the early dose as small as seedling needs allow. Move the remainder to a stage when nodules are established and demand is rising. The ledger quantifies why that redesign matters. It converts a qualitative warning into kilograms.\n\nSensitivity analysis tests whether these conclusions survive weaker suppression. With the suppression constant raised to one hundred and twenty, fixation is hardier. Zero dose fixation is about sixty nine kilograms. At forty kilograms of fertiliser, fixation is about fifty three kilograms. Total crop nitrogen rises from about eighty two to about eighty nine kilograms. Net gain per fertiliser kilogram is about zero point one seven. The dose remains marginal, though no longer futile. The substitution valley becomes shallower but does not disappear. Even weak suppression taxes the fertiliser dose.\n\nStronger suppression deepens the valley dramatically. With the constant lowered to thirty, zero dose fixation is forty eight kilograms. At forty kilograms of fertiliser, fixation collapses to about twenty seven kilograms. Total crop nitrogen moves only from about sixty two to about sixty two kilograms. Forty kilograms of fertiliser bought essentially nothing. This scenario represents a sensitive cultivar, an effective strain and abundant residual nitrate. It is not presented as typical. It shows the downside risk when suppression is strong and unmeasured. Advice that ignores this risk is incomplete [7].\n\nBaseline soil nitrogen shifts every scenario. A field with high residual nitrate starts further along the suppression curve. Its zero dose fixation is already reduced before fertiliser is considered. Additional fertiliser then substitutes less, because less fixation remains to lose. Paradoxically, fertiliser looks more additional on such a field. The ledger explains why. The substitution already happened, paid for by the previous crop or manure. A field with low residual nitrogen shows the opposite pattern. Fixation potential is high, and fertiliser substitution is severe. Soil testing therefore predicts not only need but also substitution risk.\n\nCultivar and strain variation move the curves as well. Harper and Gibson demonstrated genotype and strain dependence of nitrate inhibition in soybean [7]. The genetic control of nodulation makes such variation expected rather than surprising [9]. Genetic loci for nodulation and atmospheric nitrogen contribution confirm heritable differences [10]. A cultivar selected for fixation deserves protection from early nitrate. A cultivar that nodulates poorly may genuinely need mineral nitrogen. The same recommendation cannot serve both. Variety choice and fertiliser advice should be issued together. Separating them invites substitution losses in the best material.\n\nThe evidence also reframes inoculation economics. Inoculant is purchased to establish effective rhizobia and raise fixation. Early nitrate can suppress the nodulation that inoculant was meant to create. The farmer then pays for inoculant and fertiliser that work against each other. The ledger makes that conflict visible in kilograms. Where inoculation is used, early nitrogen should face a stricter substitution test. Where native rhizobia are absent and inoculation fails, fertiliser may be the only supply. Context decides, but the ledger forces the context to be stated.\n\nSeveral objections must be answered honestly. The first objection is yield, since farmers harvest grain, not nitrogen totals. Total crop nitrogen is a proxy, and yield also depends on timing, water and other nutrients. A dose that adds little total nitrogen might still protect yield at a critical stage. The audit accepts this possibility. It asks that such protection be demonstrated, not assumed. The second objection is risk, since fixation can fail in dry or acidic soil. Fertiliser can be genuine insurance against that failure. Insurance logic is valid, but premiums should be compared with expected losses.\n\nThe third objection concerns the invented parameters themselves. Eighty kilograms of fixation potential may exceed many bean fields. Fifty five percent uptake efficiency may be optimistic or pessimistic by site. The suppression constant is a teaching choice, not a fitted value. These objections are correct and already declared. They limit the numbers, not the method. Any reader can insert local parameters into the same equations. The substitution ratio then becomes a local quantity instead of a scenario. That reusability is the intended contribution of the framework.\n\nComparison with soybean nitrogen research supports the general pattern. High yielding soybean studies show that nitrogen fertilisation interacts with fixation rather than simply adding to it [11]. Soybean fixes far more nitrogen than common bean, yet substitution still appears. If substitution taxes even a strong fixer, a modest fixer deserves equal scrutiny. Bean cannot afford to surrender fixation carelessly. Its margin is thinner and its nodules are shorter lived [8][10]. The ledger therefore matters more, not less, because bean fixation is modest.\n\nFor ecological intensification, the implication is direct. Strategies that expand biological nitrogen supply must protect it from displacement [12]. Fertiliser policy for legumes should reward additionality, not gross application. Subsidies or recommendations based on kilograms applied can reward substitution. A substitution aware policy would ask what total crop nitrogen and yield gained. It would also credit the fixation retained by good timing. Such accounting aligns farmer cost, public cost and soil biology. The current habit of counting only bags applied aligns none of them.\n\nPractical decision rules follow from the results. Test soil mineral nitrogen before recommending legume fertiliser. Keep early doses minimal where nodulation is expected. Split larger doses so most nitrogen arrives after nodules establish. Inspect nodules at flowering and record mass and colour, not only presence. Compare fertilised strips against well nodulated unfertilised strips on the same field. Report fixation lost alongside uptake gained in trial summaries. Each rule is cheap relative to fertiliser cost. Together they convert substitution from a hidden exchange into a managed variable.\n\nThe ledger also clarifies a common trial design flaw. Many fertiliser trials on legumes compare doses against an unfertilised control. That control may be poorly nodulated because of soil, strain or season. The trial then measures fertiliser against a broken biological supply. Responses look large and recommendations grow generous. A substitution aware trial needs at least one well nodulated control. It should report nodule mass, plant nitrogen and the proportion derived from atmosphere. Without those measurements, substitution remains invisible by design. Invisible costs are easily mistaken for absent costs [10][11].\n\nExtension advice can adopt the ledger without new equipment. Advisers already ask about previous crop, manure and soil tests. Adding nodule inspection at flowering costs one field visit. Asking whether inoculant was used costs one question. Those three facts locate a field on the substitution curve approximately. Advice can then distinguish fields where fertiliser adds from fields where it replaces. Blanket dose recommendations cannot make that distinction. The ledger gives advisers a language for explaining why the same dose differs by field. Explanation builds trust better than unexplained variation [12]."
+    },
+    {
+      "title": "Conclusion",
+      "text": "The audit asked whether fertiliser nitrogen added to common bean is truly additional. In the declared invented scenarios, the answer is mostly no at low and moderate doses. Twenty kilograms of fertiliser slightly reduced total crop nitrogen. Forty kilograms added only about two kilograms net. Eighty kilograms added about fourteen kilograms net, at the cost of half the fixation. The substitution ratio was highest exactly where starter practice operates. These results demonstrate that dose alone is a misleading measure of nitrogen supply [3][5].\n\nTiming emerged as the cheapest corrective. Splitting forty kilograms into ten early and thirty late gained about eight kilograms of crop nitrogen. That gain required no additional fertiliser. It required only respect for the nodulation window. Sensitivity analysis showed the substitution valley shallowing under weak suppression. It deepened sharply under strong suppression. The conclusion is therefore conditional, as it should be. Where suppression is weak and fixation poor, fertiliser may be justified. Where suppression is strong and fixation good, fertiliser mostly replaces a free supply.\n\nThe contribution of this article is the substitution ledger itself. It separates mineral uptake, fixation and total crop nitrogen in one accounting frame. It defines substitution ratio and net gain before judging any dose. It states parameters openly so local values can replace teaching values. Used in trials, the ledger would prevent a common misreading. A green fertilised crop would no longer prove that fertiliser was additional. Proof would require comparison against a well nodulated control [11].\n\nFor teaching, the bean root nodule becomes more than a diagram of symbiosis. It becomes an entry in a budget that fertiliser can erase. Students can compute the ledger with local assumptions and defend their thresholds. That exercise connects molecular signalling to farm economics in one calculation [5][6]. For policy, the ledger supports ecological intensification with honest accounting [12]. Biological supply should be counted, protected and credited. Nitrogen policy that counts only manufactured kilograms will keep buying substitution.\n\nLimitations remain clear. The scenarios are invented composites, not measurements. Yield, hunger gaps, water, phosphorus and rhizobium survival were omitted. Parameters were declared rather than fitted. Future work should fit the suppression function to bean field data across cultivars. It should measure fixation directly rather than inferring it from nodule counts. It should test split timing against early application at equal total dose. Until then, the prudent rule stands. Audit substitution before celebrating addition, especially on a crop that pays its own nitrogen bill [1].\n\nThe final word belongs to the nodule itself. It is easy to overlook because it works underground and without invoices. Its product arrives silently and is credited to no supplier. Fertiliser, by contrast, arrives with a bag, a price and a visible response. Accounting systems favour what they can see. The substitution ledger corrects that bias by counting the silent supply. Once counted, it can be protected by timing, cultivar choice and honest soil testing. A crop that feeds itself deserves advice that notices [1][2].\n\nOne practical sequence summarises the whole audit for field use. Test the soil before the season and note residual mineral nitrogen. Decide whether nodulation is expected from cultivar, inoculant and field history. If it is, keep early nitrogen minimal and move the rest later. Inspect nodules at flowering and record what the symbiosis actually delivered. Compare against a well nodulated strip before repeating the dose next season. That sequence costs little and answers the substitution question locally. It turns a general warning into farm specific evidence within one or two seasons [11][12]."
+    }
+  ],
+  "slug": "bean-nitrate-suppressed-nodulation-fertiliser-substitution-ledger-audit",
+  "tables": [
+    {
+      "caption": "Declared invented composite common bean scenarios by fertiliser nitrogen dose. Fixation falls as mineral uptake rises, so total crop nitrogen lags far behind the dose. Teaching calculations, not field measurements.",
+      "rows": [
+        [
+          "Fertiliser dose kg N per hectare",
+          "Fixed nitrogen",
+          "Mineral uptake",
+          "Total crop nitrogen",
+          "Substitution ratio"
+        ],
+        [
+          "0",
+          "60",
+          "14",
+          "74",
+          "not applicable"
+        ],
+        [
+          "20",
+          "48",
+          "25",
+          "73",
+          "0.60"
+        ],
+        [
+          "40",
+          "40",
+          "36",
+          "76",
+          "0.50"
+        ],
+        [
+          "80",
+          "30",
+          "58",
+          "88",
+          "0.38"
+        ]
+      ],
+      "source": "Declared invented composite calculations stated in the Approach section"
+    },
+    {
+      "caption": "Declared invented composite timing scenarios at the same total dose of forty kilograms of fertiliser nitrogen per hectare. Splitting the dose protects fixation during the nodulation window. Teaching calculations, not field measurements.",
+      "rows": [
+        [
+          "Timing scenario",
+          "Effective exposure",
+          "Fixed nitrogen",
+          "Mineral uptake",
+          "Total crop nitrogen"
+        ],
+        [
+          "All forty at sowing",
+          "60",
+          "40",
+          "36",
+          "76"
+        ],
+        [
+          "Ten at sowing and thirty late",
+          "40.5",
+          "48",
+          "36",
+          "84"
+        ]
+      ],
+      "source": "Declared invented composite calculations stated in the Approach section"
+    }
+  ],
+  "title": "The Fertiliser That Replaces the Nodule: Nitrate Suppression and the Substitution Ledger in Common Bean"
+}
