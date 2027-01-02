@@ -1,28 +1,140 @@
 {
-  "approved": [],
-  "rejected": [
+  "approved": [
     {
-      "file": "biology-evolution-zoology-maker-spaces-design-and-evaluation-36002066.json",
-      "reasons": [
-        "abstract too similar to published 'biology-proteins-ecology-public-lectures-design-and-evaluation-92420' (abstract similarity 0.53, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper",
-        "theme already published or too similar to published 'biology-heredity-evolution-maker-spaces-future-directions-36002719' title 'Heredity and Evolution in Maker Spaces: Future Directions' (title word overlap 50%/33%, must be under 40%; shared words: ['evolution', 'maker', 'spaces']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper"
+      "slug": "corridor-seedling-mycorrhizal-colonisation-arbuscule-phosphorus-credit-audit",
+      "title": "Colonised Roots Are Not a Phosphorus Receipt: An Arbuscule Ledger for Corridor Seedlings",
+      "discipline": "Biology",
+      "bncc": "EM13CNT203",
+      "article_type": "theoretical",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-30T04:45:45Z",
+      "published_long": "30 December 2026, 04:45 UTC (GMT)",
+      "abstract": "Objective: this theoretical audit asks how much phosphorus credit a planted corridor seedling deserves when its roots are highly colonised by arbuscular mycorrhizal fungi. Method: published mechanisms were organised into five sequential gates, namely colonisation, arbuscule share, soil phosphorus need, partner match and hyphal continuity, and declared invented composite scenarios were multiplied through those gates. Result: the highest colonisation scenario, at 0.92 with few arbuscules, earned only about 10.95 of one hundred units, while whole-soil inoculation from a fragment earned about 45.57 units with lower colonisation. The balanced low-phosphorus corridor earned about 39.02 units, fertilisation about 5.04 units, and isolation without inoculation about 4.57 units, showing that different gates can throttle the same pathway. The limiting gate should guide spending on inoculant, fertiliser, soil transfer and corridor maintenance. Conclusion: colonisation percentage alone can overstate phosphorus service severalfold, so corridor reporting should separate arbuscules, soil phosphorus status, partner identity and hyphal continuity before claiming a nutrient benefit for seedlings.",
+      "keywords": [
+        "arbuscular mycorrhizal fungi",
+        "corridor seedlings",
+        "arbuscule share",
+        "phosphorus credit",
+        "soil inoculation",
+        "forest restoration"
       ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: biology-evolution-zoology-maker-spaces-design-and-evaluation-36002066 | discipline: Biology | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. abstract too similar to published 'biology-proteins-ecology-public-lectures-design-and-evaluation-92420' (abstract similarity 0.53, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper\n2. theme already published or too similar to published 'biology-heredity-evolution-maker-spaces-future-directions-36002719' title 'Heredity and Evolution in Maker Spaces: Future Directions' (title word overlap 50%/33%, must be under 40%; shared words: ['evolution', 'maker', 'spaces']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
+      "code": "mDcW0PKLfE0h"
     },
     {
-      "file": "settlement-choice-sunflower-flooding-events.json",
-      "reasons": [
-        "content quality 100/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 1/9 references count on this theme (theme 1, synonym/acronym 0, discipline base 0 max 2, generic repeated []); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[5]', '[6]', '[7]', '[8]'] with references about the exact theme and cite each in the text)"
+      "slug": "flood-recession-drawdown-mud-seedling-establishment-window-audit",
+      "title": "Wet Mud Is Not a Nursery: A Drawdown Window Ledger for Floodplain Seedling Establishment",
+      "discipline": "Biology",
+      "bncc": "EM13CNT203",
+      "article_type": "theoretical",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-30T04:38:31Z",
+      "published_long": "30 December 2026, 04:38 UTC (GMT)",
+      "abstract": "Objective: this theoretical audit asks how much native seedling establishment a floodplain deserves when wet mud and abundant seed are present but the recession is badly timed. Method: published evidence on flood pulses, hydrochory, seed banks and recruitment is combined with declared invented composite scenarios in a multiplicative drawdown window ledger. The ledger separates seed arrival, drawdown timing, moisture persistence and open mud against one hundred units of potential establishment. Result: a balanced slow recession retains about sixty three units, while fast drainage for planting retains about eleven. A seed rich closed sward and a late recession followed by reflooding also fall near the low twenties, and a restored pulse with managed drawdown recovers about fifty four units. Conclusion: wet area and seed counts are not establishment, and credit should be written only after timing, moisture persistence and open mud are checked across the first season of growth, from germination through the first dry spell and the next rise of water.",
+      "keywords": [
+        "floodplain seedling establishment",
+        "drawdown timing",
+        "hydrochory",
+        "seed bank",
+        "flood pulse",
+        "wetland vegetation"
       ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: settlement-choice-sunflower-flooding-events | discipline: Biology | article_type: research\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. content quality 100/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 1/9 references count on this theme (theme 1, synonym/acronym 0, discipline base 0 max 2, generic repeated []); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[5]', '[6]', '[7]', '[8]'] with references about the exact theme and cite each in the text)\n=== END OF CORRECTION REPORT ==="
+      "code": "SBik3trIywDe"
+    },
+    {
+      "slug": "planted-corridor-flowering-gap-pollinator-forage-continuity-audit",
+      "title": "Green All Year, Hungry Most of It: A Forage Continuity Ledger for Planted Forest Corridors and Pollinators",
+      "discipline": "Biology",
+      "bncc": "EM13CNT203",
+      "article_type": "theoretical",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-30T04:24:47Z",
+      "published_long": "30 December 2026, 04:24 UTC (GMT)",
+      "abstract": "Objective: this theoretical audit asks how much pollinator support a planted forest corridor deserves when vegetation is continuous but flowering is concentrated in one short season. Method: published evidence on corridors, flowering phenology, floral resources and refuge is combined with declared invented composite scenarios in a multiplicative forage continuity ledger. The ledger separates spatial continuity, flowering continuity, floral quality and refuge against one hundred units of potential support. Result: a balanced corridor with staggered flowering retains about sixty nine units, while the same corridor with a flowering gap retains about twenty seven. Stepping stones and a narrow flower rich hedgerow outperform the wide gap corridor, and a single species mass bloom falls to about fifteen units. Restoring a staggered native understory raises support to about sixty two units without widening the corridor. Conclusion: corridor width and planted area are not pollinator forage, and credit should be written only after flowering continuity, floral quality and refuge are checked across the season.",
+      "keywords": [
+        "ecological corridor",
+        "pollinator forage",
+        "flowering phenology",
+        "forest fragmentation",
+        "floral resources",
+        "habitat restoration"
+      ],
+      "code": "MqhQb3Md1o3l"
+    },
+    {
+      "slug": "riparian-buffer-width-nitrate-removal-flow-bypass-audit",
+      "title": "The Buffer Is Wide, the Water Is Elsewhere: A Flow Contact Ledger for Riparian Nitrate Removal",
+      "discipline": "Biology",
+      "bncc": "EM13CNT203",
+      "article_type": "theoretical",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-30T04:18:26Z",
+      "published_long": "30 December 2026, 04:18 UTC (GMT)",
+      "abstract": "Objective: this theoretical audit asks how much nitrate removal credit a riparian vegetation buffer deserves when width is known but water flow paths are ignored. Method: published evidence on buffers, groundwater nitrate, vegetation and seasonality is combined with declared invented composite scenarios in a multiplicative ledger. The ledger separates flow contact, residence time, biological activity and seasonal coverage against an incoming load of one hundred units. Result: a wide buffer receiving diffuse flow removes about seventy three units, while the same width under concentrated bypass removes about twenty three. A narrow diffuse strip removes about thirty one units, and reconnecting tile drainage through saturated soil raises removal to about forty nine. Sensitivity checks do not rescue bypassed designs. Width only and area only accounting overstate removal in the bypassed case by roughly three times, rewarding visible land retirement instead of verified treatment. Conclusion: buffer width is not treatment, and nitrate credits should be written only after flow contact, residence, activity and seasonal coverage are checked in the field.",
+      "keywords": [
+        "riparian buffer",
+        "nitrate removal",
+        "vegetation",
+        "denitrification",
+        "groundwater",
+        "flow bypass"
+      ],
+      "code": "g3aeB0KBWzRq"
+    }
+  ],
+  "rejected": [
+    {
+      "file": "biology-anatomy-botany-reading-circles-design-and-evaluation-36002062.json",
+      "reasons": [
+        "abstract too similar to published 'biology-proteins-ecology-public-lectures-design-and-evaluation-92420' (abstract similarity 0.53, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper",
+        "repeated series theme: title starts with 'anatomy and' like 2 already published in this discipline ['biology-anatomy-respiration-rural-communities-future-directions-36014158', 'biology-anatomy-cells-community-workshops-evidence-and-practice-36012086']; choose an unpublished, strong theme, specific with a real anchor in the discipline, not another item of the same series"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: biology-anatomy-botany-reading-circles-design-and-evaluation-36002062 | discipline: Biology | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. abstract too similar to published 'biology-proteins-ecology-public-lectures-design-and-evaluation-92420' (abstract similarity 0.53, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper\n2. repeated series theme: title starts with 'anatomy and' like 2 already published in this discipline ['biology-anatomy-respiration-rural-communities-future-directions-36014158', 'biology-anatomy-cells-community-workshops-evidence-and-practice-36012086']; choose an unpublished, strong theme, specific with a real anchor in the discipline, not another item of the same series\n=== END OF CORRECTION REPORT ==="
+    },
+    {
+      "file": "biology-cells-zoology-maker-spaces-design-and-evaluation-36002064.json",
+      "reasons": [
+        "abstract too similar to published 'biology-proteins-ecology-public-lectures-design-and-evaluation-92420' (abstract similarity 0.53, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: biology-cells-zoology-maker-spaces-design-and-evaluation-36002064 | discipline: Biology | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. abstract too similar to published 'biology-proteins-ecology-public-lectures-design-and-evaluation-92420' (abstract similarity 0.53, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper\n=== END OF CORRECTION REPORT ==="
+    },
+    {
+      "file": "biology-fungi-botany-reading-circles-design-and-evaluation-36002061.json",
+      "reasons": [
+        "abstract too similar to published 'biology-proteins-ecology-public-lectures-design-and-evaluation-92420' (abstract similarity 0.53, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper",
+        "repeated series theme: title starts with 'fungi and' like 2 already published in this discipline ['biology-fungi-homeostasis-community-workshops-comparison-and-synthesis-36012057', 'biology-fungi-biodiversity-rural-communities-technology-and-mediation-36014101']; choose an unpublished, strong theme, specific with a real anchor in the discipline, not another item of the same series"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: biology-fungi-botany-reading-circles-design-and-evaluation-36002061 | discipline: Biology | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. abstract too similar to published 'biology-proteins-ecology-public-lectures-design-and-evaluation-92420' (abstract similarity 0.53, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper\n2. repeated series theme: title starts with 'fungi and' like 2 already published in this discipline ['biology-fungi-homeostasis-community-workshops-comparison-and-synthesis-36012057', 'biology-fungi-biodiversity-rural-communities-technology-and-mediation-36014101']; choose an unpublished, strong theme, specific with a real anchor in the discipline, not another item of the same series\n=== END OF CORRECTION REPORT ==="
+    },
+    {
+      "file": "biology-genetics-zoology-maker-spaces-design-and-evaluation-36002065.json",
+      "reasons": [
+        "abstract too similar to published 'biology-proteins-ecology-public-lectures-design-and-evaluation-92420' (abstract similarity 0.53, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: biology-genetics-zoology-maker-spaces-design-and-evaluation-36002065 | discipline: Biology | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. abstract too similar to published 'biology-proteins-ecology-public-lectures-design-and-evaluation-92420' (abstract similarity 0.53, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper\n=== END OF CORRECTION REPORT ==="
+    },
+    {
+      "file": "biology-homeostasis-botany-reading-circles-design-and-evaluation-36002063.json",
+      "reasons": [
+        "abstract too similar to published 'biology-proteins-ecology-public-lectures-design-and-evaluation-92420' (abstract similarity 0.53, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: biology-homeostasis-botany-reading-circles-design-and-evaluation-36002063 | discipline: Biology | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. abstract too similar to published 'biology-proteins-ecology-public-lectures-design-and-evaluation-92420' (abstract similarity 0.53, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper\n=== END OF CORRECTION REPORT ==="
     }
   ],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 98342,
+  "batch_inbox_bytes": 420035,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
-  "code_check": []
+  "code_check": [
+    "Dragonfly-mDcW0PKLfE0h",
+    "Dragonfly-SBik3trIywDe",
+    "Dragonfly-MqhQb3Md1o3l",
+    "Dragonfly-g3aeB0KBWzRq"
+  ]
 }
