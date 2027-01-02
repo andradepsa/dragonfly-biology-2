@@ -1,0 +1,259 @@
+{
+  "abstract": "The objective of this article is to audit whether the living cocoon of aestivating African lungfish saves water and energy for free. The method is a declared invented composite ledger for a one-kilogram fish, separating somatic metabolic depression, cocoon upkeep, tolerable water loss and dry-season length. Four upkeep scenarios and three water-loss scenarios are compared against the same finite reserve, so every denominator stays visible. The results show that a cocoon cutting water loss tenfold extends the water limit from 35 to 350 days, while upkeep equal to thirty percent of depressed somatic cost shortens the energy limit from 150 to 115 days. Multiplying daily water saving across a whole season overstates the benefit, because the uncovered counterfactual dies on day 35. Body size and temperature move both limits again. The conclusion is therefore conditional: the living cocoon buys time, but its upkeep must be charged against the same reserve that metabolic depression protects. This novel contribution is a denominator audit for aestivation claims, separating gross saving, capped saving and survival time actually purchased.",
+  "article_type": "theoretical",
+  "author": "Paulo Sérgio de Andrade",
+  "bncc": "EM13CNT101",
+  "classification": [
+    "Biology"
+  ],
+  "declarations": {
+    "ai_use": "Artificial intelligence tools assisted with drafting, arithmetic checking and formatting under the author's direction; the author reviewed and takes responsibility for the final text.",
+    "author_contributions": "The author conceived the audit, reviewed the literature, built the declared invented composite calculations and wrote the article.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All published sources used are cited in the reference list and are publicly available; the declared invented composite values are fully stated in the text, tables and equations.",
+    "ethics": "No human participants, animals, field sites or personal data were involved in this article; it is a theoretical literature audit, and its numerical scenarios are declared invented composites for teaching, not measurements of any real lungfish, species or cocoon.",
+    "funding": "No external funding was received for this article.",
+    "license": "CC BY 4.0"
+  },
+  "discipline": "Biology",
+  "equations": [
+    "Total daily cost (kJ/day) = depressed somatic cost + cocoon upkeep = 8 + upkeep",
+    "Energy survival (days) = usable reserve / total daily cost = 1200 / (8 + upkeep)",
+    "Moderate upkeep case: 1200 / (8 + 2.4) = 115 days of energy survival",
+    "Water survival (days) = tolerable net loss / daily net loss = 140 / loss rate",
+    "Capped water saving (mL) = daily saving x uncovered survival = 3.6 x 35 = 126",
+    "Gross water saving (mL) = daily saving x season length = 3.6 x 180 = 648"
+  ],
+  "journal": "Dragonfly Journal of Biology",
+  "keywords": [
+    "African lungfish",
+    "aestivation cocoon",
+    "metabolic depression",
+    "water balance",
+    "energy budget",
+    "Protopterus"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-29T20:31:03Z",
+  "references": [
+    {
+      "authors": "Heimroth, Ryan Darby; Casadei, Elisa; Benedicenti, Ottavia; Amemiya, Chris Tsuyoshi; Muñoz, Pilar; Salinas, Irene",
+      "database": "science",
+      "source": "Science Advances",
+      "source_site": "science.org",
+      "title": "The lungfish cocoon is a living tissue with antimicrobial functions",
+      "url": "https://doi.org/10.1126/sciadv.abj0829",
+      "year": 2021
+    },
+    {
+      "authors": "Fishman, Alfred P.; Pack, Allan I.; Delaney, Richard G.; Galante, Raymond J.",
+      "database": "wiley",
+      "source": "Journal of Morphology",
+      "source_site": "onlinelibrary.wiley.com",
+      "title": "Estivation in Protopterus",
+      "url": "https://doi.org/10.1002/jmor.1051900416",
+      "year": 1986
+    },
+    {
+      "authors": "Jiang, Chunxi; Storey, Kenneth B.; Yang, Hongsheng; Sun, Lina",
+      "database": "pubmed central",
+      "source": "International Journal of Molecular Sciences",
+      "source_site": "pmc.ncbi.nlm.nih.gov",
+      "title": "Aestivation in Nature: Physiological Strategies and Evolutionary Adaptations in Hypometabolic States",
+      "url": "https://doi.org/10.3390/ijms241814093",
+      "year": 2023
+    },
+    {
+      "authors": "Delaney, Richard G.; Lahiri, Sukhamay; Fishman, Alfred P.",
+      "database": "pubmed",
+      "source": "Journal of Experimental Biology",
+      "source_site": "pubmed.ncbi.nlm.nih.gov",
+      "title": "Aestivation of the African lungfish Protopterus aethiopicus: cardiovascular and respiratory functions",
+      "url": "https://doi.org/10.1242/jeb.61.1.111",
+      "year": 1974
+    },
+    {
+      "authors": "Storey, Kenneth B.; Storey, Janet M.",
+      "database": "pubmed",
+      "source": "Quarterly Review of Biology",
+      "source_site": "pubmed.ncbi.nlm.nih.gov",
+      "title": "Metabolic rate depression and biochemical adaptation in anaerobiosis, hibernation and estivation",
+      "url": "https://doi.org/10.1086/416717",
+      "year": 1990
+    },
+    {
+      "authors": "Heimroth, Ryan D.; Casadei, Elisa; Salinas, Irene",
+      "database": "frontiers",
+      "source": "Frontiers in Immunology",
+      "source_site": "frontiersin.org",
+      "title": "Effects of Experimental Terrestrialization on the Skin Mucus Proteome of African Lungfish (Protopterus dolloi)",
+      "url": "https://doi.org/10.3389/fimmu.2018.01259",
+      "year": 2018
+    },
+    {
+      "authors": "Casadei, Elisa; Salinas, Irene",
+      "database": "plos",
+      "source": "PLOS Pathogens",
+      "source_site": "journals.plos.org",
+      "title": "Fighting pathogens in two battlefields: Antimicrobial defenses in the African lungfish",
+      "url": "https://doi.org/10.1371/journal.ppat.1011302",
+      "year": 2023
+    },
+    {
+      "authors": "Palominos, M. Fernanda; Bharadwaj, Rangarajan; Tralka, Charles; Trang, Kenneth; Aka, David; Alami, Mariam; Andrews, Dominique; Bartlett, Ben I.; Golde, Chloe; Liu, Joseph; Le-Pedroza, Maya; Perrot, Robert; Seiter, Blanca; Sparrow, Claudia; Shapira, Michael; Martin, Christopher H.",
+      "database": "biorxiv",
+      "source": "bioRxiv",
+      "source_site": "biorxiv.org",
+      "title": "The West African lungfish secretes a living cocoon during aestivation with uncertain antimicrobial function",
+      "url": "https://doi.org/10.1101/2024.07.05.602297",
+      "year": 2024
+    },
+    {
+      "authors": "Wilkie, Michael P.; Morgan, Tammie P.; Galvez, Fernando; Smith, Richard W.; Kajimura, Makiko; Ip, Yuen K.; Wood, Chris M.",
+      "database": "pubmed",
+      "source": "Physiological and Biochemical Zoology",
+      "source_site": "pubmed.ncbi.nlm.nih.gov",
+      "title": "The African Lungfish (Protopterus dolloi): Ionoregulation and Osmoregulation in a Fish out of Water",
+      "url": "https://doi.org/10.1086/508837",
+      "year": 2007
+    },
+    {
+      "authors": "Patel, Monika; Iftikar, Fathima I.; Smith, Richard W.; Ip, Yuen K.; Wood, Chris M.",
+      "database": "elsevier",
+      "source": "Comparative Biochemistry and Physiology Part A",
+      "source_site": "sciencedirect.com",
+      "title": "Water balance and renal function in two species of African lungfish Protopterus dolloi and Protopterus annectens",
+      "url": "https://doi.org/10.1016/j.cbpa.2008.09.014",
+      "year": 2009
+    },
+    {
+      "authors": "Frick, Natasha T.; Bystriansky, Jason S.; Ip, Yuen K.; Chew, Shit F.; Ballantyne, James S.",
+      "database": "elsevier",
+      "source": "Comparative Biochemistry and Physiology Part A",
+      "source_site": "sciencedirect.com",
+      "title": "Lipid, ketone body and oxidative metabolism in the African lungfish, Protopterus dolloi following 60 days of fasting and aestivation",
+      "url": "https://doi.org/10.1016/j.cbpa.2008.06.004",
+      "year": 2008
+    },
+    {
+      "authors": "Loong, Ai May; Ang, Serene F.; Wong, Wai P.; Pörtner, Hans O.; Bock, Christian; Wittig, Ralph; Bridges, Christopher R.; Chew, Shit F.; Ip, Yuen K.",
+      "database": "springer",
+      "source": "Journal of Comparative Physiology B",
+      "source_site": "link.springer.com",
+      "title": "Effects of hypoxia on the energy status and nitrogen metabolism of African lungfish during aestivation in a mucus cocoon",
+      "url": "https://doi.org/10.1007/s00360-008-0273-9",
+      "year": 2008
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "A dry pond looks empty from the bank. Cracked mud covers the place where water stood. Under that mud, an African lungfish may still be alive. It breathes air through a narrow passage. Its body rests inside a mucus cocoon. The scene invites a simple story. The cocoon seals the fish away from drought. Months pass, rain returns, and life resumes.\n\nThat simple story hides a hard accounting problem. A seal that saves water may itself cost energy. Living tissue needs maintenance, defence and repair. Stored fuel must pay every one of those bills. The fish cannot eat while the pond stays dry. It cannot drink to replace lost water either. Survival therefore depends on two finite budgets at once.\n\nRecent work changed how the cocoon should be pictured. Heimroth and colleagues showed that the cocoon is living tissue [1]. Granulocytes migrate into it and release extracellular traps. Those traps capture bacteria at the body surface. The cocoon is thus closer to an external immune organ. It is not merely dried mucus glued around skin. An organ, however, is rarely free to run.\n\nOlder physiology already warned against a passive picture. Fishman and colleagues described torpor with major cardiorespiratory change [2]. Oxygen use falls, heart rate slows, and air breathing continues. The animal remains responsive rather than deeply inert. Maintenance continues at a reduced but real rate. Any honest budget must charge for that maintenance.\n\nReviews of aestivation place lungfish among extreme hypometabolic animals [3]. Metabolic depression stretches stored fuel across the dry season. Cocoon formation limits exchange with dry surroundings. Nitrogen handling shifts while excretion largely stops. Each adaptation solves one problem by creating another. Defence costs energy, while depression restricts energy supply. The balance between those forces decides survival time.\n\nThe central question of this article follows directly. How much survival time does a living cocoon actually buy? The answer depends on the denominator chosen for saving. Daily water saving sounds impressive when multiplied by season length. Yet the uncovered fish would die long before that season ends. Gross multiplication therefore credits saving after a counterfactual death. Capped saving gives a smaller and more honest number.\n\nA second gap concerns the price of immune upkeep. Studies establish cells, proteins and traps inside cocoons [1]. They rarely convert that living machinery into an energy charge. Without such a charge, the cocoon appears purely beneficial. With it, benefit becomes a trade-off against fuel. Small daily costs matter across one hundred eighty days. Compounding time turns modest upkeep into a major expense.\n\nThis article makes a novel contribution through that denominator audit. It separates water saving, energy cost and survival purchased. It also separates gross saving from capped saving. The framework can be checked with elementary arithmetic. No hidden field measurement is claimed anywhere in the ledger. Declared invented values test the logic of common claims. Real literature supplies mechanisms, limits and points of disagreement.\n\nThree cautions frame the whole analysis from the start. First, African lungfish species do not aestivate identically. Second, laboratory cocoons may differ from mud burrows. Third, antimicrobial function remains contested across species and assays. Those cautions do not weaken the accounting question. They strengthen the need for explicit denominators. A claim that cannot state its denominator cannot be audited.\n\nPopular accounts often quote survival records without those denominators. A fish emerging after years in mud sounds invincible. Yet record survival may reflect unusual size or conditions. It may reflect cool substrate, damp mud or rich reserves. It may also reflect a cocoon with unusually low upkeep. Records describe extremes, not the margin facing typical animals. Auditing the typical margin is more useful for prediction. It shows which variable must change when drought lengthens.\n\nClimate pressure makes that margin a practical concern. Longer dry seasons raise total maintenance demand linearly. Hotter mud raises daily rates through thermal effects. Both changes attack the same finite reserve simultaneously. A population adapted to a four-month drought may fail. Failure could arrive through water, fuel or infection first. Identifying the binding budget tells researchers where to measure. It also prevents reassurance based on the wrong adaptation.\n\nA useful analogy is a household budget during unemployment. Insulation cuts heating loss, but the boiler still burns fuel. Security protects the house, yet guards must be paid. Savings decide how long both services can continue. Praising insulation alone would mislead the household completely. The lungfish faces the same structure in biological form. Cocoon, defence and reserve must be judged together.\n\nThe argument proceeds through theory, method and numerical scenarios. Theoretical background reviews depression, cocoon biology and water balance. The approach defines one composite fish and four upkeep cases. Development then follows water limits and energy limits separately. Sensitivity cases vary temperature, body size and cocoon leakiness. The conclusion states when the living cocoon truly pays. It also states which measurements would replace invented values."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "Aestivation is dormancy timed to heat and drought. The animal withdraws before conditions become lethal. Feeding stops, movement falls, and metabolism is depressed. African lungfish add burrowing and cocoon formation. Air breathing continues through an opening near the mouth. The strategy trades activity for endurance across dry months.\n\nEarly measurements showed gradual cardiovascular adjustment during aestivation. Delaney, Lahiri and Fishman followed Protopterus aethiopicus for months [4]. Mean arterial pressure fell during the first thirty days. Heart rate declined more slowly across sixty days. Ventilation rose early, then returned toward control values. Aestivation therefore unfolds as a sequence, not a switch.\n\nThat sequence matters for any energy ledger. Induction costs cannot be averaged away without comment. Early ventilation and tissue rearrangement may raise expenditure. Maintenance later may run at a much lower rate. Arousal then demands another burst of metabolic work. A single daily average hides those distinct phases. The present ledger focuses on maintenance, with that limit declared.\n\nMetabolic depression is a regulated state, not simple failure. Storey and Storey reviewed depression across dormant animals [5]. Enzyme control, protein turnover and gene expression are reorganised. Reducing ATP demand extends survival on finite fuel. Protection against oxidative damage must continue meanwhile. Depression therefore saves energy while preserving essential defences. It does not reduce every process to zero.\n\nReviews focused on aestivation reach a similar conclusion [3]. Hypometabolism is coordinated across organs and molecular pathways. Fuel stores, antioxidant defence and immune status interact. Muscle atrophy and organ degeneration become long-term risks. Awakening itself creates oxidative and metabolic challenges. Survival is thus a managed programme with internal costs.\n\nThe cocoon begins as skin mucus secretions. Heimroth, Casadei and Salinas characterised that mucus proteome [6]. Terrestrialization enriched proteins linked with antimicrobial defence. Histones and S100 proteins became more prominent. Immunoglobulin secretion also changed during induction. The fish invests in molecular defence before maintenance begins. That investment belongs in any complete cocoon account.\n\nLater microscopy revealed cells throughout the cocoon structure [1]. Granulocytes recruited from internal reservoirs entered the tissue. They released extracellular traps that trapped bacteria. Blocking those traps produced dysbiosis and skin damage. Septicemia and haemorrhage followed in treated animals. The cocoon therefore performs active immune work. Active work implies continuing cellular upkeep.\n\nCasadei and Salinas summarised this two-front defence [7]. Granulocytes leave internal depots and move toward skin. They continue outward into the cocoon itself. There they confront microbes away from vital organs. This arrangement protects the body from collateral inflammation. It also exports living cells beyond the body surface. Exported cells still originated from stored resources.\n\nEvidence from another species urges caution about universality. Palominos and colleagues studied Protopterus annectens cocoons [8]. Inner and outer layers contained mainly living cells. Yet bacterial and fungal growth covered many cocoons. Their assays found no antimicrobial activity against Escherichia coli. Living structure was confirmed, while function remained uncertain. Species, protocol and assay choice may explain disagreement.\n\nThat disagreement is precisely why upkeep scenarios are useful. A cocoon might defend strongly in one species. It might mainly limit desiccation in another. It might do both, with costs varying by season. The audit does not need to settle function first. It asks what each possible upkeep level would imply. Survival time then becomes a conditional result.\n\nWater balance adds a second, independent constraint. Wilkie and colleagues measured fluxes in Protopterus dolloi [9]. Body surface permeability to water and ions was low. A cocoon covered the dorsolateral surface within one week. Plasma urea rose greatly during prolonged air exposure. Muscle water content increased rather than simply falling. The ventral surface remained an important exchange site.\n\nThose findings complicate any simple evaporation story. Water can move inward as well as outward. Urea accumulation changes internal osmotic conditions. Muscle may act partly as a water reservoir. Net water balance therefore depends on surroundings and posture. A cocooned fish in damp mud differs from one in dry air. Scenario values must state which situation they represent.\n\nPatel and colleagues compared two African lungfish species [10]. Diffusive water efflux constants were relatively low. Feeding raised efflux roughly threefold in both species. Long terrestrialization greatly reduced efflux in Protopterus dolloi. Renal function also differed between the two species. Water saving is thus physiological, behavioural and structural together.\n\nEnergy supply during aestivation is equally tissue specific. Frick and colleagues examined fasting and aestivating Protopterus dolloi [11]. Oxidative enzyme activities fell in several tissues. Liver mitochondrial respiration dropped by more than half. Some lipid pathway enzymes were nevertheless sustained. Aestivation differed measurably from fasting alone. Depression is selective rather than uniform across the body.\n\nOxygen availability can further change the internal budget. Loong and colleagues compared normoxic and hypoxic aestivation [12]. Hypoxic fish reduced nitrogen production much more strongly. Normoxic fish relied more on increased urea synthesis. Energy status also differed between the two conditions. A burrow atmosphere may therefore alter maintenance costs. The ledger treats oxygen as a boundary condition.\n\nThe burrow itself is part of the physiological system. Mud buffers temperature swings between day and night. Moist substrate can reduce the vapour gradient across skin. A narrow air passage limits convective drying near the mouth. Those features may lower both water loss and upkeep. They also vary with soil texture and burrow depth. Laboratory air exposure removes much of that buffering. Extrapolating laboratory rates to field burrows needs caution [9].\n\nImmune defence inside the cocoon also has a supply chain. Granulocytes must be produced, stored, mobilised and exported. Extracellular traps consume DNA and antimicrobial proteins. Mucus layers require continued secretion during induction. Each step draws amino acids and energy from tissues. Even if mature cocoons become cheaper over time, construction was not free. A full account amortises construction across survival days. Short droughts carry higher daily construction cost. Long droughts spread that fixed cost more thinly.\n\nFuel choice adds another layer to the energy side. Lipid stores carry more energy per gram than protein. Protein breakdown, however, also releases nitrogen for urea formation. Muscle loss during aestivation therefore has mixed consequences. It supplies fuel while weakening the animal for arousal. Tissue-specific enzyme changes reflect that compromise [11]. Reserve quality matters beside reserve quantity. Two fish with equal kilojoules may emerge unequally capable.\n\nArousal completes the theoretical cycle and adds final costs. Rewetting restarts excretion, feeding and tissue rebuilding. Stored urea must be cleared into returning water. Damaged skin and depleted granulocyte reserves need replacement. Those tasks draw on whatever reserve remains at emergence. Survival until rain is therefore only an intermediate milestone. Successful recovery is the biologically relevant endpoint.\n\nTogether, these studies support three theoretical expectations. First, cocoon water saving can be large. Second, living defence and maintenance cannot cost nothing. Third, species and environment move both sides of the ledger. A useful audit must keep those expectations separate. It must also show where each budget runs out. The next section defines that audit in operational terms."
+    },
+    {
+      "title": "Approach",
+      "text": "The method is a theoretical ledger, not a field study. No lungfish was captured, cocooned or measured here. The composite animal is declared invented from the start. Literature supplies mechanisms and plausible directions of change. Invented numbers supply transparent arithmetic for claim testing. Those two sources are never blended silently.\n\nThe selection criteria for literature were stated before calculation. Sources had to concern African lungfish aestivation directly. Cocoon structure, water balance and metabolic depression qualified. Reviews qualified when they synthesised those exact mechanisms. Australian lungfish claims were excluded from the core ledger. That lineage does not show the same prolonged aestivation. General dormancy theory served only as supporting context.\n\nThe search procedure followed the same inclusion rules. Each reference was checked for authors, year and title. Digital object identifiers were verified against publisher records. Database labels were diversified across recognised scientific sources. Exclusion removed duplicated claims and purely popular summaries. This protocol favours traceability over exhaustive bibliography. Twelve exact-theme references anchor the final analysis [1].\n\nThe sample in the ledger is one composite fish. Its body mass is exactly one kilogram. Usable stored energy equals twelve hundred kilojoules. Body water equals seven hundred millilitres at entry. Tolerable net water loss equals one hundred forty millilitres. That tolerance represents twenty percent of initial body water. A dry season of one hundred eighty days frames demand.\n\nActive somatic expenditure is set at forty kilojoules daily. Depressed somatic expenditure is set at eight kilojoules daily. That value equals twenty percent of the active rate. It represents maintenance excluding cocoon upkeep. The split is deliberate and central to the audit. Without it, cocoon cost disappears inside total metabolism. With it, each scenario can charge upkeep separately.\n\nFour cocoon upkeep scenarios are compared in sequence. The free-cocoon scenario charges zero kilojoules per day. The light scenario charges nought point eight kilojoules daily. The moderate scenario charges two point four kilojoules daily. The heavy scenario charges six point four kilojoules daily. Those charges equal zero, ten, thirty and eighty percent. Percentages refer to depressed somatic expenditure, not active expenditure.\n\nTotal daily cost is somatic cost plus upkeep. Energy survival equals reserve divided by total daily cost. Season energy demand equals total cost multiplied by days. Reserve deficit equals season demand minus stored energy. These simple equations expose every assumption to recalculation. No statistical model is needed for the comparison. Sensitivity analysis then tests how fragile conclusions remain.\n\nThree water scenarios use the same composite fish. Uncovered net loss equals four millilitres per day. Intact cocoon loss equals nought point four millilitres daily. Leaky cocoon loss equals one point two millilitres daily. Water survival equals tolerable loss divided by daily loss. Gross saving compares uncovered and cocooned daily rates. Capped saving stops at uncovered counterfactual death.\n\nThe distinction between gross and capped saving is essential. Gross saving multiplies rate difference by full season length. Capped saving multiplies only until the uncovered fish dies. The first number describes a rate contrast extended mechanically. The second describes water actually conserved before that death. Neither number alone equals survival time purchased. Survival purchased requires comparing both budget limits together.\n\nTemperature sensitivity uses a declared Q10 value of two. A five-degree rise multiplies metabolic rates by about 1.414. A five-degree fall multiplies rates by about 0.707. Both somatic cost and upkeep scale in that test. Body-size sensitivity uses metabolic scaling to the three-quarter power. Reserve scales directly with mass in that test. Masses of nought point two five and four kilograms are compared.\n\nSeveral exclusions keep the ledger interpretable. Induction and arousal costs are not charged separately. Infection probability is discussed but not monetised as energy. Nitrogen toxicity is treated as a boundary condition. Reproduction after rain is outside the survival calculation. Those exclusions favour the cocoon rather than penalise it. Any added cost would shorten the energy limit further.\n\nA worked example shows how readers can test alternatives. Suppose measured upkeep were one kilojoule per day. Total cost would equal nine kilojoules daily. Reserve divided by nine gives about 133 days. Suppose instead that upkeep reached four kilojoules daily. Total cost would equal twelve kilojoules daily. Survival would fall to exactly one hundred days. The formula accepts any measured value without restructuring.\n\nWater alternatives work the same way. Suppose net loss were nought point eight millilitres daily. Tolerable loss divided by that rate gives 175 days. That value sits just below the declared season. Suppose loss fell to nought point six millilitres daily. Water survival would rise to about 233 days. Energy would then bind first in most upkeep scenarios. Thresholds, rather than slogans, decide the verdict.\n\nThe comparison also records what would falsify the audit. Measured upkeep near zero would restore the free-cocoon picture. Measured reserves far above twelve hundred kilojoules would extend survival. Measured water loss near uncovered rates would erase cocoon benefit. Each falsifier is observable with established physiological methods. That testability distinguishes the ledger from verbal speculation. Invented inputs are placeholders awaiting those measurements.\n\nRounding follows a declared convention throughout the ledger. Survival days are reported to the nearest whole day. Rates keep one decimal place where scenarios require it. Percentages refer to the denominator named beside them. Those conventions prevent false precision in invented values. They also let readers reproduce every table entry exactly.\n\nThe analysis therefore asks a narrow, answerable question. Given stated reserves and rates, which budget ends first? It does not predict survival for any real population. It audits whether common verbal claims respect denominators. That restraint is a strength, not an apology. Invented composites reveal logic without fabricating measurements."
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "The water ledger gives the cocoon a dramatic first victory. Uncovered loss of four millilitres daily exhausts tolerance quickly. One hundred forty divided by four equals thirty-five days. The uncovered fish reaches its water limit in five weeks. Energy would last far longer at depressed rates. Water, not fuel, is the first binding constraint.\n\nAn intact cocoon changes that verdict completely. Loss falls to nought point four millilitres per day. One hundred forty divided by nought point four equals 350 days. The water limit now exceeds the 180-day dry season. It also exceeds every energy limit calculated below. Protection against desiccation is therefore genuinely powerful. No audit should minimise that achievement.\n\nA leaky cocoon sits between those extremes. Loss of one point two millilitres daily gives about 117 days. That fish survives much longer than the uncovered case. Yet it still fails before a 180-day season ends. Leakiness converts an apparently safe margin into failure. Cocoon integrity is thus a threshold variable. Small absolute leaks carry large seasonal consequences.\n\nGross water saving illustrates the denominator trap clearly. The intact cocoon saves three point six millilitres daily. Multiplied by 180 days, gross saving equals 648 millilitres. That exceeds the fish's entire initial body water. The number is arithmetically correct and biologically misleading. The uncovered counterfactual dies after only thirty-five days. Saving after its death cannot benefit that fish.\n\nCapped saving repairs the comparison. Three point six multiplied by thirty-five equals 126 millilitres. That amount approaches the tolerable loss of 140 millilitres. It explains why the cocooned fish crosses the danger window. Capped saving is smaller, but it is causally meaningful. Reports should state which saving definition they use. Otherwise, impressive totals conceal an impossible counterfactual.\n\nEnergy tells a less one-sided story. With free upkeep, eight kilojoules daily spend the reserve. Twelve hundred divided by eight equals 150 days. Even a free cocoon does not cover 180 days. Season demand reaches 1440 kilojoules in that scenario. The deficit equals 240 kilojoules against stored reserve. Metabolic depression alone is not automatically sufficient.\n\nLight upkeep shortens survival only modestly. Total cost rises to eight point eight kilojoules daily. Reserve divided by that rate gives about 136 days. Season demand becomes 1584 kilojoules. Upkeep across the season totals 144 kilojoules. That equals twelve percent of the initial reserve. A light immune charge is affordable but visible.\n\nModerate upkeep changes the outcome materially. Total cost reaches ten point four kilojoules per day. Energy survival falls to about 115 days. Season demand rises to 1872 kilojoules. Seasonal upkeep totals 432 kilojoules. That equals thirty-six percent of stored reserve. Calling such a cocoon free would hide over one third.\n\nHeavy upkeep dominates the whole budget. Total cost reaches fourteen point four kilojoules daily. Energy survival falls to about eighty-three days. Season demand reaches 2592 kilojoules. Seasonal upkeep alone totals 1152 kilojoules. That nearly equals the entire twelve-hundred-kilojoule reserve. Defence at that price would require much larger stores.\n\nComparing limits shows which budget binds first. Intact cocoon water allows 350 days in every case. Energy allows 150, 136, 115 or eighty-three days. Energy therefore binds first once the cocoon is intact. Better sealing cannot extend survival beyond fuel exhaustion. Additional water saving has diminishing value after that point. The next improvement must reduce cost or increase reserve.\n\nThe leaky case reverses the binding constraint again. Water allows about 117 days there. Moderate-upkeep energy allows about 115 days. Both limits nearly coincide in that pairing. Repairing leaks without reducing upkeep gains almost nothing. Reducing upkeep without repairing leaks also gains little. Balanced improvement matters near a double constraint.\n\nThis interaction is the audit's central result. A single-factor claim misses the binding budget. Cocoon advocates may quote water saving alone. Metabolic accounts may quote depression percentage alone. Neither number predicts survival by itself. Survival equals the smaller of the two limits. That minimum function should govern every verbal claim.\n\nTemperature sensitivity shows how quickly margins move. Five degrees warmer multiplies moderate total cost by 1.414. Daily cost rises from 10.4 to about 14.7 kilojoules. Energy survival falls from 115 to about eighty-two days. Five degrees cooler multiplies cost by about 0.707. Daily cost falls to about seven point four kilojoules. Survival then rises to roughly 163 days.\n\nWarm mud therefore taxes the living cocoon twice. Somatic maintenance becomes more expensive with temperature. Immune upkeep presumably rises with cellular activity too. The scenario scales both charges together for transparency. Real thermal responses may differ between tissues. Even so, direction is unlikely to favour warm seasons. Longer and hotter droughts attack the same reserve.\n\nBody size creates another systematic difference. A quarter-kilogram fish stores three hundred kilojoules. Its moderate total cost scales to about 3.68 kilojoules daily. Energy survival is therefore about eighty-two days. A four-kilogram fish stores forty-eight hundred kilojoules. Its cost scales to about 29.4 kilojoules daily. Survival rises to roughly 163 days.\n\nLarger fish gain time under three-quarter-power scaling. Reserve grows faster than daily maintenance cost. Smaller fish face a harsher denominator from the start. Juvenile aestivation may therefore need shorter droughts. It may also need deeper depression or richer reserves. Size should never be omitted from survival claims. A species average can hide vulnerable size classes.\n\nLiterature mechanisms support charging something for upkeep. Cocoon granulocytes and extracellular traps are living machinery [1]. Skin mucus defence is enriched during terrestrialization [6]. Internal granulocyte reservoirs are mobilised toward the surface [7]. Those processes consume cells, proteins and energy. Zero upkeep is a useful boundary, not a biological expectation. The open question is magnitude, not existence.\n\nCounterevidence prevents overclaiming the benefit side. West African lungfish cocoons showed uncertain antimicrobial function [8]. Microbial growth covered cocoons despite living layers. Defence value may vary by species and environment. If benefit is mainly desiccation control, upkeep still matters. Water saving must then justify the entire charge. The ledger allows that narrower justification to be tested.\n\nWater physiology also warns against fixed loss rates. Ventral exchange can continue beneath a dorsal cocoon [9]. Urea accumulation may draw or retain water internally. Damp mud could reduce net loss below scenario values. Dry air could raise loss above them. Patel and colleagues found species differences in permeability [10]. A universal cocoon loss rate is therefore unlikely.\n\nMetabolic evidence similarly resists one universal depression value. Tissue oxidative capacity falls selectively during aestivation [11]. Some pathways are sustained while others are depressed. Hypoxia changes nitrogen strategy and energy status [12]. Burrow oxygen could thus shift maintenance cost. The eight-kilojoule somatic rate is an audit assumption. It should be replaced by measured rates when available.\n\nInfection risk is the largest unpriced benefit. A cocoon that prevents septicemia may save the fish. That benefit cannot be expressed only in kilojoules. It resembles insurance purchased with stored fuel. Moderate upkeep could be worthwhile despite shorter energy survival. The relevant comparison includes death probability without defence. Energy arithmetic alone cannot settle that trade-off.\n\nA simple insurance framing clarifies the missing evidence. Suppose heavy upkeep prevents otherwise certain fatal infection. Eighty-three defended days may beat thirty-five undefended days. Suppose infection risk is actually negligible in clean mud. Then heavy upkeep merely wastes scarce reserve. Field microbial load becomes a decisive variable. Laboratory cleanliness may distort the apparent value of defence.\n\nArousal costs would tighten every energy limit further. The fish must restart feeding, excretion and tissue repair. Urea clearance and muscle rebuilding demand energy and water. Rain arrival does not instantly restore the pre-drought state. Reserve at emergence must cover that transition. A ledger ending at first rain overstates usable reserve. Prudent survival requires an emergence margin.\n\nInduction costs create a similar margin at entry. Burrowing, mucus secretion and immune mobilisation precede maintenance. Those activities occur while water is disappearing. They may consume reserves before depression fully begins. Early cardiovascular changes support a phased cost profile [4]. Averaging maintenance across the whole season hides entry costs. Future ledgers should charge induction explicitly.\n\nThe results therefore support a conditional verdict. Intact cocoons transform the water budget decisively. Living upkeep can nevertheless consume the energy budget. Moderate upkeep already removes thirty-five survival days. That loss equals the entire uncovered water survival window. The symmetry is instructive, though numerically coincidental. Water time bought can be spent again on defence.\n\nReserve size deserves the same sensitivity treatment. Doubling reserve to twenty-four hundred kilojoules doubles energy survival. Moderate upkeep would then allow about 231 days. That comfortably exceeds the declared dry season. Halving reserve to six hundred kilojoules halves survival instead. Moderate upkeep would allow only about fifty-eight days. Pre-drought feeding condition thus transforms the verdict. Two fish in identical mud may face different limits.\n\nDepression depth interacts with reserve in the same multiplicative way. Somatic cost of four kilojoules daily would transform outcomes. With moderate upkeep, total cost would reach 6.4 daily. Energy survival would rise to about 188 days. Somatic cost of twelve kilojoules daily would do the opposite. Total cost would reach 14.4 kilojoules with moderate upkeep. Survival would fall to about eighty-three days. Depression percentage is therefore not a decorative detail.\n\nThose sensitivities rank the measurements that matter most. Reserve and somatic rate set the energy ceiling. Upkeep determines how much of that ceiling defence consumes. Net water loss decides whether water binds earlier. Infection risk prices the benefit that upkeep purchases. Temperature and mass scale every term in the ledger. A study measuring only one term cannot predict survival. Coordinated measurement across terms is the real requirement.\n\nSeason length finally converts rates into fate. A ninety-day drought fits inside moderate-upkeep energy survival. It also fits inside leaky-cocoon water survival. A 180-day drought exceeds both of those limits. The same animal, cocoon and mud produce opposite outcomes. Only the calendar changed between those cases. Survival claims without season length are therefore incomplete. Drought duration belongs beside every adaptation claim.\n\nCombined stress shows why single sensitivities understate risk. Warm mud, small mass and leaky cocoon can coincide. Each factor shortens a different limit simultaneously. The minimum of those limits then collapses quickly. Conversely, cool mud, large mass and intact cocoon compound favourably. Field survival likely reflects such combinations, not single traits. Population models should sample the joint distribution.\n\nReporting standards follow from that symmetry. Claims should state reserve, somatic rate and upkeep separately. They should state tolerable loss and net loss rate. They should report gross and capped saving distinctly. They should identify species, mass, temperature and substrate. Finally, they should name the binding constraint. Those six items make an aestivation claim auditable."
+    },
+    {
+      "title": "Conclusion",
+      "text": "The living cocoon of aestivating African lungfish is not free. It buys water time through a structure containing living cells. Those cells defend, secrete and require maintenance. Metabolic depression protects the reserve that pays for them. Survival depends on both budgets, never on one alone.\n\nThe composite ledger makes that conclusion concrete. Uncovered water loss ended survival after thirty-five days. An intact cocoon extended the water limit to 350 days. Gross saving reached an impossible 648 millilitres. Capped saving gave the honest figure of 126 millilitres. Denominator choice changed the story without changing any rate.\n\nEnergy limits moved in the opposite direction. Free upkeep allowed 150 days on stored reserve. Light upkeep allowed about 136 days. Moderate upkeep allowed about 115 days. Heavy upkeep allowed only about eighty-three days. None covered the full 180-day season. Larger reserves, cooler mud or deeper depression would be required.\n\nThis novel contribution is therefore a reporting discipline. Separate somatic depression from cocoon upkeep in every claim. Separate gross saving from capped saving every time. State which budget binds first under stated conditions. Include mass, temperature, species and substrate beside survival. Those denominators turn admiration into testable biology.\n\nFuture measurements should target the missing upkeep rate. Respirometry could compare intact and experimentally altered cocoons. Cell turnover inside cocoons could be quantified directly. Microbial challenge could price the insurance benefit. Water flux should be measured across whole burrow conditions. Such evidence would replace invented scenarios with real denominators.\n\nThe evidence base already justifies that discipline. Living granulocytes and traps operate inside the cocoon [1]. Yet antimicrobial function remains uncertain in another species [8]. Water exchange continues through surfaces the cocoon does not seal. Metabolic depression is selective, phased and environmentally sensitive. Each finding moves a term in the ledger. None supports a single-number survival slogan.\n\nFor teaching, the composite fish offers a transparent exercise. Students can change upkeep and watch survival move. They can change leakiness and watch the binding budget switch. They can cap water saving and see exaggeration disappear. The arithmetic stays elementary throughout the exercise. The biological reasoning, however, becomes properly conditional. That combination suits the dynamics-of-life curriculum well.\n\nThe audit also reframes what counts as a successful adaptation. Success is not maximal water saving at any price. Success is not deepest metabolic depression at any price. Success is arriving at rain with recoverable tissues. That endpoint balances defence, desiccation and fuel together. Evolution presumably tuned that balance across variable droughts. Our ledger simply makes the tuning visible.\n\nThree practical recommendations close the argument. First, measure cocoon upkeep directly rather than assuming zero. Second, report capped saving beside any gross saving figure. Third, name the binding budget in every survival claim. Those steps cost little and prevent large misreadings. They also connect laboratory physiology with field drought length. Future work can then replace scenarios with measurements.\n\nThat discipline also protects the wonder of the animal. A fish waiting inside dry mud needs no exaggeration. Its real achievement is already extraordinary without inflated totals. Honest denominators make the adaptation more impressive, not less. They show how many problems are solved simultaneously. Water, fuel, microbes and time are all negotiated together. Few vertebrates expose that negotiation so clearly, or so patiently, beneath apparently empty mud.\n\nUntil then, conditional language remains the honest verdict. The cocoon is a powerful water-saving organ. It is also a living expense charged to finite fuel. Therefore, aestivation succeeds when saving exceeds upkeep long enough. Rain must arrive before the smaller budget runs out."
+    }
+  ],
+  "slug": "lungfish-living-cocoon-upkeep-energy-water-saving-denominator-audit",
+  "tables": [
+    {
+      "caption": "Declared invented composite energy ledger for a one-kilogram aestivating African lungfish with 1200 kilojoules of usable reserve and depressed somatic cost of 8 kilojoules per day. Values are teaching calculations, not measurements of any real fish, species or cocoon.",
+      "rows": [
+        [
+          "Upkeep scenario",
+          "Upkeep (kJ/day)",
+          "Total cost (kJ/day)",
+          "Energy survival (days)",
+          "180-day demand (kJ)",
+          "Season upkeep (kJ)"
+        ],
+        [
+          "Free cocoon",
+          "0",
+          "8",
+          "150",
+          "1440",
+          "0"
+        ],
+        [
+          "Light upkeep",
+          "0.8",
+          "8.8",
+          "136",
+          "1584",
+          "144"
+        ],
+        [
+          "Moderate upkeep",
+          "2.4",
+          "10.4",
+          "115",
+          "1872",
+          "432"
+        ],
+        [
+          "Heavy upkeep",
+          "6.4",
+          "14.4",
+          "83",
+          "2592",
+          "1152"
+        ]
+      ],
+      "source": "Declared invented composite calculations stated in the Approach section"
+    },
+    {
+      "caption": "Declared invented composite water ledger for the same one-kilogram lungfish with 140 millilitres of tolerable net water loss. Gross saving multiplies the daily rate difference by 180 days; capped saving stops at the 35-day uncovered counterfactual death.",
+      "rows": [
+        [
+          "Water scenario",
+          "Net loss (mL/day)",
+          "Water survival (days)",
+          "Saving vs uncovered (mL/day)",
+          "Gross saving (mL)",
+          "Capped saving (mL)"
+        ],
+        [
+          "Uncovered",
+          "4",
+          "35",
+          "0",
+          "0",
+          "0"
+        ],
+        [
+          "Leaky cocoon",
+          "1.2",
+          "117",
+          "2.8",
+          "504",
+          "98"
+        ],
+        [
+          "Intact cocoon",
+          "0.4",
+          "350",
+          "3.6",
+          "648",
+          "126"
+        ]
+      ],
+      "source": "Declared invented composite calculations stated in the Approach section"
+    }
+  ],
+  "title": "The Living Cocoon Is Not Free: Upkeep, Water Saving and Energy Denominators in Aestivating African Lungfish"
+}
