@@ -1,0 +1,294 @@
+{
+  "abstract": "The objective of this article is to audit slow-drying preconditioning, tun formation and revival scoring as one linked system in tardigrade anhydrobiosis. The method is a theoretical ledger for a declared invented composite experiment with four drying regimes and two hundred animals per regime: fast direct drying, a short humid pause, slow overnight preconditioning and slow preconditioning with gradual step-down. Complete tuns, any movement and coordinated movement are counted separately, with coordinated movement scored at ten minutes, one hour and twenty-four hours and reported per animal started and per complete tun. The results show coordinated revival rising from 4.5 percent after fast drying to 79 percent after slow preconditioning and 85 percent after step-down, while early deadlines capture only part of eventual revivers and any-movement scoring doubles the apparent success of the weakest regime. The conclusion is that regime, denominator, deadline and movement definition are part of every anhydrobiosis survival result and must be reported beside the percentage.",
+  "article_type": "theoretical",
+  "author": "Paulo Sérgio de Andrade",
+  "bncc": "EM13CNT101",
+  "classification": [
+    "Biology"
+  ],
+  "declarations": {
+    "ai_use": "Artificial intelligence tools assisted with drafting, arithmetic checking and formatting under the author's direction; the author reviewed and takes responsibility for the final text.",
+    "author_contributions": "The author conceived the audit, reviewed the literature, built the declared invented composite calculations and wrote the article.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All published sources used are cited in the reference list and are publicly available; the declared invented composite values are fully stated in the text, tables and equations.",
+    "ethics": "No human participants, animals, field sites or personal data were involved in this article; it is a theoretical literature audit, and its numerical scenarios are declared invented composites for teaching, not measurements of any real tardigrade, species or experiment.",
+    "funding": "No external funding was received for this article.",
+    "license": "CC BY 4.0"
+  },
+  "discipline": "Biology",
+  "equations": [
+    "Coordinated revival per started = coordinated at 24 h / 200 x 100; regime C: 158 / 200 x 100 = 79.0 percent",
+    "Coordinated revival per tun = coordinated at 24 h / complete tuns x 100; regime C: 158 / 186 x 100 = 84.9 percent",
+    "Preconditioning gain = 79.0 - 4.5 = 74.5 percentage points; ratio = 79.0 / 4.5 = 17.6",
+    "Capture fraction at 10 min, regime C = 96 / 158 x 100 = 60.8 percent; early-scoring loss = 158 - 96 = 62 animals",
+    "Twitch inflation, regime A = any movement / coordinated movement = 18 / 9 = 2.0",
+    "Denominator lift, regime B = 62.3 - 43.0 = 19.3 percentage points"
+  ],
+  "journal": "Dragonfly Journal of Biology",
+  "keywords": [
+    "tardigrade anhydrobiosis",
+    "slow drying preconditioning",
+    "tun formation",
+    "cryptobiosis",
+    "revival scoring",
+    "desiccation tolerance"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-29T19:15:00Z",
+  "references": [
+    {
+      "authors": "Keilin, D.",
+      "database": "royal society",
+      "source": "Proceedings of the Royal Society of London B",
+      "source_site": "https://royalsocietypublishing.org/",
+      "title": "The problem of anabiosis or latent life: history and current concept",
+      "url": "https://doi.org/10.1098/rspb.1959.0013",
+      "year": 1959
+    },
+    {
+      "authors": "Wright, J. C.",
+      "database": "company of biologists",
+      "source": "Journal of Experimental Biology",
+      "source_site": "https://journals.biologists.com/",
+      "title": "Desiccation tolerance and water-retentive mechanisms in tardigrades",
+      "url": "https://journals.biologists.com/jeb/article-abstract/142/1/267/5498/Desiccation-Tolerance-and-Water-Retentive",
+      "year": 1989
+    },
+    {
+      "authors": "Kondo, K.; Kubo, T.; Kunieda, T.",
+      "database": "plos",
+      "source": "PLOS ONE",
+      "source_site": "https://journals.plos.org/",
+      "title": "Suggested involvement of PP1/PP2A activity and de novo gene expression in anhydrobiotic survival in a tardigrade, Hypsibius dujardini, by chemical genetic approach",
+      "url": "https://doi.org/10.1371/journal.pone.0144803",
+      "year": 2015
+    },
+    {
+      "authors": "Boothby, T. C.; Tapia, H.; Brozena, A. H.; Piszkiewicz, S.; Smith, A. E.; Giovannini, I.; Rebecchi, L.; Pielak, G. J.; Goldstein, B.",
+      "database": "cell press",
+      "source": "Molecular Cell",
+      "source_site": "https://www.cell.com/",
+      "title": "Tardigrades use intrinsically disordered proteins to survive desiccation",
+      "url": "https://doi.org/10.1016/j.molcel.2017.02.018",
+      "year": 2017
+    },
+    {
+      "authors": "Boothby, T. C.",
+      "database": "cshl press",
+      "source": "Cold Spring Harbor Protocols",
+      "source_site": "https://cshprotocols.cshlp.org/",
+      "title": "Desiccation of Hypsibius exemplaris",
+      "url": "https://doi.org/10.1101/pdb.prot102327",
+      "year": 2018
+    },
+    {
+      "authors": "Møbjerg, N.; Halberg, K. A.; Jørgensen, A.; Persson, D.; Bjørn, M.; Ramløv, H.; Kristensen, R. M.",
+      "database": "wiley",
+      "source": "Acta Physiologica",
+      "source_site": "https://onlinelibrary.wiley.com/",
+      "title": "Survival in extreme environments - on the current knowledge of adaptations in tardigrades",
+      "url": "https://doi.org/10.1111/j.1748-1716.2011.02252.x",
+      "year": 2011
+    },
+    {
+      "authors": "Clegg, J. S.",
+      "database": "elsevier",
+      "source": "Comparative Biochemistry and Physiology B",
+      "source_site": "https://www.sciencedirect.com/",
+      "title": "Cryptobiosis - a peculiar state of biological organization",
+      "url": "https://doi.org/10.1016/S1096-4959(01)00300-1",
+      "year": 2001
+    },
+    {
+      "authors": "Hibshman, J. D.; Clegg, J. S.; Goldstein, B.",
+      "database": "frontiers",
+      "source": "Frontiers in Physiology",
+      "source_site": "https://www.frontiersin.org/",
+      "title": "Mechanisms of desiccation tolerance: themes and variations in brine shrimp, roundworms, and tardigrades",
+      "url": "https://doi.org/10.3389/fphys.2020.592016",
+      "year": 2020
+    },
+    {
+      "authors": "Hesgrove, C.; Boothby, T. C.",
+      "database": "springer nature",
+      "source": "Cell Communication and Signaling",
+      "source_site": "https://biosignaling.biomedcentral.com/",
+      "title": "The biology of tardigrade disordered proteins in extreme stress tolerance",
+      "url": "https://doi.org/10.1186/s12964-020-00670-2",
+      "year": 2020
+    },
+    {
+      "authors": "Yagi-Utsumi, M.; Aoki, K.; Watanabe, H.; Song, C.; Yanaka, S.; Ganser, C.; Tanaka, S.; Murata, K.; Uchihashi, T.; Arakawa, K.; Kato, K.",
+      "database": "nature",
+      "source": "Scientific Reports",
+      "source_site": "https://www.nature.com/",
+      "title": "Desiccation-induced fibrous condensation of CAHS protein from an anhydrobiotic tardigrade",
+      "url": "https://doi.org/10.1038/s41598-021-00724-6",
+      "year": 2021
+    },
+    {
+      "authors": "Nguyen, K.; KC, S.; Gonzalez, T.; Tapia, H.; Boothby, T. C.",
+      "database": "nature",
+      "source": "Communications Biology",
+      "source_site": "https://www.nature.com/",
+      "title": "Trehalose and tardigrade CAHS proteins work synergistically to promote desiccation tolerance",
+      "url": "https://doi.org/10.1038/s42003-022-04015-2",
+      "year": 2022
+    },
+    {
+      "authors": "Giovannini, I.; Boothby, T. C.; Cesari, M.; Goldstein, B.; Guidetti, R.; Rebecchi, L.",
+      "database": "nature",
+      "source": "Scientific Reports",
+      "source_site": "https://www.nature.com/",
+      "title": "Production of reactive oxygen species and involvement of bioprotectants during anhydrobiosis in the tardigrade Paramacrobiotus spatialis",
+      "url": "https://doi.org/10.1038/s41598-022-05734-6",
+      "year": 2022
+    },
+    {
+      "authors": "Hashimoto, T.; Horikawa, D. D.; Saito, Y.; et al.",
+      "database": "nature",
+      "source": "Nature Communications",
+      "source_site": "https://www.nature.com/",
+      "title": "Extremotolerant tardigrade genome and improved radiotolerance of human cultured cells by tardigrade-unique protein",
+      "url": "https://doi.org/10.1038/ncomms12808",
+      "year": 2016
+    },
+    {
+      "authors": "Jönsson, K. I.; Rabbow, E.; Schill, R. O.; Harms-Ringdahl, M.; Rettberg, P.",
+      "database": "cell press",
+      "source": "Current Biology",
+      "source_site": "https://www.cell.com/",
+      "title": "Tardigrades survive exposure to space in low Earth orbit",
+      "url": "https://doi.org/10.1016/j.cub.2008.06.048",
+      "year": 2008
+    },
+    {
+      "authors": "Tsujimoto, M.; Imura, S.; Kanda, H.",
+      "database": "elsevier",
+      "source": "Cryobiology",
+      "source_site": "https://www.sciencedirect.com/",
+      "title": "Recovery and reproduction of an Antarctic tardigrade retrieved from a moss sample frozen for over 30 years",
+      "url": "https://doi.org/10.1016/j.cryobiol.2015.12.003",
+      "year": 2016
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "A microscopic animal that stops moving is not necessarily a dead animal. That simple warning sits at the centre of this article. The catalogue variant behind it is the microscopic animal that survives freezing and moves again, but the audit developed here turns to the drying route into the same hidden-life state, because drying is where the timing of preparation can be separated most cleanly from the timing of scoring. Keilin coined cryptobiosis for the state in which an organism shows no visible signs of life and metabolic activity becomes hardly measurable or reversibly stands still [1]. A tardigrade in a dry tun therefore poses two different questions at once. Did it prepare well enough before water left, and did the observer wait long enough, with a strict enough movement rule, after water returned? Popular accounts usually merge those questions into one survival percentage. This article separates them.\n\nThe separation matters because tardigrades do not all enter anhydrobiosis in the same way. Wright showed considerable interspecific variation in desiccation tolerance, with lower lethal humidities for initial desiccation ranging across species, and linked tolerance to water-retentive mechanisms during tun formation [2]. Species that tolerate rapid initial drying also acquire tolerance to low humidity faster after drying in high humidity, while more sensitive species need a gentler start [2]. That result already warns against a universal recipe. A protocol that looks mild for a limno-terrestrial species from moss may be a lethal shock for a freshwater species that normally lives in a permanent film of water. The word desiccation names the destination, not the road taken to reach it.\n\nPreconditioning is the name for the gentle part of that road. In preconditioning-required tardigrades, animals are first held at high relative humidity before severe desiccation, and Kondo and colleagues showed that de novo gene expression is required for successful anhydrobiotic survival in Hypsibius dujardini under such a regime [3]. Blocking transcription or translation drastically impaired survival, which means the humid pause is not empty waiting time [3]. It is a working interval in which protective molecules can be made while enough water remains for metabolism. If drying is too fast, the animal may lose the water needed for that synthesis before protection is in place. The audit therefore treats preconditioning duration and humidity as causal variables, not as laboratory decoration.\n\nThe molecular side of the story reinforces the timing point. Boothby and colleagues found that tardigrade-specific intrinsically disordered proteins are required for desiccation tolerance, are enriched during drying, and vitrify into non-crystalline amorphous solids whose protective capacity mirrors the vitrified state [4]. A glass-like protective matrix cannot help an animal that never had time to produce or deploy its components. Nor can a survival score taken minutes after rehydration distinguish a protected animal that revives slowly from an unprotected animal that twitches once and never coordinates movement. Mechanism and measurement must be audited together, because each can imitate failure or success in the other.\n\nLaboratory practice makes the measurement problem concrete. The published desiccation protocol for Hypsibius exemplaris states that the species survives desiccation after an initial period of slow drying. Animals stored dry for a day begin to exit the tun within about ten minutes of rehydration, coordinated movement is typically observed within thirty to sixty minutes, and survival is judged by coordinated movement and response to stimuli [5]. Those details contain three separate decisions: how slowly to dry, how long to watch, and what movement counts. Change any one decision and the headline percentage changes, even if the animals themselves are identical. A fair comparison of drying regimes must therefore report all three decisions beside every number.\n\nThe objective of this article is to audit slow-drying preconditioning, tun formation and revival scoring as one linked system. The method is a theoretical ledger for a declared invented composite experiment, with four drying regimes, two hundred animals per regime, and explicit counts for complete tuns, any movement and coordinated movement at three scoring times. No real tardigrade was dried, frozen, rehydrated or observed for this article, and no count below is presented as a measurement. The invented ledger is a teaching instrument: it makes denominator choices, scoring windows and movement rules visible enough to recalculate by hand. Its value lies in showing which conclusions survive a change of denominator or deadline and which conclusions are artefacts of the audit rules themselves.\n\nThree claims are tested. First, slow preconditioning should raise coordinated revival far above fast direct drying, and the gain should remain large under every denominator. Second, scoring too early should undercount slow revivers, especially in the better-protected groups where many animals are alive but not yet coordinated. Third, counting any movement instead of coordinated movement should inflate weak groups more than strong groups, because a dying animal can twitch without recovering organised locomotion. If all three claims hold in the ledger, then a single survival percentage without its regime, denominator, window and movement rule is not a finding. It is an unfinished sentence.\n\nThe stakes extend beyond one phylum. Anhydrobiosis is studied because it suggests ways to stabilise cells, proteins and perhaps medicines without continuous cold storage, and because it clarifies how life can persist through intervals that look like death [1][4]. Those applications will inherit the measurement habits of the basic science. A protectant that appears useless under fast drying may work under slow preconditioning, and a treatment that appears miraculous under a twitch rule may vanish under coordinated movement at twenty-four hours. Auditing the road into the tun and the clock after rehydration is therefore not pedantry. It is the difference between learning how hidden life works and merely applauding or dismissing a number whose rules were never stated."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "Cryptobiosis is best understood as a family of reversible ametabolic states rather than one uniform condition. Møbjerg and colleagues describe cryptobiosis as a reversible ametabolic state induced by stresses such as desiccation and note that it is common especially among limno-terrestrial tardigrades [6]. The trigger matters. Drying, freezing, oxygen lack and osmotic stress can all suspend visible life, but they impose different physical injuries and demand different preparations. This article audits the drying route, anhydrobiosis, while using the frozen-revival variant from the catalogue as the framing reminder that stillness can be reversible. Keeping the trigger explicit prevents a result earned under slow drying from being quoted as if it governed freezing, vacuum or radiation without further evidence.\n\nClegg placed cryptobiosis in a broader biological organisation, stressing that metabolism can become hardly measurable or reversibly stand still while the organism retains the capacity to resume activity [7]. That framing helps separate three states that a casual observer merges. An active animal moves and feeds. A cryptobiotic animal does not move, yet its organised structure and protectants preserve a route back. A dead animal also does not move, but no route back remains. Movement after rehydration is the usual operational test that separates the second state from the third, which is why the definition of movement carries so much weight. A leg twitch, a coordinated walk and a feeding animal are three different evidentiary standards, not three synonyms for alive.\n\nTun formation is the visible morphology of the drying route. The animal contracts, withdraws its legs and reduces exposed surface area, slowing further water loss while internal protectants act [2][6]. Wright linked surface-area reduction during tun formation to desiccation tolerance in eutardigrades and described a permeability slump in which rapid early mass loss gives way to much lower transpiration [2]. The tun is therefore both a shape and a rate-control device. An incomplete tun may indicate that drying outran contraction, that the animal was already weak, or that the observer scored shape too early. Counting complete tuns is useful as an intermediate checkpoint, but it cannot replace revival, because a well-shaped tun can still contain irreversibly damaged cells.\n\nSpecies differ in how much preparation they need before severe drying. Some tardigrades constitutively express protectants and tolerate rapid desiccation, whereas preconditioning-required species change gene expression during a high-humidity pause [3][4]. Hibshman, Clegg and Goldstein compare desiccation tolerance across brine shrimp, roundworms and tardigrades and emphasise that similar endpoints hide different mechanisms and life-history routes [8]. That comparative warning applies inside Tardigrada as well. A moss species repeatedly dried by sun and wind faces a different selective regime from a freshwater species in a stable pond film. Reporting the species, habitat and preconditioning requirement is part of reporting the result, not background colour.\n\nThe protectant system itself is plural. Hesgrove and Boothby review three tardigrade disordered-protein families, the cytoplasmic, secreted and mitochondrial abundant heat-soluble proteins, collectively called tardigrade disordered proteins [9]. Their different locations suggest division of labour: cytoplasmic protection, extracellular or secreted protection, and mitochondrial protection during the loss and return of water [9]. A single-molecule story would be easier to teach and easier to get wrong. If several protectants must be produced, localised and later dissolved, then drying rate can affect each step differently. Fast drying may preserve a constitutive protectant while preventing induction of another, producing partial protection that a twitch score overstates and a coordinated-movement score exposes.\n\nPhysical state changes add another layer. Yagi-Utsumi and colleagues showed that the CAHS1 protein from Ramazzottius varieornatus self-assembles into fibrous condensates and hydrogel-like structures under desiccation-mimicking conditions, reversibly [10]. Boothby and colleagues had earlier shown vitrification of tardigrade disordered proteins upon drying [4]. Glass, gel and fibre descriptions are not interchangeable labels for stopped life; they imply different routes for water to leave and return, and different times for structures to dissolve after rehydration. A reviving animal may need to melt, swell or disassemble protective structures before legs can coordinate. Slow revival can therefore be a sign of thorough protection rather than damage, which is exactly why an early scoring deadline can punish the best-prepared group.\n\nTrehalose illustrates why borrowed mechanisms must be checked species by species. Many anhydrobiotic organisms accumulate trehalose to high levels, but tardigrades accumulate little or undetectable trehalose, and Nguyen and colleagues found that low-level trehalose nevertheless acts synergistically with CAHS proteins in Hypsibius exemplaris [11]. The lesson for audit design is that absence of a famous protectant does not prove absence of protection, and presence at low level does not prove irrelevance. Ratios, timing and partners matter. A preconditioning pause could change a metabolite ratio enough to matter while leaving a headline concentration looking small. Survival ledgers should therefore avoid declaring a mechanism dead from one concentration measured at one time.\n\nOxidative damage during drying and rehydration is another reason timing matters. Giovannini and colleagues investigated reactive oxygen species and bioprotectants during anhydrobiosis in Paramacrobiotus spatialis and found involvement of antioxidant defence, including glutathione peroxidase, in desiccation tolerance [12]. Rehydration is not a gentle reversal button; returning water can restart chemistry in damaged compartments and generate new injury. An animal that moves at ten minutes may still fail by twenty-four hours, while another that is still at ten minutes may repair and walk later. A single early score confuses speed of revival with quality of recovery. At minimum, an audit needs an early window, an intermediate window and a late coordinated-movement window before it calls a regime successful.\n\nDNA protection shows the same need to separate stress routes. Hashimoto and colleagues identified the tardigrade-unique Dsup protein in Ramazzottius varieornatus and showed that it improved radiotolerance of cultured human cells [13]. Dsup is central to radiation discussions, but it does not by itself explain why slow drying helps a preconditioning-required species survive water loss. Quoting every famous tardigrade molecule in every tardigrade claim creates a halo of indestructibility that the experiments never earned. The audit rule is strict: each mechanism must be tied to the stress, species and timing in which it was demonstrated, or labelled as a hypothesis for the new setting.\n\nExtreme-environment records require the same discipline. Jönsson and colleagues showed that desiccated tardigrades survived exposure to space vacuum in low Earth orbit and that some recovered after combined vacuum and solar radiation [14]. That result depended on animals already being in a desiccated state before exposure; it was not a test of active animals suddenly dried by vacuum without preparation. Likewise, Tsujimoto and colleagues recovered and reproduced an Antarctic tardigrade from a moss sample frozen for over thirty years, with long recovery times suggesting repair of damage accrued during cryptobiosis [15]. Long stillness, slow revival and eventual reproduction can coexist. A short scoring window would have misread that biology as failure.\n\nThe theoretical background therefore yields a clear audit design. Drying regime must vary the preparation interval while holding the final dry state and rehydration rule constant. Tun formation must be counted as an intermediate checkpoint, not as survival. Revival must be scored by coordinated movement at several times, with any movement reported separately as a weaker standard. Denominators must include both animals started and complete tuns formed, because each answers a different question. Only then can preconditioning gain, early-scoring loss and twitch inflation be estimated without mixing them into one opaque percentage."
+    },
+    {
+      "title": "Approach",
+      "text": "The method is a theoretical ledger, not a laboratory experiment. No moss was collected, no tardigrade was cultured, no humidity chamber was run and no animal was frozen, dried or rehydrated for this article. The composite experiment is declared invented from the start, in the same spirit as the teaching ledgers used across this journal. Its purpose is transparent arithmetic for audit training: every input count is stated, every percentage can be recalculated by hand, and every conclusion is conditional on the declared rules. Real studies cited in the background supply the biological plausibility and the protocol landmarks; the ledger supplies a controlled numerical example in which only the audit variables change.\n\nFour drying regimes are compared, each starting with two hundred adult animals of a hypothetical preconditioning-required species. Regime A is fast direct drying: animals move from water to low relative humidity without a humid pause. Regime B is a short humid pause: two hours at eighty-five percent relative humidity, then low humidity. Regime C is slow preconditioning: an overnight pause at ninety-five percent relative humidity, then low humidity, following the logic that Hypsibius exemplaris survives after initial slow drying [5]. Regime D is slow preconditioning plus gradual step-down: the overnight humid pause is followed by intermediate humidity steps before the final low humidity. All regimes then share the same dry storage period of seven days and the same rehydration in water at room temperature.\n\nThree checkpoints are counted for each regime. The first checkpoint is complete tun formation before dry storage, judged by contracted barrel shape with legs withdrawn. The second checkpoint is any movement by twenty-four hours after rehydration, including a single leg twitch without organised locomotion. The third checkpoint is coordinated movement by twenty-four hours, defined as repeated leg movement producing displacement or a clear coordinated response to a gentle stimulus, following the protocol standard of coordinated movement and response to stimuli [5]. Coordinated movement is the primary survival endpoint. Any movement is reported only to measure twitch inflation. Complete tuns are reported only to measure denominator effects and preparation completeness.\n\nScoring time is audited separately from movement quality. Coordinated movement is counted cumulatively at ten minutes, one hour and twenty-four hours after rehydration. The ten-minute window reflects the earliest exit from the tun reported in protocol practice, the one-hour window reflects typical coordinated movement timing, and the twenty-four-hour window allows slow repair and dissolution of protective structures [5][15]. Cumulative counting means an animal coordinated at ten minutes remains counted at later windows, so the audit measures capture fraction: how much of the eventual twenty-four-hour coordinated total an early deadline would have seen. Capture fraction is not survival; it is the completeness of observation at that deadline.\n\nTwo denominators are carried through every calculation. The started denominator is two hundred animals per regime and answers the practical question: from animals entering the protocol, how many recovered coordinated movement? The tun denominator is the number of complete tuns and answers the conditional question: among animals that completed the visible preparation shape, how many recovered? Both are legitimate, but they are not interchangeable. Reporting only the tun denominator hides animals lost during preparation, while reporting only the started denominator hides whether failure occurred before or after tun formation. The audit therefore prints both and treats any conclusion that flips between them as denominator-sensitive.\n\nThe invented counts are chosen to be biologically plausible in direction, not to imitate a named dataset. Fast direct drying produces few complete tuns and very low coordinated revival, consistent with species that die if dried too quickly [2][4]. A short humid pause improves every checkpoint but remains well below slow preconditioning. Overnight slow preconditioning produces high tun completion and high coordinated revival, consistent with protocol survival around eighty percent under suitable slow drying [5]. Gradual step-down adds a smaller further gain, testing diminishing returns. Exact counts are stated in the tables so that no reader needs to trust a rounded percentage.\n\nFour derived measures organise the discussion. Preconditioning gain is the coordinated-revival percentage in a prepared regime minus the fast regime, in percentage points, with the ratio reported beside it. Early-scoring loss is the twenty-four-hour coordinated count minus the count captured at ten minutes or one hour. Twitch inflation is any movement divided by coordinated movement at twenty-four hours. Denominator lift is survival per complete tun minus survival per animal started. Each measure isolates one audit decision. Together they show whether a headline claim is driven by biology, by deadline, by movement definition or by quietly removing failures from the denominator.\n\nSensitivity checks vary one rule at a time. The scoring deadline moves from ten minutes to one hour to twenty-four hours while counts stay fixed. The movement rule moves from any movement to coordinated movement while the deadline stays at twenty-four hours. The denominator moves from started animals to complete tuns while numerator stays fixed. A final check asks how large the slow-preconditioning advantage remains under the least favourable combination for that claim: early deadline, strict movement rule and started denominator. If the advantage survives that hostile combination, it is robust within the ledger. If it disappears, the claim was an artefact.\n\nLimits are declared before results. The ledger has no replication, no randomisation, no species identification, no temperature variation, no age or sex structure, no feeding or reproduction endpoint and no molecular measurement. It cannot estimate a real survival rate for any species, and its percentages must never be quoted as observations. Its legitimate use is narrower and still valuable: to train readers, reviewers and protocol writers to demand regime, denominator, deadline and movement rule beside every anhydrobiosis percentage. Real experiments should replace the invented counts with replicated data while keeping the audit structure."
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "The ledger delivers its first result before rehydration begins. Fast direct drying produced only sixty-two complete tuns from two hundred started animals, a completion rate of thirty-one percent. A short humid pause raised complete tuns to one hundred thirty-eight, or sixty-nine percent. Slow overnight preconditioning raised completion to one hundred eighty-six, or ninety-three percent, and gradual step-down reached one hundred ninety-two, or ninety-six percent. Preparation shape therefore responds strongly to drying road, exactly as Wright's water-retention account would predict when contraction and permeability changes need time to act [2]. A protocol that reports only final survival hides this early divergence, yet the divergence already determines how many animals can possibly revive.\n\nCoordinated revival at twenty-four hours follows the same ordering with a wider gap. Fast drying yielded nine coordinated animals from two hundred started, or four point five percent. The short pause yielded eighty-six, or forty-three percent. Slow preconditioning yielded one hundred fifty-eight, or seventy-nine percent, close to the typical protocol survival landmark for suitably slow-dried Hypsibius exemplaris [5]. Gradual step-down yielded one hundred seventy, or eighty-five percent. The slow-preconditioning gain over fast drying is seventy-four point five percentage points, a ratio of about seventeen point six to one. That is not a marginal protocol preference. Within the ledger, the humid pause is the difference between near-total failure and routine recovery.\n\nThe short pause is instructive because it is neither useless nor sufficient. Two hours at high humidity lifted coordinated revival from four point five to forty-three percent, a gain of thirty-eight point five percentage points. A report comparing only fast drying and short pause could honestly call the pause transformative. A report comparing short pause with overnight preconditioning would call the same pause inadequate, because thirty-six percentage points still separate forty-three from seventy-nine. Both statements are arithmetically true and rhetorically opposite. Audit practice must therefore name the comparator beside every gain. Preconditioning is not a binary badge; duration and humidity form a dose, and partial dose produces partial protection, consistent with de novo gene expression needing time during the humid interval [3].\n\nGradual step-down shows diminishing returns at the top of the dose range. Moving from fast drying to short pause gained thirty-eight point five percentage points of coordinated revival. Moving from short pause to slow preconditioning gained thirty-six points. Moving from slow preconditioning to step-down gained only six points, from seventy-nine to eighty-five percent. The last refinement may still matter for precious samples, but it cannot rescue a protocol that skips the main preconditioning interval. Resource allocation follows the same curve: first buy the overnight humid pause, then consider step-down polish. A laboratory that spends effort on final humidity precision while rushing the initial drying is optimising the smallest term in the ledger.\n\nDenominator choice changes the story without changing any animal. Per complete tun, coordinated revival is fourteen point five percent after fast drying, sixty-two point three after short pause, eighty-four point nine after slow preconditioning and eighty-eight point five after step-down. Per animal started, the same numerators give four point five, forty-three, seventy-nine and eighty-five percent. Denominator lift is therefore ten percentage points for fast drying, nineteen point three for short pause, five point nine for slow preconditioning and three point five for step-down. The lift is largest where many animals fail to complete tuns yet some completers revive. Quoting per-tun survival for a weak regime quietly removes its preparation failures from view.\n\nThat denominator trap can reverse practical advice. Suppose a report states that fast drying still allows fourteen point five percent survival, without saying per complete tun. A reader planning from two hundred animals would expect twenty-nine coordinated revivers, but the ledger gives nine. The missing twenty animals were removed by denominator choice, not by biology after rehydration. Conversely, per-started survival alone cannot tell whether to improve tun formation or post-rehydration repair. Fast drying fails mainly before and during preparation, while slow preconditioning loses few animals before the tun and more during recovery. Both denominators together localise the failure; either alone invites the wrong intervention.\n\nEarly scoring creates a second, independent distortion. At ten minutes, coordinated counts are two after fast drying, thirty-eight after short pause, ninety-six after slow preconditioning and one hundred eighteen after step-down. Capture fractions of the eventual twenty-four-hour totals are twenty-two point two, forty-four point two, sixty point eight and sixty-nine point four percent. Even the best regime has more than thirty percent of its eventual coordinated revivers still uncounted at ten minutes. That pattern fits a revival process in which protective structures dissolve and repair proceeds before locomotion coordinates [10][15]. A ten-minute deadline does not measure survival; it measures speed among survivors, then mislabels the slow ones as dead.\n\nThe one-hour window improves capture but does not complete it. Coordinated counts at one hour are five, sixty-four, one hundred forty-one and one hundred fifty-four across the four regimes, capturing fifty-five point six, seventy-four point four, eighty-nine point two and ninety point six percent of eventual totals. Protocol practice already warns that coordinated movement is typically observed within thirty to sixty minutes, not that every eventual reviver has coordinated by sixty minutes [5]. The ledger quantifies the warning: slow preconditioning still has seventeen coordinated revivers arriving after one hour, and step-down has sixteen. A study ending observation at one hour would understate both strong regimes by roughly ten percent of their eventual coordinated total.\n\nEarly deadlines also compress differences between regimes in a misleading direction. At ten minutes, slow preconditioning leads fast drying by ninety-four coordinated animals. At twenty-four hours, the lead is one hundred forty-nine animals. The ratio moves the other way: forty-eight to one at ten minutes against seventeen point six to one at twenty-four hours, because the fast group has almost no early coordinators. Percentage-point gaps and ratios therefore respond differently to deadline choice. An audit that reports only ratios can make an early deadline look more dramatic while missing most eventual revivers. Counts, percentage points, ratios and capture fractions belong together.\n\nTwitch inflation distorts from the opposite side. Any movement by twenty-four hours counts eighteen animals after fast drying, one hundred twelve after short pause, one hundred seventy-four after slow preconditioning and one hundred eighty-two after step-down. Divided by coordinated movement, inflation factors are two point zero, one point three zero, one point one zero and one point zero seven. The weakest regime doubles its apparent success when a twitch counts as survival, while the strongest regime gains only seven percent. A loose movement rule thus flatters failure more than success and compresses the true preparation gap. Clegg's distinction between hidden life and resumed activity is operational here: organised activity, not any motion, is the recovery standard [7].\n\nCombining loose movement with a tun denominator produces the most flattering false headline in the ledger. Fast drying would report eighteen any-movement animals among sixty-two complete tuns, or twenty-nine percent, against a strict started-denominator coordinated rate of four point five percent. Nothing biological changed; two audit choices multiplied. Slow preconditioning under the same loose rules reports one hundred seventy-four among one hundred eighty-six tuns, or ninety-three point five percent, against seventy-nine percent strict. The loose headline gap is sixty-four point five percentage points, smaller than the strict gap of seventy-four point five, even though both loose percentages are higher. Inflation does not merely raise numbers; it can shrink the measured value of preparation.\n\nThe hostile-combination check asks whether slow preconditioning still wins when every rule is set against it. Use the started denominator, coordinated movement only, and the ten-minute deadline. Slow preconditioning then scores ninety-six from two hundred, or forty-eight percent, while fast drying scores two from two hundred, or one percent. The gain remains forty-seven percentage points. Even if slow preconditioning is scored at ten minutes and fast drying is generously scored by any movement at twenty-four hours per complete tun, forty-eight percent still exceeds twenty-nine percent. Within the invented ledger, the preconditioning advantage is robust; only its exact size depends on audit rules. Robust direction with rule-dependent magnitude is the correct form of the conclusion.\n\nMechanistic interpretation must stay narrower than the arithmetic. The ledger is consistent with protectant synthesis during preconditioning [3], disordered-protein vitrification or condensation [4][10], trehalose synergy at low concentration [11] and antioxidant defence during rehydration [12], but it measures none of them. A real experiment could find the same survival ordering with a different molecular explanation, or find molecular induction without survival gain if rehydration injury dominates. The audit contribution is to prevent mechanism stories from being attached to unstable percentages. First fix regime, denominator, deadline and movement rule; then ask which molecules explain the stable result.\n\nSpecies scope is the final guardrail. A constitutively tolerant species may show little preconditioning gain because protectants are already present, while a freshwater species may show a larger gain or fail under every regime in the ledger [6][8]. Space-vacuum survival and thirty-year frozen revival demonstrate extraordinary endpoints under specific preparations, not universal rates [14][15]. The correct general claim is therefore procedural, not zoological: whenever anhydrobiosis survival is reported, the drying road and scoring rules are part of the result. That claim travels across species even when the percentages do not.\n\nA reviewer reading a real anhydrobiosis manuscript can apply the ledger as a checklist in under a minute. First, locate the drying road: initial humidity, preconditioning duration, step-down sequence and final humidity, because Wright's interspecific variation means the same road is not equally gentle for every species [2]. Second, locate both denominators and check whether preparation failures were removed before survival was calculated. Third, locate the scoring deadline and ask what fraction of eventual coordinated revivers such a deadline plausibly captures, remembering that protocol timing describes typical coordination, not complete capture [5]. Fourth, locate the movement rule and refuse to compare a twitch rate with a coordinated rate as if they were one endpoint. A manuscript that answers all four points can be judged on biology; a manuscript that answers none can only be judged on presentation.\n\nThe same checklist protects positive results from unfair dismissal. A protectant, gene knockdown or humidity treatment that shows no effect under fast drying may have been tested on animals that never completed preparation, while the identical treatment under slow preconditioning could reveal a clear effect among animals that reached the tun in good condition [3][4]. Negative results therefore also need regime, denominator, deadline and movement rule. Audit discipline is not a weapon against extraordinary claims alone; it is the condition for recognising a real effect when preparation and observation finally match the biology.\n\nFor teaching, the ledger turns a wonder story into an experimental-design exercise. Students can recalculate every percentage, move the deadline, loosen the movement rule and watch conclusions change without touching an animal. They can also design the real experiment the ledger imitates: replicate humidity chambers, randomise animals, blind scoring, pre-register coordinated movement at twenty-four hours as the primary endpoint, and report tun completion and any movement as secondary checkpoints. The microscopic animal that moves again after stillness deserves that rigour. Wonder is the invitation; audit is how wonder becomes knowledge."
+    },
+    {
+      "title": "Conclusion",
+      "text": "Slow drying is not a courtesy extended to a fragile animal; in a preconditioning-required tardigrade it is the interval in which protection can be built before water leaves [3][4]. The invented ledger makes that point numerically: coordinated revival rises from four point five percent after fast direct drying to seventy-nine percent after slow overnight preconditioning and eighty-five percent after gradual step-down, per animal started. A short humid pause helps substantially but remains incomplete. Preparation dose, not merely final dryness, governs the result, and the largest gains come from securing the main preconditioning interval rather than polishing the final step.\n\nScoring rules govern the reported result just as strongly. A ten-minute deadline captures only sixty point eight percent of eventual coordinated revivers after slow preconditioning, and a one-hour deadline still misses about one in nine. Counting any movement doubles the apparent success of fast drying while barely changing strong regimes. Dividing by complete tuns instead of animals started removes preparation failures from view, most misleadingly where preparation is weakest. Each rule is defensible for a named purpose; none is interchangeable with survival. Regime, denominator, deadline and movement definition must travel with every percentage [5][7].\n\nFuture real experiments should pre-register the primary endpoint before drying begins, replicate humidity chambers rather than treating one chamber as many independent trials, blind the scorer to regime where practical, and follow revived animals beyond first coordination to feeding and reproduction when the claim concerns full recovery [14][15]. Molecular sampling should be timed to the preconditioning interval itself, not only to the dry endpoint, because the decisive synthesis may occur while humidity is still high [3]. Those additions would convert the present teaching ledger into an empirical design without changing its audit logic.\n\nThe conclusion is procedural and portable. Report how animals were dried, how many started, how many completed tuns, what movement counted and how long observers waited. Then a survival claim can be compared, replicated or challenged. Without those five items, a tardigrade percentage is only a story about stillness and motion. With them, hidden life becomes measurable biology, and the animal that moves again can teach reliably instead of merely astonishing [1][6]."
+    }
+  ],
+  "slug": "tardigrade-slow-drying-preconditioning-tun-revival-scoring-window-audit",
+  "tables": [
+    {
+      "caption": "Declared invented composite ledger, two hundred animals started per drying regime, seven days dry storage, coordinated movement at twenty-four hours as primary endpoint. Values are teaching calculations, not measurements of any real species or experiment.",
+      "rows": [
+        [
+          "Regime",
+          "Complete tuns",
+          "Any movement 24 h",
+          "Coordinated 24 h",
+          "Coordinated per started",
+          "Coordinated per tun"
+        ],
+        [
+          "A fast direct drying",
+          "62",
+          "18",
+          "9",
+          "4.5%",
+          "14.5%"
+        ],
+        [
+          "B short humid pause",
+          "138",
+          "112",
+          "86",
+          "43.0%",
+          "62.3%"
+        ],
+        [
+          "C slow preconditioning",
+          "186",
+          "174",
+          "158",
+          "79.0%",
+          "84.9%"
+        ],
+        [
+          "D slow plus step-down",
+          "192",
+          "182",
+          "170",
+          "85.0%",
+          "88.5%"
+        ]
+      ],
+      "source": "Declared invented composite calculations stated in the Approach section"
+    },
+    {
+      "caption": "Declared invented composite scoring-window ledger. Coordinated movement counted cumulatively at ten minutes, one hour and twenty-four hours; capture fraction is the share of the eventual twenty-four-hour coordinated total seen by each deadline.",
+      "rows": [
+        [
+          "Regime",
+          "Coordinated 10 min",
+          "Capture 10 min",
+          "Coordinated 1 h",
+          "Capture 1 h",
+          "Coordinated 24 h"
+        ],
+        [
+          "A fast direct drying",
+          "2",
+          "22.2%",
+          "5",
+          "55.6%",
+          "9"
+        ],
+        [
+          "B short humid pause",
+          "38",
+          "44.2%",
+          "64",
+          "74.4%",
+          "86"
+        ],
+        [
+          "C slow preconditioning",
+          "96",
+          "60.8%",
+          "141",
+          "89.2%",
+          "158"
+        ],
+        [
+          "D slow plus step-down",
+          "118",
+          "69.4%",
+          "154",
+          "90.6%",
+          "170"
+        ]
+      ],
+      "source": "Declared invented composite calculations stated in the Approach section"
+    }
+  ],
+  "title": "Slow Drying Before the Tun: Preconditioning, Denominator and Revival Scoring Window in Tardigrade Anhydrobiosis"
+}
