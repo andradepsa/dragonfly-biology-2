@@ -1,0 +1,373 @@
+{
+  "abstract": "The objective of this article is to audit how branchial pressure head, gill resistance and flow partition interact in the octopus, whose two branchial hearts push copper-bearing blue blood through the gills before a systemic heart supplies the body. The method is a theoretical parallel-resistance ledger using declared invented composite inputs, with symmetric, unilateral-resistance, bilateral-resistance, weak-pump, viscosity, venous-pressure and exercise scenarios. The results show that doubling one gill resistance cuts total flow by twenty-five percent and creates a two-to-one partition. Raising pressure head by one third restores total flow but leaves the healthy gill overperfused and the resistant gill underperfused, so oxygen loading can lag behind flow recovery. Bilateral resistance is fully pressure-correctable, while a weak pump and a resistant gill can produce identical total flow. The conclusion is that restoring flow is not the same as restoring function. This novel audit framework separates pressure generated, total flow delivered and flow received by each gill, and identifies side-specific pressure recording as the decisive measurement.",
+  "article_type": "theoretical",
+  "author": "Paulo Sérgio de Andrade",
+  "bncc": "EM13CNT202",
+  "classification": [
+    "Biology"
+  ],
+  "declarations": {
+    "ai_use": "Artificial intelligence tools assisted with drafting, arithmetic checking and formatting under the author's direction; the author reviewed and takes responsibility for the final text.",
+    "author_contributions": "The author conceived the audit, reviewed the literature, built the declared invented composite calculations and wrote the article.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All published sources used are cited in the reference list and are publicly available; the declared invented composite values are fully stated in the text, tables and equations.",
+    "ethics": "No human participants, animals, field sites or personal data were involved in this article; it is a theoretical literature audit, and its numerical scenarios are declared invented composites for teaching, not measurements of any real octopus.",
+    "funding": "No external funding was received for this article.",
+    "license": "This article is published under a Creative Commons Attribution 4.0 International (CC BY 4.0) license."
+  },
+  "discipline": "Biology",
+  "equations": [
+    "Branch flow Q = pressure head / branch resistance",
+    "Baseline branch flow = 1.2 / 0.24 = 5.00 flow units per gill",
+    "Total conductance G = 1/R_left + 1/R_right; equivalent resistance = 1/G",
+    "One resistance doubled: Q_total = 1.2/0.24 + 1.2/0.48 = 5.00 + 2.50 = 7.50",
+    "Head restoring total: Q_total = 1.6/0.24 + 1.6/0.48 = 6.67 + 3.33 = 10.00",
+    "Oxygen index = sum of branch flow x branch extraction fraction",
+    "Restored-total oxygen index = 6.67 x 0.60 + 3.33 x 0.80 = 6.67",
+    "Hydraulic power index = pressure head x total flow; asymmetric exercise = 2.4 x 15 = 36"
+  ],
+  "journal": "Dragonfly Journal of Biology",
+  "keywords": [
+    "octopus branchial heart",
+    "gill resistance",
+    "flow partition",
+    "pressure head",
+    "haemocyanin",
+    "cephalopod circulation"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-29T19:12:55Z",
+  "references": [
+    {
+      "authors": "Wells, M. J.; Smith, P. J. S.",
+      "database": "springer",
+      "doi": "10.1007/bf02143577",
+      "source": "Experientia",
+      "source_site": "https://doi.org/10.1007/bf02143577",
+      "title": "The performance of the octopus circulatory system: a triumph of engineering over design",
+      "url": "https://doi.org/10.1007/bf02143577",
+      "year": 1987
+    },
+    {
+      "authors": "Fiedler, A.; Schipp, R.",
+      "database": "springer",
+      "doi": "10.1007/bf02143583",
+      "source": "Experientia",
+      "source_site": "https://doi.org/10.1007/bf02143583",
+      "title": "The role of the branchial heart complex in circulation of coleoid cephalopods",
+      "url": "https://doi.org/10.1007/bf02143583",
+      "year": 1987
+    },
+    {
+      "authors": "Smith, P. J. S.",
+      "database": "crossref",
+      "doi": "10.1242/jeb.98.1.229",
+      "source": "Journal of Experimental Biology",
+      "source_site": "https://doi.org/10.1242/jeb.98.1.229",
+      "title": "The contribution of the branchial heart to the accessory branchial pump in the Octopoda",
+      "url": "https://doi.org/10.1242/jeb.98.1.229",
+      "year": 1982
+    },
+    {
+      "authors": "Wells, M. J.",
+      "database": "crossref",
+      "doi": "10.1242/jeb.78.1.87",
+      "source": "Journal of Experimental Biology",
+      "source_site": "https://doi.org/10.1242/jeb.78.1.87",
+      "title": "The heartbeat of Octopus vulgaris",
+      "url": "https://doi.org/10.1242/jeb.78.1.87",
+      "year": 1979
+    },
+    {
+      "authors": "Wells, M. J.",
+      "database": "pubmed",
+      "doi": "10.1242/jeb.85.1.111",
+      "source": "Journal of Experimental Biology",
+      "source_site": "https://doi.org/10.1242/jeb.85.1.111",
+      "title": "Nervous control of the heartbeat in octopus",
+      "url": "https://doi.org/10.1242/jeb.85.1.111",
+      "year": 1980
+    },
+    {
+      "authors": "Kato, S.; Matsui, T.; Gatsogiannis, C.; Tanaka, Y.",
+      "database": "springer",
+      "doi": "10.1007/s12551-017-0349-4",
+      "source": "Biophysical Reviews",
+      "source_site": "https://doi.org/10.1007/s12551-017-0349-4",
+      "title": "Molluscan hemocyanin: structure, evolution, and physiology",
+      "url": "https://doi.org/10.1007/s12551-017-0349-4",
+      "year": 2017
+    },
+    {
+      "authors": "Coates, C. J.; Costa-Paiva, E. M.",
+      "database": "springer",
+      "doi": "10.1007/978-3-030-41769-7_9",
+      "source": "Subcellular Biochemistry",
+      "source_site": "https://doi.org/10.1007/978-3-030-41769-7_9",
+      "title": "Multifunctional roles of hemocyanins",
+      "url": "https://doi.org/10.1007/978-3-030-41769-7_9",
+      "year": 2020
+    },
+    {
+      "authors": "Miller, K. I.",
+      "database": "pubmed",
+      "doi": "10.1021/bi00338a015",
+      "source": "Biochemistry",
+      "source_site": "https://doi.org/10.1021/bi00338a015",
+      "title": "Oxygen equilibria of Octopus dofleini hemocyanin",
+      "url": "https://doi.org/10.1021/bi00338a015",
+      "year": 1985
+    },
+    {
+      "authors": "Miller, K. I.; Mangum, C. P.",
+      "database": "springer",
+      "doi": "10.1007/bf00692562",
+      "source": "Journal of Comparative Physiology B",
+      "source_site": "https://doi.org/10.1007/bf00692562",
+      "title": "An investigation of the nature of Bohr, Root, and Haldane effects in Octopus dofleini hemocyanin",
+      "url": "https://doi.org/10.1007/bf00692562",
+      "year": 1988
+    },
+    {
+      "authors": "Zielinski, S.; Sartoris, F. J.; Pörtner, H. O.",
+      "database": "jstor",
+      "doi": "10.2307/1543086",
+      "source": "The Biological Bulletin",
+      "source_site": "https://doi.org/10.2307/1543086",
+      "title": "Temperature effects on hemocyanin oxygen binding in an Antarctic cephalopod",
+      "url": "https://doi.org/10.2307/1543086",
+      "year": 2001
+    },
+    {
+      "authors": "Oellermann, M.; Strugnell, J. M.; Lieb, B.; Mark, F. C.",
+      "database": "crossref",
+      "doi": "10.1186/s12862-015-0411-4",
+      "source": "BMC Evolutionary Biology",
+      "source_site": "https://doi.org/10.1186/s12862-015-0411-4",
+      "title": "Positive selection in octopus haemocyanin indicates functional links to temperature adaptation",
+      "url": "https://doi.org/10.1186/s12862-015-0411-4",
+      "year": 2015
+    },
+    {
+      "authors": "Houlihan, D. F.; Innes, A. J.; Wells, M. J.; Wells, J.",
+      "database": "springer",
+      "doi": "10.1007/bf00688885",
+      "source": "Journal of Comparative Physiology B",
+      "source_site": "https://doi.org/10.1007/bf00688885",
+      "title": "Oxygen consumption and blood gases of Octopus vulgaris in hypoxic conditions",
+      "url": "https://doi.org/10.1007/bf00688885",
+      "year": 1982
+    },
+    {
+      "authors": "Madan, J. J.; Wells, M. J.",
+      "database": "pubmed",
+      "doi": "10.1242/jeb.199.11.2477",
+      "source": "Journal of Experimental Biology",
+      "source_site": "https://doi.org/10.1242/jeb.199.11.2477",
+      "title": "Cutaneous respiration in Octopus vulgaris",
+      "url": "https://doi.org/10.1242/jeb.199.11.2477",
+      "year": 1996
+    },
+    {
+      "authors": "Wells, M. J.; Duthie, G. G.; Houlihan, D. F.; Smith, P. J. S.; Wells, J.",
+      "database": "crossref",
+      "doi": "10.1242/jeb.131.1.175",
+      "source": "Journal of Experimental Biology",
+      "source_site": "https://doi.org/10.1242/jeb.131.1.175",
+      "title": "Blood flow and pressure changes in exercising octopuses (Octopus vulgaris)",
+      "url": "https://doi.org/10.1242/jeb.131.1.175",
+      "year": 1987
+    },
+    {
+      "authors": "Shadwick, R. E.; Gosline, J. M.; Milsom, W. K.",
+      "database": "crossref",
+      "doi": "10.1242/jeb.130.1.87",
+      "source": "Journal of Experimental Biology",
+      "source_site": "https://doi.org/10.1242/jeb.130.1.87",
+      "title": "Arterial haemodynamics in the cephalopod mollusc, Octopus dofleini",
+      "url": "https://doi.org/10.1242/jeb.130.1.87",
+      "year": 1987
+    },
+    {
+      "authors": "O'Dor, R. K.; Wells, M. J.",
+      "database": "crossref",
+      "doi": "10.1242/jeb.113.1.461",
+      "source": "Journal of Experimental Biology",
+      "source_site": "https://doi.org/10.1242/jeb.113.1.461",
+      "title": "Circulation time, blood reserves and extracellular space in a cephalopod",
+      "url": "https://doi.org/10.1242/jeb.113.1.461",
+      "year": 1984
+    },
+    {
+      "authors": "Wells, M. J.; Wells, J.",
+      "database": "pubmed",
+      "doi": "10.1242/jeb.198.8.1717",
+      "source": "Journal of Experimental Biology",
+      "source_site": "https://doi.org/10.1242/jeb.198.8.1717",
+      "title": "The control of ventilatory and cardiac responses to changes in ambient oxygen tension and oxygen demand in octopus",
+      "url": "https://doi.org/10.1242/jeb.198.8.1717",
+      "year": 1995
+    },
+    {
+      "authors": "King, A. J.; Adamo, S. A.",
+      "database": "crossref",
+      "doi": "10.4003/0740-2783-24.1.25",
+      "source": "American Malacological Bulletin",
+      "source_site": "https://doi.org/10.4003/0740-2783-24.1.25",
+      "title": "Short-term pain for long-term gain: a hypothetical role for the mantle in coleoid cephalopod circulation",
+      "url": "https://doi.org/10.4003/0740-2783-24.1.25",
+      "year": 2008
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "An octopus heart is usually introduced as a curiosity of counting. The animal has three hearts, and its blood is blue. That summary is memorable, but it hides the engineering problem. Blood must cross a respiratory surface before it reaches the tissues. Crossing that surface costs pressure. A pump placed only after the gills would receive blood at low pressure. A pump placed only before the gills would spend its pressure in the respiratory vessels. The octopus solution divides the work between two branchial hearts and one systemic heart [1]. The branchial hearts push venous blood through the gills. The systemic heart then repressurises oxygenated blood for the body. This arrangement is often described as a triumph of compensation over an awkward design [1].\n\nThe present article asks a narrower question than why three hearts exist. It audits how pressure head, gill resistance and flow partition interact. The distinction matters because total flow can look restored while its distribution remains unequal. Two gills in parallel do not behave like one uniform tube. If one side becomes more resistant, the other side receives a larger share. Raising pressure can restore the total volume flow. It cannot, by itself, restore the original left-right partition. That simple result is the novel contribution of this audit. It separates three quantities that popular accounts often merge. They are pressure generated, total flow delivered and flow received by each gill.\n\nThe branchial heart complex is more than a pair of isolated pumps. It includes associated appendages, vessels and contractile venous structures [2]. Reviews of coleoid circulation therefore warn against assigning every pressure rise to one chamber [2]. Smith showed that the branchial hearts are not the sole contributors to the accessory branchial pump [3]. Lateral venae cavae may also generate pressure before blood enters the afferent branchial vessel [3]. This caution shapes the language used here. The model speaks of an effective branchial pressure head. It does not claim that one anatomical chamber produces the whole head. The head is the net pressure difference available across the gill circuit. That definition keeps the arithmetic honest when several structures contribute.\n\nMeasured pressures give the audit a physiological scale. Wells monitored free-moving Octopus vulgaris at rest and during activity [4]. Resting dorsal aortic pressure was about forty centimetres of water in systole [4]. Diastolic pressure was about fifteen centimetres of water [4]. Pressure rose to one hundred centimetres or more during exercise [4]. Heartbeat frequency changed comparatively little with oxygen demand [4]. Stroke volume carried most of the adjustment [4]. Those observations concern the systemic side of the circuit. They nevertheless show why pressure cannot be treated as a fixed background value. The circulation is a high-pressure system for an invertebrate. Its pumps, vessels and respiratory pigment operate close to demanding limits [1].\n\nThe catalogue theme behind this article is the octopus heart pumping copper-bearing blue blood. The new approach taken here is a pressure-partition audit. It treats each gill as one branch of a parallel hydraulic network. It then asks what compensation can and cannot repair. A symmetric baseline is compared with unilateral resistance, bilateral resistance and weak pumping. The scenarios are declared invented composites for teaching. They are not measurements from a living animal. Their value lies in making hidden assumptions visible. Every input is stated before the result is interpreted. Every result can be recalculated with elementary algebra.\n\nThree questions organise the analysis. First, how much extra pressure head is required when resistance rises? Second, what happens to each gill when only total flow is restored? Third, when does a normal total flow conceal an abnormal oxygen-loading pattern? The answers have implications beyond octopus anatomy. They apply whenever two exchange surfaces share a pump. They also expose a common reporting error in physiology. A single cardiac output value may be necessary, but it is not sufficient. Distribution can change while the headline total stays constant. The branchial circuit makes that point with unusual clarity.\n\nThe article proceeds from mechanism to arithmetic and then to limits. The theoretical background explains hearts, haemocyanin, oxygen binding and cutaneous uptake. The approach defines the parallel-resistance model and its declared inputs. The development section works through pressure, partition and oxygen-delivery scenarios. Sensitivity checks test viscosity, venous pressure and exercise demand. The conclusion returns to the objective stated here. It asks whether restoring flow is the same as restoring function. The audit shows that it is not. Equal totals can hide unequal gills, and unequal gills can change extraction. That distinction is the advance offered by this new framework.\n\nA useful analogy is a pair of irrigation channels fed from one raised tank. Opening the tank valve wider raises flow in both channels. It does not clear a blockage in one channel. The clear channel simply takes a larger share of the extra water. Farmers would not call that outcome a repaired channel. Physiologists should apply the same discipline to gill perfusion. The analogy is imperfect because living vessels change calibre. It nevertheless captures the logical core of parallel compensation. Pressure is a shared input, while resistance is a branch property. Shared inputs cannot correct branch-specific faults without side effects. Those side effects fall on the healthier branch. In the octopus, the side effect is overperfusion of one gill. Overperfusion may waste cardiac work and shorten blood contact time. It may also alter local oxygen and carbon dioxide gradients. The audit counts those costs instead of treating compensation as free.\n\nThe question also matters for how evolution is described. Three hearts are sometimes presented as redundancy, as if extra pumps were spare parts. The branchial hearts are not spares for the systemic heart. They perform a different task at a different point in the circuit. Nor are the two branchial hearts simple duplicates of each other. Each serves its own gill and faces its own local resistance. Their separateness creates both vulnerability and control opportunity. A fault can remain hidden inside a normal total. A controller could also, in principle, correct one side selectively. Which of those possibilities dominates is unknown. Framing the anatomy as a partition system makes the unknown precise."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "Cephalopod circulation is closed, unlike the open systems of many molluscs. Blood remains inside vessels through most of its circuit. The systemic heart receives oxygenated blood from the gills. It ejects that blood into the aorta and the systemic arteries. Venous blood returns through large veins toward the branchial hearts. Each branchial heart sits at the base of one gill. It drives blood into the afferent branchial vessel. Blood then crosses the gill lamellae and returns through the efferent vessel. The two gill circuits therefore operate in parallel. The systemic circuit operates in series with their combined output. This topology is the foundation of the model [1][2].\n\nControl of the rhythm is distributed rather than purely central. Wells argued that pacemakers in the branchial heart and cardiac ganglion complexes normally set the rhythm [5]. The heartbeat of intact animals can remain remarkably steady across conditions [5]. Isolated branchial hearts and pulsating ganglion vesicles supported that interpretation [5]. Nervous input still modifies performance and coordination. The important point for this audit is that the two sides need not be perfect copies. Separate pumps, ganglia and vessels create scope for asymmetry. A model with one averaged gill erases that possibility. A parallel model preserves it and lets its consequences be counted.\n\nThe blue colour comes from haemocyanin, a copper-containing respiratory protein. Molluscan haemocyanins are giant cylindrical multimers built from large subunits [6]. Each functional unit contains a binuclear copper site that binds oxygen [6]. Cephalopod haemocyanin lacks one terminal functional unit found in many gastropods [6]. The protein circulates dissolved in the plasma rather than inside red cells. That design avoids cell packaging but raises viscosity as concentration increases. Oxygen capacity is therefore constrained by the physics of the fluid itself. Reviews also attribute wider roles to haemocyanins beyond oxygen transport [7]. Those roles include immune-related and homeostatic functions in some invertebrates [7]. They do not remove the central transport constraint. Flow must compensate for modest oxygen capacity per unit volume.\n\nOxygen binding is strongly modulated by pH, ions and temperature. Miller found a very large Bohr effect in Octopus dofleini haemocyanin [8]. The slope of log P50 against pH was about minus 1.7 [8]. Magnesium ions affected binding much more strongly than sodium ions [8]. Cooperativity also changed with pH and temperature [8]. Miller and Mangum later examined Bohr, Root and Haldane effects in the same pigment [9]. Below pH 7.0, the molecule did not fully oxygenate even in pure oxygen [9]. That behaviour reflected a large Bohr shift rather than permanently disabled sites [9]. For the present audit, the lesson is that flow is only one term. The oxygen loaded per unit of flow depends on chemical conditions at the gill.\n\nTemperature changes both demand and pigment behaviour. Zielinski and colleagues compared an Antarctic octopod with the cuttlefish Sepia officinalis [10]. The Antarctic species showed very high oxygen affinity and low thermal sensitivity [10]. Sepia haemocyanin affinity changed more clearly as temperature rose [10]. A large venous oxygen reserve persisted in the Antarctic animal at low oxygen tension [10]. Oellermann and colleagues found molecular signs of temperature adaptation in octopus haemocyanin [11]. Positive selection acted mainly on surface charge properties of functional units [11]. Those changes may stabilise quaternary interactions across thermal regimes [11]. A pressure audit must therefore avoid universal claims. The same flow partition can have different value in cold and warm water.\n\nHypoxia adds another layer of control. Houlihan and colleagues measured oxygen consumption and blood gases in Octopus vulgaris under hypoxic conditions [12]. The animal regulated uptake over a range of ambient oxygen tensions [12]. Ventilation and cardiac responses changed as oxygen became scarce [12]. Blood oxygen content and extraction could not expand without limit. When arterial loading falls, raising flow has diminishing value. When venous reserve is already low, tissues face a sharper constraint. The model therefore reports an oxygen-delivery index separately from flow. It does not pretend that litres per minute and oxygen per minute are identical.\n\nThe gills are not the only route of oxygen entry. Madan and Wells showed substantial cutaneous respiration in Octopus vulgaris [13]. Their estimates suggested that skin uptake might supply about forty-one percent of resting demand [13]. During exercise the proportion might fall to about thirty-three percent [13]. A curled animal digesting a meal might obtain as little as three percent through the skin [13]. Cutaneous uptake can therefore mask a branchial shortfall at rest. It can also exaggerate the apparent success of compensation. Any experiment that measures only whole-animal oxygen uptake faces this confound. The audit keeps branchial flow visible instead of burying it in total uptake.\n\nElastic vessels smooth the pulses generated by the hearts. Arterial walls store energy during systole and release it during diastole. Venous capacitance vessels buffer return flow at low pressure. These properties mean that mean pressure and mean flow are simplifications. They are useful simplifications for a first audit. They reveal partition effects that pulsatility would complicate but not erase. If one branch has twice the resistance, it receives less mean flow at equal head. Pulse timing could modify the exact ratio. It would not make the two branches equal by magic. The steady-flow model is therefore a transparent baseline, not a complete simulation.\n\nResistance itself is not a single anatomical property. It reflects vessel radius, vessel length, blood viscosity and lamellar recruitment. Radius is especially powerful because laminar resistance varies with the inverse fourth power. Small narrowing can produce a large resistance change. Haemocyanin concentration affects viscosity and oxygen capacity in opposite directions. More pigment can carry more oxygen per unit volume. It can also make that volume harder to move. The branchial hearts must pay for both sides of that bargain. This trade-off explains why pressure head deserves separate attention. It is the currency that buys flow through a viscous, pigment-bearing fluid.\n\nBlood volume and vessel compliance further separate pressure from flow. A compliant venous system can absorb volume without a large pressure rise. A stiff arterial system transmits pulse pressure more strongly to the tissues. The branchial circuit sits between those two regimes. Its inlet is a low-pressure venous reservoir. Its outlet feeds the systemic heart, which then generates arterial pressure. Small changes in venous filling can therefore change branchial output. The branchial hearts work best when they are adequately filled. Starved filling limits stroke volume even if muscle contraction is strong. Conversely, high filling pressure can assist flow through the gills. Effective head already includes that assistance in the present model. The simplification is acceptable because the audit compares heads, not filling states.\n\nGas exchange at the gill depends on matching blood flow to water flow. Ventilation brings oxygenated water across the lamellae. Perfusion brings deoxygenated blood to the same surface. If blood flow rises faster than water flow, extraction per unit blood falls. If water flow rises faster, blood leaves closer to equilibrium. Countercurrent arrangement improves exchange efficiency in cephalopod gills. It does not abolish the matching problem. A two-to-one blood partition would require a matching ventilation partition for equal loading. Mantle ventilation is largely shared between the two sides. Shared ventilation with unequal perfusion creates unequal loading conditions. That mismatch is the physiological reason extraction fractions differ in the model. The assumed values are illustrative, but the direction follows from transport principles."
+    },
+    {
+      "title": "Approach",
+      "text": "The method is a theoretical audit using declared invented composite inputs. No animal was measured, handled or observed for this article. The model represents the two gills as parallel resistances. Each gill receives the same effective pressure head in the baseline design. Flow through a branch equals pressure head divided by branch resistance. Total branchial flow is the sum of left and right flows. Equivalent resistance is calculated from the sum of branch conductances. Conductance is the reciprocal of resistance. These are standard steady-flow relations, stated explicitly for reproducibility.\n\nThe baseline pressure head is 1.2 kilopascals. Each gill has a resistance of 0.24 kilopascal per flow unit. Each side therefore carries five flow units. Total flow is ten flow units. The units are normalised teaching units, not litres per minute. Normalisation prevents invented values from masquerading as species measurements. It also makes percentage changes easy to audit. A fall from ten to seven point five is a twenty-five percent loss. A rise in head from 1.2 to 1.6 kilopascals is a one-third increase. Readers can rescale the model without changing its conclusions.\n\nFour main scenarios test different kinds of failure. In the first, one gill resistance doubles while pressure head stays fixed. In the second, pressure head rises until total flow returns to ten. In the third, both gill resistances rise by fifty percent. In the fourth, one branchial pump produces only half the baseline head. The fourth scenario differs anatomically from the first. It can nevertheless produce the same total flow. Comparing them shows why total flow alone cannot identify the lesion. Pressure measurements on each side would be needed for diagnosis.\n\nExercise evidence informs the demand scenario. Wells and colleagues recorded pressure and flow in freely moving Octopus vulgaris [14]. Mean pressure, pulse amplitude and flow roughly doubled during movement [14]. Heartbeat frequency changed little, and stroke volume rose [14]. There was little scope to widen the arteriovenous oxygen difference [14]. Cardiac output therefore had to rise mainly through stroke volume [14]. Jet propulsion was accompanied by cardiac arrest in their recordings [14]. The present model does not simulate jetting. It uses a fifty percent demand rise as a moderate crawling challenge. That choice stays below the doubling reported for movement [14].\n\nArterial haemodynamics justify treating pressure and flow as linked but distinct. Shadwick and colleagues measured both in the dorsal aorta of Octopus dofleini [15]. Resting aortic pressure ranged from about 2.5 kilopascals in diastole to 5.5 in systole [15]. Mean flow averaged about 0.9 millilitres per second in their animals [15]. The aorta behaved as an elastic reservoir consistent with a Windkessel model [15]. Those values are not inserted into the normalised model. They establish that pressure heads of a few kilopascals are physiologically realistic. They also warn that pulse shape matters in a fuller model.\n\nCirculation time provides a further check on interpretation. O'Dor and Wells examined circulation time, blood reserves and extracellular space in a cephalopod [16]. Their work showed that blood volume and reserve spaces complicate simple flow estimates [16]. A change in measured transit time need not mean an equal change in gill partition. Mixing in reservoirs can blur side-specific differences. The audit therefore avoids claims about transit time. It reports only quantities defined by its own equations. That restraint is deliberate. A teaching model should not borrow authority from measurements it did not use.\n\nThe oxygen-delivery index multiplies branch flow by a declared extraction fraction. Baseline extraction is set at 0.70 on each side. The baseline index is therefore seven units. In the restored-total scenario, extraction is allowed to differ by side. The overperfused healthy gill extracts 0.60 of the index capacity. The underperfused resistant gill extracts 0.80. These fractions are assumptions, not measurements. They represent shorter contact time on the fast side. They also represent longer contact time on the slow side. The purpose is to test whether equal total flow guarantees equal loading. It does not, under any plausible extraction asymmetry.\n\nSensitivity checks vary one assumption at a time. Viscosity raises both resistances by thirty percent. Venous pressure loss reduces effective head by 0.3 kilopascals. Exercise raises required total flow from ten to fifteen units. Each check is compared with the symmetric baseline. Combined stresses are discussed qualitatively after the single-factor results. This order matters for audit clarity. A combined scenario can look dramatic while hiding which factor did the work. Single-factor ledgers assign responsibility before interactions are considered.\n\nTwo tables and eight equations carry the numerical evidence. The first table reports pressure head, branch resistances and branch flows. The second reports oxygen index and sensitivity outcomes. Captions state that all values are declared composites. Equations define flow, conductance, equivalent resistance and delivery index. No statistical test is applied because no sample exists. Uncertainty is handled through scenario ranges rather than invented error bars. That approach matches the theoretical article type. It also prevents false precision from entering the conclusion.\n\nThe audit also defines what would count as evidence against its predictions. If unilateral resistance rose and partition stayed equal at equal heads, the model would fail. Such a result would imply hidden collateral pathways or rapid resistance equalisation. If oxygen loading fully recovered while partition stayed skewed, extraction assumptions would need revision. That outcome could occur if lamellar recruitment expanded exchange area on the fast side. If side-specific heads diverged automatically, independent pump control would be supported. Each outcome teaches something different about the real circuit. A model that can be wrong in informative ways is more useful than a vague narrative. The declared inputs make those tests possible.\n\nRounding follows a fixed convention throughout the article. Flows and heads are reported to two decimal places in tables. Percentages are rounded to the nearest whole percent in prose. Small discrepancies from rounding do not affect any conclusion. The largest rounding gap is below one percent of total flow. Equations retain enough digits for independent recalculation. Readers who recompute from rounded table values may differ in the second decimal. That tolerance is stated here to prevent false disputes. Exact fractions, such as twenty thirds, underlie several reported values.\n\nThe procedure followed explicit selection criteria at each step of the analysis. Source selection favoured primary measurements and recognised reviews of cephalopod circulation. Inclusion required a direct link to branchial pumping, gill resistance or oxygen loading. Exclusion removed studies of behaviour without a circulatory mechanism. The protocol then compared each scenario against the symmetric baseline using the same equations. This review step kept data, assumptions and interpretation in separate columns of the ledger."
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "The baseline is deliberately plain. A head of 1.2 kilopascals across two resistances of 0.24 gives five units per gill. Total flow is ten units, split evenly. Equivalent resistance is 0.12 kilopascal per flow unit. The result shows a first audit point. Parallel branches halve the resistance of either branch alone. A reader who treats the gill circuit as one tube of resistance 0.24 would predict only five units. Topology alone doubles the flow. Anatomy therefore enters the arithmetic before any physiology is added.\n\nWhen one gill resistance doubles to 0.48, the healthy side still carries five units. The resistant side falls to two point five units. Total flow becomes seven point five units. The loss is twenty-five percent, not fifty percent. Parallel compensation by the healthy branch limits the damage. Yet the partition is now two to one. The healthy gill receives sixty-seven percent of branchial flow. The resistant gill receives thirty-three percent. A report stating only that flow fell by one quarter would miss the redistribution. A report stating only total flow would miss it entirely after compensation.\n\nRaising pressure head to 1.6 kilopascals restores total flow to ten. The healthy gill then carries six point six seven units. The resistant gill carries three point three three units. Total flow is normal, but neither side is normal. The healthy side is overperfused by one third. The resistant side remains one third below baseline. This is the central finding of the audit. Pressure compensation repairs the sum while preserving the ratio. The ratio is fixed by relative conductance, not by head. Any common head applied to both branches keeps the two-to-one split. Restoring partition would require changing resistance or applying unequal heads.\n\nBilateral resistance produces a different signature. When both resistances rise by fifty percent to 0.36, each flow falls to three point three three. Total flow is six point six seven units. The partition remains perfectly even. Raising head to 1.8 kilopascals restores five units per side. Here pressure compensation truly restores the baseline state. The contrast with unilateral resistance is instructive. Symmetric failure is pressure-correctable in both total and distribution. Asymmetric failure is pressure-correctable only in total. The same intervention therefore has different meanings in the two cases. Diagnosis must precede celebration of a restored number.\n\nA weak branchial pump can mimic a resistant gill in total flow. If the right head falls to 0.6 kilopascals while resistances stay equal, right flow is two point five. Left flow remains five, and total flow is seven point five. The totals match the unilateral-resistance scenario exactly. The causes are nevertheless different. In one case the right branch is hard to perfuse. In the other case it is weakly driven. Treatment, evolution and experimental interpretation would differ. Side-specific pressure recording is the discriminating measurement. Without it, the circuit is underdetermined. This identifiability problem is a second major result.\n\nOxygen loading sharpens the point. Baseline delivery index is ten multiplied by 0.70, or seven units. With unilateral resistance at fixed head, flow is seven point five. At the same extraction fraction, the index falls to five point two five. That is a twenty-five percent reduction, matching the flow loss. When head rises and total flow returns to ten, extraction asymmetry changes the result. The healthy side contributes six point six seven multiplied by 0.60, or four units. The resistant side contributes three point three three multiplied by 0.80, or two point six seven. The total index is six point six seven, still below the baseline seven. Normal flow has not fully restored oxygen loading in this scenario. The shortfall is modest, about five percent. Its direction is robust whenever overperfusion lowers extraction.\n\nControl responses could narrow or widen that gap. Wells and Wells showed rapid ventilatory and cardiac responses to ambient oxygen change [17]. Ventilatory pressure pulse could more than double as oxygen tension fell [17]. Heartbeat frequency and aortic pulse amplitude also responded to oxygen tension [17]. Cutting visceral or branchial nerves prevented some adaptive ventilatory changes [17]. Cardiac responses appeared to arise locally from oxygen tension in blood leaving the gills [17]. Such control could raise ventilation on the underperfused side. It could also recruit lamellae and lower resistance. The steady model does not include those feedbacks. It shows what feedback must accomplish to beat the arithmetic.\n\nMantle mechanics may add another compensatory route. King and Adamo hypothesised a bellows-like role for mantle muscle contractions in coleoid circulation [18]. They argued that mantle cavity pressure alone does not explain venous return in resting cuttlefish [18]. Radial and circular muscle contractions might act on mantle capillaries instead [18]. If such a mechanism assists venous return, effective branchial head could rise without stronger branchial hearts. That possibility reinforces the decision to model net head. It also complicates attribution in experiments. A rising head need not identify which structure produced it.\n\nViscosity sensitivity shows a symmetric stress. A thirty percent rise in both resistances lowers total flow to about seven point six nine units. The split remains even. Restoring ten units requires head to rise from 1.2 to 1.56 kilopascals. That is exactly a thirty percent pressure increase. The linearity is expected in the steady model. Real vessels may distend and partly offset the rise. Haemocyanin concentration could also raise oxygen capacity while raising viscosity. The net oxygen effect might therefore be smaller than the flow effect. A complete model would couple pigment concentration to both terms. The audit flags that coupling rather than assuming it away.\n\nVenous pressure loss is equally potent. Reducing effective head by 0.3 kilopascals lowers total flow to seven point five units. The partition stays even if both sides share the loss. This scenario resembles the weak-pump case in total flow. It differs because both sides fall together. Once again, the total cannot identify the mechanism. Even the partition cannot separate bilateral resistance from shared head loss. Pressure at the inlet and outlet of each gill is required. Flow probes alone leave the circuit ambiguous. That measurement requirement is a practical recommendation of the audit.\n\nExercise demand exposes the cost of asymmetry. A symmetric circuit needs head of 1.8 kilopascals to deliver fifteen units. With one resistance doubled, the required head rises to 2.4 kilopascals. Flows then split ten units through the healthy gill and five through the resistant gill. The healthy side carries twice its baseline flow. Extraction on that side would likely fall further. Cardiac work also rises with both pressure and flow. Hydraulic power is proportional to head multiplied by total flow. Baseline power index is 1.2 multiplied by ten, or twelve. Exercise with asymmetry gives 2.4 multiplied by fifteen, or thirty-six. The power index triples for a fifty percent flow increase. Asymmetry is therefore expensive precisely when demand is high.\n\nThe results also clarify what three hearts can and cannot do. Separate branchial pumps create the possibility of unequal heads. In principle, the pump on the resistant side could work harder. That would restore partition without overperfusing the healthy gill. Whether octopuses actually regulate the two heads independently is an empirical question. The anatomy permits more control than a single pre-gill pump would. The audit identifies the measurement that would prove such control. Left and right afferent pressures must diverge when resistances diverge. Equal pressure rises would indicate common compensation only.\n\nSeveral limits bound these conclusions. The model is steady, while real flow is pulsatile. It treats resistance as constant, while vessels distend and lamellae recruit. It uses normalised units rather than species-specific flows. Extraction fractions are declared assumptions, not measured values. Cutaneous uptake is discussed but not added to the index. Temperature, pH and haemocyanin state are held fixed within each scenario. These limits affect magnitudes more than the partition logic. Relative conductance will still govern distribution at a common head. That qualitative result survives the simplifications.\n\nThe audit nevertheless makes three testable predictions. First, unilateral gill resistance should produce a flow ratio inverse to the resistance ratio. Second, common pressure compensation should restore total flow before it restores partition. Third, oxygen loading should lag flow recovery when overperfusion shortens contact time. Each prediction can be tested with side-specific pressure and flow recording. Each would be invisible in a design that measures only cardiac output. That invisibility is exactly the reporting gap this article addresses.\n\nA combined-stress scenario shows how quickly margins narrow. Suppose viscosity raises both resistances by thirty percent. Suppose one gill then doubles its resistance relative to that new level. The healthy resistance becomes 0.312 and the resistant side 0.624. At the baseline head, flows are 3.85 and 1.92 units. Total flow falls to 5.77 units, a forty-two percent loss. Restoring ten units would require head of about 2.08 kilopascals. The healthy gill would then carry 6.67 units again. The partition ratio remains two to one throughout. Combined stress changes the pressure bill, not the distribution logic. This separation between bill and ratio is the audit in miniature.\n\nRecovery after exercise raises a related issue. Oxygen debt must be repaid while tissues still demand elevated flow. If one gill is resistant, repayment depends heavily on the healthy side. Blood gases may normalise before branchial partition does. An observer tracking only arterial oxygen could declare recovery complete. The resistant gill might still receive one third of flow. Local tissue near that gill could remain comparatively under-supplied. Whole-animal measures average away such regional debts. Regional measurement is harder, but difficulty does not make the average sufficient. The model identifies where the average can mislead.\n\nComparisons with vertebrate circulation should be drawn carefully. Fish pass blood through gills and then to the body in a single circuit. Their ventral aorta drives blood across the gills before systemic distribution. Mammals separate pulmonary and systemic circuits with two sides of one heart. The octopus separates branchial and systemic pumping into distinct organs. Functionally, the branchial hearts resemble a right heart split in two. The systemic heart resembles a left heart without a matching right chamber. That resemblance helps students grasp the pressure logic. It should not hide the invertebrate differences in pigment, vessels and control. The audit uses the comparison only for topology. Topology is where the partition result originates."
+    },
+    {
+      "title": "Conclusion",
+      "text": "The objective of this article was to audit branchial pressure head, gill resistance and flow partition in the octopus. The method used a declared invented composite model with two parallel gill branches. The main result is that pressure compensation can restore total flow without restoring distribution. When one resistance doubles, a one-third rise in head returns total flow to baseline. The healthy gill remains overperfused and the resistant gill remains underperfused. Oxygen loading can therefore lag behind the recovered flow total. Symmetric resistance behaves differently because pressure restores both total and partition. A weak branchial pump and a resistant gill can produce identical total flow. Side-specific pressure measurement is required to tell them apart.\n\nThe conclusion is that three hearts should not be read as a simple counting curiosity. They form a pressure-partition system whose success depends on distribution as well as volume. The novel contribution of this audit is a reusable ledger for that distinction. It separates pressure generated, total flow delivered and flow received by each gill. Future experiments should report left and right afferent pressures alongside cardiac output. They should also report extraction or blood oxygen content for each side where possible. Cutaneous uptake, temperature and haemocyanin state should be stated as confounders. With those measurements, compensation could be judged by function rather than by headline flow. Equal totals can hide unequal gills. In the octopus, that hidden inequality is where the physiology lives [1][3].\n\nThe practical message is short enough to state plainly. Report the partition, not only the total. Measure pressure on both sides, not only output at the aorta. Judge compensation by oxygen loading in each gill, not by flow alone. Those three habits would turn a familiar curiosity into a testable system. They would also protect future studies from declaring recovery too early."
+    }
+  ],
+  "slug": "octopus-branchial-heart-pressure-head-gill-resistance-flow-partition-audit",
+  "tables": [
+    {
+      "caption": "Declared invented composite parallel-gill ledger. Pressure head is in kilopascals, resistance in kilopascals per flow unit, and flows in normalised units; values are teaching calculations, not measurements of any real octopus.",
+      "rows": [
+        [
+          "Scenario",
+          "Head (kPa)",
+          "Left resistance",
+          "Right resistance",
+          "Left flow",
+          "Right flow",
+          "Total flow"
+        ],
+        [
+          "Symmetric baseline",
+          "1.20",
+          "0.24",
+          "0.24",
+          "5.00",
+          "5.00",
+          "10.00"
+        ],
+        [
+          "One resistance doubles",
+          "1.20",
+          "0.24",
+          "0.48",
+          "5.00",
+          "2.50",
+          "7.50"
+        ],
+        [
+          "Head restores total",
+          "1.60",
+          "0.24",
+          "0.48",
+          "6.67",
+          "3.33",
+          "10.00"
+        ],
+        [
+          "Both resistances +50 percent",
+          "1.20",
+          "0.36",
+          "0.36",
+          "3.33",
+          "3.33",
+          "6.67"
+        ],
+        [
+          "Head restores symmetric case",
+          "1.80",
+          "0.36",
+          "0.36",
+          "5.00",
+          "5.00",
+          "10.00"
+        ],
+        [
+          "One pump at half head",
+          "1.20 / 0.60",
+          "0.24",
+          "0.24",
+          "5.00",
+          "2.50",
+          "7.50"
+        ]
+      ],
+      "source": "Declared invented composite calculations stated in the Approach section"
+    },
+    {
+      "caption": "Declared invented composite oxygen-index and sensitivity ledger. Extraction fractions are stated assumptions, not measurements; the index compares scenarios inside the model only.",
+      "rows": [
+        [
+          "Scenario",
+          "Total flow",
+          "Extraction assumption",
+          "Oxygen index",
+          "Change from baseline"
+        ],
+        [
+          "Symmetric baseline",
+          "10.00",
+          "0.70 both sides",
+          "7.00",
+          "0 percent"
+        ],
+        [
+          "One resistance doubles, fixed head",
+          "7.50",
+          "0.70 both sides",
+          "5.25",
+          "-25 percent"
+        ],
+        [
+          "Head restores total, skewed partition",
+          "10.00",
+          "0.60 healthy / 0.80 resistant",
+          "6.67",
+          "-5 percent"
+        ],
+        [
+          "Viscosity raises resistance 30 percent",
+          "7.69",
+          "0.70 both sides",
+          "5.38",
+          "-23 percent"
+        ],
+        [
+          "Venous loss cuts head by 0.3 kPa",
+          "7.50",
+          "0.70 both sides",
+          "5.25",
+          "-25 percent"
+        ],
+        [
+          "Exercise demand, symmetric",
+          "15.00",
+          "0.70 both sides",
+          "10.50",
+          "+50 percent"
+        ]
+      ],
+      "source": "Declared invented composite calculations stated in the Approach section"
+    }
+  ],
+  "title": "Two Pumps Before the Gills: Branchial Pressure Head, Gill Resistance and Flow Partition in the Octopus"
+}
