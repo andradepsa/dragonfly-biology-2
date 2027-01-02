@@ -1,0 +1,321 @@
+% Dragonfly article - professional LaTeX, compiled to article.pdf.
+% Journal: Dragonfly Journal of Biology (no author name in the paper; ORCID only).
+% Dragonfly code: Dragonfly-t7HFg2wxlXN9
+% Published: 29 December 2026, 21:28 UTC (GMT) (2026-12-29T21:28:03Z)
+% ORCID: https://orcid.org/0009-0007-6299-2008
+\documentclass[11pt,a4paper]{article}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[english]{babel}
+\usepackage{amsmath}
+\usepackage{iftex}
+\ifPDFTeX
+  \usepackage{mathptmx}\usepackage[scaled=0.92]{helvet}\usepackage{courier}
+\else
+  \usepackage{fontspec}
+  \setmainfont{texgyretermes}[Extension=.otf,UprightFont=*-regular,BoldFont=*-bold,ItalicFont=*-italic,BoldItalicFont=*-bolditalic]
+  \setsansfont{texgyreheros}[Extension=.otf,UprightFont=*-regular,BoldFont=*-bold,ItalicFont=*-italic,BoldItalicFont=*-bolditalic]
+  \setmonofont{texgyrecursor}[Extension=.otf,UprightFont=*-regular,BoldFont=*-bold,ItalicFont=*-italic,BoldItalicFont=*-bolditalic,Scale=0.88]
+\fi
+\usepackage[a4paper,top=22mm,bottom=24mm,left=24mm,right=24mm,headheight=14pt]{geometry}
+\usepackage{microtype}
+\usepackage{setspace}\setstretch{1.08}
+\usepackage{parskip}\setlength{\parskip}{0.45em}\setlength{\parindent}{0pt}
+\usepackage[table]{xcolor}
+\definecolor{dgnavy}{HTML}{14213D}
+\definecolor{dggold}{HTML}{B7791F}
+\definecolor{dggray}{HTML}{5A6472}
+\definecolor{dglight}{HTML}{F2F0E9}
+\usepackage{titlesec}
+\titleformat{\section}{\normalfont\large\bfseries\color{dgnavy}}{\thesection}{0.7em}{}
+\titlespacing*{\section}{0pt}{1.5em}{0.55em}
+\titleformat{\paragraph}[runin]{\normalfont\normalsize\bfseries\color{dgnavy}}{}{0pt}{}
+\titlespacing*{\paragraph}{0pt}{0.7em}{0.6em}
+\usepackage{fancyhdr}
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\small\sffamily\color{dggray}DRAGONFLY JOURNAL OF BIOLOGY}
+\fancyhead[R]{\small\sffamily\color{dggray}Theoretical}
+\fancyfoot[L]{\footnotesize\color{dggray}Dragonfly Journal of Biology \textperiodcentered{} ORCID 0009-0007-6299-2008}
+\fancyfoot[R]{\footnotesize\color{dggray}\thepage}
+\renewcommand{\headrulewidth}{0.6pt}\renewcommand{\footrulewidth}{0pt}
+\fancypagestyle{firstpage}{\fancyhf{}
+  \fancyfoot[L]{\footnotesize\color{dggray}Dragonfly Journal of Biology \textperiodcentered{} ORCID 0009-0007-6299-2008 \textperiodcentered{} CC BY 4.0}
+  \fancyfoot[R]{\footnotesize\color{dggray}\thepage}
+  \renewcommand{\headrulewidth}{0pt}}
+\usepackage{graphicx}\usepackage{booktabs}\usepackage{tabularx}\usepackage{caption}
+\captionsetup{font=small,labelfont={bf,color=dgnavy},margin=6pt}
+\usepackage{tcolorbox}
+\usepackage{enumitem}
+\usepackage{url}\usepackage{xurl}
+\usepackage[colorlinks=true,linkcolor=dgnavy,citecolor=dgnavy,urlcolor=dggold,
+  pdftitle={Slower Water, Deeper Water: Vegetation Roughness, Overbank Velocity and Peak Delay in a Drained Floodplain},pdfauthor={Dragonfly Journal of Biology},
+  pdfsubject={Dragonfly Journal of Biology},pdfkeywords={floodplain roughness, vegetation drag, overbank velocity, peak delay, várzea, floodplain reconnection}]{hyperref}
+\usepackage{bookmark}
+\widowpenalty=10000\clubpenalty=10000
+\begin{document}
+\thispagestyle{firstpage}
+\begin{center}
+{\sffamily\bfseries\color{dgnavy}\fontsize{13}{16}\selectfont DRAGONFLY JOURNAL OF BIOLOGY\par}
+\vspace{2pt}
+{\small\sffamily\color{dggray}A science communication journal \textperiodcentered{} Theoretical\par}
+\vspace{6pt}
+{\color{dggold}\rule{\linewidth}{1.6pt}\par}
+\vspace{14pt}
+{\LARGE\bfseries\color{dgnavy}Slower Water, Deeper Water: Vegetation Roughness, Overbank Velocity and Peak Delay in a Drained Floodplain\par}
+\vspace{12pt}
+{\small ORCID: \href{https://orcid.org/0009-0007-6299-2008}{https://orcid.org/0009-0007-6299-2008}\par}
+\vspace{3pt}
+{\small\sffamily\color{dggray}Published: 29 December 2026, 21:28 UTC (GMT)\par}
+\vspace{3pt}{\small\color{dggray}BNCC EM13CNT203 · Biology\par}
+\end{center}
+\vspace{8pt}
+\begin{tcolorbox}[colback=dglight,colframe=dggold,boxrule=0.9pt,
+  arc=1.5mm,left=10pt,right=10pt,top=8pt,bottom=8pt]
+{\sffamily\bfseries\color{dgnavy}Abstract\par}\vspace{4pt}
+The objective of this article is to audit how vegetation roughness changes overbank velocity, travel time and local depth in a drained floodplain that is reconnected to its river. The method is a theoretical Manning ledger for a declared invented composite reach, comparing smooth pasture, grass and shrub mosaic, dense shrub or young forest, and very dense woody vegetation at fixed depth and at fixed discharge. The results show that raising roughness from 0.035 to 0.12 cuts velocity at 0.8 metres depth from 0.492 to 0.144 metres per second and stretches four-kilometre travel time from 2.26 to 7.74 hours. At a fixed discharge of 60 cubic metres per second, the same change raises depth from 0.533 to 1.116 metres. The conclusion is therefore that roughness buys downstream delay with local depth, so a roughness claim is incomplete unless both sides of that exchange are reported. This contribution is a new audit ledger that separates delay, depth penalty and ecological residence time instead of treating greener floodplains as automatically safer.
+\par\vspace{7pt}
+{\small\textbf{Keywords:} floodplain roughness, vegetation drag, overbank velocity, peak delay, várzea, floodplain reconnection}
+\end{tcolorbox}
+\vspace{6pt}
+\begin{tcolorbox}[colback=white,colframe=dgnavy!45,boxrule=0.5pt,arc=1.5mm,
+  left=10pt,right=10pt,top=7pt,bottom=7pt]
+\footnotesize\raggedright
+\textbf{Article identifiers}\\[2pt]
+Dragonfly code: \texttt{Dragonfly-t7HFg2wxlXN9} (\url{https://andradepsa.github.io/dragonfly-biology-2/articles/drained-floodplain-vegetation-roughness-overbank-velocity-peak-delay-audit/})\\[3pt]
+\textbf{Published:} 29 December 2026, 21:28 UTC (GMT)\\[3pt]
+\textbf{How to cite:} Slower Water, Deeper Water: Vegetation Roughness, Overbank Velocity and Peak Delay in a Drained Floodplain. Dragonfly Journal of Biology. Published 29 December 2026, 21:28 UTC (GMT). \texttt{Dragonfly-t7HFg2wxlXN9}\\[3pt]
+\textbf{License:} CC BY 4.0 (\url{https://creativecommons.org/licenses/by/4.0/})
+\end{tcolorbox}
+
+\section{Introduction}
+A drained floodplain can look calm and productive. Straight ditches carry water away from fields. Smooth pasture offers little resistance when the river rises. Crops stand in rows where wetland plants once slowed the flood. The same smoothness that helps drainage also speeds water downstream. A peak that once spread and lingered may now arrive earlier and sharper.
+
+Reconnection proposals often promise to reverse that loss. Levees are set back, ditches are plugged, and native vegetation returns. Opperman and colleagues argued that large-scale reconnection can reduce flood risk while restoring floodplain goods and services \cite{ref1}. That promise is plausible, but it hides a mechanical trade. Vegetation does not delete flood water. Stems, shrubs and trunks drag against the current and change where depth and delay appear.
+
+The problem addressed here is a missing denominator in roughness claims. A project may report slower overbank velocity as a pure benefit. It may report extra stored volume without asking how deep the water became. It may celebrate delayed arrival downstream while ignoring longer inundation beside the reach. Each statement can be true and still mislead a decision.
+
+Wetlands and floodplains affect floods through storage, conveyance and timing together \cite{ref2}. Their services also include biodiversity support, water quality improvement and carbon storage \cite{ref3}. Those services depend on how long water stays, how deep it stands and how fast it moves. Roughness changes all three variables at once, not always in a welcome direction.
+
+Freshwater biodiversity is already threatened by flow modification and habitat degradation \cite{ref4}. A reconnected floodplain should therefore be judged as habitat as well as hydraulic infrastructure. Slow water can shelter young fish and deposit sediment. Deep, prolonged water can also stress trees, crops and ground nests. The biological verdict depends on the same ledger as the flood verdict.
+
+This article asks a narrow question with wide consequences. When vegetation roughness rises in a drained floodplain, how much velocity falls, how much travel time grows, and how much local depth must rise to pass the same discharge? The question matters because delay downstream and depth locally are two sides of one exchange.
+
+The contribution of this article is a transparent audit that keeps those sides together. It is a novel separation of three quantities that are often merged. The first quantity is velocity at fixed depth. The second quantity is depth at fixed discharge. The third quantity is residence time available for ecological processes. Keeping them separate prevents a single favourable number from carrying the whole claim.
+
+The setting is a declared invented composite floodplain, not a real várzea, farm or restoration site. Its numbers are teaching calculations with stated inputs. They show the shape and size of the trade under simple assumptions. They do not predict the behaviour of any named river. That boundary is stated before the arithmetic begins, not after it ends.
+
+A reader should expect three findings. Roughness strongly reduces overbank velocity at a given depth. Roughness also raises the depth needed to convey a given discharge. The ecological value of the extra residence time depends on season, species and drainage after the peak. None of those findings requires vegetation to be either hero or villain.
+
+The audit also guards against a common verbal shortcut. People often say that a rough floodplain absorbs the flood. Absorption suggests disappearance, which storage alone does not provide. Water is delayed, spread, infiltrated, evaporated or released later. Naming the pathway matters for neighbours upstream, downstream and inside the floodplain itself.
+
+Drainage history sharpens the issue. A drained várzea was engineered to remove water quickly for planting. Reconnection asks the same land to hold water again for safety and habitat. Landholders may accept shallow, brief flooding yet reject deep, long flooding. A roughness design that ignores that threshold can fail socially before it fails hydraulically.
+
+The following sections build the ledger step by step. Theoretical background explains flood pulses, flow regimes and vegetation drag. The approach states every composite input and equation. Development and discussion compare fixed-depth and fixed-discharge views, then test sensitivity. The conclusion returns to the reporting rule that a roughness claim must satisfy.
+
+Three audiences should read the ledger differently. A downstream mayor cares about arrival time and peak height at the town gauge. A floodplain farmer cares about depth over fields and days until machinery can return. A conservation manager cares about connection days, refuge velocity and seedling survival. The same roughness change enters each account with a different sign.
+
+That difference explains many arguments about reconnection. Each side may quote a correct number while omitting the number that burdens another side. An audit cannot make those burdens disappear. It can force them onto one page, with units and recipients attached. Negotiation then starts from shared arithmetic instead of competing slogans.
+
+The várzea image is useful precisely because it is seasonal. Land that is pasture in the dry months may be fish habitat in the wet months. A roughness design must survive both identities of the same ground. Planting that ignores dry-season access may be cleared before it matures. Grazing that ignores wet-season drag may remove the stems that delay the flood.
+
+Local knowledge can identify where water first enters and last leaves. Those entry and exit points decide whether roughness meets the flood or watches it pass. A map of average vegetation cover cannot reveal that sequence. Walking the ground with residents is therefore evidence gathering, not public relations.
+
+\section{Theoretical Background}
+River floodplains are not passive margins beside a channel. Junk described the flood pulse as a driving force in large river systems, linking aquatic and terrestrial production \cite{ref5}. Rising water carries nutrients, seeds, invertebrates and fish across the floodplain surface. Falling water concentrates organisms and exposes mud for germination. The pulse is therefore a biological timetable, not only a hazard.
+
+Poff and colleagues framed the natural flow regime through magnitude, frequency, duration, timing and rate of change \cite{ref6}. Roughness acts mainly on duration, timing and rate of change within a reach. It can also alter local magnitude by raising depth for the same discharge. A design that changes only one regime component on paper may change several in the field.
+
+Wetlands influence climate adaptation through storage, carbon retention and delayed release, yet they remain vulnerable to drainage and warming \cite{ref7}. Acreman and Holden likewise warned that wetland effects on floods depend on position, size and antecedent conditions \cite{ref2}. A small rough patch far from the channel cannot govern a whole basin peak. A large rough surface beside the channel can still reshape local depth and timing.
+
+Vegetation drag has a clear physical basis. Nepf reviewed how aquatic canopies extract momentum, generate stem-scale turbulence and slow mean flow \cite{ref8}. Emergent stems present frontal area through the full water column. Submerged canopies create a shear layer near the canopy top. Flexible plants bend and streamline as velocity rises, so resistance is not a fixed property of a species list.
+
+Darby showed that riparian vegetation can reduce channel capacity and raise flood potential when growth occupies banks and floodplains \cite{ref9}. That result is sometimes read as an argument against vegetation. It is better read as a warning about accounting. Capacity lost in one cross-section may become delay and storage gained across a reach. Both entries belong in the same ledger.
+
+Ecologically functional floodplains need connectivity, a variable flow regime and sufficient spatial scale \cite{ref10}. Roughness without connection does little for river fish. Connection without roughness may pass water too quickly for sediment and larvae to settle. Scale matters because a short rough strip gives minutes of delay, while kilometres of rough surface can give hours.
+
+The Manning equation is a deliberately simple lens for this audit. Velocity rises with hydraulic radius and slope, and falls as the roughness coefficient increases. For a wide floodplain, hydraulic radius is close to flow depth. The equation cannot resolve eddies behind individual shrubs or flow through ditches. It can still expose the first-order exchange between roughness, velocity and depth.
+
+Two comparisons must not be confused. At fixed depth, rougher vegetation passes less discharge and moves more slowly. At fixed discharge, rougher vegetation needs greater depth and still moves more slowly. The first comparison suits a stage-limited question, such as water reaching a road. The second suits a flood that must pass through the reach regardless of local wishes.
+
+Ecology adds thresholds to that hydraulics. Many floodplain fish use slow, shallow margins as refuge from main-channel current. Sediment settles where velocity and turbulence fall enough for particles to drop. Seeds strand on rough surfaces as water recedes. Denitrification needs residence time, carbon and low-oxygen sediment, not merely wet ground.
+
+Depth and duration also impose costs. Tree seedlings may survive brief submergence yet die under weeks of deep water. Pasture grasses differ widely in tolerance to inundation and sediment burial. Ground-nesting birds lose nests when a delayed peak arrives during breeding. A roughness target copied from another valley can therefore help one species and harm another.
+
+Season changes the meaning of the same roughness value. Leaf-on shrubs present more frontal area than leafless winter stems. Tall grass may stand upright in shallow flow and flatten in deep flow. Fallen branches can block ditches and create local backwater. Any field claim should state the season and growth stage behind its roughness coefficient.
+
+Spatial pattern matters as much as average roughness. A continuous rough band across the flow path forces water through drag. Scattered clumps leave fast lanes between them. A smooth ditch through rough vegetation can short-circuit the intended delay. Average roughness over a map can thus overstate the resistance experienced by most of the water.
+
+The theory therefore predicts a trade, not a free benefit. More roughness should slow overbank flow and lengthen travel time. More roughness should also raise local stage when discharge is imposed. Whether that trade is worthwhile depends on who receives the delay, who bears the depth, and which organisms use the extra time.
+
+Root structure adds a slower, below-ground part to the story. Dense roots bind sediment and reduce bank erosion during drawdown. Buried organic matter feeds microbes that process nitrogen between floods. Those effects accumulate over years, while drag acts within hours. A mature rough floodplain is therefore more than a hydraulic coefficient with leaves.
+
+Animal movement also responds to velocity structure, not only to mean velocity. Fish can hold position behind stems where local current is weak. Invertebrates drift less when stems intercept them near the bed. Predators may hunt more effectively along edges between fast lanes and still pockets. Mean velocity alone cannot predict those behavioural outcomes.
+
+Connectivity has a vertical dimension as well. Water must overtop banks or pass through breaches before roughness can act. A high levee with one narrow opening concentrates flow into a jet. That jet can scour a channel through otherwise rough vegetation. Breach placement is thus part of roughness design, even though it appears on an engineering drawing.
+
+Climate change raises the stakes of the trade without changing its algebra \cite{ref7}. More intense rainfall can push discharge beyond the range where mosaic roughness suffices. Longer dry spells can kill the vegetation that supplies drag. A design tested only against a historical flood may fail under the next regime. Sensitivity ranges should therefore include drier vegetation and larger discharge together.
+
+Fire and grazing can reset roughness faster than planting creates it. A dry-season burn may remove grass stems before the first flood arrives. Cattle may browse shrub seedlings until only smooth pasture remains. Management agreements must protect the drag-producing structure during vulnerable years. Otherwise the design coefficient exists only in the project proposal.
+
+\section{Approach}
+The method is a theoretical ledger for a declared invented composite reach. No river was visited, surveyed or modelled with field data for this article. Every dimension, roughness value and discharge below is an invented teaching input. The calculations are stated so that any reader can repeat them with a hand calculator.
+
+The composite reach is 4000 metres long. Its reconnected floodplain strip is 300 metres wide in total. The valley slope is 0.0004, whose square root is 0.02. The floodplain is treated as wide, so hydraulic radius is approximated by flow depth. Ditches, levee breaches, bridges and tributary inflows are excluded from the base case.
+
+Four vegetation states define the roughness criteria. Smooth drained pasture uses a Manning coefficient of 0.035. A grass and shrub mosaic uses 0.07. Dense shrub or young forest uses 0.12. Very dense woody vegetation uses 0.16. These values are scenario inputs, not measurements of named plant communities.
+
+The first analysis step fixes depth at 0.8 metres for every vegetation state. Velocity follows the Manning relation with hydraulic radius set to 0.8 metres. Cross-sectional area is width multiplied by depth, giving 240 square metres. Discharge is velocity multiplied by that area. Travel time is reach length divided by velocity.
+
+The second analysis step fixes discharge at 60 cubic metres per second. Depth is solved from the same Manning relation for each roughness value. Velocity then follows from discharge divided by width and solved depth. Stored volume is reach length multiplied by width and depth. This step exposes the local depth penalty hidden by a velocity-only claim.
+
+The selection of two steps is the core of the protocol. Fixed depth answers how much water a given stage can convey. Fixed discharge answers what stage a given flood demands. Reporting only one step would bias the verdict. Comparing both steps shows whether delay is bought cheaply or expensively.
+
+Sensitivity checks vary one input at a time. Slope is halved and doubled around the base value. Floodplain width is narrowed to 150 metres and widened to 600 metres. Depth in the fixed-depth step is tested at 0.4 and 1.6 metres. Each check keeps the remaining inputs at their base values.
+
+Antecedent wetness is treated as a boundary condition, not as a hidden adjustment. Thomas and colleagues showed that antecedent soil and initial storage strongly condition detention benefits \cite{ref11}. The present ledger therefore assumes the floodplain is already connected and wet. It does not claim extra infiltration credit for dry soil. That exclusion keeps the roughness effect isolated and visible.
+
+Restoration context is handled with the same discipline. Serra-Llobet and colleagues found that multi-benefit floodplain projects must balance flood risk, habitat and social setting together \cite{ref12}. The composite ledger cannot settle that balance for a real place. It can only price the hydraulic side of the bargain in delay and depth.
+
+Inclusion criteria for literature were relevance to floodplain function, wetland flood effects, flow regime or vegetation resistance. Exclusion criteria removed studies of purely urban drainage and purely coastal storm surge. Sources were compared for mechanism rather than pooled into a meta-analysis. No unpublished data, personal records or animal observations were used.
+
+Rounding follows a simple rule throughout the article. Velocities are shown to three decimal places in metres per second. Travel times are shown to two decimal places in hours. Depths are shown to three decimal places in metres. Small differences in the last digit do not change any conclusion.
+
+The analysis deliberately omits several real processes. Infiltration, groundwater exchange, evaporation and rainfall on the floodplain are set aside. Sediment deposition does not raise the bed during the event. Vegetation does not bend, break or grow during the flood. Those omissions are limitations, and the discussion returns to each one.
+
+A final procedural safeguard concerns language. The word storage means water temporarily held in the reach volume. The word delay means added travel time through the reach. The word benefit is reserved for a stated recipient and a stated threshold. That vocabulary prevents a hydraulic quantity from silently becoming a social verdict.
+
+Two worked checks guard the arithmetic against unit errors. First, discharge divided by area must return the stated velocity in every row. Second, travel time multiplied by velocity must return the 4000-metre reach length. Both checks were applied to the fixed-depth and fixed-discharge ledgers. A table that fails either identity should not leave the analyst desk.
+
+The composite also fixes the comparison baseline explicitly. Smooth pasture is the drained starting point, not an untouched wetland. That choice matches the catalogued problem of a drained várzea losing its flood-buffer role. Comparing rough vegetation with an already forested floodplain would shrink the apparent gain. Baseline choice is therefore reported beside every ratio in the discussion.
+
+Uncertainty is handled by ranges rather than by false precision. Roughness values are scenario steps, not estimates with confidence intervals. Slope and width checks show how the trade moves when geometry changes. Readers with a real reach should replace each input with surveyed values. The equations remain usable after that replacement.
+
+The ledger stops at the reach boundary by design. It does not route the delayed peak through downstream tributaries. It does not test whether delay synchronises this peak with another tributary peak. That omission matters, because a later peak can occasionally meet a second peak. Basin routing must check synchronisation before delay is called protection.
+
+Ecological endpoints are treated as hypotheses, not as computed outputs. Residence time suggests where sediment and larvae may settle. It does not prove that fish recruited, seeds germinated or nitrogen left the system. Those claims need organism-level monitoring across flood seasons. The audit separates hydraulic opportunity from biological outcome on purpose.
+
+\section{Development and Discussion}
+The fixed-depth results show a steep velocity penalty for roughness. Smooth pasture at 0.035 moves water at 0.492 metres per second. The grass and shrub mosaic at 0.07 moves water at 0.246 metres per second. Dense shrub or young forest at 0.12 moves water at 0.144 metres per second. Very dense woody vegetation at 0.16 moves water at 0.108 metres per second.
+
+Travel time across four kilometres changes just as sharply. Smooth pasture needs 2.26 hours for a water parcel to cross the reach. The mosaic needs 4.51 hours, almost exactly twice as long. Dense vegetation needs 7.74 hours, more than three times the smooth case. Very dense vegetation needs 10.31 hours, over four times the smooth case.
+
+Discharge capacity at 0.8 metres depth falls with the same ratios. Smooth pasture conveys 118.2 cubic metres per second across the 240 square metre section. The mosaic conveys 59.1 cubic metres per second. Dense vegetation conveys 34.5 cubic metres per second. Very dense vegetation conveys only 25.9 cubic metres per second at that stage.
+
+Those numbers explain why drainage engineers historically removed roughness. A smooth floodplain passes a large discharge at modest depth. They also explain why ecologists value roughness. Water that crosses in ten hours offers far more contact time than water that crosses in two hours. Sediment, seeds and dissolved nutrients experience a different reach in each case.
+
+The fixed-discharge results reveal the other side of the exchange. Passing 60 cubic metres per second needs 0.533 metres depth over smooth pasture. The mosaic needs 0.807 metres for the same discharge. Dense vegetation needs 1.116 metres, more than double the smooth depth. Very dense vegetation needs 1.326 metres, about two and a half times the smooth depth.
+
+Velocity still falls in the fixed-discharge view, but less dramatically. Smooth pasture moves the imposed flood at 0.375 metres per second. The mosaic moves it at 0.248 metres per second. Dense vegetation moves it at 0.179 metres per second. Very dense vegetation moves it at 0.151 metres per second, because greater depth partly compensates for drag.
+
+Travel time under fixed discharge rises from 2.96 hours on smooth pasture to 4.49 hours in the mosaic. Dense vegetation stretches the crossing to 6.20 hours. Very dense vegetation stretches it to 7.37 hours. The delay gain is real, yet smaller than the fixed-depth comparison suggested. Depth compensation quietly returns part of the velocity that roughness removed.
+
+Stored volume grows with the depth penalty. Smooth pasture holds 0.639 million cubic metres in the reach at the imposed discharge. The mosaic holds 0.969 million cubic metres. Dense vegetation holds 1.339 million cubic metres. Very dense vegetation holds 1.591 million cubic metres, nearly one million cubic metres above the smooth case.
+
+That extra volume is the physical form of downstream delay. Water occupying the reach cannot simultaneously be downstream. Yet the same volume stands deeper on fields, roads and habitats inside the reach. Calling it storage without naming its depth hides the local price. Calling it flooding without naming its delay hides the downstream gain.
+
+Sensitivity to slope does not overturn the trade. Doubling slope multiplies velocity by about 1.414 at fixed depth, because velocity follows the square root of slope. Halving slope multiplies velocity by about 0.707. Roughness ratios between vegetation states remain unchanged in that simple scaling. Steeper valleys therefore need more roughness or more length to buy the same delay.
+
+Width changes the depth penalty more than the velocity ratio. At 150 metres width, the imposed discharge must pass through half the section. Depth rises for every vegetation state, and the absolute gap between smooth and dense cases widens. At 600 metres width, depth falls for every state. Wide floodplains can thus afford roughness that narrow floodplains cannot.
+
+Depth itself changes the relative power of roughness. At 0.4 metres, stems occupy a larger share of the water column and drag is proportionally stronger. At 1.6 metres, much vegetation is submerged and the canopy top shear layer matters more \cite{ref8}. A single roughness coefficient across all stages is therefore a modelling convenience. Field designs should test roughness as a stage-dependent curve.
+
+Ecological residence time follows the travel-time ledger, with caveats. A parcel spending 7.74 hours among dense stems contacts more surfaces than one spending 2.26 hours over pasture. Microbial films, roots and sediment can process nutrients during that contact. Fish larvae and invertebrates also gain refuge from main-channel velocity. None of those gains is guaranteed by time alone.
+
+Oxygen and temperature can move against the apparent benefit. Slow, shallow water warms faster under strong sun. Dense litter can consume oxygen as it decomposes after inundation. Stranded fish may die in isolated pools when connection closes too abruptly. Residence time is an opportunity for processes, beneficial and harmful alike.
+
+Sediment tells a similar double story. Slower water drops silt and clay that can rebuild floodplain soils. The same deposition can bury seedlings, fill ditches and raise local bed levels over years. Darby linked vegetation growth to reduced capacity over time \cite{ref9}. A roughness plan without sediment management may slowly convert delay into chronic backwater.
+
+The biological timetable matters as much as the hydraulic total. Junk emphasised that flood pulse timing governs production and life-history cues \cite{ref5}. A delay of five hours is trivial for a seasonal pulse lasting weeks. The same delay can matter for a short urban-style peak or a nest at a critical elevation. Scale matching is therefore part of honest reporting.
+
+Flow-regime thinking prevents a narrow peak-only verdict \cite{ref6}. Roughness that delays one flood may also prolong low, warm ponding after the peak. It may change the rate of fall that cues fish to leave the floodplain. It may shift inundation into a crop stage with higher damage. Duration and rate of change deserve the same attention as peak height.
+
+Comparison with detention research reinforces the boundary conditions. Thomas and colleagues found peak reductions depended on antecedent soil, rainfall depth and initial storage \cite{ref11}. A rough floodplain that is already saturated and full offers less extra delay than a dry, empty one. Roughness multiplies the value of available space, but it does not create space from nothing.
+
+Multi-benefit restoration cases show why the ledger needs recipients \cite{ref12}. Downstream residents may value a later, lower peak. Floodplain farmers may bear deeper water on the same day. Fish and wetland plants may gain habitat that neither group directly prices. A single benefit-cost ratio can hide that distribution unless each entry keeps its owner.
+
+Design implications follow directly from the arithmetic. Roughness should be placed where extra depth is tolerable and delay is useful. Smooth conveyance lanes may be kept near roads, houses and ditch outlets. Dense bands across flow paths can force contact without roughening every hectare. Mosaic design can buy much of the delay at a smaller depth penalty than uniform dense planting.
+
+The mosaic case illustrates that compromise clearly. It doubles fixed-depth travel time relative to smooth pasture. Its fixed-discharge depth rises from 0.533 to 0.807 metres, a penalty of 0.274 metres. Dense vegetation adds further delay, but its depth penalty reaches 0.583 metres. The marginal delay per extra centimetre of depth falls as roughness climbs.
+
+That diminishing return is the central management finding. The first step from smooth pasture to mosaic buys 1.53 extra hours under fixed discharge. The step from mosaic to dense vegetation buys 1.71 extra hours for a larger depth rise. The step to very dense vegetation buys 1.17 extra hours for another 0.210 metres. Each step should be justified separately, not bundled as more nature.
+
+Monitoring should measure both sides after reconnection. Stage recorders above, inside and below the reach can separate local depth from downstream delay. Velocity transects can test whether fast lanes bypass the rough bands. Vegetation surveys by season can update roughness values instead of freezing them at planting. Fish and seedling surveys can test whether residence time became habitat.
+
+The ledger also clarifies what roughness cannot do. It cannot compensate for a floodplain that is too small for the flood volume. It cannot protect a town if the peak arrives through an unroughened tributary. It cannot substitute for land-use decisions inside the deepest zone. Opperman and colleagues placed reconnection at large scale for exactly such reasons \cite{ref1}.
+
+Limitations remain substantial and should travel with the numbers. The Manning relation compresses complex drag into one coefficient. The composite reach has uniform width, slope and vegetation. Real várzea surfaces contain levees, scroll bars, lakes and old channels. Those features create storage and shortcuts that a uniform strip cannot represent.
+
+Flexible vegetation further weakens any fixed-coefficient claim. Grasses bend, shrubs sway and leaves strip under strong current. Resistance may fall precisely during the largest floods, when delay is most wanted. Woody stems resist bending better, yet they also raise depth more at moderate flows. Species choice is therefore a hydraulic decision, not only a botanical one.
+
+Despite those limits, the direction of the trade is robust. Every sensitivity check preserved slower velocity, longer travel time and greater depth under higher roughness. Only the size of each effect moved. A claim that roughness delays water without raising local stage contradicts the governing relation. Such a claim should be returned for correction before it reaches a budget or a permit.
+
+A practical planting sequence follows from the diminishing-return result. Begin with mosaic bands where depth tolerance is highest and flow paths are clearest. Measure stage and travel time through at least one substantial flood. Add denser woody blocks only where the measured depth penalty stays below agreed thresholds. That sequence treats roughness as an adjustable dose rather than a one-time landscaping choice.
+
+Compensation discussions become clearer once depth is priced in metres. A farmer can judge 0.274 metres of extra depth against a stated payment or easement. A vague promise of ecosystem services offers no such test. Downstream beneficiaries can likewise see what their extra hours cost upstream. Transparent depth turns compensation from rhetoric into negotiation.
+
+The same transparency protects conservation claims from overreach. A mosaic that doubles travel time may already serve sediment and refuge goals. Demanding maximum woody density everywhere could deepen water beyond seedling tolerance. Habitat design should target the roughness that a named community can survive. More drag is a tool, not a moral score.
+
+\section{Conclusion}
+The objective of this article was to audit vegetation roughness in a drained floodplain without separating delay from depth. The method was a declared invented composite Manning ledger. It compared four vegetation states at fixed depth and at fixed discharge. That paired comparison is the contribution that readers can reuse in other valleys.
+
+The results show a clear exchange. Raising roughness from 0.035 to 0.12 cut fixed-depth velocity from 0.492 to 0.144 metres per second. Travel time across four kilometres rose from 2.26 to 7.74 hours. At fixed discharge, depth rose from 0.533 to 1.116 metres. Delay downstream was therefore bought with depth locally.
+
+The mosaic state offered the most balanced step in this composite. It doubled fixed-depth travel time while adding 0.274 metres of depth at fixed discharge. Denser vegetation added more delay, but at a steeper depth price. More roughness was not automatically better once both sides were priced.
+
+Ecological value followed residence time only conditionally. Longer contact can help sediment settle, seeds strand and young fish find refuge \cite{ref5}. Longer and deeper inundation can also stress seedlings, nests and crops. The biological verdict needs season, species and drainage after the peak, not velocity alone.
+
+The conclusion is therefore a reporting rule. Every roughness claim should state velocity, travel time, local depth and the recipient of each effect. A claim reporting only slower water is incomplete. A claim reporting only deeper water is equally incomplete. Both entries describe the same physical exchange.
+
+This contribution extends floodplain audit practice in a practical way. It gives planners a hand-checkable first ledger before numerical modelling begins. It gives ecologists a residence-time estimate tied to a depth penalty. It gives landholders a clearer statement of what reconnection asks their land to hold.
+
+Future work should replace composite inputs with surveyed cross-sections and seasonal roughness curves. Field stage and velocity records should test the predicted delay and depth together. Biological monitoring should follow fish, seedlings and sediment through several flood pulses. Only then can a real várzea claim the benefits that this composite merely prices.
+
+A rough floodplain is neither a sponge that makes floods vanish nor a blockage that only causes harm. It is a negotiated exchange among downstream safety, local depth and living habitat. Naming that exchange honestly is the first step toward designing it well.
+
+The reporting rule can be written on one line for project documents. State the roughness change, the velocity change, the travel-time change, the depth change and who gains or bears each one. Attach the season, the discharge and the baseline vegetation to that line. A proposal that cannot complete the line is not ready for approval.
+
+Teachers can use the composite ledger without pretending it is field science. Students can recompute each row, change one input and defend a planting mosaic. The exercise joins algebra, ecology and civic negotiation in a single reach. It also shows why a correct equation can still support a misleading claim when half its outputs are hidden.
+
+The drained várzea that prompted this audit deserves that fuller accounting. Its ditches and smooth pasture were built for production, not from ignorance of water. Reconnection asks the same land to serve production, safety and habitat in different seasons. Roughness can help that negotiation, provided its price in depth is admitted.
+
+Therefore the final verdict is conditional, and the condition is measurable. Plant roughness where delay is valuable, depth is tolerable and organisms can use the residence time. Keep conveyance lanes where depth would damage homes, roads or irreplaceable habitat. Judge success by gauges and species together, season after season.
+
+That judgement should be revisited after every major flood, not filed away. Vegetation grows, sediment moves and ditches reopen under pressure. A roughness coefficient measured at planting will drift within a few seasons. Updating the ledger keeps promises aligned with the living surface that must keep them. Adaptive management is therefore part of the audit, not an optional extra.
+
+\begin{table}[htbp]\centering\small\setlength{\tabcolsep}{4pt}\caption{Declared invented composite fixed-depth ledger for a 4000-metre reach, 300-metre floodplain width, 0.8-metre depth and slope 0.0004. Values are teaching calculations, not measurements of any real floodplain, river or restoration project. Source: Declared invented composite calculations stated in the Approach section}\begin{tabularx}{\linewidth}{>{\hsize=1.195\hsize\raggedright\arraybackslash}X>{\hsize=0.951\hsize\raggedright\arraybackslash}X>{\hsize=0.951\hsize\raggedright\arraybackslash}X>{\hsize=0.951\hsize\raggedright\arraybackslash}X>{\hsize=0.951\hsize\raggedright\arraybackslash}X}\toprule Vegetation state & Manning n & Velocity (m/s) & Travel time (h) & Discharge (m3/s) \\ Smooth drained pasture & 0.035 & 0.492 & 2.26 & 118.2 \\ Grass and shrub mosaic & 0.07 & 0.246 & 4.51 & 59.1 \\ Dense shrub or young forest & 0.12 & 0.144 & 7.74 & 34.5 \\ Very dense woody vegetation & 0.16 & 0.108 & 10.31 & 25.9 \\ \bottomrule\end{tabularx}\end{table}
+\begin{table}[htbp]\centering\small\setlength{\tabcolsep}{4pt}\caption{Declared invented composite fixed-discharge ledger at 60 cubic metres per second in the same reach. Depth, velocity, travel time and stored volume show the local price of downstream delay. Values are teaching calculations, not field observations. Source: Declared invented composite calculations stated in the Approach section}\begin{tabularx}{\linewidth}{>{\hsize=1.163\hsize\raggedright\arraybackslash}X>{\hsize=0.926\hsize\raggedright\arraybackslash}X>{\hsize=0.926\hsize\raggedright\arraybackslash}X>{\hsize=0.926\hsize\raggedright\arraybackslash}X>{\hsize=0.926\hsize\raggedright\arraybackslash}X>{\hsize=1.133\hsize\raggedright\arraybackslash}X}\toprule Vegetation state & Manning n & Depth (m) & Velocity (m/s) & Travel time (h) & Stored volume (million m3) \\ Smooth drained pasture & 0.035 & 0.533 & 0.375 & 2.96 & 0.639 \\ Grass and shrub mosaic & 0.07 & 0.807 & 0.248 & 4.49 & 0.969 \\ Dense shrub or young forest & 0.12 & 1.116 & 0.179 & 6.20 & 1.339 \\ Very dense woody vegetation & 0.16 & 1.326 & 0.151 & 7.37 & 1.591 \\ \bottomrule\end{tabularx}\end{table}
+\begin{equation}Manning velocity v = (1/n) x R^(2/3) x S^(1/2), with R approximated by depth h for a wide floodplain\end{equation}
+\begin{equation}Base case factor: h^(2/3) x S^(1/2) = 0.8^(2/3) x 0.0004^(1/2) = 0.8618 x 0.02 = 0.017236\end{equation}
+\begin{equation}Smooth pasture velocity: v = 0.017236 / 0.035 = 0.492 m/s; travel time = 4000 / 0.492 / 3600 = 2.26 h\end{equation}
+\begin{equation}Dense vegetation velocity: v = 0.017236 / 0.12 = 0.144 m/s; travel time = 4000 / 0.144 / 3600 = 7.74 h\end{equation}
+\begin{equation}Fixed discharge depth: h = [Q x n / (W x S^(1/2))]^(3/5) = [60 x n / (300 x 0.02)]^(3/5) = (10 x n)^(3/5)\end{equation}
+\begin{equation}Dense fixed-discharge depth: h = (10 x 0.12)^(3/5) = 1.2^0.6 = 1.116 m; velocity = 60 / (300 x 1.116) = 0.179 m/s\end{equation}
+\begin{equation}Stored volume = L x W x h = 4000 x 300 x h; dense case = 1200000 x 1.116 = 1.339 million m3\end{equation}
+
+\section*{Declarations}
+\addcontentsline{toc}{section}{Declarations}
+\paragraph{Ethics} No human participants, animals, field sites or personal data were involved in this article; it is a theoretical literature audit, and its numerical scenarios are declared invented composites for teaching, not measurements of any real floodplain, river or restoration project.
+\paragraph{Funding} No external funding was received for this article.
+\paragraph{Conflict of Interest} The author declares no conflict of interest.
+\paragraph{Data Availability} All published sources used are cited in the reference list and are publicly available; the declared invented composite values are fully stated in the text, tables and equations.
+\paragraph{Author Contributions} The author conceived the audit, reviewed the literature, built the declared invented composite calculations and wrote the article.
+\paragraph{License} CC BY 4.0
+
+\small\raggedright
+\renewcommand{\refname}{References}
+\begin{thebibliography}{99}
+\setlength{\itemsep}{3pt}\setlength{\parskip}{0pt}
+\bibitem{ref1} Opperman, Jeffrey J.; Galloway, Gerald E.; Fargione, Joseph; Mount, Jeffrey F.; Richter, Brian D.; Secchi, Silvia (2009). Sustainable floodplains through large-scale reconnection to rivers. \textit{Science}. \url{https://doi.org/10.1126/science.1178256}
+\bibitem{ref2} Acreman, Mike C.; Holden, Joseph (2013). How wetlands affect floods. \textit{Wetlands}. \url{https://doi.org/10.1007/s13157-013-0473-2}
+\bibitem{ref3} Zedler, Joy B.; Kercher, Suzanne (2005). Wetland resources: status, trends, ecosystem services, and restorability. \textit{Annual Review of Environment and Resources}. \url{https://doi.org/10.1146/annurev.energy.30.050504.144248}
+\bibitem{ref4} Dudgeon, David; Arthington, Angela H.; Gessner, Mark O.; Kawabata, Zen-Ichiro; Knowler, Duncan J.; Lévêque, Christian; Naiman, Robert J.; Prieur-Richard, Anne-Hélène; Soto, Doris; Stiassny, Melanie L. J.; Sullivan, Caroline A. (2006). Freshwater biodiversity: importance, threats, status and conservation challenges. \textit{Biological Reviews}. \url{https://doi.org/10.1017/S1464793105006950}
+\bibitem{ref5} Junk, Wolfgang J. (1999). The flood pulse concept of large rivers: learning from the tropics. \textit{River Systems}. \url{https://doi.org/10.1127/lr/11/1999/261}
+\bibitem{ref6} Poff, N. LeRoy; Allan, J. David; Bain, Mark B.; Karr, James R.; Prestegaard, Karen L.; Richter, Brian D.; Sparks, Richard E.; Stromberg, Julie C. (1997). The natural flow regime: a paradigm for river conservation and restoration. \textit{BioScience}. \url{https://doi.org/10.2307/1313099}
+\bibitem{ref7} Moomaw, William R.; Chmura, G. L.; Davies, Gillian T.; Finlayson, C. M.; Middleton, B. A.; Natali, Susan M.; Perry, J. E.; Roulet, N.; Sutton-Grier, Ariana E. (2018). Wetlands in a changing climate: science, policy and management. \textit{Wetlands}. \url{https://doi.org/10.1007/s13157-018-1023-8}
+\bibitem{ref8} Nepf, Heidi M. (2012). Flow and transport in regions with aquatic vegetation. \textit{Annual Review of Fluid Mechanics}. \url{https://doi.org/10.1146/annurev-fluid-120710-101048}
+\bibitem{ref9} Darby, Stephen E. (1999). Effect of riparian vegetation on flow resistance and flood potential. \textit{Journal of Hydraulic Engineering}. \url{https://doi.org/10.1061/(ASCE)0733-9429(1999)125:5(443)}
+\bibitem{ref10} Opperman, Jeffrey J.; Luster, Ryan; McKenney, Bruce A.; Roberts, Michael; Meadows, Amanda Wrona (2010). Ecologically functional floodplains: connectivity, flow regime, and scale. \textit{Journal of the American Water Resources Association}. \url{https://doi.org/10.1111/j.1752-1688.2010.00426.x}
+\bibitem{ref11} Thomas, Nicholas W.; Arenas Amado, Antonio; Schilling, Keith E.; Weber, Larry J. (2016). Evaluating the efficacy of distributed detention structures to reduce downstream flooding under variable rainfall, antecedent soil, and structural storage conditions. \textit{Advances in Water Resources}. \url{https://doi.org/10.1016/j.advwatres.2016.07.002}
+\bibitem{ref12} Serra-Llobet, Anna; Jähnig, Sonja C.; Geist, Juergen; Kondolf, G. Mathias; Damm, Christian; Scholz, Mathias; Lund, Jay; Opperman, Jeff J.; Yarnell, Sarah M.; Pawley, Anitra; Shader, Eileen; Cain, John; Zingraff-Hamed, Aude; Grantham, Theodore E.; Eisenstein, William; Schmitt, Rafael (2022). Restoring rivers and floodplains for habitat and flood risk reduction: experiences in multi-benefit floodplain management from California and Germany. \textit{Frontiers in Environmental Science}. \url{https://doi.org/10.3389/fenvs.2021.778568}
+\end{thebibliography}
+\end{document}

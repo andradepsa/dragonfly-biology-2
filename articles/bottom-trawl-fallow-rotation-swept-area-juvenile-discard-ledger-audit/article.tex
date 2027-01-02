@@ -1,0 +1,261 @@
+% Dragonfly article - professional LaTeX, compiled to article.pdf.
+% Journal: Dragonfly Journal of Biology (no author name in the paper; ORCID only).
+% Dragonfly code: Dragonfly-TuBWSYymAXSD
+% Published: 29 December 2026, 21:40 UTC (GMT) (2026-12-29T21:40:00Z)
+% ORCID: https://orcid.org/0009-0007-6299-2008
+\documentclass[11pt,a4paper]{article}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[english]{babel}
+\usepackage{amsmath}
+\usepackage{iftex}
+\ifPDFTeX
+  \usepackage{mathptmx}\usepackage[scaled=0.92]{helvet}\usepackage{courier}
+\else
+  \usepackage{fontspec}
+  \setmainfont{texgyretermes}[Extension=.otf,UprightFont=*-regular,BoldFont=*-bold,ItalicFont=*-italic,BoldItalicFont=*-bolditalic]
+  \setsansfont{texgyreheros}[Extension=.otf,UprightFont=*-regular,BoldFont=*-bold,ItalicFont=*-italic,BoldItalicFont=*-bolditalic]
+  \setmonofont{texgyrecursor}[Extension=.otf,UprightFont=*-regular,BoldFont=*-bold,ItalicFont=*-italic,BoldItalicFont=*-bolditalic,Scale=0.88]
+\fi
+\usepackage[a4paper,top=22mm,bottom=24mm,left=24mm,right=24mm,headheight=14pt]{geometry}
+\usepackage{microtype}
+\usepackage{setspace}\setstretch{1.08}
+\usepackage{parskip}\setlength{\parskip}{0.45em}\setlength{\parindent}{0pt}
+\usepackage[table]{xcolor}
+\definecolor{dgnavy}{HTML}{14213D}
+\definecolor{dggold}{HTML}{B7791F}
+\definecolor{dggray}{HTML}{5A6472}
+\definecolor{dglight}{HTML}{F2F0E9}
+\usepackage{titlesec}
+\titleformat{\section}{\normalfont\large\bfseries\color{dgnavy}}{\thesection}{0.7em}{}
+\titlespacing*{\section}{0pt}{1.5em}{0.55em}
+\titleformat{\paragraph}[runin]{\normalfont\normalsize\bfseries\color{dgnavy}}{}{0pt}{}
+\titlespacing*{\paragraph}{0pt}{0.7em}{0.6em}
+\usepackage{fancyhdr}
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\small\sffamily\color{dggray}DRAGONFLY JOURNAL OF BIOLOGY}
+\fancyhead[R]{\small\sffamily\color{dggray}Theoretical}
+\fancyfoot[L]{\footnotesize\color{dggray}Dragonfly Journal of Biology \textperiodcentered{} ORCID 0009-0007-6299-2008}
+\fancyfoot[R]{\footnotesize\color{dggray}\thepage}
+\renewcommand{\headrulewidth}{0.6pt}\renewcommand{\footrulewidth}{0pt}
+\fancypagestyle{firstpage}{\fancyhf{}
+  \fancyfoot[L]{\footnotesize\color{dggray}Dragonfly Journal of Biology \textperiodcentered{} ORCID 0009-0007-6299-2008 \textperiodcentered{} CC BY 4.0}
+  \fancyfoot[R]{\footnotesize\color{dggray}\thepage}
+  \renewcommand{\headrulewidth}{0pt}}
+\usepackage{graphicx}\usepackage{booktabs}\usepackage{tabularx}\usepackage{caption}
+\captionsetup{font=small,labelfont={bf,color=dgnavy},margin=6pt}
+\usepackage{tcolorbox}
+\usepackage{enumitem}
+\usepackage{url}\usepackage{xurl}
+\usepackage[colorlinks=true,linkcolor=dgnavy,citecolor=dgnavy,urlcolor=dggold,
+  pdftitle={Same Swept Area, Different Seabed: Fallow Rotation, Benthic Recovery and Juvenile Discards in Bottom Trawling},pdfauthor={Dragonfly Journal of Biology},
+  pdfsubject={Dragonfly Journal of Biology},pdfkeywords={bottom trawling, fallow rotation, swept area ratio, benthic recovery, juvenile discards, relative benthic status}]{hyperref}
+\usepackage{bookmark}
+\widowpenalty=10000\clubpenalty=10000
+\begin{document}
+\thispagestyle{firstpage}
+\begin{center}
+{\sffamily\bfseries\color{dgnavy}\fontsize{13}{16}\selectfont DRAGONFLY JOURNAL OF BIOLOGY\par}
+\vspace{2pt}
+{\small\sffamily\color{dggray}A science communication journal \textperiodcentered{} Theoretical\par}
+\vspace{6pt}
+{\color{dggold}\rule{\linewidth}{1.6pt}\par}
+\vspace{14pt}
+{\LARGE\bfseries\color{dgnavy}Same Swept Area, Different Seabed: Fallow Rotation, Benthic Recovery and Juvenile Discards in Bottom Trawling\par}
+\vspace{12pt}
+{\small ORCID: \href{https://orcid.org/0009-0007-6299-2008}{https://orcid.org/0009-0007-6299-2008}\par}
+\vspace{3pt}
+{\small\sffamily\color{dggray}Published: 29 December 2026, 21:40 UTC (GMT)\par}
+\vspace{3pt}{\small\color{dggray}BNCC EM13CNT203 · Biology\par}
+\end{center}
+\vspace{8pt}
+\begin{tcolorbox}[colback=dglight,colframe=dggold,boxrule=0.9pt,
+  arc=1.5mm,left=10pt,right=10pt,top=8pt,bottom=8pt]
+{\sffamily\bfseries\color{dgnavy}Abstract\par}\vspace{4pt}
+The objective of this article is to audit bottom trawl fallow rotation through a swept area and juvenile discard ledger. The method is a theoretical comparison of three allocations of the same annual swept area on a declared invented composite ground. One allocation repeats passes over a small hotspot, one spreads effort evenly, and one protects a permanent refuge while rotating the rest. Benthic status, sensitive fauna, return interval, retained catch and discarded juveniles are calculated from stated parameters. The results show identical mean benthic status in all three allocations, because the linear ledger rewards total swept area alone. Distribution differs sharply, however, since concentration sacrifices a hotspot while sparing most seabed, whereas spreading lowers status everywhere. Juvenile discards also diverge when the hotspot overlaps a nursery and the refuge avoids it. The novel contribution is therefore a distribution audit, not another average impact score. The conclusion is that fallow rotation should be judged by thresholds, refuges and discard denominators together. Managers should therefore report where effort returns, how long recovery lasts, and which juveniles are thrown away.
+\par\vspace{7pt}
+{\small\textbf{Keywords:} bottom trawling, fallow rotation, swept area ratio, benthic recovery, juvenile discards, relative benthic status}
+\end{tcolorbox}
+\vspace{6pt}
+\begin{tcolorbox}[colback=white,colframe=dgnavy!45,boxrule=0.5pt,arc=1.5mm,
+  left=10pt,right=10pt,top=7pt,bottom=7pt]
+\footnotesize\raggedright
+\textbf{Article identifiers}\\[2pt]
+Dragonfly code: \texttt{Dragonfly-TuBWSYymAXSD} (\url{https://andradepsa.github.io/dragonfly-biology-2/articles/bottom-trawl-fallow-rotation-swept-area-juvenile-discard-ledger-audit/})\\[3pt]
+\textbf{Published:} 29 December 2026, 21:40 UTC (GMT)\\[3pt]
+\textbf{How to cite:} Same Swept Area, Different Seabed: Fallow Rotation, Benthic Recovery and Juvenile Discards in Bottom Trawling. Dragonfly Journal of Biology. Published 29 December 2026, 21:40 UTC (GMT). \texttt{Dragonfly-TuBWSYymAXSD}\\[3pt]
+\textbf{License:} CC BY 4.0 (\url{https://creativecommons.org/licenses/by/4.0/})
+\end{tcolorbox}
+
+\section{Introduction}
+A bottom trawl is dragged along the seabed. Doors spread the net sideways. Chains and bobbins disturb mud, sand and gravel. Fish and shrimp enter the codend. Small juveniles and unwanted species often come up too. Some are landed for low value uses. Others are thrown back, frequently dead. The gear therefore joins two harms in one tow. It disturbs benthic habitat below. It also removes young fish before reproduction. Any honest account must keep both ledgers visible.
+
+Bottom trawling supplies a large share of marine landings. Hilborn and colleagues reviewed its sustainability against other food production systems \cite{ref1}. They stressed benthic impact, bycatch, discards and carbon together \cite{ref1}. That breadth matters for school biology. A single slogan cannot describe the gear. Well managed stocks can increase under trawling \cite{ref1}. Sensitive seabed can still lose long lived fauna. Food production and ecosystem damage can coexist. The question is how effort is arranged in space and time.
+
+Maps make the spatial problem concrete. Amoroso and colleagues measured trawl footprints across twenty four shelf regions \cite{ref2}. Only fourteen percent of their study area was trawled overall \cite{ref2}. Regional footprints nevertheless varied more than two hundred fold \cite{ref2}. Most activity clustered inside a smaller intensively used footprint \cite{ref2}. A regional average can thus hide local repetition. One cell may be swept four times yearly. Its neighbour may never meet a net. Both cells share the same regional mean.
+
+Juvenile discards add a second denominator problem. Cardoso and colleagues monitored bottom pair trawling in southern Brazil \cite{ref3}. They recorded seventy seven point seven tonnes discarded from three hundred eighteen point nine tonnes captured \cite{ref3}. Discards averaged about thirty one percent per haul in their estimate \cite{ref3}. Commercial species in the discard were mostly small individuals \cite{ref3}. A discard percentage alone still hides effort allocation. The same fleet can discard more juveniles by returning to nursery ground. It can discard fewer by avoiding that ground.
+
+Global discard estimates show why local denominators matter. Gilman and colleagues estimated nine point one million tonnes discarded annually \cite{ref4}. That amount equalled ten point eight percent of global catch \cite{ref4}. Trawl fisheries warranted intensified discard reduction in their assessment \cite{ref4}. Global totals cannot tell a manager where to close ground. They also cannot set a fallow interval. Local swept area, nursery overlap and recovery rate decide those choices. This article isolates that local decision with transparent arithmetic.
+
+The problem addressed here is a misleading average. Suppose three fleets sweep exactly forty square kilometres each year. One fleet repeats a ten square kilometre hotspot four times. Another spreads single passes across forty distinct square kilometres. A third protects half the ground and rotates the remainder. Their total swept area is identical. Their seabed outcomes are not identical. Their juvenile discards need not be identical either. Which allocation is better, and by what criterion?
+
+The original contribution of this article is a new framework for that comparison. It holds swept area constant on purpose. It then separates mean benthic status from area below thresholds. It adds sensitive fauna with slower recovery. It also adds discarded juveniles per tonne retained. This design prevents effort reduction from masquerading as rotation. Any benefit must come from placement and timing alone. Any hidden cost must appear in distribution, not disappear in averaging.
+
+Three research questions guide the audit. First, can equal swept area produce equal mean benthic status? Second, how do hotspot sacrifice and even spreading differ below thresholds? Third, when does a refuge plus fallow rotation reduce juvenile discards? A declared invented composite ground answers these questions arithmetically. No real fishery is represented by the numbers. Published studies supply mechanisms, ranges and warnings. The composite supplies a clean counterfactual for teaching and management logic.
+
+A school example makes the trap visible without equations. Imagine a garden raked forty times each year. Raking one bed weekly destroys its seedlings completely. Raking every bed occasionally disturbs the whole garden lightly. Protecting half the garden leaves one refuge untouched. Total raking is identical in each plan. Seedling survival is not identical at all. Seabed fauna face the same distributional logic at larger scale.
+
+Fishers also read ground through repetition. Productive lanes are remembered, shared and revisited. Tow tracks cluster where catch rates reward return. That behaviour is rational for a vessel seeking revenue. It can still concentrate ecological harm in narrow lanes. Management that counts only total effort misses those lanes. Management that maps return interval sees them immediately. The ledger therefore treats fisher behaviour as spatial data, not background noise.
+
+Juveniles complicate the ethics of that repetition. A young fish discarded dead cannot spawn later. Its loss is delayed in stock assessments by years. Present landings can look healthy while recruitment erodes. Nursery overlap thus creates a debt against future catch. Fallow rotation can repay part of that debt. Only placement over actual nursery habitat achieves repayment. Closing empty ground merely looks protective on paper.
+
+The article proceeds from mechanism to arithmetic to policy. Theoretical background explains depletion, recovery and discards. Approach states every composite parameter before results. Development compares means, thresholds, sensitive fauna and discards. Sensitivity cases test whether rankings survive parameter changes. Conclusion converts the audit into reporting requirements. Readers can disagree with parameter choices transparently. They cannot mistake invented values for field evidence.
+
+\section{Theoretical Background}
+Benthic depletion begins with physical contact. Otter trawls penetrate sediment less than hydraulic dredges. Hiddink and colleagues synthesised experimental and comparative trawling studies globally \cite{ref5}. Trawl gears removed six to forty one percent of faunal biomass per pass \cite{ref5}. Otter trawls removed about six percent per pass on average \cite{ref5}. Hydraulic dredges removed about forty one percent per pass \cite{ref5}. Penetration depth helped explain that contrast \cite{ref5}. Gear design therefore changes the depletion term before effort allocation begins.
+
+Recovery is slower than the tow itself. Median recovery times ranged from one point nine to six point four years \cite{ref5}. Those times described recovery from half to ninety five percent of unimpacted biomass \cite{ref5}. A return after three months interrupts that trajectory. A return after three years may meet a partly recovered community. Fallow is thus a biological interval, not an administrative pause. Its value depends on growth, recruitment and immigration. Sediment type and depth also modify recovery \cite{ref5}.
+
+Community composition changes the meaning of recovery. Sciberras and colleagues meta analysed one hundred twenty two bottom fishing experiments \cite{ref6}. One gear pass reduced benthic invertebrate abundance by twenty six percent \cite{ref6}. Species richness fell by nineteen percent after a pass \cite{ref6}. Sessile long lived biota needed more than three years to recover \cite{ref6}. Mobile short lived biota often recovered within one year \cite{ref6}. Total biomass can therefore rebound while sensitive species remain scarce. A single status index can miss that substitution.
+
+Relative benthic status formalises depletion, recovery and intensity. Pitcher and colleagues derived a simple quantitative risk assessment for towed gears \cite{ref7}. Their method needs fishing intensity, habitat maps and impact parameters \cite{ref7}. Status falls as depletion and swept area ratio rise. Status rises as intrinsic recovery rate increases. The equation is deliberately spare for data limited fisheries \cite{ref7}. Spareness is useful here because every assumption stays visible. It is also a warning against overinterpreting a mean.
+
+Large scale status assessments confirm strong regional contrasts. Pitcher and colleagues estimated trawl impacts across twenty four regions worldwide \cite{ref8}. Regional average status exceeded zero point nine in fifteen regions \cite{ref8}. Three European regions averaged below zero point seven \cite{ref8}. The Adriatic Sea averaged only zero point two five \cite{ref8}. Sixty six percent of seabed area was not trawled in their synthesis \cite{ref8}. Those results show concentration and refuge effects at regional scale. They also show that averages depend on where effort sits.
+
+Discards follow a related but distinct logic. Zeller and colleagues reconstructed global marine fisheries discards over decades \cite{ref9}. Discards peaked near eighteen point eight million tonnes in nineteen eighty nine \cite{ref9}. They later declined below ten million tonnes yearly \cite{ref9}. Industrial fisheries generated most discards in that reconstruction \cite{ref9}. Declining totals do not prove that every nursery is safe. Fleet contraction, markets and regulation can all change totals. Juvenile mortality can remain concentrated in particular places and seasons.
+
+Brazilian Amazon shelf research illustrates place based vulnerability. Lima and colleagues studied industrial trawling on the inner Amazon shelf \cite{ref10}. Catch composition varied with depth and river hydrological cycle \cite{ref10}. Richness and diversity were higher during flood periods and deeper water \cite{ref10}. Bottom trawls there retained many bycatch taxa \cite{ref10}. Seasonal nursery overlap can therefore change discard risk without changing swept area. A rotation calendar must respect biological timing. Closing ground after juveniles arrive is too late.
+
+Three mechanisms now combine in the ledger. First, each pass depletes benthic fauna by a fraction. Second, recovery proceeds between passes at a finite rate. Third, juvenile encounter density varies across ground. Swept area ratio summarises passes per unit area yearly. Return interval is its reciprocal for a repeatedly visited cell. Nursery overlap converts swept area into discarded juveniles. Retained catch converts discards into a ratio per tonne. These mechanisms are enough to expose the averaging trap.
+
+Sensitive fauna require a separate account. Sponges, soft corals and large bivalves grow slowly \cite{ref6}. They also provide structure for other organisms. Their loss can persist after total biomass recovers. A slow recovery rate in the ledger represents that group. It is not a species specific forecast. It tests whether conclusions survive a stricter biological lens. Management that protects only average biomass may fail this lens. Management that protects refuges may pass it by sacrificing elsewhere.
+
+Sediment type mediates both depletion and recovery. Mud communities may rebound faster than gravel communities. Gravel supports attached fauna that nets strip away. Sand communities face frequent natural disturbance from waves. Their fauna may tolerate trawling comparatively better. A uniform parameter set therefore simplifies real seabed mosaics. The simplification is declared and tested by sensitivity. Real rotation should stratify ground by habitat before allocating effort. Equal treatment of unequal habitat is another averaging error.
+
+Immigration can rescue depleted cells from nearby refuges. Larvae drift across boundaries that vessels respect. Adult mobile fauna walk or swim into disturbed ground. Refuge adjacency thus matters beyond refuge area alone. A compact refuge may export fewer colonists than dispersed refuges. Corridors between refuges may speed recolonisation further. The ledger excludes immigration to keep arithmetic exact. That exclusion likely understates refuge benefits for mobile fauna. It may overstate recovery where refuges sit far away.
+
+Size structure links benthic harm to fish production. Large benthic invertebrates are prey for demersal fish. Trawling shifts communities toward small opportunistic species. Total invertebrate biomass may recover while prey quality falls. Fish growth can suffer despite apparently recovered seabed. Juvenile fish also need shelter among structured habitat. Removing that structure raises predation risk after settlement. Benthic status and juvenile survival are therefore coupled. Separate ledgers must still be read side by side.
+
+Effort creep undermines nominal rotation plans over time. Engines, electronics and net materials improve catchability yearly. The same swept area can then remove more animals. A plan fixed in vessel days may intensify silently. Swept area measurement partly corrects that drift. Catchability monitoring must accompany area accounting. Otherwise fallow intervals stay constant while depletion per pass rises. Thresholds crossed later would look mysterious without that record.
+
+\section{Approach}
+The method is a theoretical ledger, not field research. No vessel, observer, sample or personal data were involved. Every numerical scenario is a declared invented composite for teaching. Published sources inform mechanisms and plausible parameter contrasts. Composite values must never be quoted as measurements. This declaration follows the article type and its evidence limits. The analysis compares allocations under identical total effort. That control is the central methodological choice.
+
+Step one defines the composite ground. The ground covers one hundred square kilometres of sedimentary seabed. The fleet sweeps forty square kilometres every year. Gear, tow speed and codend remain unchanged across allocations. Target stock abundance also remains unchanged by assumption. These exclusions isolate spatial allocation from other reforms. Real fleets would face travel cost and catchability changes. Those economic responses are discussed later as limitations. They are not hidden inside the arithmetic.
+
+Step two specifies three allocation designs. Design A concentrates four passes on ten square kilometres. Ninety square kilometres remain untrawled under design A. Design B spreads forty single passes over forty square kilometres. Sixty square kilometres remain untrawled in any single year under B. Over successive years, however, B rotates across the whole ground. Its long run return interval is two point five years. Design C protects fifty square kilometres permanently as refuge. It sweeps forty distinct square kilometres within the other fifty yearly.
+
+Step three states benthic parameters explicitly. General benthic depletion is ten percent per pass in the composite. General intrinsic recovery rate is zero point five per year. Sensitive fauna depletion is twenty percent per pass. Sensitive recovery rate is zero point fifteen per year. These values are invented teaching parameters, not estimates. They sit near published contrasts between gears and life histories \cite{ref5}\cite{ref6}. Sensitivity cases later halve and double key terms. Conclusions must survive those cases qualitatively.
+
+Step four applies a relative benthic status equation. Status equals one minus depletion times swept area ratio divided by recovery rate. Status is capped below at zero. Area weighted mean status multiplies each zone by its share. Threshold area counts ground below zero point eight status. Sensitive status uses the slower parameter pair. The equation follows the logic of Pitcher and colleagues \cite{ref7}. It is a ledger identity here, not a fitted ecological model. Immigration between cells is excluded by design.
+
+Step five adds juvenile discards and retained catch. Design A encounters two hundred fifty discarded juveniles per swept square kilometre. Its hotspot overlaps a nursery in the composite. Design B encounters one hundred twenty juveniles per swept square kilometre. Design C encounters eighty juveniles per swept square kilometre. Its refuge covers the main nursery patch. Retained catch is nine hundred kilograms per swept square kilometre in A. Retained catch is seven hundred in B and seven hundred fifty in C. All encounter and catch rates are declared invented composites.
+
+Step six defines comparison criteria before results are read. Mean general status is reported first. Area below the zero point eight threshold is reported second. Mean sensitive status is reported third. Return interval is reported fourth. Total discarded juveniles are reported fifth. Discards per tonne retained are reported sixth. No single criterion declares a winner alone. A design can win on refuge area and lose on hotspot sacrifice. That tension is the object of the audit.
+
+Selection criteria for literature were thematic and transparent. Sources had to address bottom trawling, benthic status or discards directly. Preference went to syntheses, regional assessments and Brazilian case studies. Inclusion required a verifiable journal record and DOI. Exclusion removed general fisheries commentary without trawl mechanisms. The review is not a systematic search with a protocol registry. It is a theoretical audit using recognised published evidence. McConnaughey and colleagues warn that best practice depends on local objectives \cite{ref11}. That warning shapes the multi criterion comparison.
+
+Discard modelling research supports swept area denominators. Barnes and colleagues modelled discarding in a prawn trawl fishery \cite{ref12}. They used swept area as an offset to standardise discard numbers \cite{ref12}. Environmental and operational drivers influenced discard decisions there \cite{ref12}. The present ledger borrows only the denominator logic. It does not borrow their fishery parameters. Procedure, data source and analysis choices are therefore fully stated. Another reader can recalculate every table entry by hand.
+
+Arithmetic checks were performed independently for each design. Swept area totals forty square kilometres in every allocation. Area shares sum to one hundred percent in every allocation. Discard totals equal rate times swept area exactly. Retained totals equal rate times swept area exactly. Ratios use unrounded totals before presentation rounding. Sensitive status uses the zero floor only where stated. These checks prevent a favourable rounding error from creating benefits. They also make the equality of means auditable.
+
+Exclusion criteria for scenarios were equally explicit. No design receives better gear or larger mesh. No design receives extra vessels or longer seasons. No design benefits from higher fish prices. No design assumes perfect compliance without monitoring cost. Those exclusions are conservative for rotation claims. Real policy packages often combine several reforms at once. Combined packages need factorial accounting to attribute benefits. This audit supplies the spatial component of such accounting.
+
+Uncertainty is handled by sensitivity rather than false precision. Depletion is halved and doubled in turn. Sensitive recovery is doubled in a separate case. Nursery overlap is removed and then misplaced. Each case changes one assumption at a time. Joint uncertainty would widen intervals further. Qualitative conclusions are retained only when mechanisms explain them. Numerical rankings that flip under sensitivity are reported as fragile. That discipline separates robust logic from composite decoration.
+
+Ethical boundaries for the composite are simple. Invented values are labelled wherever tables present them. Published values are attributed to their sources with citations. No community, vessel or company is identifiable. No management recommendation targets a named real fishery. The article argues for reporting standards, not specific closures. Local decisions require local evidence and consultation. This restraint protects readers from borrowing numbers out of context.
+
+\section{Development and Discussion}
+The first result is exact equality of mean general status. Design A gives its hotspot a swept area ratio of four. Hotspot status equals one minus zero point one times four divided by zero point five. That calculation gives zero point two zero. Ninety percent of ground stays at status one. Area weighted mean status is therefore zero point nine two. Design B gives every cell a long run ratio of zero point four. Its status is one minus zero point zero eight, again zero point nine two. Design C gives fished ground a ratio of zero point eight. Fished status is zero point eight four, refuge status is one. Their equal halves also average zero point nine two. Evidence from the ledger thus shows a pure averaging identity. Total swept area fixes the linear mean when parameters are uniform.
+
+Equality of means does not imply equality of seabed. Threshold area separates the designs immediately. Design A places ten percent of ground below zero point eight. That hotspot sits at zero point two zero, far below threshold. Design B places no ground below zero point eight. Every cell sits at zero point nine two in the long run. Design C also places no ground below zero point eight. Its fished half sits at zero point eight four. A threshold rule therefore ranks A last. A refuge rule ranks A first, with ninety percent untouched. Both rankings are arithmetically correct. They answer different conservation questions.
+
+Sensitive fauna reverse part of that judgement. Design A drives hotspot sensitive status to the zero floor. Ninety percent refuge keeps mean sensitive status at zero point nine zero. Design B lowers sensitive status everywhere to about zero point four seven. No cell is destroyed, but no cell remains intact. Design C protects half the ground at sensitive status one. Its fished half falls to the zero floor under slow recovery. Mean sensitive status is therefore zero point five zero. Concentration protects sensitive fauna across most area. Spreading exposes sensitive fauna across all area. This finding complicates any simple claim that spreading effort is gentler.
+
+The sensitive result follows from recovery time. Slow fauna cannot replace losses between frequent passes \cite{ref6}. Even a two point five year return is short for them. A permanent refuge removes that repeated interruption. Hilborn and colleagues likewise note spatial protection for vulnerable ecosystems \cite{ref1}. Pitcher and colleagues found high status where much seabed remained untrawled \cite{ref8}. The ledger makes the mechanism numerical. Refuge share can dominate sensitive mean status. Hotspot sacrifice is the price of that protection. Whether that price is acceptable depends on hotspot uniqueness.
+
+Return interval clarifies the fallow dimension. Design A returns to hotspot cells every zero point two five years. That interval is about three months. General fauna there never approach full recovery. Design B returns every two point five years on average. That interval allows substantial general recovery between passes. Sensitive fauna still recover only partly in that interval. Design C returns to fished cells every one point two five years. Its refuge cells have an infinite return interval. Fallow rotation is therefore not one policy. It is a distribution of intervals across ground.
+
+Juvenile discards separate the designs more sharply. Design A discards ten thousand juveniles yearly in the composite. Forty swept square kilometres times two hundred fifty gives that total. Design B discards four thousand eight hundred juveniles yearly. Design C discards three thousand two hundred juveniles yearly. The refuge design cuts discards by sixty eight percent against A. It cuts discards by one third against B. Swept area never changes in these calculations. Nursery placement alone drives the difference. Spatial management can thus reduce juvenile mortality without reducing effort. That conclusion holds only when refuge placement truly covers nursery habitat.
+
+Retained catch partly offsets the discard advantage. Design A retains thirty six tonnes yearly in the composite. Design B retains twenty eight tonnes yearly. Design C retains thirty tonnes yearly. Discards per tonne retained are about two hundred seventy eight in A. The ratio is about one hundred seventy one in B. The ratio is about one hundred seven in C. Design C therefore dominates B on both discard measures. It also retains more catch than B in this composite. Design A retains most catch but wastes most juveniles. A food production criterion alone would favour A. A juvenile survival criterion would reject it.
+
+Brazilian evidence warns against assuming nursery maps are stable. Amazon shelf catch composition shifts with flood and depth \cite{ref10}. Southern Brazil discards include many small commercial fish \cite{ref3}. Peixoto and colleagues assessed bycatch risk in Amazon shrimp trawling \cite{ref13}. Their ecological risk assessment highlighted population size impacts from capture \cite{ref13}. A refuge drawn on last decade nursery data may miss current juveniles. Seasonal closures may need to move with river discharge. Monitoring must update the map, not merely enforce old lines. Rotation without monitoring can become ritual compliance.
+
+Sensitivity analysis tests the averaging identity. Halving general depletion raises every mean status to zero point nine six. Doubling general depletion lowers every mean status to zero point eight four. Equality across designs survives both changes. The identity is structural, not parameter dependent. Threshold area changes, however, when depletion doubles. Design C fished status then falls to zero point six eight. Half its ground crosses below the zero point eight threshold. Design B status falls to zero point eight four everywhere. It still avoids the threshold. Parameter uncertainty can therefore change threshold rankings. It cannot rescue the mean as a sufficient statistic.
+
+Sensitive sensitivity is equally instructive. If sensitive recovery doubles to zero point three per year, results shift. Design A mean sensitive status rises only slightly, because refuge dominates. Its hotspot remains at the zero floor. Design B sensitive status rises to about zero point seven three. Design C mean sensitive status rises to about zero point seven three as well. Faster recovery makes spreading less damaging. Slower recovery makes refuge share decisive. Managers must therefore identify which fauna the policy protects. Protecting total biomass and protecting long lived structure are different goals \cite{ref6}.
+
+Nursery sensitivity can overturn discard rankings. Suppose the hotspot in design A avoids nursery habitat entirely. Its encounter rate might fall to eighty juveniles per swept square kilometre. Annual discards would then equal three thousand two hundred, matching design C. Concentration would no longer look wasteful for juveniles. Suppose instead that the refuge in C misses the nursery. Its encounter rate might rise to two hundred per swept square kilometre. Annual discards would reach eight thousand. Refuge geometry alone guarantees nothing. Overlap with juvenile density is the active ingredient. Maps of juveniles matter as much as maps of effort.
+
+Carbon disturbance adds another reason to report distribution. Zhang and colleagues linked intensive bottom trawling to reduced sediment carbon storage \cite{ref14}. Their North Sea analysis found net reduction on intensely trawled grounds \cite{ref14}. Repeated hotspot passes may disturb the same sediment carbon repeatedly. Spreading may disturb a larger footprint less intensely. The present ledger does not calculate carbon emissions. Adding a carbon term without sediment data would invent precision. The correct lesson is procedural. Report footprint, intensity and sediment type together. A mean status score cannot carry all three meanings.
+
+Effort displacement is the largest practical threat. Closing a refuge can push vessels onto remaining ground. Swept area ratio there may rise above the planned value. Travel distance and fuel use may also rise. McConnaughey and colleagues emphasise local objectives and trade offs \cite{ref11}. A rotation plan must cap total swept area explicitly. It must also monitor vessel tracks at fine scale. Amoroso and colleagues show such footprint measurement is feasible \cite{ref2}. Without a cap, fallow in one block becomes intensification in another. The ledger equality then breaks in the worst direction.
+
+Gear reform interacts with rotation rather than replacing it. Lower depletion per pass raises status under every allocation. Better selectivity lowers juvenile encounter mortality under every allocation. Rotation decides where remaining harm falls. Refuge placement decides which habitat escapes harm entirely. Effort caps decide how much harm exists in total. These instruments answer different questions. Substituting one for another invites false accounting. A credible plan states all four quantities separately. It also states the threshold that triggers closure or reopening.
+
+Equity and livelihood effects sit outside the arithmetic. Concentrating effort may favour vessels able to work the hotspot. Spreading effort may spread income and conflict across ports. Refuge closure may burden one community for regional benefit. Those effects are real even when status means tie. The composite deliberately excludes them to isolate ecology. Policy cannot exclude them. Consultation and compensation may decide whether rotation survives. Ecological elegance without social legitimacy often fails at sea. The audit therefore recommends reporting distributional effects for people too.
+
+A practical reporting standard follows from the results. Managers should publish total swept area yearly. They should publish footprint area trawled at least once. They should publish area above agreed intensity thresholds. They should publish refuge share and its habitat composition. They should publish juvenile discards per tonne retained. They should publish return interval distribution, not only its mean. Each number is cheap once vessel tracking exists. Together they prevent the averaging trap demonstrated here.
+
+Monitoring design decides whether rotation claims can be falsified. Vessel tracking should record tow start, end and gear width. Observer or camera sampling should estimate juvenile discard rates. Benthic sampling should revisit refuge, rotation and hotspot cells. Sampling before closure establishes the baseline honestly. Sampling after one fallow interval tests recovery claims. Predeclared thresholds should trigger reopening or extension. Without predeclared thresholds, every result can be rationalised afterwards. Adaptive management then becomes discretionary delay.
+
+A worked reporting example shows the standard in action. A fleet report might state forty square kilometres swept yearly. It might add ten percent of ground above intensity three. It might add fifty percent permanent refuge by habitat type. It might add three thousand two hundred discarded juveniles estimated. It might add one hundred seven discards per tonne retained. Those five numbers already defeat the averaging trap. Readers can compare years without trusting a composite score. Auditors can trace each number to tracks, samples or surveys.
+
+\section{Conclusion}
+This article audited bottom trawl fallow rotation with a swept area ledger. The objective was to separate mean status from distribution. The method held total swept area constant across three allocations. Results show identical mean general benthic status of zero point nine two. Distribution nevertheless differed in thresholds, refuges and sensitive fauna. Juvenile discards differed when nursery overlap differed. The novel contribution is that distribution audit for rotation decisions. It extends average impact reporting into placement, timing and denominators.
+
+Concentration sacrifices a hotspot and spares most seabed. Spreading avoids local collapse but lowers status everywhere. Refuge plus rotation protects half the ground completely. It also produced fewest discarded juveniles in the composite. That advantage depended on refuge covering nursery habitat. It was not a property of lines on a map alone. Sensitive fauna favoured large untouched share. Threshold rules favoured avoiding intense repetition. No design won every criterion simultaneously.
+
+Managers should therefore state their conservation objective before choosing rotation. Protecting sensitive structure argues for permanent refuges. Avoiding any heavily depleted cell argues for spreading with caps. Reducing juvenile discards argues for nursery based closures. Maximising retained catch alone can favour damaging hotspots. Published evidence supports each mechanism separately \cite{ref1}\cite{ref5}\cite{ref7}. The ledger shows why they must be reported together. A single average cannot arbitrate among them honestly.
+
+The composite numbers are teaching calculations, not fishery measurements. Real decisions need local depletion, recovery, nursery and effort data. They also need monitoring after closure or rotation begins. Fallow intervals should be set from recovery biology, not calendar convenience. Swept area caps should prevent displacement from erasing gains. Discard denominators should accompany every claim of improvement. With those safeguards, fallow rotation becomes a testable policy. Without them, rotation is only effort moving under a greener name.
+
+The garden analogy from the introduction now has numbers. Weekly raking of one bed preserved the rest completely. Occasional raking everywhere left no bed intact. Protecting half the garden preserved structure and seedlings there. Seabed policy faces the same three geometries. Arithmetic cannot choose the value judgement among them. Arithmetic can stop each geometry hiding behind the same mean. That transparency is the practical contribution of this audit.
+
+Future work should replace composite parameters with local estimates. Depletion by gear and sediment should be measured directly. Recovery rates should separate sensitive from opportunistic fauna. Juvenile density should be mapped by season and depth. Vessel tracks should supply swept area at cell scale. Social costs should be recorded beside ecological outcomes. Such data would turn the ledger into a decision tool. Until then, its role is to discipline claims and comparisons.
+
+Students can reuse the ledger with their own stated parameters. Changing depletion, recovery or nursery overlap changes rankings instructively. The exercise teaches denominators, thresholds and counterfactual control. It also teaches that equal totals can hide unequal distributions. Those lessons transfer far beyond fisheries biology. Climate, land use and public health all contain averaging traps. Bottom trawling simply makes the trap visible on a map. Seeing distribution is the first step toward fairer management.
+
+One final caution concerns language in public claims. Calling a rotation sustainable requires evidence across criteria. Calling a refuge protective requires nursery and habitat overlap. Calling effort reduced requires swept area totals over time. Precise language prevents a spatial rearrangement becoming a slogan. It also lets fishers, scientists and citizens audit the same claim. Shared denominators create shared facts even amid disagreement. That may be the most durable benefit of the ledger approach.
+
+Therefore the answer to the opening question is conditional. Equal swept area can produce equal mean benthic status. It cannot produce equal seabed, equal sensitive fauna or equal discards. Fallow rotation helps when refuges, intervals and nursery maps align. It harms when displacement intensifies the remaining ground. Judge the distribution, and the policy becomes honest. Judge only the average, and the seabed disappears from view.
+
+\begin{table}[htbp]\centering\small\setlength{\tabcolsep}{4pt}\caption{Declared invented composite ledger for forty square kilometres swept yearly on a one hundred square kilometre ground. Values are teaching calculations, not measurements of any real fishery, fleet or seabed. Source: Declared invented composite calculations stated in the Approach section}\begin{tabularx}{\linewidth}{>{\hsize=1.066\hsize\raggedright\arraybackslash}X>{\hsize=0.980\hsize\raggedright\arraybackslash}X>{\hsize=0.980\hsize\raggedright\arraybackslash}X>{\hsize=1.032\hsize\raggedright\arraybackslash}X>{\hsize=0.980\hsize\raggedright\arraybackslash}X>{\hsize=0.980\hsize\raggedright\arraybackslash}X>{\hsize=0.980\hsize\raggedright\arraybackslash}X}\toprule Design & Mean general status & Area below 0.8 & Mean sensitive status & Return interval & Juvenile discards & Discards per tonne \\ A hotspot repeat & 0.92 & 10\% & 0.90 & 0.25 years & 10000 & 278 \\ B even spread & 0.92 & 0\% & 0.47 & 2.5 years & 4800 & 171 \\ C refuge plus rotation & 0.92 & 0\% & 0.50 & 1.25 years fished & 3200 & 107 \\ \bottomrule\end{tabularx}\end{table}
+\begin{table}[htbp]\centering\small\setlength{\tabcolsep}{4pt}\caption{Declared invented composite sensitivity ledger. Depletion and recovery changes alter thresholds and sensitive status while the mean equality across allocations persists under uniform parameters. Source: Declared invented composite calculations stated in the Approach section}\begin{tabularx}{\linewidth}{>{\hsize=1.103\hsize\raggedright\arraybackslash}X>{\hsize=0.902\hsize\raggedright\arraybackslash}X>{\hsize=0.902\hsize\raggedright\arraybackslash}X>{\hsize=0.902\hsize\raggedright\arraybackslash}X>{\hsize=1.191\hsize\raggedright\arraybackslash}X}\toprule Case & Design A mean & Design B mean & Design C mean & Main change \\ Base case & 0.92 & 0.92 & 0.92 & Threshold and refuge differ \\ Depletion halved & 0.96 & 0.96 & 0.96 & All status values rise \\ Depletion doubled & 0.84 & 0.84 & 0.84 & C fished half below threshold \\ Sensitive recovery doubled & 0.90 sensitive & 0.73 sensitive & 0.73 sensitive & Spreading penalty shrinks \\ \bottomrule\end{tabularx}\end{table}
+\begin{equation}Relative benthic status = max(1 - depletion x swept area ratio / recovery rate, 0)\end{equation}
+\begin{equation}Design A hotspot: 1 - 0.10 x 4 / 0.50 = 0.20; area weighted mean = 0.10 x 0.20 + 0.90 x 1 = 0.92\end{equation}
+\begin{equation}Design B: 1 - 0.10 x 0.4 / 0.50 = 0.92\end{equation}
+\begin{equation}Design C: 0.50 x 1 + 0.50 x (1 - 0.10 x 0.8 / 0.50) = 0.92\end{equation}
+\begin{equation}Juvenile discards = swept area x discarded juveniles per swept square kilometre; design C: 40 x 80 = 3200\end{equation}
+
+\section*{Declarations}
+\addcontentsline{toc}{section}{Declarations}
+\paragraph{Ethics} No human participants, animals, field sites or personal data were involved in this article; it is a theoretical literature audit, and its numerical scenarios are declared invented composites for teaching, not measurements of any real fishery, fleet or seabed.
+\paragraph{Funding} No external funding was received for this article.
+\paragraph{Conflict of Interest} The author declares no conflict of interest.
+\paragraph{Data Availability} All published sources used are cited in the reference list and are publicly available; the declared invented composite values are fully stated in the text, tables and equations.
+\paragraph{Author Contributions} The author conceived the audit, reviewed the literature, built the declared invented composite calculations and wrote the article.
+\paragraph{License} CC BY 4.0
+
+\small\raggedright
+\renewcommand{\refname}{References}
+\begin{thebibliography}{99}
+\setlength{\itemsep}{3pt}\setlength{\parskip}{0pt}
+\bibitem{ref1} Hilborn, R.; Amoroso, R.; Collie, J.; Hiddink, J. G.; Kaiser, M. J.; Mazor, T.; McConnaughey, R. A.; Parma, A. M.; Pitcher, C. R.; Sciberras, M.; Suuronen, P. (2023). Evaluating the sustainability and environmental impacts of trawling compared to other food production systems. \textit{ICES Journal of Marine Science}. \url{https://doi.org/10.1093/icesjms/fsad115}
+\bibitem{ref2} Amoroso, Ricardo O.; Pitcher, C. Roland; Rijnsdorp, Adriaan D.; McConnaughey, Robert A.; Parma, Ana M.; Suuronen, Petri; Eigaard, Ole Ritzau; Bastardie, Francois; Hintzen, Niels T.; Althaus, Franziska (2018). Bottom trawl fishing footprints on the world's continental shelves. \textit{Proceedings of the National Academy of Sciences}. \url{https://doi.org/10.1073/pnas.1802379115}
+\bibitem{ref3} Cardoso, Luis G.; da Silveira Monteiro, Danielle; Haimovici, Manuel (2021). An assessment of discarded catches from the bottom pair trawling fishery in southern Brazil. \textit{Marine and Fishery Sciences}. \url{https://doi.org/10.47193/mafis.3422021010609}
+\bibitem{ref4} Gilman, E.; Perez Roda, A.; Huntington, T.; Kennelly, S. J.; Suuronen, P.; Chaloupka, M.; Medley, P. A. H. (2020). Benchmarking global fisheries discards. \textit{Scientific Reports}. \url{https://doi.org/10.1038/s41598-020-71021-x}
+\bibitem{ref5} Hiddink, Jan Geert; Jennings, Simon; Sciberras, Marija; Szostek, Claire L.; Hughes, Kathryn M.; Ellis, Nick; Rijnsdorp, Adriaan D.; McConnaughey, Robert A.; Mazor, Tessa; Hilborn, Ray; Collie, Jeremy S.; Pitcher, C. Roland; Amoroso, Ricardo O.; Parma, Ana M.; Suuronen, Petri; Kaiser, Michel J. (2017). Global analysis of depletion and recovery of seabed biota after bottom trawling disturbance. \textit{Proceedings of the National Academy of Sciences}. \url{https://doi.org/10.1073/pnas.1618858114}
+\bibitem{ref6} Sciberras, Marija; Hiddink, Jan Geert; Jennings, Simon; Szostek, Claire L.; Hughes, Kathryn M.; Kneafsey, Brian; Clarke, Leo J.; Ellis, Nick; Rijnsdorp, Adriaan D.; McConnaughey, Robert A.; Hilborn, Ray; Collie, Jeremy S.; Pitcher, C. Roland; Amoroso, Ricardo O.; Parma, Ana M.; Suuronen, Petri; Kaiser, Michel J. (2018). Response of benthic fauna to experimental bottom fishing: A global meta-analysis. \textit{Fish and Fisheries}. \url{https://doi.org/10.1111/faf.12283}
+\bibitem{ref7} Pitcher, C. R.; Ellis, N.; Jennings, S.; Hiddink, J. G.; Mazor, T.; Kaiser, M. J.; Hilborn, R. (2017). Estimating the sustainability of towed fishing-gear impacts on seabed habitats: a simple quantitative risk assessment method applicable to data-limited fisheries. \textit{Methods in Ecology and Evolution}. \url{https://doi.org/10.1111/2041-210X.12705}
+\bibitem{ref8} Pitcher, C. Roland; Hiddink, Jan G.; Jennings, Simon; Collie, Jeremy; Parma, Ana M.; Amoroso, Ricardo; Mazor, Tessa; Sciberras, Marija; McConnaughey, Robert A.; Rijnsdorp, Adriaan D.; Kaiser, Michel J.; Suuronen, Petri; Hilborn, Ray (2022). Trawl impacts on the relative status of biotic communities of seabed sedimentary habitats in 24 regions worldwide. \textit{Proceedings of the National Academy of Sciences}. \url{https://doi.org/10.1073/pnas.2109449119}
+\bibitem{ref9} Zeller, Dirk; Cashion, Tim; Palomares, Maria; Pauly, Daniel (2018). Global marine fisheries discards: A synthesis of reconstructed data. \textit{Fish and Fisheries}. \url{https://doi.org/10.1111/faf.12233}
+\bibitem{ref10} Lima, Wellington Matheus Gomes de; Pinaya, Walter Hugo Diaz; Lutz, Ítalo Antônio de Freitas; Nascimento, Mayra Sousa do; Silva, Lins Erik Oliveira da; Cintra, Israel Hidenburgo Aniceto; Bentes, Bianca (2021). Effects of the trawling industrial fishery system on fish community structure on the inner Amazon shelf. \textit{Ocean and Coastal Research}. \url{https://doi.org/10.1590/2675-2824069.20-021wmgdl}
+\bibitem{ref11} McConnaughey, Robert A.; Hiddink, Jan G.; Jennings, Simon; Pitcher, C. Roland; Kaiser, Michel J.; Suuronen, Petri; Sciberras, Marija; Rijnsdorp, Adriaan D.; Collie, Jeremy S.; Mazor, Tessa; Amoroso, Ricardo O.; Parma, Ana M.; Hilborn, Ray (2020). Choosing best practices for managing impacts of trawl fishing on seabed habitats and biota. \textit{Fish and Fisheries}. \url{https://doi.org/10.1111/faf.12431}
+\bibitem{ref12} Barnes, T. C.; Candy, S. G.; Morris, S.; Johnson, D. D. (2022). Understanding discarding in trawl fisheries: A model based demersal case study with implications for mitigating and assessing impacts. \textit{PLOS ONE}. \url{https://doi.org/10.1371/journal.pone.0264055}
+\bibitem{ref13} Peixoto, Ualerson I.; Sporcic, Miriana; Hobday, Alistair J.; Bentes, Bianca; Passarone, Rafaela; Fredou, Flavia Lucena; Isaac, Victoria Judith (2025). Ecological risk assessment of marine resources caught as bycatch in industrial bottom trawl shrimp fishery in the Amazon Continental Shelf. \textit{Frontiers in Marine Science}. \url{https://doi.org/10.3389/fmars.2025.1490894}
+\bibitem{ref14} Zhang, Wenyan; Porz, Lucas (2024). Long-term carbon storage in shelf sea sediments reduced by intensive bottom trawling. \textit{Nature Geoscience}. \url{https://doi.org/10.1038/s41561-024-01581-4}
+\end{thebibliography}
+\end{document}
