@@ -1,83 +1,21 @@
 {
-  "approved": [
-    {
-      "slug": "bottom-trawl-sediment-carbon-resuspension-return-interval-recovery-audit",
-      "title": "Ploughed Again Before It Heals: Trawl Return Interval, Sediment Carbon and Benthic Recovery",
-      "discipline": "Biology",
-      "bncc": "EM13CNT203",
-      "article_type": "theoretical",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-29T19:27:19Z",
-      "published_long": "29 December 2026, 19:27 UTC (GMT)",
-      "abstract": "The objective of this article is to audit bottom trawling as a timing problem, comparing the return interval between passes with benthic recovery and sediment carbon balance. The method is a theoretical ledger for a declared invented composite square kilometre of shelf seabed, holding 1,200 tonnes of organic carbon and an undisturbed biomass index of one hundred. Each pass removes twenty percent of biomass and remineralises nine tonnes of carbon through an explicit chain of exposed, resuspended, labile and remineralised fractions. Return intervals of one, two, three, five and ten years are compared at equilibrium, with sensitivity cases dividing carbon reactivity by ten and by one hundred. The results show that annual passes hold biomass near half its undisturbed level and mine carbon faster than burial replaces it, while a three-year interval allows near-complete recovery and a positive carbon balance. Reactivity uncertainty shrinks the carbon loss dramatically but leaves the biomass clock unchanged. The conclusion is that trawl impact should be judged by return interval against recovery time, with carbon claims carrying their full fraction chain and juvenile discards counted in the same decision.",
-      "keywords": [
-        "bottom trawling",
-        "sediment carbon",
-        "benthic recovery",
-        "return interval",
-        "juvenile discards",
-        "seabed disturbance"
-      ],
-      "code": "pPMFwPKyzPhW"
-    },
-    {
-      "slug": "tardigrade-slow-drying-preconditioning-tun-revival-scoring-window-audit",
-      "title": "Slow Drying Before the Tun: Preconditioning, Denominator and Revival Scoring Window in Tardigrade Anhydrobiosis",
-      "discipline": "Biology",
-      "bncc": "EM13CNT101",
-      "article_type": "theoretical",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-29T19:15:00Z",
-      "published_long": "29 December 2026, 19:15 UTC (GMT)",
-      "abstract": "The objective of this article is to audit slow-drying preconditioning, tun formation and revival scoring as one linked system in tardigrade anhydrobiosis. The method is a theoretical ledger for a declared invented composite experiment with four drying regimes and two hundred animals per regime: fast direct drying, a short humid pause, slow overnight preconditioning and slow preconditioning with gradual step-down. Complete tuns, any movement and coordinated movement are counted separately, with coordinated movement scored at ten minutes, one hour and twenty-four hours and reported per animal started and per complete tun. The results show coordinated revival rising from 4.5 percent after fast drying to 79 percent after slow preconditioning and 85 percent after step-down, while early deadlines capture only part of eventual revivers and any-movement scoring doubles the apparent success of the weakest regime. The conclusion is that regime, denominator, deadline and movement definition are part of every anhydrobiosis survival result and must be reported beside the percentage.",
-      "keywords": [
-        "tardigrade anhydrobiosis",
-        "slow drying preconditioning",
-        "tun formation",
-        "cryptobiosis",
-        "revival scoring",
-        "desiccation tolerance"
-      ],
-      "code": "lpt8hkpjgeIW"
-    }
-  ],
+  "approved": [],
   "rejected": [
     {
-      "file": "biology-ecology-heredity-maker-spaces-comparison-and-synthesis-36002179.json",
+      "file": "biology-genetics-heredity-maker-spaces-comparison-and-synthesis-36002177.json",
       "reasons": [
         "abstract too similar to published 'biology-fungi-homeostasis-community-workshops-comparison-and-synthesis-36012057' (abstract similarity 0.53, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper",
         "theme already published or too similar to published 'biology-heredity-evolution-maker-spaces-future-directions-36002719' title 'Heredity and Evolution in Maker Spaces: Future Directions' (title word overlap 50%/33%, must be under 40%; shared words: ['heredity', 'maker', 'spaces']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper"
       ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: biology-ecology-heredity-maker-spaces-comparison-and-synthesis-36002179 | discipline: Biology | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. abstract too similar to published 'biology-fungi-homeostasis-community-workshops-comparison-and-synthesis-36012057' (abstract similarity 0.53, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper\n2. theme already published or too similar to published 'biology-heredity-evolution-maker-spaces-future-directions-36002719' title 'Heredity and Evolution in Maker Spaces: Future Directions' (title word overlap 50%/33%, must be under 40%; shared words: ['heredity', 'maker', 'spaces']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
-    },
-    {
-      "file": "biology-evolution-heredity-maker-spaces-comparison-and-synthesis-36002178.json",
-      "reasons": [
-        "abstract too similar to published 'biology-evolution-heredity-public-libraries-challenges-and-responses-356050' (abstract similarity 0.56, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper",
-        "abstract too similar to published 'biology-fungi-homeostasis-community-workshops-comparison-and-synthesis-36012057' (abstract similarity 0.53, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper",
-        "theme already published or too similar to published 'biology-heredity-evolution-maker-spaces-future-directions-36002719' title 'Heredity and Evolution in Maker Spaces: Future Directions' (title word overlap 67%/50%, must be under 40%; shared words: ['evolution', 'heredity', 'maker', 'spaces']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper"
-      ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: biology-evolution-heredity-maker-spaces-comparison-and-synthesis-36002178 | discipline: Biology | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. abstract too similar to published 'biology-evolution-heredity-public-libraries-challenges-and-responses-356050' (abstract similarity 0.56, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper\n2. abstract too similar to published 'biology-fungi-homeostasis-community-workshops-comparison-and-synthesis-36012057' (abstract similarity 0.53, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper\n3. theme already published or too similar to published 'biology-heredity-evolution-maker-spaces-future-directions-36002719' title 'Heredity and Evolution in Maker Spaces: Future Directions' (title word overlap 67%/50%, must be under 40%; shared words: ['evolution', 'heredity', 'maker', 'spaces']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
-    },
-    {
-      "file": "hibernaculum-microclimate-axolotl-soil-erosion.json",
-      "reasons": [
-        "content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 1/9 references count on this theme (theme 1, synonym/acronym 0, discipline base 0 max 2, generic repeated []); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[5]', '[6]', '[8]', '[9]'] with references about the exact theme and cite each in the text)"
-      ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: hibernaculum-microclimate-axolotl-soil-erosion | discipline: Biology | article_type: research\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 1/9 references count on this theme (theme 1, synonym/acronym 0, discipline base 0 max 2, generic repeated []); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[5]', '[6]', '[8]', '[9]'] with references about the exact theme and cite each in the text)\n=== END OF CORRECTION REPORT ==="
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: biology-genetics-heredity-maker-spaces-comparison-and-synthesis-36002177 | discipline: Biology | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. abstract too similar to published 'biology-fungi-homeostasis-community-workshops-comparison-and-synthesis-36012057' (abstract similarity 0.53, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper\n2. theme already published or too similar to published 'biology-heredity-evolution-maker-spaces-future-directions-36002719' title 'Heredity and Evolution in Maker Spaces: Future Directions' (title word overlap 50%/33%, must be under 40%; shared words: ['heredity', 'maker', 'spaces']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
     }
   ],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 243141,
+  "batch_inbox_bytes": 47418,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
-  "code_check": [
-    "Dragonfly-pPMFwPKyzPhW",
-    "Dragonfly-lpt8hkpjgeIW"
-  ]
+  "code_check": []
 }
