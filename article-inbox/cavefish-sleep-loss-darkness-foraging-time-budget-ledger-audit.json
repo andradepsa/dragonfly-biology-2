@@ -1,0 +1,253 @@
+{
+  "abstract": "Cave populations of Astyanax mexicanus sleep far less than surface fish, but extra wakefulness is not automatically extra food. The objective of this article is to audit the foraging value of sleep loss with a transparent time and energy ledger. The method is theoretical and uses a declared invented composite cave with three sleep designs: 13, 6 and 2 hours of sleep. Each design faces the same prey encounter rate, prey value, metabolic costs and daily processing ceiling. Results show an intermediate optimum under moderate prey arrival, with net balances of 1.65, 8.7 and 6.9 energy units. When prey are very scarce, the long sleeper loses least. When prey are scarce but profitable to seek, the extreme short sleeper loses least. When prey are abundant and the processing ceiling binds, the long sleeper wins. The break-even encounter rate is 0.045 prey per awake hour under the declared values. The conclusion is that darkness alone does not determine whether short sleep pays. Prey arrival, metabolic cost and intake capacity decide the direction of advantage, so an unconditional foraging explanation for cavefish sleep loss is not defensible without those measurements.",
+  "article_type": "theoretical",
+  "author": "Paulo Sérgio de Andrade",
+  "bncc": "EM13CNT201",
+  "classification": [
+    "Biology"
+  ],
+  "declarations": {
+    "ai_use": "Artificial intelligence tools assisted with drafting, arithmetic checking and formatting under the author's direction; the author reviewed and takes responsibility for the final text.",
+    "author_contributions": "The author conceived the audit, reviewed the literature, built the declared invented composite calculations and wrote the article.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All published sources used are cited in the reference list and are publicly available; the declared invented composite values are fully stated in the text, tables and equations.",
+    "ethics": "No human participants, animals, field sites or personal data were involved in this article; it is a theoretical literature audit, and its numerical scenarios are declared invented composites for teaching, not measurements of any real cave or cavefish population.",
+    "funding": "No external funding was received for this article.",
+    "license": "CC BY 4.0"
+  },
+  "discipline": "Biology",
+  "equations": [
+    "Awake hours = 24 - sleep hours; design A: 24 - 13 = 11 h; design B: 24 - 6 = 18 h; design C: 24 - 2 = 22 h",
+    "Gross food energy = awake hours x prey encounter rate x 10 energy units per prey",
+    "Intake = minimum of gross food energy and the 30-unit daily processing ceiling",
+    "Metabolic cost = awake hours x 1.0 + sleep hours x 0.55 energy units",
+    "Break-even prey rate = (1.0 - 0.55) / 10 = 0.045 prey per awake hour"
+  ],
+  "journal": "Dragonfly Journal of Biology",
+  "keywords": [
+    "cavefish sleep loss",
+    "Astyanax mexicanus",
+    "foraging time budget",
+    "convergent evolution",
+    "hypocretin",
+    "energy trade-off"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-30T01:04:34Z",
+  "references": [
+    {
+      "authors": "Duboue, E. R.; Keene, A. C.; Borowsky, R. L.",
+      "database": "pubmed",
+      "source": "Current Biology",
+      "source_site": "pubmed.ncbi.nlm.nih.gov",
+      "title": "Evolutionary convergence on sleep loss in cavefish populations",
+      "url": "https://doi.org/10.1016/j.cub.2011.03.020",
+      "year": 2011
+    },
+    {
+      "authors": "Jeffery, W. R.",
+      "database": "pubmed",
+      "source": "Annual Review of Genetics",
+      "source_site": "pubmed.ncbi.nlm.nih.gov",
+      "title": "Regressive evolution in Astyanax cavefish",
+      "url": "https://doi.org/10.1146/annurev-genet-102108-134216",
+      "year": 2009
+    },
+    {
+      "authors": "Gross, J. B.",
+      "database": "pubmed",
+      "source": "BMC Evolutionary Biology",
+      "source_site": "pubmed.ncbi.nlm.nih.gov",
+      "title": "The complex origin of Astyanax cavefish",
+      "url": "https://doi.org/10.1186/1471-2148-12-105",
+      "year": 2012
+    },
+    {
+      "authors": "Keene, A. C.; Duboue, E. R.",
+      "database": "pubmed",
+      "source": "Journal of Experimental Biology",
+      "source_site": "pubmed.ncbi.nlm.nih.gov",
+      "title": "The origins and evolution of sleep",
+      "url": "https://doi.org/10.1242/jeb.159533",
+      "year": 2018
+    },
+    {
+      "authors": "Jaggard, J. B.; Robinson, B. G.; Stahl, B. A.; Oh, I.; Masek, P.; Yoshizawa, M.; Keene, A. C.",
+      "database": "pubmed",
+      "source": "Journal of Experimental Biology",
+      "source_site": "pubmed.ncbi.nlm.nih.gov",
+      "title": "The lateral line confers evolutionarily derived sleep loss in the Mexican cavefish",
+      "url": "https://doi.org/10.1242/jeb.145128",
+      "year": 2017
+    },
+    {
+      "authors": "Jaggard, J. B.; Stahl, B. A.; Lloyd, E.; Prober, D. A.; Duboue, E. R.; Keene, A. C.",
+      "database": "elife",
+      "source": "eLife",
+      "source_site": "elifesciences.org",
+      "title": "Hypocretin underlies the evolution of sleep loss in the Mexican cavefish",
+      "url": "https://doi.org/10.7554/eLife.32637",
+      "year": 2018
+    },
+    {
+      "authors": "Yoshizawa, M.; Yamamoto, Y.; O'Quin, K. E.; Jeffery, W. R.",
+      "database": "pubmed",
+      "source": "BMC Biology",
+      "source_site": "pubmed.ncbi.nlm.nih.gov",
+      "title": "Evolution of an adaptive behavior and its sensory receptors promotes eye regression in blind cavefish",
+      "url": "https://doi.org/10.1186/1741-7007-10-108",
+      "year": 2012
+    },
+    {
+      "authors": "Kowalko, J. E.; Rohner, N.; Linden, T. A.; Rompani, S. B.; Warren, W. C.; Borowsky, R.; Tabin, C. J.; Jeffery, W. R.; Yoshizawa, M.",
+      "database": "pnas",
+      "source": "Proceedings of the National Academy of Sciences of the United States of America",
+      "source_site": "pnas.org",
+      "title": "Convergence in feeding posture occurs through different genetic loci in independently evolved cave populations of Astyanax mexicanus",
+      "url": "https://doi.org/10.1073/pnas.1317192110",
+      "year": 2013
+    },
+    {
+      "authors": "Aspiras, A. C.; Rohner, N.; Martineau, B.; Borowsky, R. L.; Tabin, C. J.",
+      "database": "pnas",
+      "source": "Proceedings of the National Academy of Sciences of the United States of America",
+      "source_site": "pnas.org",
+      "title": "Melanocortin 4 receptor mutations contribute to the adaptation of cavefish to nutrient-poor conditions",
+      "url": "https://doi.org/10.1073/pnas.1510802112",
+      "year": 2015
+    },
+    {
+      "authors": "Protas, M. E.; Conrad, M.; Gross, J. B.; Tabin, C.; Borowsky, R.",
+      "database": "pubmed",
+      "source": "Current Biology",
+      "source_site": "pubmed.ncbi.nlm.nih.gov",
+      "title": "Regressive evolution in the Mexican cave tetra, Astyanax mexicanus",
+      "url": "https://doi.org/10.1016/j.cub.2007.01.051",
+      "year": 2007
+    },
+    {
+      "authors": "Rohner, N.; Jarosz, D. F.; Kowalko, J. E.; Yoshizawa, M.; Jeffery, W. R.; Borowsky, R. L.; Lindquist, S.; Tabin, C. J.",
+      "database": "science",
+      "source": "Science",
+      "source_site": "science.org",
+      "title": "Cryptic variation in morphological evolution: HSP90 as a capacitor for loss of eyes in cavefish",
+      "url": "https://doi.org/10.1126/science.1240276",
+      "year": 2013
+    },
+    {
+      "authors": "McGaugh, S. E.; Gross, J. B.; Aken, B.; Blin, M.; Borowsky, R.; Chalopin, D.; Hinaux, H.; Jeffery, W. R.; Keene, A.; Ma, L.; Minx, P.; Murphy, D.; O'Quin, K. E.; Retaux, S.; Rohner, N.; Searle, S. M. J.; Stahl, B. A.; Tabin, C.; Volff, J. N.; Yoshizawa, M.; Warren, W. C.",
+      "database": "nature",
+      "source": "Nature Communications",
+      "source_site": "nature.com",
+      "title": "The cavefish genome reveals candidate genes for eye loss",
+      "url": "https://doi.org/10.1038/ncomms6307",
+      "year": 2014
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "Darkness removes the most obvious reason to divide a day into activity and rest, yet cave animals do not all solve that problem in the same way. The Mexican tetra Astyanax mexicanus is especially instructive because eyed surface populations and blind cave populations belong to the same species and can still be compared directly. Duboue, Keene and Borowsky reported that surface fish slept for more than 800 minutes in a day, whereas three independently derived cave populations slept for only about 110 to 250 minutes [1]. That contrast is large enough to tempt a simple story. A reader may conclude that caves reward wakefulness, that food is scarce underground, and that every extra awake hour must therefore bring extra food. The objective of this article is to audit that tempting inference rather than repeat it. Extra time is an opportunity, not a meal. Whether it pays depends on how often prey are encountered, how much energy each capture returns, how much wakefulness costs, whether the gut can process unlimited food, and whether fatigue or sensory limits reduce performance during very long active periods.\n\nThe cavefish literature already warns against treating one trait as a complete explanation. Jeffery reviewed regressive evolution in Astyanax and placed eye and pigment loss inside a wider set of developmental, genetic and ecological changes [2]. Gross likewise showed that cave populations have a complex origin, with distinct ancestral stocks and repeated invasions of subterranean habitats [3]. Those histories matter because two populations can arrive at short sleep through different routes, and because a trait that looks like a direct response to darkness may instead be linked to sensory expansion, altered metabolism, population history or some combination of those forces. A time budget cannot settle that evolutionary history. It can, however, expose the arithmetic hidden inside a verbal claim. If someone says that sleeping less helps a cavefish forage, the claim contains numbers even when none are printed. It assumes a prey encounter rate, a value per prey, a metabolic price for staying awake and a limit, or no limit, on useful intake.\n\nThis article makes those assumptions visible in a declared invented composite ledger. No fish were observed, no cave was visited and no population was measured for the calculations that follow. Three imaginary sleep designs are placed in the same imaginary cave. Design A sleeps for 13 hours and is awake for 11 hours, resembling a long-sleeping surface pattern transplanted underground. Design B sleeps for 6 hours and is awake for 18 hours. Design C sleeps for 2 hours and is awake for 22 hours, close to the extreme end of the range reported for cave populations, although the exact value here is a teaching choice and not a measurement [1]. Each awake hour offers the same declared chance of capturing prey. Each prey returns the same declared energy. Wakefulness and sleep carry different declared metabolic costs. A daily processing ceiling prevents intake from rising without limit when prey become abundant.\n\nThe central question is therefore narrower and more useful than asking whether cavefish sleep less. They do, in the populations studied. The question is under what ecological arithmetic less sleep is an advantage, under what arithmetic it is neutral, and under what arithmetic it becomes an expensive way to search an empty room. That distinction protects students from a common error in evolutionary reasoning. A trait can be common in a habitat without every increase in that trait being beneficial in every version of the habitat. Selection acts on net outcomes in particular environments, not on slogans about darkness. A cave with a steady rain of insects, a cave visited by rare flood-borne food pulses and a cave that is almost empty for months impose different ledgers on the same nervous system.\n\nThe contribution of the audit is a threshold. With the declared values used here, an extra awake hour pays only when expected food energy from that hour exceeds the extra cost of being awake instead of asleep, and only while the fish remains below its processing ceiling. Below that threshold, sleeping longer loses less energy. Above it, waking longer gains energy until the ceiling is reached. Beyond the ceiling, additional wakefulness buys no additional food in the model and simply adds cost. The result is an intermediate optimum in the base case, not a race toward zero sleep. That outcome should not be read as a prediction that real cavefish ought to sleep for exactly 6 hours. It is a disciplined warning that the direction of advantage can reverse when prey density changes.\n\nThe article proceeds in four steps. First, the theoretical background separates sleep loss, sensory change, feeding behaviour and metabolic adaptation, because those traits are related but not interchangeable. Second, the approach states every invented number before using it, so a reader can replace any assumption and recalculate the result. Third, the development compares scarce, moderate and abundant prey conditions and tests how sensitive the ranking is to gut capacity, metabolic cost and capture efficiency. Finally, the conclusion states what the ledger can teach, what it cannot prove and which real measurements would be needed before a stronger evolutionary claim could be defended. The standard throughout is modest. Arithmetic can refute an unconditional claim, identify a missing measurement and show where a mechanism would have to operate. It cannot, by itself, identify the historical cause of sleep loss in any named cave."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "Sleep is not merely the absence of movement, and that distinction matters before any budget is built. Keene and Duboue reviewed sleep across animal models and emphasised that ecological conditions can reshape both the duration and timing of sleep, while the underlying regulatory machinery remains partly conserved [4]. In fish studies, inactivity combined with a raised arousal threshold is commonly used as a behavioural proxy, because direct electroencephalographic recording is difficult in small animals. Duboue and colleagues used behavioural criteria and sleep deprivation rebound to argue that the inactivity they measured in Astyanax was sleep rather than simple stillness [1]. A budget that treats every inactive minute as identical therefore starts with a simplification. Sleep depth, bout length, fragmentation and responsiveness may all influence both energy saving and the ability to react when food or danger appears. The present ledger uses total hours only, and that limitation is declared rather than hidden.\n\nA second complication is that wakefulness in a cave is not empty time waiting for prey. It is time during which expanded nonvisual senses can sample the surroundings. Jaggard and colleagues found that ablating the lateral line increased sleep in the Pachon cave population, while the same manipulation did not produce the same effect in several other cave populations [5]. Their result links sensory input to wake promotion in one population and simultaneously warns against a single mechanism for all cavefish. A fish with more sensitive mechanosensory organs may detect food sooner, but the same input may also keep the brain aroused. In ledger language, sensory expansion can raise the encounter rate and shorten sleep at the same time. Those are two separate entries. Counting only the extra hours would credit sleep loss for benefits that actually came from better detection during each hour.\n\nThe hypocretin system provides a physiological route through which arousal can be stabilised. Jaggard and colleagues reported more hypocretin-positive neurons and higher hypocretin expression in Pachon cavefish, and they showed that inhibiting hypocretin signalling increased sleep in cavefish [6]. That finding makes sleep loss biologically concrete. It does not, by itself, prove that every minute of lost sleep was selected because it produced extra meals. A neural change can spread because it improves foraging, because it is coupled to another selected trait, because it reduces a cost that is not visible in a simple food ledger, or because drift and population history played a role. Mechanism and adaptive value are related questions, but they are not the same question. The budget in this article addresses only the foraging part of adaptive value.\n\nFeeding behaviour adds another layer. Yoshizawa and colleagues showed that vibration attraction behaviour and superficial neuromasts in the eye orbit are genetically correlated with reduced eye size in Pachon cavefish [7]. A fish that turns toward vibrations may encounter food that a surface-like fish would miss, even if both are awake for the same number of hours. Kowalko and colleagues found that several cave populations evolved a lower feeding posture, but that the genetic loci involved were not identical in every population [8]. Posture can change where the mouth samples the water column and substrate. It can therefore change capture probability per hour without changing sleep at all. Any claim that short sleep alone explains feeding success must separate time available from skill, posture and sensory reach during that time.\n\nMetabolism can also move the threshold. Aspiras and colleagues identified melanocortin 4 receptor mutations associated with increased appetite, growth and starvation resistance in some cavefish populations [9]. A fish that eats more when food appears, stores energy differently or loses weight more slowly during fasting does not face the same ledger as a fish with surface-like appetite and storage. Hyperphagia raises the value of encountering a rare pulse, because more of that pulse can be consumed before it disappears. Starvation resistance lowers the penalty for days when searching fails. Neither effect is captured by counting awake hours alone. The processing ceiling in the present model is a crude stand-in for limits on intake and digestion, while the metabolic costs are declared constants rather than measurements from any population.\n\nGenetic evidence further cautions against a one-cause story. Protas and colleagues mapped quantitative trait loci for eye and pigment regression and argued that the pattern for eyes was consistent with selection, while pigment change showed a pattern more compatible with drift [10]. Rohner and colleagues showed that heat shock protein 90 can mask standing variation in eye size and that cave-like conditions can expose that variation to selection [11]. McGaugh and colleagues produced a cavefish genome assembly and identified candidate genes under quantitative trait loci for cave traits [12]. None of those studies measures the foraging value of an extra awake hour. Together they show that cave adaptation is polygenic, historically layered and capable of producing correlated trait changes. A short-sleep phenotype could therefore be partly a direct adaptation, partly a by-product of sensory or neural change and partly a product of the particular route a population took underground.\n\nEcological theory supplies the final ingredient, namely diminishing returns. The first awake hours in a food-bearing cave may be valuable because a hungry fish with an empty gut can use almost everything it catches. Later hours may add less because prey are depleted nearby, the gut is full, digestion is incomplete, competitors have taken the easiest items or fatigue reduces strike accuracy. In a pulsed environment, timing can matter more than total duration. Being awake during a two-hour flood pulse may be worth more than being awake for ten quiet hours. Conversely, in a cave where prey arrive unpredictably at a low constant rate, spreading activity across the day can raise the chance of being present when an item appears. The ledger below uses a constant encounter rate for transparency, then tests abundance and capacity changes to show where that simplification breaks.\n\nThe theoretical expectation is therefore conditional. Short sleep should be favoured by foraging alone when prey encounters are frequent enough to repay wakefulness but not so frequent that a long sleeper already reaches its intake ceiling. Long sleep should be favoured, or at least penalised less, when encounters are extremely rare or when food is so abundant that extra hours add nothing. An intermediate design can win between those extremes. That prediction is not a claim about what any real population does. It is the hypothesis that the arithmetic audit will make precise, with every number open to replacement."
+    },
+    {
+      "title": "Approach",
+      "text": "The method is theoretical and deliberately elementary. It uses a declared invented composite cave, three declared sleep designs and a small set of equations that can be checked with a hand calculator. The aim is not to imitate a full ecological simulation. The aim is to prevent a verbal argument from hiding its assumptions. Every quantity in the base case is stated before it is used, and every result can be reproduced from those quantities without additional data. Real findings from the literature motivate the question and the range of sleep durations, especially the contrast between surface and cave populations reported by Duboue and colleagues [1], but the ledger values are not estimates for Pachon, Tinaja, Molino or any other named population.\n\nDesign A sleeps for 13 hours and remains awake for 11 hours. Design B sleeps for 6 hours and remains awake for 18 hours. Design C sleeps for 2 hours and remains awake for 22 hours. The three designs share the same body size, the same sensory ability, the same capture skill and the same cave. Holding those features constant is artificial, because real cave populations differ in neuromasts, taste buds, posture, appetite and metabolism [5][7][8][9]. The artificial control is nevertheless useful. It isolates the effect of time itself. If a design wins only because it was also given better senses, the audit would confuse duration with detection. Separate sensitivity cases later ask how the conclusion changes when efficiency or capacity changes.\n\nFood arrives as identical prey items. In the base case, the expected capture rate is 0.18 prey per awake hour. Each prey returns 10 energy units after capture and digestion. Expected gross food energy before any ceiling is therefore awake hours multiplied by 0.18 and then by 10, which equals 1.8 energy units per awake hour. Design A obtains 19.8 units, design B obtains 32.4 units and design C obtains 39.6 units before the ceiling is applied. Those are expected values, not promises for a particular day. A real fish catches whole prey or misses them, so daily outcomes would vary around the expectation. The ledger compares averages because the evolutionary question concerns repeated days, not one lucky afternoon.\n\nA processing ceiling of 30 energy units per day is then imposed. Intake is the smaller of gross food energy and 30 units. The ceiling represents, in compressed form, gut capacity, digestion time, handling limits and the declining value of additional food once reserves are replenished. It is not a measured stomach volume. With that ceiling, design A keeps all 19.8 units, design B is reduced from 32.4 to 30 units and design C is reduced from 39.6 to 30 units. This single assumption creates diminishing returns. Without it, the longest awake design would win whenever each hour returned more than it cost. With it, hours spent awake after the ceiling has been reached add cost without adding food.\n\nMetabolic cost is charged at 1.0 energy unit per awake hour and 0.55 units per sleeping hour. Design A therefore spends 11 units while awake and 7.15 units while asleep, for a total of 18.15 units. Design B spends 18 units awake and 3.3 units asleep, for a total of 21.3 units. Design C spends 22 units awake and 1.1 units asleep, for a total of 23.1 units. Net daily balance is intake after the ceiling minus total metabolic cost. The base-case balances are 1.65 units for design A, 8.7 units for design B and 6.9 units for design C. The intermediate sleeper wins, the extreme short sleeper comes second and the long sleeper remains positive but far behind.\n\nFour prey conditions are compared while sleep designs and costs stay fixed. The very scarce condition uses 0.03 prey per awake hour, returning 0.3 energy units per hour before the ceiling. The scarce condition uses 0.08 prey per hour, returning 0.8 units per hour. The base condition uses 0.18 prey per hour, returning 1.8 units per hour. The abundant condition uses 0.35 prey per hour, returning 3.5 units per hour before the ceiling. These rates are teaching values chosen to cross the relevant thresholds. They are not field estimates. Their purpose is to show that the ranking of sleep designs is not a property of darkness alone. It is a property of darkness combined with food arrival.\n\nThe threshold calculation follows directly from the cost difference between wakefulness and sleep. Replacing one sleeping hour with one awake hour raises metabolic cost by 0.45 units, because 1.0 minus 0.55 equals 0.45. That extra hour must therefore return more than 0.45 energy units in food to improve the balance, provided the fish is below the processing ceiling. Since each prey returns 10 units, the break-even capture rate is 0.045 prey per awake hour. Below 0.045, extra wakefulness loses energy on foraging grounds alone. Above 0.045, extra wakefulness gains energy until the ceiling binds. This threshold is the most portable result in the article. A reader who prefers different costs or prey values can divide the cost difference by prey value and obtain a new threshold immediately.\n\nSensitivity checks change one assumption at a time. The processing ceiling is raised to 45 units and lowered to 22 units. The awake metabolic cost is raised to 1.3 units per hour. Capture efficiency is allowed to fall during very long wakefulness, so hours after the sixteenth awake hour return only half the base rate. A pulsed-food case concentrates the same expected prey into a short window and asks whether total awake time or timing of activity matters more. Each check is still invented. None is presented as a measurement. Their function is to identify which assumptions control the ranking and which merely change the size of the advantage.\n\nThree quality rules govern interpretation. First, no invented value may be quoted later as though it were observed in a real cave. Second, a result that depends on the ceiling must be described as ceiling-dependent, not as a general law of cave life. Third, the ledger may reject an unconditional verbal claim, but it may not identify the historical selective cause of sleep loss in a real population. That stronger claim would require field estimates of prey arrival, capture success, metabolic rate, sleep architecture, reproductive output and survival, together with genetic and phylogenetic evidence of the kind reviewed in the cavefish literature [2][3][12]. The approach is therefore an audit instrument, not a substitute for ecology."
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "The base case already overturns the simplest version of the wakefulness story. Design C is awake for twice as long as design A, 22 hours against 11 hours, yet its net balance is 6.9 units rather than twice design A balance of 1.65 units. The reason is not mysterious. Both design B and design C reach the 30-unit processing ceiling, so the four extra awake hours that separate them produce no additional intake in the model. Those hours still cost energy. Design B spends 21.3 units in total, while design C spends 23.1 units. The difference of 1.8 units is exactly the net advantage of design B over design C. A student who looked only at gross captures before the ceiling would rank design C first with 39.6 units. A student who looked at net balance after costs and capacity would rank design B first. The audit therefore changes the answer by forcing the argument to complete its own arithmetic.\n\nThe long sleeper is not absurd in the base case. Design A finishes with a positive balance of 1.65 units, because 19.8 units of intake exceed 18.15 units of cost. It is simply less successful than the other designs under the declared prey rate. That distinction matters for evolutionary reasoning. Selection does not require a trait to be impossible or lethal before it declines. A small repeated disadvantage can be enough, especially when reproduction depends on surplus energy accumulated over many days. At the same time, a positive balance shows that a surface-like sleep pattern transplanted into the invented cave would not immediately starve. The cave does not make long sleep logically untenable. It makes it comparatively expensive when prey arrive at the base rate and when competitors or mates reward the surplus obtained by waking longer.\n\nVery scarce prey reverse the ranking. At 0.03 prey per awake hour, each awake hour returns only 0.3 energy units, below the 0.45-unit extra cost of wakefulness. Design A obtains 3.3 units of food and finishes at minus 14.85 units. Design B obtains 5.4 units and finishes at minus 15.9 units. Design C obtains 6.6 units and finishes at minus 16.5 units. Every design loses energy, because the cave is too empty to support the declared metabolic costs, but the long sleeper loses least. This result gives a precise meaning to energy conservation. Sleeping longer is not beneficial because sleep creates food. It is beneficial because, below the threshold encounter rate, searching costs more than the expected return. In a real cave, such a period might favour reduced activity, use of stored fat, lower metabolic rate or movement to a richer microhabitat. The ledger cannot choose among those responses, but it shows why relentless searching can be the worst option in an almost empty environment.\n\nThat scarce case also helps interpret a result that might otherwise look paradoxical. Jaggard and colleagues reported that starvation promoted sleep in Pachon cavefish [5], and the hypocretin study found that starvation reduced hypocretin expression in cavefish [6]. If short sleep evolved only to maximise foraging time, hunger might be expected to keep fish awake even longer. Instead, prolonged food deprivation can push the system toward sleep. The ledger offers one possible economic logic for that response. When expected returns fall below the cost of searching, conserving energy can beat continued searching. The model does not prove that this logic explains the physiological response. It does show that the response is not automatically irrational. A control system that tracks food availability and adjusts arousal could outperform a fixed rule that always minimises sleep.\n\nScarce but not empty conditions restore the advantage of wakefulness. At 0.08 prey per awake hour, each hour returns 0.8 energy units, comfortably above the 0.45-unit threshold. Design A obtains 8.8 units and finishes at minus 9.35. Design B obtains 14.4 units and finishes at minus 6.9. Design C obtains 17.6 units and finishes at minus 5.5. All three still lose energy because total intake remains below total metabolic cost, yet the extreme short sleeper now loses least. This is the zone in which the familiar story works best. Food is rare enough that the processing ceiling does not bind, but common enough that each searching hour pays for itself. Extra time then translates almost directly into extra expected captures. If a real cave spent long periods in that zone, and if surplus or reduced deficit improved survival and reproduction, selection could favour shorter sleep through foraging alone.\n\nAbundant prey reverse the ranking again. At 0.35 prey per awake hour, gross food energy before the ceiling is 38.5 units for design A, 63 units for design B and 77 units for design C. The ceiling cuts all three to 30 units of intake. Net balances become 11.85 units for design A, 8.7 units for design B and 6.9 units for design C. The long sleeper now wins because it reaches the same intake while paying the lowest metabolic cost. This result exposes another hidden assumption in the simple story. Wakefulness helps only when time is the limiting factor. When digestion, gut capacity or satiation is limiting, extra searching time has no food value. A cave receiving rich seasonal pulses could therefore reward appetite, storage and rapid consumption during the pulse more than permanent wakefulness. Aspiras and colleagues showed that appetite and starvation resistance evolved in some cave populations through melanocortin 4 receptor change [9]. That kind of adaptation fits a pulsed world in which the ability to eat and store during brief plenty matters as much as the number of hours spent searching during scarcity.\n\nThe four conditions together produce a non-monotonic pattern. Very scarce prey favour the long sleeper as the smallest loser. Scarce prey favour the extreme short sleeper as the smallest loser. Moderate prey favour the intermediate design as the largest gainer. Abundant prey favour the long sleeper again because the ceiling binds for everyone. No single sleep duration wins across the whole range. That is the central audit finding. Darkness by itself does not determine the optimum. The optimum moves with prey arrival, prey value, metabolic cost and processing capacity. A claim that cavefish sleep less because more wakefulness always means more food is therefore false as an unconditional statement, even before any dispute about genetics or history begins.\n\nSensitivity to the processing ceiling is strong. If the ceiling is raised from 30 to 45 units in the base case, design A still obtains 19.8 units, design B obtains 32.4 units and design C obtains 39.6 units, because none reaches the higher ceiling. Net balances become 1.65, 11.1 and 16.5 units respectively, so the extreme short sleeper wins clearly. If the ceiling is lowered to 22 units, design A keeps 19.8 units, while designs B and C are both cut to 22 units. Net balances become 1.65 for design A, 0.7 for design B and minus 1.1 for design C, so the long sleeper wins. The ranking is therefore not robust to an unmeasured capacity assumption. That fragility is informative. It tells researchers and students which quantity must be measured before the foraging explanation can be trusted. Gut capacity, digestion rate, satiation and the conversion of surplus into reproduction are not decorative details. They decide the sign of the result.\n\nMetabolic cost has a similar effect. If awake cost rises from 1.0 to 1.3 units per hour while sleep cost remains 0.55, total costs become 21.45 units for design A, 26.7 units for design B and 29.7 units for design C. With base-case intake after the 30-unit ceiling, net balances become minus 1.65, 3.3 and 0.3 units. The intermediate design still wins, but the extreme design nearly falls to zero. The break-even encounter rate also rises. The extra cost of wakefulness becomes 0.75 units per hour, so with prey worth 10 units the threshold becomes 0.075 prey per hour. A cave that looked profitable for searching under the original cost could become unprofitable under a higher cost. Real metabolic rates vary with temperature, body size, activity intensity and physiological state. Treating wakefulness as free is therefore not a harmless simplification. It removes the very price that makes sleep economically interesting.\n\nFatigue or declining capture efficiency penalises extreme wakefulness further. Suppose the first 16 awake hours return the base rate of 1.8 energy units per hour, while later hours return only half that rate, or 0.9 units per hour. Design A remains at 19.8 units of gross food. Design B obtains 28.8 units from its first 16 hours and 1.8 units from its final 2 hours, for 30.6 units before the ceiling and 30 units after it. Design C obtains 28.8 units from its first 16 hours and 5.4 units from its final 6 hours, for 34.2 units before the ceiling and 30 units after it. Net balances stay at 8.7 for design B and 6.9 for design C, because the ceiling still binds. Fatigue matters more when the ceiling is high or prey are scarce. The exercise shows that mechanisms can be hidden by a binding constraint. A factor that appears irrelevant in one regime may decide the outcome in another.\n\nSensory improvement changes the ledger in a different way from sleep reduction. If better neuromasts, taste buds or feeding posture raise capture rate from 0.08 to 0.18 prey per hour, a fish gains more from each awake hour without paying for additional hours. Yoshizawa and colleagues linked vibration attraction and eye-orbit neuromasts to eye regression [7], while Kowalko and colleagues showed convergent feeding posture through partly different loci [8]. Those findings suggest that cave adaptation may raise the return per hour as well as the number of hours. In the threshold equation, raising encounter rate moves the fish from below break-even to above it. Shortening sleep then becomes profitable because each hour is worth more. The causal order could therefore run from sensory expansion to profitable wakefulness, rather than from wakefulness alone to feeding success. Jaggard and colleagues found a direct link between lateral line input and sleep in Pachon fish [5], which makes that coupled pathway biologically plausible for at least one population, though not universal across populations.\n\nPulsed food breaks the constant-rate assumption and rewards timing. Imagine that 30 energy units of prey become available during a single 3-hour pulse and that a fish awake for the whole pulse can capture up to its 30-unit ceiling, while a fish asleep through the pulse captures nothing. Total daily awake hours would then be a poor predictor. A design awake for 11 hours but active during the pulse could match a design awake for 22 hours, while a design awake for 18 hours but asleep during the pulse could fail. Real caves may receive food through floods, bat guano, falling insects or seasonal inputs, so timing and responsiveness can matter. Sleep fragmentation, arousal threshold and the ability to wake quickly when vibrations signal food may be as important as total sleep duration. Duboue and colleagues established a large difference in total sleep [1]. The next ecological question is how that sleep is distributed and how readily it can be interrupted.\n\nCompetition adds a further term that the single-fish ledger omits. If several fish search the same pool, one fish waking longer may capture prey that another would have taken later. Private gain can then exceed social gain, and an arms race toward wakefulness can occur even when total food in the cave is fixed. Conversely, if prey are abundant and the ceiling binds, competition may reward rapid consumption rather than long searching. Predation risk, although often reduced underground, can also change the price of activity. Reproduction can reward surplus energy nonlinearly, so a small net advantage during a critical season may matter more than a larger advantage at another time. None of those effects invalidates the threshold. They show that the threshold is a starting point for a fuller fitness model, not the whole model.\n\nThe genetic literature sets the boundary of what the ledger can claim. Protas and colleagues showed that different cave traits can have different evolutionary signatures [10]. Rohner and colleagues showed that cryptic variation can be exposed by cave-like conditions [11]. McGaugh and colleagues supplied genomic resources for identifying candidate genes [12]. Gross showed that cave populations do not share one simple origin [3], and Jeffery placed the system in a broader theory of regressive and constructive evolution [2]. Against that background, a foraging ledger can test whether one proposed advantage is arithmetically possible under stated conditions. It cannot prove that selection acted for that reason, that drift was absent, or that a neural change was not a correlated response to sensory selection. The strongest defensible claim is conditional. If prey encounter rates and capacities fall in the intermediate zone, shorter sleep can pay through foraging. If they fall outside that zone, another explanation is required.\n\nFor teaching, the value of the audit lies in the questions it forces. Students should ask how often food arrives, what each item is worth, what wakefulness costs, where intake saturates, whether efficiency declines, when pulses occur and whether competitors change the return. Those questions turn a memorable fact, that cavefish sleep far less than surface fish, into an investigation. They also prevent a common misuse of adaptation language. Calling a trait adaptive does not finish an explanation. The explanation must specify the currency, the environment, the alternatives and the trade-off. In this case the currency is net energy as a proxy for fitness, the alternatives are three sleep durations and the trade-off is searching time against metabolic cost and capacity. Once those elements are explicit, disagreement becomes productive because each critic can identify the number that needs better evidence."
+    },
+    {
+      "title": "Conclusion",
+      "text": "The audit reaches a conditional conclusion. In the declared invented cave, an intermediate sleep design wins under moderate prey arrival, an extreme short sleeper wins when prey are scarce but still profitable to seek, and a long sleeper loses least when prey are almost absent or wins when prey are so abundant that intake capacity binds for every design. The break-even rule is compact. Extra wakefulness pays through foraging only when expected food energy per awake hour exceeds the extra metabolic cost of wakefulness and the fish remains below its processing ceiling. With the declared values, that threshold is 0.045 prey per awake hour. Change the costs, prey value or ceiling and the optimum moves.\n\nThat result does not diminish the real discovery that cave populations of Astyanax mexicanus sleep far less than surface fish [1]. It clarifies what that discovery still needs in order to become a complete adaptive explanation. Sensory expansion, hypocretin signalling, feeding posture, appetite, starvation resistance, population history and genetic architecture all belong in the account [3][5][6][7][8][9]. The ledger contributes one disciplined piece. It shows that more time awake is not automatically more food, and that the direction of advantage can reverse across ecological conditions. A future field study that measured prey arrival, capture success, metabolic cost, intake capacity and reproductive return in the same population could replace the invented numbers with evidence. Until then, the honest statement is narrower and stronger than a slogan. Short sleep can pay in a cave, but only when the arithmetic of that cave allows it to pay."
+    }
+  ],
+  "slug": "cavefish-sleep-loss-darkness-foraging-time-budget-ledger-audit",
+  "tables": [
+    {
+      "caption": "Declared invented composite ledger for three sleep designs in one imaginary cave. Values are teaching calculations, not measurements of any real cavefish population.",
+      "rows": [
+        [
+          "Design",
+          "Sleep",
+          "Awake",
+          "Intake after ceiling",
+          "Metabolic cost",
+          "Net balance"
+        ],
+        [
+          "A long sleeper",
+          "13 h",
+          "11 h",
+          "19.8 units",
+          "18.15 units",
+          "1.65 units"
+        ],
+        [
+          "B intermediate",
+          "6 h",
+          "18 h",
+          "30 units",
+          "21.3 units",
+          "8.7 units"
+        ],
+        [
+          "C extreme short sleeper",
+          "2 h",
+          "22 h",
+          "30 units",
+          "23.1 units",
+          "6.9 units"
+        ]
+      ],
+      "source": "Declared invented composite calculations stated in the Approach section"
+    },
+    {
+      "caption": "Declared invented composite sensitivity ledger across prey encounter rates. One ecological condition changes while sleep designs and metabolic costs stay fixed.",
+      "rows": [
+        [
+          "Prey rate",
+          "Design A net",
+          "Design B net",
+          "Design C net",
+          "Ranking"
+        ],
+        [
+          "0.03 per hour",
+          "-14.85 units",
+          "-15.9 units",
+          "-16.5 units",
+          "A loses least"
+        ],
+        [
+          "0.08 per hour",
+          "-9.35 units",
+          "-6.9 units",
+          "-5.5 units",
+          "C loses least"
+        ],
+        [
+          "0.18 per hour",
+          "1.65 units",
+          "8.7 units",
+          "6.9 units",
+          "B wins"
+        ],
+        [
+          "0.35 per hour",
+          "11.85 units",
+          "8.7 units",
+          "6.9 units",
+          "A wins"
+        ]
+      ],
+      "source": "Declared invented composite calculations stated in the Approach section"
+    }
+  ],
+  "title": "Less Sleep Is Not Always More Food: A Cavefish Time Budget Audit"
+}
