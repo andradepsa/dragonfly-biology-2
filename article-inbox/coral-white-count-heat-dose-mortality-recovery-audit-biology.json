@@ -1,0 +1,265 @@
+{
+  "abstract": "Objective: this theoretical audit asks when a white coral count overstates whole colony death and when the later return of colour understates tissue loss, partial mortality and reproductive failure after a marine heatwave. Method: published evidence on coral bleaching, symbiont loss, thermal stress, degree heating weeks, mortality, recovery trends and mass spawning is combined with a declared invented composite of one thousand mapped colonies followed for twelve months, with every invented value stated openly. Result: six hundred and twenty colonies bleach at the thermal peak, one hundred and forty bleached colonies die completely, eight hundred and forty five colonies survive, live tissue retention reaches only seventy seven point three percent, colour returns in eighty nine point six percent of bleached survivors, and five hundred and twenty of the original colonies spawn. Conclusion: bleaching prevalence, mortality, tissue retention, colour return and spawning readiness are separate biological endpoints, and every recovery claim must preserve the original denominator, name its endpoint and report the heat dose.",
+  "article_type": "theoretical",
+  "author": "Paulo Sérgio de Andrade",
+  "bncc": "EM13CNT101",
+  "classification": [
+    "Biology"
+  ],
+  "declarations": {
+    "ai_use": "Artificial intelligence tools assisted with drafting, arithmetic checking and formatting under the author's direction; the author reviewed and takes responsibility for the final text.",
+    "author_contributions": "The author conceived the audit, reviewed the literature, built the declared invented composite calculations and wrote the article.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All published sources used are cited in the reference list and are publicly available; the declared invented composite values are fully stated in the text, tables and equations.",
+    "ethics": "No human participants, animals, field sites or personal data were involved in this article; it is a theoretical literature audit, and its numerical scenarios are declared invented composites for teaching, not measurements.",
+    "funding": "No external funding was received for this article.",
+    "license": "CC BY 4.0"
+  },
+  "discipline": "Biology",
+  "equations": [
+    "Bleaching prevalence = visibly bleached colonies / original colonies = 620 / 1000 = 62.0 percent",
+    "Whole colony mortality = dead colonies / original colonies = 155 / 1000 = 15.5 percent",
+    "Tissue retained = 36500 + 30000 + 10800 = 77300 units; 77300 / 100000 = 77.3 percent",
+    "Colour return among bleached survivors = 430 / 480 = 89.6 percent; among originally bleached = 430 / 620 = 69.4 percent",
+    "Spawning readiness = spawning colonies / original colonies = 520 / 1000 = 52.0 percent",
+    "Audit rule: a recovery claim is complete only if it names denominator, endpoint, heat dose, taxa, survey dates and observation window"
+  ],
+  "journal": "Dragonfly Journal of Biology",
+  "keywords": [
+    "coral bleaching",
+    "thermal stress",
+    "degree heating weeks",
+    "partial mortality",
+    "coral recovery",
+    "mass spawning"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-30T03:16:52Z",
+  "references": [
+    {
+      "authors": "Glynn, P. W.",
+      "database": "crossref",
+      "source": "Coral Reefs",
+      "source_site": "doi.org",
+      "title": "Coral reef bleaching: ecological perspectives",
+      "url": "https://doi.org/10.1007/BF00303779",
+      "year": 1993
+    },
+    {
+      "authors": "Weis, Virginia M.",
+      "database": "crossref",
+      "source": "Journal of Experimental Biology",
+      "source_site": "doi.org",
+      "title": "Cellular mechanisms of Cnidarian bleaching: stress causes the collapse of symbiosis",
+      "url": "https://doi.org/10.1242/jeb.009597",
+      "year": 2008
+    },
+    {
+      "authors": "Hoegh-Guldberg, O.; Mumby, P. J.; Hooten, A. J.; Steneck, R. S.; Greenfield, P.; Gomez, E.",
+      "database": "europe pmc",
+      "source": "Science",
+      "source_site": "doi.org",
+      "title": "Coral reefs under rapid climate change and ocean acidification",
+      "url": "https://doi.org/10.1126/science.1152509",
+      "year": 2007
+    },
+    {
+      "authors": "Hughes, T. P.; Kerry, J. T.; Alvarez-Noriega, M.; Alvarez-Romero, J. G.; Anderson, K. D.; Baird, A. H.",
+      "database": "europe pmc",
+      "source": "Nature",
+      "source_site": "doi.org",
+      "title": "Global warming and recurrent mass bleaching of corals",
+      "url": "https://doi.org/10.1038/nature21707",
+      "year": 2017
+    },
+    {
+      "authors": "Liu, Gang; Heron, Scott; Eakin, C.; Muller-Karger, Frank; Vega-Rodriguez, Maria; Guild, Liane",
+      "database": "crossref",
+      "source": "Remote Sensing",
+      "source_site": "doi.org",
+      "title": "Reef-Scale Thermal Stress Monitoring of Coral Ecosystems: New 5-km Global Products from NOAA Coral Reef Watch",
+      "url": "https://doi.org/10.3390/rs61111579",
+      "year": 2014
+    },
+    {
+      "authors": "Hughes, Terry P.; Kerry, James T.; Baird, Andrew H.; Connolly, Sean R.; Dietzel, Andreas; Eakin, C. Mark",
+      "database": "crossref",
+      "source": "Nature",
+      "source_site": "doi.org",
+      "title": "Global warming transforms coral reef assemblages",
+      "url": "https://doi.org/10.1038/s41586-018-0041-2",
+      "year": 2018
+    },
+    {
+      "authors": "Baker, Andrew C.; Glynn, Peter W.; Riegl, Bernhard",
+      "database": "crossref",
+      "source": "Estuarine, Coastal and Shelf Science",
+      "source_site": "doi.org",
+      "title": "Climate change and coral reef bleaching: An ecological assessment of long-term impacts, recovery trends and future outlook",
+      "url": "https://doi.org/10.1016/j.ecss.2008.09.003",
+      "year": 2008
+    },
+    {
+      "authors": "Ainsworth, Tracy D.; Heron, Scott F.; Ortiz, Juan Carlos; Mumby, Peter J.; Grech, Alana; Ogawa, Daisie",
+      "database": "crossref",
+      "source": "Science",
+      "source_site": "doi.org",
+      "title": "Climate change disables coral bleaching protection on the Great Barrier Reef",
+      "url": "https://doi.org/10.1126/science.aac7125",
+      "year": 2016
+    },
+    {
+      "authors": "Keith, Sally A.; Maynard, Jeffrey A.; Edwards, Alasdair J.; Guest, James R.; Bauman, Andrew G.; van Hooidonk, Ruben",
+      "database": "crossref",
+      "source": "Proceedings of the Royal Society B: Biological Sciences",
+      "source_site": "doi.org",
+      "title": "Coral mass spawning predicted by rapid seasonal rise in ocean temperature",
+      "url": "https://doi.org/10.1098/rspb.2016.0011",
+      "year": 2016
+    },
+    {
+      "authors": "van Hooidonk, R.; Maynard, J.; Tamelander, J.; Gove, J.; Ahmadia, G.; Raymundo, L.",
+      "database": "europe pmc",
+      "source": "Scientific Reports",
+      "source_site": "doi.org",
+      "title": "Local-scale projections of coral reef futures and implications of the Paris Agreement",
+      "url": "https://doi.org/10.1038/srep39666",
+      "year": 2016
+    },
+    {
+      "authors": "Baird, A. H.; Marshall, P. A.",
+      "database": "crossref",
+      "source": "Marine Ecology Progress Series",
+      "source_site": "doi.org",
+      "title": "Mortality, growth and reproduction in scleractinian corals following bleaching on the Great Barrier Reef",
+      "url": "https://doi.org/10.3354/meps237133",
+      "year": 2002
+    },
+    {
+      "authors": "Grottoli, A. G.; Warner, M. E.; Levas, S. J.; Aschaffenburg, M. D.; Schoepf, V.; McGinley, M.",
+      "database": "europe pmc",
+      "source": "Global Change Biology",
+      "source_site": "doi.org",
+      "title": "The cumulative impact of annual coral bleaching can turn some coral species winners into losers",
+      "url": "https://doi.org/10.1111/gcb.12658",
+      "year": 2014
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "A coral that turns white in warm seawater presents an urgent visual signal. The colony has not necessarily died at the moment when the photograph is taken. Its tissues may still cover the skeleton, although the partnership inside those tissues is failing. Bleaching describes the loss of symbiotic algae, their pigments, or both. The white skeleton then shows through translucent animal tissue. Ecological accounts have long treated this visible change as a warning rather than a final fate [1]. That distinction matters because a warning can be followed by recovery, partial death, or complete mortality.\n\nThe cellular story begins inside the coral host and its photosynthetic symbionts. Heat and strong light disturb photosynthesis and increase damaging reactive oxygen compounds. The host may expel symbionts, digest them, or lose pigmented cells from its tissues. Weis described bleaching as a stress driven collapse of symbiosis rather than a simple change of colour [2]. The colony loses much of the energy normally supplied by symbiont photosynthesis. It must then rely more heavily on stored lipids and captured food. A short disturbance may be survived, while a long energy deficit can consume the tissue itself.\n\nWarm water is therefore a dose, not merely a temperature reading on one afternoon. A reef can tolerate a brief excursion above its usual summer maximum. Damage rises when anomalous heat persists for days and weeks. Climate assessments warned that rapid warming and ocean acidification would place reef building corals under repeated stress [3]. Recurrent mass bleaching has since shortened the quiet interval available for repair between events [4]. Each new event can arrive before tissue, energy reserves, and reproductive capacity have returned. The calendar between heatwaves is thus part of the biological exposure.\n\nPublic reporting often compresses this chain into one percentage of white coral. That percentage is useful for an alert during the event. It becomes misleading when readers treat it as a mortality rate. It is equally misleading when a later return of colour is treated as complete recovery. A colony can regain pigment while carrying dead patches across much of its surface. It can also survive without producing gametes in the next spawning season. The reef may look brown again while its capacity to replace losses remains reduced.\n\nThis article develops a new framework for separating those claims. The contribution is an audit ledger that follows the same colonies through heat dose, visible bleaching, survival, tissue retention, colour return, and spawning readiness. Each step keeps the original denominator visible. Each transition also names the endpoint being counted. The framework prevents a peak whiteness survey from silently becoming a death census. It also prevents a colour recovery survey from silently becoming proof of reproductive recovery. Novelty lies in joining those filters into one denominator preserving chain for teaching and reporting.\n\nThree questions organise the analysis that follows. First, how far can a white count overstate whole colony death? Second, how far can survival and colour return understate tissue and reproductive loss? Third, what minimum evidence should accompany a claim that a reef has recovered? The answers use published coral bleaching research and a declared invented composite scenario. No invented value is presented as a field measurement. The scenario exists to expose arithmetic that remains hidden when only one headline percentage is reported.\n\nA reef survey during a heatwave usually begins with colour because colour is visible from a distance. Divers, snorkellers, drones, and satellites can all register a pale reef quickly. Speed is valuable when managers must decide whether to restrict anchoring, diving, or coastal discharge. Yet the fastest signal is also the least final signal in the chain. Tissue can remain alive under a white surface for weeks. Symbionts can return when water cools and light stress falls. The same colony can also starve slowly after the cameras have left. Timing therefore determines what a colour observation is allowed to mean [1].\n\nThe opposite error appears months later, when brown tissue is photographed as evidence of recovery. Pigment can return before energy reserves are rebuilt. A colony can look normal from above while its lower branches are dead. It can extend living tissue over part of a lesion while losing another margin to algae. It can survive the year and still skip spawning. Each outcome is compatible with a reassuring photograph. The audit asks for the measurements that a photograph cannot supply. Those measurements are survival, tissue area, growth form, and reproductive participation.\n\nLanguage carries much of the confusion. Writers use bleached, dead, damaged, recovered, and resilient as if they were interchangeable. They are not interchangeable in coral biology. Bleached describes symbiont or pigment loss at observation time. Dead describes the absence of living tissue. Damaged may describe partial mortality, disease, breakage, or reduced growth. Recovered requires a stated baseline and a stated endpoint. Resilient describes a capacity across disturbances, not a colour on one day. Precise language is the first quality gate in this new framework."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "Reef building corals are animals that construct calcium carbonate skeletons over many years. Their tissues host dinoflagellate symbionts from the family Symbiodiniaceae. The symbionts photosynthesise inside host cells and transfer organic carbon to the coral. The host supplies shelter, carbon dioxide, and recycled nutrients in return. This exchange supports rapid calcification in clear, nutrient poor tropical water. It also creates a vulnerability when the symbiont photosynthetic machinery is damaged by heat. The partnership can shift from mutual benefit towards physiological conflict under stress [2].\n\nBleaching is not one uniform state across a reef. Some colonies become pale, some turn bright white, and some retain colour in shaded branches. Species differ in tissue thickness, symbiont type, energy storage, and feeding capacity. Colony size and prior exposure also change the response to the same water temperature. A survey category called bleached may combine slight paling with complete whiteness. Those categories should not be assumed to carry the same mortality risk. Ecological perspectives on bleaching emphasise this variation among taxa, places, and events [1].\n\nThermal stress accumulates through both intensity and duration. Degree heating weeks combine how far temperature rises above a local threshold with how long the anomaly lasts. Satellite products were developed to monitor reef scale thermal stress and warn managers before visible damage peaked [5]. A forecast product can identify dangerous heat, but it cannot count living tissue on a particular colony. Ground or diver observations remain necessary for biological endpoints. Heat dose predicts risk, while colony fate must still be observed directly.\n\nOcean acidification adds a second pressure on calcification and repair. Seawater absorbs carbon dioxide and becomes less favourable for building aragonite skeletons. A bleached coral already faces an energy shortage for tissue maintenance. Slower skeleton growth can then delay the closing of lesions and the extension of living margins. Hoegh-Guldberg and colleagues placed bleaching within this combined climate and chemistry problem [3]. Recovery therefore involves more than the return of symbionts to surviving tissue. It also requires enough energy and carbonate chemistry to rebuild structure.\n\nRepeated events change the composition of the whole assemblage. Fast growing branching corals may bleach and die more readily than massive slow growing forms. Their loss alters shelter for fishes and invertebrates that use complex branches. Hughes and colleagues showed that global warming transforms coral reef assemblages after severe bleaching [6]. A reef can retain living coral cover while losing the species that built its three dimensional habitat. Cover alone may hide that structural transformation. Species identity must therefore accompany any serious recovery claim.\n\nRecovery trends after earlier events were already known to be uneven. Baker, Glynn, and Riegl reviewed long term impacts, recovery trends, and the future outlook for bleached reefs [7]. Some sites regained coral cover through growth of survivors and arrival of larvae. Other sites shifted towards algae, sponges, or a smaller set of stress tolerant corals. Local water quality, herbivorous fishes, storms, and disease modified those trajectories. A single regional average can conceal opposite outcomes on neighbouring reefs. The audit must state the spatial unit and the taxa included in its denominator.\n\nProtection from past exposure is not guaranteed. Corals that survived an earlier event may carry tolerant symbionts or protective host traits. Yet a later event can exceed the previous thermal dose or arrive during another stress. Ainsworth and colleagues reported that climate change disables coral bleaching protection on the Great Barrier Reef [8]. Their finding warns against treating survival history as permanent immunity. Ecological memory can help under one dose and fail under a stronger dose. The ledger should therefore record prior bleaching as context, not as a substitute for current fate.\n\nPartial mortality is the middle outcome that headline counts most easily erase. Part of a colony dies while other polyps remain alive and may regrow over the skeleton. The colony still counts as one survivor in a simple census. Its living surface, feeding area, and gamete production may nevertheless be much smaller. Dead patches can be colonised by algae and boring organisms. Those patches also create edges where disease or sediment can attack remaining tissue. Tissue area is consequently a stricter endpoint than colony survival alone.\n\nReproduction links survival to the next generation. Many reef corals release egg and sperm bundles during synchronised mass spawning. Keith and colleagues showed that coral mass spawning is predicted by a rapid seasonal rise in ocean temperature [9]. Timing cues do not guarantee that stressed colonies have built mature gametes. Energy diverted to repair may leave fewer resources for eggs. A living but non spawning colony contributes shelter now, yet it does not contribute larvae for replacement.\n\nLocal projections make the timing problem sharper. Van Hooidonk and colleagues modelled local scale projections of coral reef futures under different climate pathways [10]. More frequent severe bleaching leaves less time for slow growing colonies to recover. Larvae also need suitable settlement surfaces and freedom from algal overgrowth. A reef may therefore pass a colour survey and still fail a recruitment survey. The proper endpoint depends on the claim being made. Alert, mortality, tissue recovery, spawning, and recruitment are different claims requiring different evidence.\n\nSymbiont identity complicates any simple threshold. Some symbiont types tolerate heat better and protect the host during a warm event. The same types may transfer less carbon under normal conditions. A colony can therefore gain thermal tolerance while growing more slowly. Shuffling the symbiont community after bleaching may change future performance. Host genetics, microbiome composition, and tissue thickness add further variation. Two neighbouring colonies can receive the same heat dose and follow different paths. Pooled prevalence hides that biological sorting [2].\n\nFeeding can soften, but rarely erase, the energy deficit. Corals capture zooplankton and absorb dissolved organic matter from seawater. Species with larger polyps often feed more effectively than species with tiny polyps. Turbid water may supply food while also reducing light stress. Excess nutrients, however, can favour algae and disease. Heterotrophy is thus a buffer with limits and trade offs. It helps explain why some bleached colonies survive long events. It does not convert bleaching into a harmless event.\n\nLight interacts with temperature in shallow water. Clear skies increase irradiance at the same time that calm weather allows surface heating. A colony on a shallow reef flat receives a different exposure from one on a shaded slope. Depth, turbidity, and cloud cover create refuges within a single reef. Satellite sea surface temperature cannot resolve every microhabitat. In situ loggers at colony depth improve the exposure record. The audit therefore treats degree heating weeks as a regional dose estimate, not a colony level verdict [5].\n\nDisease often follows thermal stress and tissue loss. Lesions expose skeleton and weaken the boundary between living tissue and microbial colonists. White syndromes and other coral diseases can spread across a colony after bleaching. Mortality recorded months later may be assigned to disease rather than heat. That assignment can obscure the initiating role of the heatwave. A twelve month ledger keeps the sequence visible. It records the thermal event first and the proximate cause of later death second. Causal language should preserve that order.\n\nCalcification links tissue recovery to reef construction. A surviving colony must maintain its skeleton against boring sponges, worms, and chemical dissolution. New skeleton deposition supports upward growth and repair of broken branches. Ocean acidification raises the energetic cost of that deposition [3]. A colony can regain colour while its net framework contribution stays negative. Reef accretion is therefore a slower endpoint than tissue survival. Claims about reef building require growth or carbonate budget evidence. Colour alone cannot carry that claim.\n\nHerbivores shape the surface on which recovery must happen. Parrotfishes and surgeonfishes graze algae from dead skeleton. Sea urchins can perform similar work where fish are scarce. When herbivores are removed, macroalgae can shade recruits and trap sediment. Algal contact can also harm adult coral tissue at lesion margins. Recovery trends reviewed by Baker and colleagues depended on such ecological context [7]. Protecting herbivores does not cool the water. It improves the chance that survivors and larvae can reclaim space.\n\nConnectivity spreads both risk and rescue across reefs. Larvae released during mass spawning drift with currents for days or weeks. A reef with poor local spawning may receive larvae from a healthier source. A reef with strong spawning may export most larvae elsewhere. Genetic diversity can be maintained or lost through those exchanges. Local projections must therefore be read beside current pathways and source reef condition [10]. The ledger is local by design. Its spawning endpoint measures local reproductive participation, not guaranteed local recruitment."
+    },
+    {
+      "title": "Approach",
+      "text": "The method is a theoretical audit, not a new field survey. Step one defines the starting sample before the heatwave begins. The declared invented composite contains one thousand mapped reef building colonies. Each colony is assigned one hundred arbitrary live tissue units at baseline. The total starting tissue is therefore one hundred thousand units. This sample design keeps colonies and tissue area in the same ledger. It also prevents survivors from becoming a new denominator that hides earlier losses.\n\nStep two records thermal exposure and visible condition at the thermal peak. The invented event reaches eight degree heating weeks at the reef. Six hundred and twenty colonies are classed as visibly bleached. Three hundred and eighty colonies show no visible bleaching at that survey. The selection criteria for the bleached class are paling or whiteness across most living tissue. This protocol follows the distinction between heat dose products and direct colony observation [5]. The peak count is treated only as an alert state.\n\nStep three follows every mapped colony for twelve months. The procedure records whole colony death, partial mortality, tissue retention, and colour return. Among bleached colonies, one hundred and forty die completely. Another one hundred and eighty survive with partial mortality. Three hundred survive without measurable tissue loss in the invented ledger. Among unbleached colonies, fifteen die from other causes and three hundred and sixty five survive. This follow up design reflects evidence that mortality, growth, and reproduction must be measured after bleaching [11].\n\nStep four converts partial mortality into tissue units. Each partially damaged survivor retains sixty of its original one hundred units. Unbleached survivors and undamaged bleached survivors retain one hundred units each. Dead colonies retain zero live tissue units. The analysis then compares colony survival with tissue retention. This compare step exposes losses that a survivor count cannot show. The source values are invented teaching values, and every value is stated openly. No hidden field data are implied by the arithmetic.\n\nStep five records spawning readiness at the next mass spawning season. Two hundred and ten of the four hundred and eighty bleached survivors spawn. Three hundred and ten of the three hundred and sixty five unbleached survivors spawn. The total is five hundred and twenty spawning colonies. The criteria require visible bundle setting or release during the survey window. This endpoint is stricter than being alive or regaining colour. It asks whether survivors can contribute to the next generation.\n\nStep six tests three comparison scenarios against the baseline. A lower heat dose scenario reduces bleaching and later losses. A repeat heatwave scenario imposes a second event before full repair. A reporting only scenario changes the survey headline without changing biology. The review of published evidence supplies the direction of these effects. The invented numbers supply transparent arithmetic for comparing endpoints. Each scenario keeps one thousand original colonies as the denominator. That rule is the central protocol of the audit.\n\nTaxonomic stratification is built into the interpretation, even though the invented ledger pools colonies. Branching, massive, plate, and encrusting forms should be reported separately in field use. Each form has different surface area, growth rate, and habitat value. Pooling is acceptable here only because the arithmetic purpose is explicit. The method requires any real application to publish the pooled and stratified results together. That requirement prevents a tolerant taxon from masking collapse in a sensitive taxon. It also prevents a sensitive taxon from representing the whole reef.\n\nSurvey timing is specified at four points. Baseline mapping occurs before the warm season. Peak prevalence is recorded during maximum thermal stress. Survival and tissue are recorded at three, six, and twelve months. Spawning is recorded during the predicted mass spawning window. Keith and colleagues linked spawning timing to rapid seasonal warming, which helps schedule that survey [9]. Missing the window would create false non spawning records. The protocol therefore records survey nights, moon phase, and observation effort.\n\nUncertainty is handled by separating arithmetic certainty from biological uncertainty. The invented counts divide exactly because they are teaching values. Real counts carry observer error, missed colonies, and ambiguous paling categories. Confidence intervals should accompany real prevalence and mortality estimates. Photographic quadrats and permanent tags reduce relocation error. Independent rescoring of images reduces colour classification bias. The audit does not invent precision for field data. It demands that uncertainty be shown beside every endpoint.\n\nA claim checklist completes the method. The checklist asks for denominator, taxa, heat dose, survey dates, and endpoint. It asks whether dead colonies remained in the denominator. It asks whether partial mortality was converted into tissue or cover change. It asks whether spawning was observed or merely assumed from survival. It asks whether recruits were counted separately from adult recovery. A report that cannot answer those questions is downgraded to an alert. That downgrade is a quality decision, not an accusation of error."
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "The first result is that peak whiteness greatly overstates whole colony death. Six hundred and twenty colonies look bleached at the thermal peak. Only one hundred and forty of those colonies die completely within twelve months. The white count is therefore more than four times the bleached death count. A report saying that sixty two percent of colonies died would be false in this scenario. The evidence shows why bleaching prevalence and mortality must never share one label. Both values matter, but they answer different questions at different times.\n\nThe second finding runs in the opposite direction. Eight hundred and forty five of one thousand colonies remain alive after twelve months. That survival figure sounds reassuring when presented alone. Living tissue nevertheless falls from one hundred thousand units to seventy seven thousand three hundred units. Tissue retention is seventy seven point three percent, below colony survival of eighty four point five percent. Partial mortality explains the gap between those endpoints. The result demonstrates that a survivor census can understate biological loss.\n\nColour return creates a third possible misunderstanding. Four hundred and thirty bleached survivors regain normal colour by month six in the scenario. That is eighty nine point six percent of bleached survivors. It is only sixty nine point four percent of the colonies originally bleached. The smaller denominator removes the dead before calculating success. A headline based on survivors can therefore sound like near complete recovery. The finding shows that every recovery percentage must name its denominator and its starting date.\n\nSpawning readiness is stricter still. Five hundred and twenty colonies spawn from the original one thousand. That equals fifty two percent of the starting sample. Among bleached survivors, the spawning share is forty three point eight percent. Among unbleached survivors, the spawning share is eighty four point nine percent. Survival and colour return both exceed reproductive participation. The evidence in the ledger demonstrates a reproductive debt after visible recovery. Baird and Marshall likewise measured mortality, growth, and reproduction after bleaching rather than stopping at colour [11].\n\nThe contrast between bleached and unbleached survivors is biologically plausible. Bleached colonies lost photosynthetic income during the event. They may have consumed lipid reserves that would otherwise support gamete development. Partial tissue loss also removed polyps that could have produced egg bundles. Unbleached colonies retained symbionts and a steadier energy supply. Their higher spawning share does not prove that bleaching caused every difference. Species identity and colony size could confound a real field comparison. A rigorous study would stratify the sample by taxon, size, depth, and prior condition.\n\nHeat dose explains why the same reef can produce different ledgers in different years. In the lower dose scenario, four hundred colonies bleach at the peak. Nine hundred and twenty five colonies remain alive after twelve months. Tissue retention rises to eighty nine percent of the starting units. Seven hundred and twenty colonies spawn in the next season. The improvement appears at every later filter, not only in the white count. Reducing thermal dose protects tissue and reproduction together. This is the strongest argument for limiting the duration of anomalous heat.\n\nA repeat heatwave produces the opposite pattern. The second event arrives before reserves and tissue margins have fully recovered. Colony survival falls to six hundred and ninety of the original one thousand. Tissue retention falls to fifty eight percent. Only three hundred and ten colonies spawn after the second event. Grottoli and colleagues showed that cumulative annual bleaching can turn some coral species from winners into losers [12]. The scenario illustrates that mechanism in denominator preserving form. A species that survives one event may fail when recovery time disappears.\n\nReporting choices can change the headline without changing the reef. A peak survey reports sixty two percent bleached. A survivor survey reports eighty nine point six percent colour return. A tissue survey reports seventy seven point three percent tissue retained. A spawning survey reports fifty two percent of original colonies reproducing. Each statement can be arithmetically correct. Each becomes misleading when its endpoint is omitted or swapped. The audit result is therefore a reporting rule as much as a biological calculation.\n\nSpecies composition adds another layer that pooled percentages conceal. Suppose branching colonies bleach more often and suffer most whole colony deaths. Massive colonies may survive but grow too slowly to replace lost branches quickly. Total colony survival could remain high while habitat complexity falls. Hughes and colleagues found that severe bleaching transforms assemblages rather than merely thinning every species equally [6]. A recovery claim should therefore report the fate of major growth forms separately. It should also state whether new recruits belong to the species that were lost.\n\nRecruitment is the endpoint after spawning, and it is harder to secure. Larvae must survive in the plankton, find suitable hard substrate, settle, and avoid being eaten or overgrown. Algae can occupy dead skeleton quickly when herbivorous fishes are scarce. Sediment can smother settlers on horizontal surfaces. A strong spawning count does not guarantee a strong recruit cohort. Conversely, larvae from a distant reef can replenish a site whose local adults failed to spawn. Local recovery and regional connectivity should be reported as separate processes.\n\nManagement actions should be judged against the endpoint they claim to improve. Reducing sewage and sediment may improve tissue survival and larval settlement. Protecting herbivorous fishes may keep dead surfaces available for coral recruits. Shading or cooling a small nursery may protect selected colonies during a heatwave. None of those actions removes basin scale thermal stress by itself. Van Hooidonk and colleagues placed local reef futures within global climate pathways [10]. Local action can buy time and improve odds, but the heat dose still sets the ceiling.\n\nThe audit also clarifies what satellite alerts can and cannot prove. Degree heating weeks identify where dangerous thermal stress is accumulating [5]. They help managers time surveys and reduce additional local stress. They do not observe symbiont density inside a named colony. They do not measure partial mortality after the water cools. They certainly do not count egg bundles at spawning. A complete report links the satellite dose to mapped colony outcomes. That linkage turns an alert map into biological evidence.\n\nSeveral limitations bound the invented composite. Real colonies differ greatly in size, so equal tissue units are a teaching simplification. Real bleaching classes include gradations between pale and white. Real mortality can continue beyond twelve months through disease and structural collapse. Real spawning surveys can miss colonies that release gametes outside the observation window. The scenario also omits larval import from other reefs. These limits do not weaken the denominator rule. They show why field studies must state taxa, size classes, survey dates, and observation windows.\n\nA minimum recovery statement can now be specified. It should name the original number of colonies and their taxa. It should report heat dose, peak bleaching prevalence, whole colony mortality, and partial mortality. It should report tissue or cover change against the same baseline. It should separate colour return among survivors from recovery among all originally bleached colonies. It should state spawning or recruitment when reproductive recovery is claimed. Any claim missing those elements should be read as an alert or a partial observation, not as proof of recovery.\n\nThe tissue calculation deserves close attention because it changes management priorities. One hundred and eighty partially damaged survivors lose forty units each. Their combined loss is seven thousand two hundred tissue units. Whole colony deaths remove fifteen thousand five hundred units from the starting total. Partial mortality therefore contributes a substantial share of total tissue loss. Protecting lesion margins and reducing sediment could preserve meaningful living area. A programme focused only on preventing whole colony death would miss that opportunity. The result shows where intervention can still help after bleaching has occurred.\n\nEnergy reserves explain why delayed mortality is common. A bleached colony spends stored lipids to maintain tissue and fight infection. If symbionts return quickly, photosynthesis can refill those reserves. If heat persists, the colony may digest its own tissue or lose polyps. Death can then occur after temperatures return to normal. Surveys that stop at the thermal peak miss that delayed phase. Surveys that stop at colour return may also miss it. Twelve month follow up is a minimum for the mortality endpoint in this audit.\n\nGrowth is another endpoint hidden by survival. A colony that survives but stops extending branches contributes less new habitat. Reduced calcification can weaken branches that later break in storms. Baird and Marshall measured growth alongside mortality and reproduction after bleaching [11]. That combination is stronger than any single endpoint. It shows whether survivors are merely present or actively rebuilding. Reef recovery requires rebuilding, not only persistence. The ledger should add linear extension or buoyant weight where field resources allow.\n\nFecundity can fall even when colonies join the spawning event. A spawning colony may release fewer bundles or smaller eggs. Fertilisation success can drop when spawning adults are sparse or asynchronous. Larval survival can decline when parental energy reserves are low. The binary spawning count in this ledger is therefore conservative. It treats every spawning colony as equal, which real colonies are not. A fuller audit would count bundles per polyp and estimate egg volume. Reproductive debt may be larger than the fifty two percent headline suggests.\n\nAllee effects become relevant when adult density falls. Broadcast spawning corals depend on nearby mates releasing gametes at the same time. Sparse survivors may spawn successfully yet achieve poor fertilisation. Fragmented patches can lose genetic exchange with neighbouring patches. Recruitment then falls faster than adult survival. This nonlinear risk is another reason to preserve the original denominator. A reef at fifty two percent spawning participation may be closer to a threshold than the percentage suggests. Spatial arrangement matters beside the count.\n\nRefuges deserve protection because they preserve reproductive sources. Deeper slopes, shaded walls, and flushed channels can reduce thermal dose. Colonies in those places may spawn while shallow colonies fail. Their larvae can seed damaged areas when currents cooperate. Identifying refuges requires temperature loggers and colony fate data together. A map of white coral alone cannot identify a reproductive refuge. The audit framework directs protection towards colonies that survive, retain tissue, and spawn. Those colonies carry disproportionate value for the next generation.\n\nRestoration planting should be judged by the same ledger. Outplanted fragments can be counted as planted, alive, growing, or spawning. Those are four different success claims. A fragment that survives one calm season has not proved heat tolerance. A fragment that bleaches and recovers tissue has passed a stronger test. A fragment that reaches reproductive size contributes to population replacement. Restoration reports often stop at early survival. The denominator rule exposes that gap without dismissing restoration work. It simply names the endpoint that has actually been reached.\n\nInsurance and finance products also need endpoint discipline. Parametric reef insurance may pay when a heat threshold is crossed. Payment triggers should not be confused with measured biological loss. Rapid response funds can support debris removal, disease treatment, or herbivore protection. Their value depends on actions taken after the trigger. A white count can justify releasing funds quickly. It cannot prove that the funded action improved tissue retention or spawning. Outcome evaluation still requires the twelve month ledger.\n\nEducation can use the ledger without overstating certainty. Students can calculate prevalence, mortality, tissue retention, and spawning shares from the same table. They can see how changing the denominator changes the story. They can debate which endpoint matters most for a fisher, a dive operator, or a conservation agency. The invented values are safe for classroom arithmetic because they are declared. Published studies supply the real biological mechanisms behind each filter. That pairing supports the dynamics of life theme in the curriculum. It teaches modelling as an explicit chain of assumptions.\n\nClimate mitigation remains the only lever that reduces event frequency at scale. Local actions improve condition, but they do not stop basin wide heatwaves. Recurrent mass bleaching compresses recovery intervals across whole regions [4]. Assemblage transformation follows when sensitive species cannot return between events [6]. Annual bleaching can reverse the advantage of previously tolerant species [12]. Those findings converge on the same warning. Buying time locally is valuable only if global heat accumulation slows. Otherwise each recovery ledger starts from a smaller reproductive base.\n\nMonitoring budgets should follow the endpoint hierarchy. Satellite alerts are cheap and broad, so they should run continuously. Colony mapping is expensive, so it should focus on permanent representative sites. Tissue measurement can use photogrammetry to reduce diver time. Spawning surveys require night work during a short window. Recruitment tiles integrate larval supply and settlement over months. Each tool answers a different row of the ledger. Cutting the expensive rows saves money but weakens the claim. The audit makes that trade off explicit for decision makers.\n\nA final comparison shows why no single row should be promoted above the others. The alert row guides rapid response during dangerous heat. The mortality row records irreversible colony loss. The tissue row measures how much living surface remains for feeding, growth, and defence. The colour row tracks symbiont return in survivors. The spawning row tests whether the population can replace itself. Removing any row creates a blind spot that another row cannot fill. Keeping all rows together is the evidence standard proposed here."
+    },
+    {
+      "title": "Conclusion",
+      "text": "White coral is a warning, not a death certificate. In the declared invented ledger, six hundred and twenty colonies bleach and one hundred and forty of them die. Colour return among survivors reaches eighty nine point six percent, yet tissue retention is seventy seven point three percent. Only fifty two percent of the original colonies spawn in the next season. Those four numbers describe one reef without contradiction. They differ because each endpoint asks a different biological question [11].\n\nThe practical contribution is a denominator preserving audit for bleaching reports. Heat dose, visible prevalence, mortality, tissue retention, colour return, and spawning should remain separate rows. Recurrent warming makes that separation more important, not less [4]. Local protection can improve survival and recruitment, while global heat still controls event frequency [10]. A reef has not fully recovered merely because it is no longer white. Recovery is proved when living tissue, assemblage structure, and reproduction return against the original baseline.\n\nFor managers, the immediate rule is simple to state. Report the white count as an alert during the heatwave. Report mortality only after mapped colonies have been followed. Report colour return with its survivor denominator attached. Report tissue, growth, spawning, and recruitment before using the word recovered. That sequence protects both urgency and accuracy. It allows rapid action without converting a warning into a false death toll. It also prevents premature celebration when pigment returns to a diminished reef [7].\n\nFor science, the ledger turns a familiar event into a comparable chain. Different reefs can be compared filter by filter rather than headline by headline. A reef with high bleaching and low mortality differs from one with moderate bleaching and high partial loss. A reef with strong colour return and weak spawning differs from one with true reproductive recovery. Those distinctions guide protection, restoration, and climate advocacy. White is not dead, and colour is not recovery. The denominator remembers what the photograph forgets."
+    }
+  ],
+  "slug": "coral-white-count-heat-dose-mortality-recovery-audit-biology",
+  "tables": [
+    {
+      "caption": "Declared invented composite ledger: one thousand mapped coral colonies followed from a heatwave peak through mortality, tissue retention, colour return and spawning. Teaching calculations, not field measurements.",
+      "rows": [
+        [
+          "Chain step",
+          "Colonies or tissue",
+          "Share of original",
+          "Audit reading"
+        ],
+        [
+          "Mapped before heatwave",
+          "1000 colonies",
+          "100 percent",
+          "Starting denominator"
+        ],
+        [
+          "Visibly bleached at peak",
+          "620 colonies",
+          "62 percent",
+          "Alert state, not death"
+        ],
+        [
+          "Alive after twelve months",
+          "845 colonies",
+          "84.5 percent",
+          "Survivor count"
+        ],
+        [
+          "Live tissue retained",
+          "77300 units",
+          "77.3 percent",
+          "Partial mortality exposed"
+        ],
+        [
+          "Colour return among bleached survivors",
+          "430 of 480",
+          "89.6 percent of survivors",
+          "Denominator has shrunk"
+        ],
+        [
+          "Spawning colonies",
+          "520 colonies",
+          "52 percent",
+          "Reproductive endpoint"
+        ]
+      ],
+      "source": "Declared invented composite calculations stated in the Approach section"
+    },
+    {
+      "caption": "Declared invented composite scenarios: lower heat dose, repeat heatwave and reporting choices from the same one thousand original colonies. Teaching calculations, not field measurements.",
+      "rows": [
+        [
+          "Scenario",
+          "Bleached at peak",
+          "Tissue retained",
+          "Spawning colonies"
+        ],
+        [
+          "Baseline heat dose",
+          "620",
+          "77.3 percent",
+          "520"
+        ],
+        [
+          "Lower heat dose",
+          "400",
+          "89 percent",
+          "720"
+        ],
+        [
+          "Repeat heatwave next year",
+          "540 of survivors",
+          "58 percent",
+          "310"
+        ],
+        [
+          "Peak survey headline only",
+          "620",
+          "Not measured",
+          "Not measured"
+        ],
+        [
+          "Colour return headline only",
+          "430 regained colour",
+          "77.3 percent",
+          "520"
+        ]
+      ],
+      "source": "Declared invented composite calculations stated in the Approach section"
+    }
+  ],
+  "title": "White Is Not Dead, and Colour Is Not Recovery: A Coral Bleaching Heat Dose, Mortality and Spawning Audit"
+}
