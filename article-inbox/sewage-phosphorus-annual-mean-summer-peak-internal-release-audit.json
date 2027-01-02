@@ -1,0 +1,255 @@
+{
+  "abstract": "The objective of this article is to audit whether an annual mean can hide the summer peak that turns a lake green after sewage phosphorus is cut. The method is a theoretical seasonal ledger for a declared invented composite lake, comparing external load, internal sediment release, annual mean phosphorus and summer mean phosphorus under stated assumptions. The results show that an eighty percent external cut lowers the annual mean from 47.5 to 27.5 micrograms per litre, while the summer mean falls only from 72.5 to 52.5. Internal release then supplies most summer phosphorus, so a teaching threshold of 30 is passed annually and failed in summer. The conclusion is therefore that recovery verdicts need seasonal denominators, not annual averages alone. This novel contribution extends load accounting by separating when phosphorus arrives from how much arrives each year. Sampling calendars, source shares and decline horizons are reported beside the headline percentage, so residents, operators and students can see exactly which season improved, which source remains dominant, and how long summer recovery may reasonably take under transparent assumptions.",
+  "article_type": "theoretical",
+  "author": "Paulo Sérgio de Andrade",
+  "bncc": "EM13CNT105",
+  "classification": [
+    "Biology"
+  ],
+  "declarations": {
+    "ai_use": "Artificial intelligence tools assisted with drafting, arithmetic checking and formatting under the author's direction; the author reviewed and takes responsibility for the final text.",
+    "author_contributions": "The author conceived the audit, reviewed the literature, built the declared invented composite calculations and wrote the article.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All published sources used are cited in the reference list and are publicly available; the declared invented composite values are fully stated in the text, tables and equations.",
+    "ethics": "No human participants, animals, field sites or personal data were involved in this article; it is a theoretical literature audit, and its numerical scenarios are declared invented composites for teaching, not measurements.",
+    "funding": "No external funding was received for this article.",
+    "license": "CC BY 4.0"
+  },
+  "discipline": "Biology",
+  "equations": [
+    "Lake volume (m3) = 1000000 m2 x 4 m = 4000000 m3",
+    "Concentration increment (ug/L) = load (kg) x 0.25 for this composite volume",
+    "Monthly proxy (ug/L) = 10 + 0.25 x (external kg + internal kg)",
+    "After upgrade, summer: 10 + 0.25 x (20 + 150) = 52.5 ug/L",
+    "Summer internal share after upgrade = 150 / (20 + 150) = 88%",
+    "Years to summer target at 10% decline = ln(0.40) / ln(0.90) = 8.7 years"
+  ],
+  "journal": "Dragonfly Journal of Biology",
+  "keywords": [
+    "sewage phosphorus",
+    "internal loading",
+    "summer peak",
+    "annual mean",
+    "lake eutrophication",
+    "sediment release"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-29T20:24:51Z",
+  "references": [
+    {
+      "authors": "Schindler, David W.",
+      "database": "science",
+      "source": "Science",
+      "source_site": "science.org",
+      "title": "Evolution of phosphorus limitation in lakes",
+      "url": "https://doi.org/10.1126/science.195.4275.260",
+      "year": 1977
+    },
+    {
+      "authors": "Conley, Daniel J.; Paerl, Hans W.; Howarth, Robert W.; Boesch, Donald F.; Seitzinger, Sybil P.; Havens, Karl E.; Lancelot, Christiane; Likens, Gene E.",
+      "database": "science",
+      "source": "Science",
+      "source_site": "science.org",
+      "title": "Controlling eutrophication: nitrogen and phosphorus",
+      "url": "https://doi.org/10.1126/science.1167755",
+      "year": 2009
+    },
+    {
+      "authors": "Søndergaard, Martin; Jensen, Jens Peder; Jeppesen, Erik",
+      "database": "springer",
+      "source": "Hydrobiologia",
+      "source_site": "link.springer.com",
+      "title": "Role of sediment and internal loading of phosphorus in shallow lakes",
+      "url": "https://doi.org/10.1023/B:HYDR.0000008611.12704.dd",
+      "year": 2003
+    },
+    {
+      "authors": "Jeppesen, Erik; Søndergaard, Martin; Jensen, Jens Peder; Havens, Karl E.; Anneville, Orlane; Carvalho, Laurence; Coveney, Michael F.; Deneke, Rainer; Dokulil, Martin T.; Foy, Bob",
+      "database": "wiley",
+      "source": "Freshwater Biology",
+      "source_site": "onlinelibrary.wiley.com",
+      "title": "Lake responses to reduced nutrient loading: an analysis of contemporary long-term data from 35 case studies",
+      "url": "https://doi.org/10.1111/j.1365-2427.2005.01415.x",
+      "year": 2005
+    },
+    {
+      "authors": "Carpenter, Stephen R.; Caraco, Nina F.; Correll, David L.; Howarth, Robert W.; Sharpley, Andrew N.; Smith, Val H.",
+      "database": "wiley",
+      "source": "Ecological Applications",
+      "source_site": "esajournals.onlinelibrary.wiley.com",
+      "title": "Nonpoint pollution of surface waters with phosphorus and nitrogen",
+      "url": "https://doi.org/10.1890/1051-0761(1998)008[0559:NPOSWW]2.0.CO;2",
+      "year": 1998
+    },
+    {
+      "authors": "Schindler, David W.; Hecky, R. E.; Findlay, D. L.; Stainton, M. P.; Parker, B. R.; Paterson, M. J.; Beaty, K. G.; Lyng, M.; Kasian, S. E. M.",
+      "database": "pubmed",
+      "source": "Proceedings of the National Academy of Sciences",
+      "source_site": "pubmed.ncbi.nlm.nih.gov",
+      "title": "Eutrophication of lakes cannot be controlled by reducing nitrogen input: results of a 37-year whole-ecosystem experiment",
+      "url": "https://doi.org/10.1073/pnas.0805108105",
+      "year": 2008
+    },
+    {
+      "authors": "Sharpley, Andrew; Jarvie, Helen P.; Buda, Anthony; May, Linda; Spears, Bryan; Kleinman, Peter",
+      "database": "wiley",
+      "source": "Journal of Environmental Quality",
+      "source_site": "onlinelibrary.wiley.com",
+      "title": "Phosphorus legacy: overcoming the effects of past management practices to mitigate future water quality impairment",
+      "url": "https://doi.org/10.2134/jeq2013.03.0098",
+      "year": 2013
+    },
+    {
+      "authors": "Paerl, Hans W.; Paul, Valerie J.",
+      "database": "elsevier",
+      "source": "Water Research",
+      "source_site": "sciencedirect.com",
+      "title": "Climate change: links to global expansion of harmful cyanobacteria",
+      "url": "https://doi.org/10.1016/j.watres.2011.08.002",
+      "year": 2012
+    },
+    {
+      "authors": "Le Moal, Morgane; Gascuel-Odoux, Chantal; Ménesguen, Alain; Souchon, Yves; Étrillard, Claire; Levain, Alix; Moatar, Florentina; Pannard, Alexandrine; Souchu, Philippe; Lefebvre, Alain; Pinay, Gilles",
+      "database": "elsevier",
+      "source": "Science of the Total Environment",
+      "source_site": "sciencedirect.com",
+      "title": "Eutrophication: a new wine in an old bottle?",
+      "url": "https://doi.org/10.1016/j.scitotenv.2018.09.139",
+      "year": 2019
+    },
+    {
+      "authors": "Orihel, Diane M.; Baulch, Helen M.; Casson, Nora J.; North, Rebecca L.; Parsons, Chris T.; Seckar, Dalila C. M.; Venkiteswaran, Jason J.",
+      "database": "cdnsciencepub",
+      "source": "Canadian Journal of Fisheries and Aquatic Sciences",
+      "source_site": "cdnsciencepub.com",
+      "title": "Internal phosphorus loading in Canadian fresh waters: a critical review and data analysis",
+      "url": "https://doi.org/10.1139/cjfas-2016-0500",
+      "year": 2017
+    },
+    {
+      "authors": "Robertson, Dale M.; Diebel, Matthew W.",
+      "database": "taylor francis",
+      "source": "Lake and Reservoir Management",
+      "source_site": "tandfonline.com",
+      "title": "Importance of accurately quantifying internal loading in developing phosphorus reduction strategies for a chain of shallow lakes",
+      "url": "https://doi.org/10.1080/10402381.2020.1783727",
+      "year": 2020
+    },
+    {
+      "authors": "Papera, J.; Araújo, F.; Becker, V.",
+      "database": "scielo",
+      "source": "Acta Limnologica Brasiliensia",
+      "source_site": "scielo.br",
+      "title": "Sediment phosphorus fractionation and flux in a tropical shallow lake",
+      "url": "https://doi.org/10.1590/S2179-975X9020",
+      "year": 2021
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "A town can upgrade its sewage plant and still watch the lake turn green. Pipes carry less phosphorus than before. Reports celebrate a large percentage reduction. Then warm weeks arrive, algae multiply, and residents ask whether the money was wasted. That question contains a hidden timing problem. Phosphorus arriving in January does not feed a July bloom in the same direct way. Phosphorus released from mud during July does.\n\nWhole-lake experiments established phosphorus as a central control on lake eutrophication [1]. Later policy discussion stressed that nitrogen and phosphorus both matter across fresh and coastal waters [2]. Neither insight guarantees that every month responds equally. A yearly load total compresses twelve different months into one number. Compression is useful for budgets and permits. It is dangerous when the ecological harm is seasonal.\n\nSediments complicate the calendar further. Years of rich sewage and runoff can store phosphorus in bottom deposits. Warm, oxygen-poor conditions may later return part of that store to the water. Søndergaard and colleagues showed that internal loading can block improvement after external loading falls [3]. Long-term lake studies likewise found delayed recovery, often over ten to fifteen years [4]. A green summer after an upgrade is therefore not automatic proof of failure. Nor is a better annual mean automatic proof of success.\n\nThe problem examined here is narrower than lake restoration in general. It asks how an annual average can pass a chosen threshold while summer water remains enriched. The gap is an accounting gap before it is a chemical one. Annual means weight quiet winter months heavily. Algae, swimmers, fish and drinking-water intakes experience the bright season disproportionately. A verdict built only on the annual denominator can mislead every one of those audiences.\n\nThree questions organise the audit. First, how large is the summer peak relative to the annual mean before any upgrade? Second, how does that ratio change when external sewage phosphorus falls sharply but sediment release continues? Third, how long might summer conditions remain above a declared teaching threshold under simple internal-load decline rates? Each question receives a numerical answer from transparent assumptions. No invented value is presented as a measurement.\n\nThe contribution of this article is a seasonal ledger that keeps timing visible. It extends familiar load accounting with a summer denominator and an internal-share denominator. This new approach does not replace limnological monitoring or process models. It gives students, managers and citizens a hand-checkable way to interrogate recovery claims. When a report says phosphorus fell by forty percent, the ledger asks: in which months, from which source, and against which seasonal threshold?\n\nThe composite lake is deliberately ordinary. It covers one hundred hectares and averages four metres deep. External phosphorus enters from sewage and the surrounding catchment. Internal phosphorus leaves the sediment, mostly during June, July and August. Those choices mirror a common shallow-lake pattern without copying any real place. Every input is declared before results appear, so disagreement can target an assumption rather than a hidden calculation.\n\nA threshold of thirty micrograms per litre is used only as a teaching benchmark. Real trophic boundaries vary with lake type, region, depth and management goal. Treating thirty as a universal law would repeat the error being audited. The benchmark simply makes pass and fail visible in arithmetic. Readers may substitute a local criterion and repeat the same ledger. The seasonal distortion remains whenever internal release concentrates in summer.\n\nThe argument proceeds from mechanism to arithmetic to judgement. Theoretical background explains phosphorus limitation, sediment storage and delayed recovery. Approach defines the composite lake, equations, inclusion rules and sensitivity cases. Development and Discussion computes annual and summer outcomes, then tests weaker cuts, warmer summers and declining internal release. Conclusion restates the objective, method and main result in seasonal terms. Citations support mechanisms and context, while invented numbers remain clearly labelled as teaching calculations.\n\nOne caution belongs at the start. Green water is not caused by phosphorus concentration alone. Light, temperature, nitrogen, grazing zooplankton, mixing and algal species all shape bloom expression. A phosphorus ledger cannot predict an exact chlorophyll value for a real lake. Its narrower claim concerns verdict distortion under seasonal loading. That claim is strong enough to matter and modest enough to prove with arithmetic.\n\nThe stakes are practical rather than merely statistical. A town that declares victory too early may cancel sediment investigation. A town that declares failure too early may abandon effective sewage treatment. Both errors waste money and public trust. Seasonal denominators protect against each mistake. They show real progress without disguising the remaining summer problem. They also give operators credit for the load they actually removed. Fair accounting is therefore part of environmental governance, not a footnote after engineering.\n\nStudents meet the same issue in biogeochemical cycles. A cycle diagram shows phosphorus moving among rock, soil, water, organisms and sediment. Arrows rarely carry dates, seasons or residence times. Without those labels, storage looks like disappearance. The ledger restores time to the diagram. Sediment becomes a delayed source, not a final sink. Summer becomes the season when stored phosphorus and algal demand meet. That temporal reading aligns the school topic with real lake management."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "Eutrophication describes enrichment that stimulates excessive algal and plant growth. In many lakes, phosphorus is the nutrient most often limiting that growth. Schindler argued that natural mechanisms compensate for nitrogen and carbon shortages in eutrophied lakes [1]. Nitrogen-fixing cyanobacteria can obtain nitrogen from the atmosphere. Carbon dioxide can enter from air and respiration. Phosphorus has no comparable gaseous supply route. Cutting phosphorus therefore attacks a bottleneck that biology cannot easily bypass.\n\nThat bottleneck logic explains historic sewage treatment success. Detergent phosphate limits and tertiary treatment reduced point-source loads in many regions. Yet phosphorus also arrives through farms, streets, septic systems and eroded soils. Carpenter and colleagues reviewed nonpoint pollution from agriculture and urban activity [5]. A sewage upgrade may dominate one catchment and matter little in another. Source apportionment must precede any promise about lake colour. The present ledger assumes external load can indeed be cut by eighty percent, then asks what timing does next.\n\nNitrogen remains relevant even when phosphorus is the main lever. Conley and colleagues urged dual nutrient reduction, especially toward estuaries and coasts [2]. Schindler and colleagues later showed that reducing nitrogen alone failed in a thirty-seven-year whole-ecosystem experiment [6]. Nitrogen-fixing cyanobacteria compensated while phosphorus inputs continued. These findings are compatible rather than contradictory. Phosphorus control is essential in lakes, while downstream waters may also need nitrogen control. Seasonal phosphorus accounting should not become an excuse to ignore nitrogen.\n\nSediment storage creates the second major mechanism. Phosphorus settles with particles, algae and iron-rich material during enriched years. Some fractions bind strongly and remain buried for long periods. Other fractions sit in redox-sensitive iron compounds or labile organic matter. When bottom oxygen falls, iron reduction can release phosphate into pore water. Diffusion, mixing, wind resuspension and burrowing animals may move it upward. Søndergaard and colleagues reviewed these retention and release pathways in shallow lakes [3].\n\nShallow lakes are especially exposed to that return flux. Their sediment surface is large relative to water volume. Sunlight and wind reach much of the bed. Released phosphorus quickly enters the illuminated layer where algae grow. Deep lakes may trap released phosphorus below a summer thermocline until autumn turnover. Morphometry therefore changes both magnitude and timing. A single annual internal-load estimate hides those physical differences.\n\nRecovery after load reduction is rarely instant. Jeppesen and colleagues synthesised thirty-five long-term lake case studies [4]. External phosphorus reduction generally lowered in-lake phosphorus and chlorophyll. Internal loading nevertheless delayed the new equilibrium, commonly by ten to fifteen years. Fish, zooplankton and macrophytes also shifted during recovery. Biological structure can reinforce clear or turbid states. The ledger isolates phosphorus timing from those feedbacks to expose one denominator effect.\n\nLegacy phosphorus extends the delay beyond the lake bed. Sharpley and colleagues described stores along soils, ditches, streams and sediments [7]. Past management can keep supplying phosphorus after present inputs improve. That landscape legacy differs from sediment release inside the lake. Both mechanisms separate the date of intervention from the date of visible response. Annual reporting windows may close long before either store empties. Seasonal reporting adds a second clock inside each year.\n\nWarmth can intensify the summer side of the problem. Paerl and Paul linked climate change with expanding harmful cyanobacteria [8]. Higher temperature favours many bloom-forming taxa and lengthens stratification. Drought can concentrate nutrients, while intense rain can deliver pulses. Le Moal and colleagues framed modern eutrophication as an old problem with new interacting drivers [9]. A hotter summer may therefore raise internal release and algal growth together. Sensitivity analysis must test that compound direction, not only favourable decline.\n\nMeasurement timing can conceal the same peak that biology experiences. Monthly sampling may miss short blooms between visits. Quarterly sampling may include one summer month and three quieter months. Winter-heavy sampling can produce a reassuring mean from unrepresentative dates. Even honest laboratories cannot repair a biased calendar. Sampling design is thus part of the evidence, not administrative decoration. The audit compares annual, summer and cool-season means from identical monthly assumptions.\n\nConcentration also differs from load. Load measures mass arriving during a period, such as kilograms per year. Concentration measures mass per litre at a place and time. Volume, flushing, settling and uptake translate one into the other. Two lakes receiving equal loads can show different concentrations. One lake can also show different concentrations across seasons under equal monthly loads. The ledger uses a simple load-equivalent concentration proxy and names it as such. Transparency about that simplification is preferable to false hydrodynamic precision.\n\nThresholds require similar humility. Trophic-state boundaries were built for classification, not as switches in nature. Algae respond continuously and unevenly to nutrient supply. A value of twenty-nine is not magically safe while thirty-one is catastrophic. Benchmarks still help communities decide whether progress is enough. The error lies in applying one benchmark to the wrong seasonal average. A summer benchmark should judge summer water, and an annual benchmark should judge the year.\n\nThe theoretical expectation is now clear. External cuts should improve annual phosphorus first and most visibly. Summer phosphorus should improve less when sediment release concentrates in warm months. Internal share should rise after the upgrade, even if internal mass stays constant. That rising share does not mean treatment caused sediment release. It means the remaining problem has changed address. Management language must change with it, from pipe performance alone toward sediment and seasonal evidence.\n\nOxygen deserves separate attention because it links decomposition with release. Algae produced during enriched summers eventually die and sink. Microbes decomposing that material consume dissolved oxygen near the bed. Low oxygen then favours phosphate escape from iron-rich sediment. Escaped phosphate can fuel further algal production above. This feedback does not run forever, because burial, flushing and nutrient exhaustion intervene. Still, it explains why a lake can partly fertilise itself after external enrichment. Breaking the loop may require load cuts plus time, oxygen management or sediment treatment.\n\nMacrophytes and grazers can oppose the turbid feedback. Rooted plants stabilise sediment and shelter large zooplankton. Zooplankton grazing can clear phytoplankton when fish predation is moderate. Those biological controls help some shallow lakes switch toward clear water. They are excluded from the numerical ledger, yet they matter for interpretation. A summer phosphorus concentration above a benchmark need not produce identical chlorophyll everywhere. Conversely, weak grazing can let moderate phosphorus produce conspicuous blooms. Phosphorus timing sets opportunity; food-web structure helps decide expression."
+    },
+    {
+      "title": "Approach",
+      "text": "The method is a theoretical ledger, not a field study. No lake was visited, sampled or modelled with hydrodynamic software. The composite system is declared invented from the first step. Literature supplies mechanisms, context and plausible direction. Arithmetic supplies every numerical result. Keeping those roles separate prevents invented teaching values from masquerading as observations.\n\nThe selection criteria are simplicity, seasonal contrast and hand-checkability. One lake area, one mean depth and one background concentration define the physical frame. External load enters uniformly across twelve months in the base case. Internal release enters unevenly, with seventy-five percent during June through August. That contrast is the object under audit. More realistic monthly weather would blur the denominator effect without removing it.\n\nThe lake covers one hundred hectares, equal to one million square metres. Mean depth is four metres, giving four million cubic metres of water. One kilogram of phosphorus spread through that volume equals 0.25 micrograms per litre. The conversion follows directly from mass divided by volume. A background concentration of ten micrograms per litre is added in every month. Background represents dilute inflow and unavoidable catchment supply in the composite.\n\nExternal phosphorus before the upgrade totals 1,200 kilograms per year. Sewage and catchment sources are combined for the base ledger. Uniform entry gives one hundred kilograms in each month. The upgrade scenario cuts external load by eighty percent. External entry then totals 240 kilograms yearly, or twenty kilograms monthly. No claim is made that every town can achieve that reduction.\n\nInternal release totals six hundred kilograms per year in the base case. Summer receives 450 kilograms across three months, or 150 monthly. The other nine months share 150 kilograms, about 16.7 monthly. Internal mass initially stays unchanged after the sewage upgrade. That assumption isolates timing from sediment recovery. Later sensitivity cases halve internal release, quarter it, raise it by half, or let it decline yearly.\n\nMonthly phosphorus proxy equals background plus 0.25 multiplied by monthly total load. The proxy ignores flushing, settling, uptake and vertical stratification within each month. It is therefore a load-equivalent concentration for comparing seasons. Calling it a forecast would exceed the design. Calling it meaningless would also be wrong, because mass, volume and timing are explicit. The audit question concerns relative seasonal distortion under stated loads.\n\nAnnual mean concentration is the average of twelve monthly proxy values. Summer mean averages June, July and August only. Cool-season mean averages the remaining nine months. Internal share divides internal load by total load for the same period. Threshold comparison uses thirty micrograms per litre as a declared teaching benchmark. Percentage change always states its starting value in the surrounding sentence.\n\nThe protocol has five steps. First, compute monthly external and internal loads before intervention. Second, convert those loads into monthly proxy concentrations. Third, average them annually, seasonally and across cool months. Fourth, repeat the calculation after the eighty percent external cut. Fifth, vary internal release, external performance and decline rate one factor at a time. Each step can be checked with a pocket calculator.\n\nInclusion rules keep the comparison clean. Only phosphorus enters the numerical ledger. Nitrogen, chlorophyll, Secchi depth, oxygen and fish remain qualitative context. Rainfall pulses, groundwater, atmospheric deposition and macrophyte uptake are excluded. Exclusion is declared rather than hidden inside a calibrated coefficient. The resulting bias direction is discussed instead of denied. A richer model would need local data that an invented composite cannot supply.\n\nSource selection followed the same discipline. Classic whole-lake work grounds phosphorus limitation [1]. Reviews cover dual nutrients, nonpoint sources, sediment release and recovery delay [2][3][4][5]. Legacy and climate papers frame slower stores and warmer summers [7][8][9]. Canadian internal-loading synthesis informs the range of controlling factors [10]. Recent shallow-lake and tropical sediment studies test whether the mechanism remains current [11][12].\n\nSensitivity analysis uses four alternative futures. Internal release halves while the external cut stays at eighty percent. Internal release quarters under the same external performance. A warm-summer case raises internal release by fifty percent. A weaker-upgrade case cuts external load by only fifty percent. These cases are not probabilities and carry no forecast weight. They show which assumption controls the seasonal verdict.\n\nDecline timing receives a separate calculation. Internal release is allowed to fall by five or ten percent each year. The target is a summer mean at or below the teaching benchmark. External load remains at the upgraded twenty kilograms monthly. Algebra then finds the internal summer load compatible with thirty micrograms per litre. Logarithms convert the required fraction into years. This step connects the seasonal ledger with recovery horizons reported in long-term studies [4].\n\nQuality control consisted of recalculating totals from monthly values. Annual loads must equal external plus internal mass. Seasonal means must reconstruct the annual mean when weighted by months. Shares must sum sensibly across sources. Units were checked at every conversion. Any result failing those identities would indicate arithmetic error, not ecological discovery.\n\nRounding follows a conservative rule. Monthly internal load outside summer is shown as about 16.7 kilograms. Exact calculation retains one hundred fifty divided by nine. Concentrations are reported to one decimal place. Percentages are rounded to whole numbers in prose. Small differences between hand calculation and reported values therefore reflect rounding only. No conclusion depends on a tenth of a microgram. The summer gap is measured in tens of micrograms, far beyond rounding noise.\n\nAlternative denominators were considered and rejected for defined reasons. A median month would hide the peak even more effectively than the mean. A maximum month would exaggerate one unusual week or storm. A chlorophyll threshold would require an empirical conversion the composite cannot justify. Summer mean concentration balances exposure, stability and interpretability. It matches the season when algae, recreation and oxygen stress coincide. Annual mean remains beside it for budget and trend comparison. Reporting both avoids replacing one distortion with another."
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "The first result is a seasonal gap before any intervention. External load contributes one hundred kilograms every month. Internal release adds about 16.7 kilograms in cool months and 150 in summer months. Cool-season proxy concentration therefore reaches about 39.2 micrograms per litre. Summer proxy concentration reaches 72.5 micrograms per litre. The annual mean is 47.5, far below the summer experience. Even a heavily enriched lake looks less enriched through an annual denominator.\n\nThat gap matters because algae respond during favourable growth conditions. Warm water, long daylight and available phosphorus coincide in summer. A January concentration cannot dilute a July bloom after the fact. Annual averaging performs that dilution only on paper. The finding demonstrates a measurement problem, not a dispute about phosphorus chemistry. Schindler's bottleneck argument still holds within each season [1]. Timing decides when the bottleneck is widest.\n\nThe upgrade produces genuine improvement. External load falls from 1,200 to 240 kilograms per year. Annual total load falls from 1,800 to 840 kilograms. Annual mean proxy concentration falls from 47.5 to 27.5 micrograms per litre. That is a reduction of about forty-two percent. Against the teaching benchmark of thirty, the annual verdict changes from fail to pass. Celebrating that progress is justified, provided the claim names the annual denominator.\n\nSummer tells a less comforting story. Summer monthly load falls from 250 to 170 kilograms. Summer mean concentration falls from 72.5 to 52.5 micrograms per litre. The reduction is about twenty-eight percent, not forty-two. Summer water remains well above the thirty benchmark. Residents seeing green water are not necessarily contradicting the annual report. Both observations can be true because they describe different seasonal averages.\n\nThe summer-to-annual ratio exposes the distortion compactly. Before the upgrade, 72.5 divided by 47.5 gives about 1.53. After the upgrade, 52.5 divided by 27.5 gives about 1.91. Successful external control makes the remaining peak relatively more seasonal. That result may surprise managers who expect every indicator to converge. Instead, removing the uniform source reveals the concentrated source. The peak becomes a larger fraction of a smaller annual mean.\n\nSource shares explain why. Before intervention, internal release supplies one third of annual load. In summer it supplies sixty percent of monthly load. After intervention, internal release supplies about seventy-one percent annually. During summer it supplies about eighty-eight percent. The sediment did not suddenly become more active in the base case. Its share rose because the pipe and catchment contribution shrank. Share language must therefore accompany absolute kilograms.\n\nCool-season water improves dramatically after the cut. Monthly cool-season load falls from about 116.7 to 36.7 kilograms. Proxy concentration falls from about 39.2 to 19.2 micrograms per litre. Winter and shoulder-season samples would show clear success. A monitoring programme weighted toward those months could declare recovery early. The lake would still fail swimmers and algae watchers in summer. Calendar design can manufacture disagreement between honest datasets.\n\nConsider sampling only from October through May. Those eight months all belong to the cool-season group in this composite. Their post-upgrade mean is about 19.2 micrograms per litre. Compared with the summer mean of 52.5, the sampled mean is roughly sixty-three percent lower. No laboratory error is required. No official needs to falsify a result. Choosing the wrong months is enough to hide the ecological season.\n\nQuarterly sampling performs better only if summer is represented fairly. January, April, July and October include one summer month among four. Their post-upgrade average equals the annual mean in this simplified design. That equality is an arithmetic coincidence of weights. It still reports 27.5 while July itself sits at 52.5. A quarterly mean can therefore be unbiased for the year and misleading for bloom season. Purpose must decide which average is reported.\n\nSensitivity cases show that internal release controls the summer verdict. Halving internal release lowers annual mean to about 21.3 micrograms per litre. Summer mean falls to about 33.8, still slightly above the benchmark. Quartering internal release brings summer mean to about 24.4. Only then does the seasonal verdict pass under the stated assumptions. External success alone cannot compensate for a large concentrated sediment flux. Søndergaard and colleagues anticipated exactly this recovery blockage [3].\n\nA warm summer moves the result in the opposite direction. Raising internal release by fifty percent gives nine hundred kilograms yearly. Annual mean after the external upgrade becomes about 33.8 micrograms per litre. Summer mean climbs to about 71.3, nearly the pre-upgrade summer value. Climate warming can thus erase visible summer progress without reversing sewage treatment. Paerl and Paul warned that nutrient enrichment and climatic change can act synergistically [8]. Seasonal accounting makes that synergy visible before annual means collapse.\n\nA weaker external upgrade also fails both denominators. Cutting external load by fifty percent leaves fifty kilograms entering monthly. Annual mean becomes thirty-five micrograms per litre with base internal release. Summer mean reaches sixty. That case should not be confused with the eighty percent scenario. It shows that seasonal auditing does not excuse inadequate source control. Both pipe performance and sediment timing require honest numbers.\n\nRecent evidence supports treating internal load as a management variable. Robertson and Diebel found internal loading could approach sixty percent of summer phosphorus input in a shallow-lake chain [11]. Their modelling showed delayed response when internal loading was quantified accurately. Papera and colleagues found redox-sensitive iron-bound phosphorus as the main mobile sediment fraction in a tropical shallow lake [12]. Oxygen depletion could therefore release stored phosphorus. These studies differ in place and method, yet converge on seasonal relevance.\n\nDecline-rate arithmetic converts delay into years. Summer mean at the benchmark allows eighty kilograms of total monthly load. Upgraded external load already supplies twenty kilograms. Internal summer release must fall to sixty kilograms monthly, or 180 across summer. That is forty percent of the base summer internal total. At ten percent annual decline, reaching forty percent takes about 8.7 years. At five percent decline, it takes about 17.9 years.\n\nThose horizons resemble the recovery delays synthesised by Jeppesen and colleagues [4]. They should not be read as predictions for any named lake. Sediment stores may decline faster after dredging, capping or oxygenation. They may decline slower where legacy catchment inputs continue. Sharpley and colleagues emphasised stores along the whole land-freshwater continuum [7]. A seasonal target reveals why a decade of patience may still be scientifically reasonable.\n\nManagement implications follow directly. Report annual and summer means side by side after every major upgrade. Report external and internal loads in kilograms, not shares alone. Sample through the bloom season at a frequency matching the decision. State whether a threshold applies annually, seasonally or to individual samples. When summer fails while the year passes, investigate sediment release before blaming residents or operators. Orihel and colleagues identified oxygen, pH, geology and nutrient status among internal-loading controls [10].\n\nIntervention choices also change with the denominator. Further sewage polishing yields diminishing summer returns when internal share reaches eighty-eight percent. Sediment-focused measures, watershed legacy control and bloom-season monitoring gain priority. Nitrogen control may still matter downstream, as Conley and colleagues argued [2]. Carpenter and colleagues likewise warned that diffuse sources can dominate surface-water nutrient pollution [5]. The ledger does not choose a technology. It prevents an annual average from choosing the wrong problem.\n\nSeveral limitations bound the claim. Uniform external entry ignores storm pulses and seasonal tourism. Constant volume ignores drought, drawdown and flood dilution. The proxy omits flushing, settling, algal uptake and vertical mixing. Internal release is imposed rather than simulated from oxygen and iron chemistry. Threshold thirty is a teaching benchmark, not a regulatory standard. Each simplification could shift absolute concentrations in a real lake.\n\nThe central ratio is more robust than the absolute values. Whenever a uniform source is cut and a concentrated source remains, seasonality intensifies. That mathematical pattern survives many ecological details. Magnitude will vary with depth, flushing, sediment chemistry and climate. Direction follows from weighted averages alone. This is why the audit can be useful without pretending to be a calibrated model. It tests the verdict language applied to any richer dataset.\n\nA final comparison prevents overcorrection. Annual means remain valuable for load budgets, permit compliance and long-term trends. Summer means are better for bloom exposure and seasonal ecological condition. Neither denominator is universally superior. Trouble begins when one silently substitutes for the other. Le Moal and colleagues described eutrophication drivers as interacting rather than single-cause [9]. Reporting should preserve that interaction instead of averaging it away.\n\nCommunication design can make the seasonal verdict hard to miss. A simple chart with twelve monthly bars would show the summer plateau immediately. Annual and summer benchmark lines could cross that chart in different colours. Source stacking would reveal sediment dominance after the upgrade. Such a figure would communicate more honestly than a single percentage headline. It would also invite questions about sampling dates and storm events. Transparency improves when readers can see the months that were averaged.\n\nEquity also enters the calendar. People who swim, fish or collect water in summer bear the peak exposure. Annual compliance may satisfy a distant regulator while local users still face green water. Their complaint should trigger seasonal evidence, not dismissal. Conversely, operators who achieved a large external cut deserve recognition for measured progress. Seasonal accounting holds both truths without forcing a false winner. That balance is essential where infrastructure budgets compete with other public needs.\n\nFuture work could replace each composite assumption with monitored values. Monthly inflow loads, sediment flux chambers, oxygen profiles and chlorophyll would enrich the ledger. A calibrated model could then estimate uncertainty rather than single values. The audit structure would remain unchanged. Annual mean, summer mean, source share and sampling calendar would still be reported together. Better data should sharpen the seasonal question, not bury it under model complexity.\n\nA classroom exercise can reproduce the whole audit in one lesson. Students first average twelve monthly values and compare the result with thirty. They then average only June, July and August and repeat the comparison. Next they remove the external cut and observe how the ratio changes. Finally they halve sediment release and ask which verdict moves. Each step uses addition, division and percentages already taught in school mathematics. The biology enters through source timing, sediment storage and algal seasonality. Interdisciplinary arithmetic becomes a tool for reading environmental claims critically.\n\nThe same exercise can expose denominator choices in other reports. Air pollution, river flow, disease incidence and school attendance all vary seasonally. Annual averages remain useful, yet peaks often drive harm and public experience. Asking for the peak-season mean is therefore a transferable civic skill. In the lake case, that skill protects both scientific accuracy and democratic trust. Numbers should answer the season in which people actually meet the water."
+    },
+    {
+      "title": "Conclusion",
+      "text": "The objective was to audit whether an annual mean can hide a summer phosphorus peak after sewage control. The method separated external load, internal sediment release, annual mean concentration and summer mean concentration in a declared invented composite lake. That separation is the contribution, because it turns a vague recovery dispute into checkable seasonal arithmetic. It also extends load accounting beyond yearly mass toward timing, source share and sampling calendar.\n\nThe main result is a split verdict. An eighty percent external cut lowers annual mean phosphorus from 47.5 to 27.5 micrograms per litre. Summer mean phosphorus falls only from 72.5 to 52.5. The annual value passes the teaching benchmark of thirty, while summer water fails it clearly. Internal release supplies about eighty-eight percent of summer load after the upgrade. Green summer water and improved annual reporting can therefore both be real.\n\nSensitivity results sharpen the conclusion. Halving internal release still leaves summer slightly above the benchmark. Quartering it brings summer into passing range. A fifty percent warmer-summer increase nearly restores the original summer peak. Declining internal release at ten percent yearly needs about 8.7 years to reach the summer target. At five percent yearly, the wait stretches to about 17.9 years. Recovery language should carry those horizons openly.\n\nTherefore, no lake recovery claim should rest on an annual average alone. Reports should state annual and summer means, external and internal kilograms, sampling months and the exact threshold denominator. Managers should investigate sediment release when summer fails after external success. Citizens should ask which season a celebrated percentage describes. That question is simple, fair and scientifically decisive. A lake does not experience its annual mean; it experiences July.\n\nThe objective, method and result can be summarised without losing the seasonal point. The objective was to test whether annual averaging hides summer phosphorus after sewage improvement. The method used a declared invented composite ledger with explicit external load, internal release, volume, background and benchmark assumptions. The results show annual success beside summer failure, rising internal share, strong sensitivity to sediment release, and recovery horizons measured in years rather than months. The conclusion therefore favours dual reporting in every recovery claim.\n\nThis contribution is novel in emphasis rather than in limnological mechanism. Sediment release, legacy phosphorus and delayed recovery are established findings in the cited literature [3][4][7]. The new approach places those mechanisms inside a denominator audit that non-specialists can recalculate. It extends annual load accounting with summer mean, cool-season mean, internal share and sampling-calendar checks. That extension helps students connect biogeochemical cycles with public decisions about sewage, sediment and green water.\n\nPractical adoption requires little new bureaucracy. Existing monitoring reports can add a summer mean column beside the annual mean. Existing load inventories can separate external kilograms from estimated internal kilograms. Sampling schedules can state plainly whether bloom months were covered. Thresholds can name the season to which they apply. Press releases can celebrate external cuts while acknowledging the sediment horizon. Each change is inexpensive compared with treatment infrastructure, yet each prevents a misleading verdict.\n\nThe final judgement is balanced. Sewage phosphorus control works, and the annual improvement in the ledger is real. Sediment phosphorus release also works, in the opposite seasonal direction, until stores decline or are managed. Ignoring either process produces bad science and unfair public argument. Keeping both visible gives the lake, the town and the evidence their proper seasons."
+    }
+  ],
+  "slug": "sewage-phosphorus-annual-mean-summer-peak-internal-release-audit",
+  "tables": [
+    {
+      "caption": "Declared invented composite seasonal phosphorus ledger for a 100-hectare lake averaging 4 metres deep, before and after an eighty percent external load cut, with internal sediment release concentrated in June through August. Values are teaching calculations, not measurements of any real lake, sewage plant or catchment.",
+      "rows": [
+        [
+          "Scenario",
+          "Annual load (kg)",
+          "Annual mean (ug/L)",
+          "Summer mean (ug/L)",
+          "Cool-season mean (ug/L)",
+          "Summer internal share"
+        ],
+        [
+          "Before upgrade",
+          "1800",
+          "47.5",
+          "72.5",
+          "39.2",
+          "60%"
+        ],
+        [
+          "After 80% external cut",
+          "840",
+          "27.5",
+          "52.5",
+          "19.2",
+          "88%"
+        ],
+        [
+          "Teaching benchmark",
+          "not applicable",
+          "30",
+          "30",
+          "30",
+          "not applicable"
+        ]
+      ],
+      "source": "Declared invented composite calculations stated in the Approach section"
+    },
+    {
+      "caption": "Declared invented composite sensitivity ledger after the external upgrade, varying internal sediment release or external performance one factor at a time. Values are teaching calculations for denominator auditing, not forecasts for any real water body.",
+      "rows": [
+        [
+          "Sensitivity case",
+          "Annual mean (ug/L)",
+          "Summer mean (ug/L)",
+          "Summer verdict at 30"
+        ],
+        [
+          "Base internal release",
+          "27.5",
+          "52.5",
+          "Fail"
+        ],
+        [
+          "Internal release halved",
+          "21.3",
+          "33.8",
+          "Fail"
+        ],
+        [
+          "Internal release quartered",
+          "18.1",
+          "24.4",
+          "Pass"
+        ],
+        [
+          "Warm summer, internal +50%",
+          "33.8",
+          "71.3",
+          "Fail"
+        ],
+        [
+          "External cut only 50%",
+          "35.0",
+          "60.0",
+          "Fail"
+        ]
+      ],
+      "source": "Declared invented composite calculations stated in the Approach section"
+    }
+  ],
+  "title": "The Annual Mean Hides the Summer Peak: Sewage Phosphorus, Internal Release and Green Lake Water"
+}
