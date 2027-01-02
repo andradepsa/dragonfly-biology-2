@@ -1,0 +1,274 @@
+{
+  "abstract": "Objective: this theoretical audit asks how much nitrogen credit a nodulated common bean crop deserves when soil phosphorus is low. Method: published evidence on phosphorus, nodulation and fixation is combined with declared invented composite scenarios in a multiplicative ledger. The ledger separates nodule mass, specific nitrogenase activity and active duration against a phosphorus sufficient reference. Result: under low phosphorus the credit falls to about eight kilograms of nitrogen per hectare, while nodule counting awards forty two. Placed phosphorus and compatible mycorrhizas partly reopen the gate, and high nitrate closes it despite ample phosphorus. Genotype tolerance roughly doubles the low phosphorus credit without closing the gap, and broadcast phosphate wastes most of a small dose. Sensitivity checks move every factor by a fifth without reversing the main rankings or rescuing count based accounting. Conclusion: nodule presence is not nitrogen income, and credits should be written only after the phosphorus gate is checked.",
+  "article_type": "theoretical",
+  "author": "Paulo Sérgio de Andrade",
+  "bncc": "EM13CNT105",
+  "classification": [
+    "Biology"
+  ],
+  "declarations": {
+    "ai_use": "Artificial intelligence tools assisted with drafting, arithmetic checking and formatting under the author's direction; the author reviewed and takes responsibility for the final text.",
+    "author_contributions": "The author conceived the audit, reviewed the literature, built the declared invented composite calculations and wrote the article.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All published sources used are cited in the reference list and are publicly available; the declared invented composite values are fully stated in the text, tables and equations.",
+    "ethics": "No human participants, animals, field sites or personal data were involved in this article; it is a theoretical literature audit, and its numerical scenarios are declared invented composites for teaching, not measurements.",
+    "funding": "No external funding was received for this article.",
+    "license": "CC BY 4.0"
+  },
+  "discipline": "Biology",
+  "equations": [
+    "Nitrogen credit = reference credit x mass factor x activity factor x duration factor; reference credit = 60 kilograms of nitrogen per hectare",
+    "Low phosphorus, inoculated only = 60 x 0.45 x 0.35 x 0.80 = about 7.56 kilograms of nitrogen per hectare",
+    "Low phosphorus with compatible mycorrhizas = 60 x 0.65 x 0.55 x 0.85 = about 18.23 kilograms of nitrogen per hectare",
+    "Low phosphorus with placed phosphate = 60 x 0.80 x 0.75 x 0.90 = 32.40 kilograms of nitrogen per hectare",
+    "Placed phosphate plus mycorrhizas = 60 x 0.90 x 0.85 x 0.95 = about 43.61 kilograms of nitrogen per hectare",
+    "Broadcast small dose = 60 x 0.55 x 0.45 x 0.80 = 11.88 kilograms; high nitrate with ample phosphorus = 60 x 0.40 x 0.50 x 0.70 = 8.40 kilograms per hectare"
+  ],
+  "journal": "Dragonfly Journal of Biology",
+  "keywords": [
+    "common bean",
+    "phosphorus deficiency",
+    "nitrogen fixation",
+    "root nodules",
+    "mycorrhizal fungi",
+    "fertiliser placement"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-30T04:09:35Z",
+  "references": [
+    {
+      "authors": "Pereira, P. A. A.; Bliss, F. A.",
+      "database": "crossref",
+      "source": "Plant and Soil",
+      "source_site": "doi.org",
+      "title": "Nitrogen fixation and plant growth of common bean (Phaseolus vulgaris L.) at different levels of phosphorus availability",
+      "url": "https://doi.org/10.1007/BF02370628",
+      "year": 1987
+    },
+    {
+      "authors": "Olivera, M.; Tejera, N.; Iribarne, C.; Ocana, A.; Lluch, C.",
+      "database": "crossref",
+      "source": "Physiologia Plantarum",
+      "source_site": "doi.org",
+      "title": "Growth, nitrogen fixation and ammonium assimilation in common bean (Phaseolus vulgaris): effect of phosphorus",
+      "url": "https://doi.org/10.1111/j.1399-3054.2004.00355.x",
+      "year": 2004
+    },
+    {
+      "authors": "Hernandez, G.; Valdes-Lopez, O.; Ramirez, M.; Goffard, N.; Weiller, G.; Aparicio-Fabre, R.; Fuentes, S. I.; Erban, A.; Kopka, J.; Udvardi, M. K.; Vance, C. P.",
+      "database": "crossref",
+      "source": "Plant Physiology",
+      "source_site": "doi.org",
+      "title": "Global changes in the transcript and metabolic profiles during symbiotic nitrogen fixation in phosphorus-stressed common bean plants",
+      "url": "https://doi.org/10.1104/pp.109.143842",
+      "year": 2009
+    },
+    {
+      "authors": "Sulieman, S.; Tran, L.-S. P.",
+      "database": "crossref",
+      "source": "Plant Science",
+      "source_site": "doi.org",
+      "title": "Phosphorus homeostasis in legume nodules as an adaptive strategy to phosphorus deficiency",
+      "url": "https://doi.org/10.1016/j.plantsci.2015.06.018",
+      "year": 2015
+    },
+    {
+      "authors": "Jebara, M.; Aouani, M. E.; Payre, H.; Drevon, J.-J.",
+      "database": "crossref",
+      "source": "Journal of Plant Physiology",
+      "source_site": "doi.org",
+      "title": "Nodule conductance varied among common bean (Phaseolus vulgaris) genotypes under phosphorus deficiency",
+      "url": "https://doi.org/10.1016/j.jplph.2004.06.015",
+      "year": 2005
+    },
+    {
+      "authors": "Araujo, A. P.; Teixeira, M. G.; de Almeida, D. L.",
+      "database": "crossref",
+      "source": "Soil Biology and Biochemistry",
+      "source_site": "doi.org",
+      "title": "Phosphorus efficiency of wild and cultivated genotypes of common bean (Phaseolus vulgaris L.) under biological nitrogen fixation",
+      "url": "https://doi.org/10.1016/S0038-0717(96)00217-9",
+      "year": 1997
+    },
+    {
+      "authors": "Leidi, E. O.; Rodriguez-Navarro, D. N.",
+      "database": "crossref",
+      "source": "New Phytologist",
+      "source_site": "doi.org",
+      "title": "Nitrogen and phosphorus availability limit N2 fixation in bean",
+      "url": "https://doi.org/10.1046/j.1469-8137.2000.00703.x",
+      "year": 2000
+    },
+    {
+      "authors": "Bargaz, A.; Ghoulam, C.; Drevon, J.-J.",
+      "database": "crossref",
+      "source": "Plant Signaling and Behavior",
+      "source_site": "doi.org",
+      "title": "Specific expression and activity of acid phosphatases in common bean nodules",
+      "url": "https://doi.org/10.4161/psb.25022",
+      "year": 2013
+    },
+    {
+      "authors": "Bethlenfalvay, G. J.; Pacovsky, R. S.; Bayne, H. G.; Stafford, A. E.",
+      "database": "crossref",
+      "source": "Plant Physiology",
+      "source_site": "doi.org",
+      "title": "Interactions between nitrogen fixation, mycorrhizal colonization, and host-plant growth in the Phaseolus-Rhizobium-Glomus symbiosis",
+      "url": "https://doi.org/10.1104/pp.70.2.446",
+      "year": 1982
+    },
+    {
+      "authors": "Ibijbijen, J.; Urquiaga, S.; Ismaili, M.; Alves, B. J. R.; Boddey, R. M.",
+      "database": "crossref",
+      "source": "New Phytologist",
+      "source_site": "doi.org",
+      "title": "Effect of arbuscular mycorrhizal fungi on growth, mineral nutrition and nitrogen fixation of three varieties of common beans (Phaseolus vulgaris)",
+      "url": "https://doi.org/10.1111/j.1469-8137.1996.tb04640.x",
+      "year": 1996
+    },
+    {
+      "authors": "Tajini, F.; Trabelsi, M.; Drevon, J.-J.",
+      "database": "crossref",
+      "source": "Saudi Journal of Biological Sciences",
+      "source_site": "doi.org",
+      "title": "Combined inoculation with Glomus intraradices and Rhizobium tropici CIAT899 increases phosphorus use efficiency for symbiotic nitrogen fixation in common bean (Phaseolus vulgaris L.)",
+      "url": "https://doi.org/10.1016/j.sjbs.2011.11.003",
+      "year": 2012
+    },
+    {
+      "authors": "Voss, M.; Parra, M. S.; Campos, A. D.",
+      "database": "crossref",
+      "source": "Revista Brasileira de Ciencia do Solo",
+      "source_site": "doi.org",
+      "title": "Yield of common bean and chickpea as a function of soluble phosphate applied in pits or in the seeding row",
+      "url": "https://doi.org/10.1590/S0100-06831998000100022",
+      "year": 1998
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "A bean root can look well nodulated and still feed the plant poorly. The small round nodules are easy to count on a washed root. Their colour, size and internal activity are harder to judge in the field. Yet the nitrogen credit given to the crop often follows the count. That shortcut is the problem examined in this article. It treats presence as performance.\n\nCommon bean, Phaseolus vulgaris, is a central food legume in many regions. Its roots can host rhizobia that convert atmospheric dinitrogen into plant nitrogen. This symbiosis promises nitrogen without a bag of nitrogen fertiliser. The promise is real, but it is conditional. One condition stands out in old and new experiments alike. Phosphorus supply can decide whether fixation works at all [1][2].\n\nEarly work varied phosphorus availability for nodulated common bean plants. Shoot growth, nodule number and nodule mass rose with phosphorus supply. At low phosphorus, a larger share of nodules was green and ineffective. Red, active nodules became more common when phosphorus improved [1]. The root therefore carried two different stories at once. Counting every nodule merged those stories into one misleading number.\n\nLater controlled work sharpened the same point. Adding phosphorus increased nodule biomass about fourfold in one bean symbiosis. Nitrogenase activity per plant rose far more strongly than plant mass. The authors inferred that fixation needs more phosphorus than growth itself [2]. A plant can thus look merely small while its fixation has collapsed. The collapse is hidden inside organs that still exist.\n\nMolecular evidence points in the same direction. Phosphorus deficient bean plants showed much lower nodule mass. Their specific nitrogenase activity fell by about eighty five percent. Hundreds of nodule genes changed expression under phosphorus stress [3]. The nodule under phosphorus shortage is not a smaller copy of a healthy nodule. It is a reorganised organ with different metabolism and weaker output.\n\nThis article asks a practical question with a narrow scope. How much nitrogen credit should a nodulated bean crop receive when phosphorus is low? The answer matters for fertiliser planning and for soil fertility claims. Overstating the credit leaves the crop short of nitrogen. Understating it wastes money and may suppress fixation with nitrate. Both errors have costs, but they are not symmetric in poor soils.\n\nThe contribution of this article is a new framework for that decision. It is a phosphorus gate ledger for common bean nitrogen fixation. The ledger separates nodule mass, specific activity and active duration. Each term is scaled against a phosphorus sufficient reference crop. The product gives the defensible nitrogen credit for each scenario. A nodule count alone never enters the final multiplication.\n\nThe framework is deliberately simple enough to audit by hand. Every factor can be replaced by a local measurement later. Every invented value is declared as an invented composite. Published studies supply mechanisms, directions and plausible magnitudes. Arithmetic then shows how small losses compound across the chain. Compounding is the heart of the argument.\n\nThree rival explanations stay visible throughout the audit. First, the bean genotype may tolerate low phosphorus unusually well. Second, mycorrhizal fungi may deliver phosphorus that roots miss. Third, high soil nitrate may suppress fixation even when phosphorus is ample. Each rival can change the verdict in a stated scenario. None is treated as a footnote after the conclusion.\n\nPlacement of phosphorus also belongs inside the question. A small dose placed near the seed is not the same treatment as broadcast. Phosphate moves little in most soils and binds to soil surfaces. Roots must therefore reach the phosphorus before nodules can use it. Distance in the soil becomes a biological variable, not a detail. The ledger tests placement as a gate opener, not as magic.\n\nThe setting is a low phosphorus bean field with effective rhizobia present. Inoculation is assumed to have worked in the baseline scenario. Water, acidity and other nutrients are held adequate by assumption. Those assumptions isolate the phosphorus gate for inspection. Real fields add more gates, and the conclusion says so plainly. Isolation here is a method, not a claim about farms.\n\nThe argument proceeds in four moves. The theoretical background explains why nodules demand so much phosphorus. The approach defines the ledger, its criteria and its scenarios. The development works the numbers and tests sensitivity to each factor. The conclusion states when a nitrogen credit is defensible. It also states when counting nodules should stop guiding decisions.\n\nThe stakes extend beyond one bean field in one season. Bean residues are often credited with nitrogen for the next crop. That residual credit also depends on how much fixation really happened. A phosphorus starved bean crop leaves little nitrogen behind. It may even mine soil nitrogen while appearing symbiotic. Rotation plans built on assumed credits inherit the same error. The gate therefore affects the following maize or vegetable crop too.\n\nSmallholder conditions make the error especially costly. Phosphorus fertiliser is often the scarcest purchased input. Inoculant may be promoted as the cheap substitute for fertiliser. That promotion is half true and therefore dangerous. Rhizobia substitute for nitrogen fertiliser only when phosphorus allows. Selling inoculant without phosphorus advice sets farmers up to fail. The ledger gives extension workers a fairer script.\n\nA useful audit must also say what would change its mind. Measured nodule mass near reference levels would raise the credit. A high share of pink interiors would raise it further. Soil tests showing adequate phosphorus would remove the gate entirely. The framework welcomes such evidence term by term. It resists only the leap from presence to income. That resistance is its whole purpose."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "Nitrogen fixation is an expensive chemical transaction. The nitrogenase enzyme breaks one of the strongest bonds in nature. That reaction consumes large amounts of adenosine triphosphate, or ATP. ATP carries phosphorus in every molecule that cycles through the reaction. Phosphorus shortage therefore strikes the energy currency of fixation directly. Reviews describe nodules as organs with exceptionally high phosphorus demand [4].\n\nThe demand does not stop at the nitrogenase reaction itself. Nodule growth needs membranes, nucleic acids and proteins in quantity. Bacteroids inside nodule cells also multiply and maintain themselves. Carbon skeletons must arrive from photosynthesis to receive fixed nitrogen. Each step depends on phosphorus containing compounds somewhere in the chain. A shortage anywhere can throttle the whole sequence [4].\n\nPlants respond by allocating phosphorus preferentially to nodules. Nodule phosphorus concentration can reach about three times that of other organs. This protection holds even when the rest of the plant is deficient [2][4]. The plant, in effect, defends the symbiosis before defending leaves. That defence has a limit, and the limit arrives early. Nodule mass falls even while nodule concentration stays comparatively high.\n\nThis distinction explains a common field misreading. A nodule can be phosphorus rich per gram and still be tiny. Total fixation depends on total active tissue, not concentration alone. Small protected nodules cannot compensate for missing nodule mass. The ledger therefore tracks mass separately from activity per gram. Merging them hides which term failed.\n\nSpecific activity is the second term that phosphorus can close. Nitrogenase activity per unit nodule mass drops under phosphorus deficiency. In one controlled comparison the drop reached about eighty five percent [3]. Gene expression and metabolite profiles shifted across the nodule. Amino acid pools fell while some organic acids accumulated [3]. The organ was busy adapting, but adaptation is not output.\n\nOxygen supply adds a third layer to the mechanism. Nitrogenase is damaged by free oxygen yet respiration needs oxygen. Nodules regulate this tension through a cortical diffusion barrier. Phosphorus deficiency changes nodule conductance to oxygen in bean genotypes. Tolerant and sensitive lines differ in how conductance responds [5].\n\nGenotype differences are large enough to matter for credit decisions. Wild and cultivated bean genotypes differ in phosphorus absorption and use. Higher phosphorus supply increased nodule dry weight especially strongly [6]. Cultivated types invested more in roots than wild types did. Root investment helps reach immobile phosphate in poor soil. A credit calibrated on one genotype may mislead for another.\n\nThe interaction with mineral nitrogen cuts across the phosphorus story. At low nitrate, more phosphorus promoted nodulation and fixation in bean. At high nitrate, extra phosphorus did not rescue fixation [7]. Nitrate tells the plant that symbiotic nitrogen is unnecessary. The plant then reduces investment in the symbiosis. Phosphorus cannot reopen a gate that nitrate has closed.\n\nThis interaction protects against a naive fertiliser recommendation. Adding phosphorus to a nitrate rich field will not restore fixation. Adding nitrogen to a phosphorus poor field may mask the real limit. Diagnosis must therefore ask which gate is closed first. The ledger includes a high nitrate scenario for exactly this reason. It prevents phosphorus from becoming a universal explanation.\n\nInternal phosphorus recycling is another adaptive layer. Bean nodules increase acid phosphatase activity under phosphorus deficiency. These enzymes release phosphate from organic compounds inside tissues. Their expression correlates with efficiency of phosphorus use for fixation [8]. Recycling stretches a scarce resource but cannot create new phosphorus. It delays the gate closing rather than removing the gate.\n\nMycorrhizal fungi offer an external route around scarcity. Arbuscular mycorrhizal hyphae explore soil beyond the root depletion zone. They can deliver phosphate that roots alone would never reach. In bean, however, the fungal partner also consumes plant carbon. Early work found competition between fungus and rhizobia at some phosphorus levels [9]. Help and rivalry can come from the same partner.\n\nOther bean experiments found clear mycorrhizal benefit. Inoculation raised plant phosphorus concentration several fold in three varieties. Nitrogen derived from the atmosphere also increased significantly [10]. Variety mattered, with one cultivar responding best of the three. The benefit was indirect, through improved phosphorus acquisition. That mechanism fits the gate model precisely.\n\nCombined inoculation studies extend the same finding. Bean plants receiving both mycorrhizal fungus and rhizobia grew better. Nodulation, shoot nitrogen and shoot phosphorus all increased together. Phosphorus use efficiency for fixation improved under deficiency [11]. Compatibility between the two symbionts and the host mattered. A generic fungal product cannot be assumed to work everywhere.\n\nPlacement research addresses the soil side of the gate. Soluble phosphate placed in pits outperformed row application for bean yield. The trial soil was very low in phosphorus, at a few milligrams per kilogram. Pit placement raised bean yield by about forty percent over row placement [12]. The same fertiliser amount did different work in different positions. Geometry changed biology.\n\nTaken together, the evidence supports a multiplicative picture. Fixation output needs nodule tissue, activity per tissue and time. Phosphorus shortage can shrink all three terms at once. Nitrate can shrink them through a different signal. Mycorrhizas and placement can partly restore the phosphorus term. Genotype shifts the sensitivity of every term.\n\nA single percentage from one experiment cannot carry this structure. Studies differ in soil, genotype, rhizobial strain and growth stage. Their numbers should guide plausible factors, not pretend to be constants. The ledger respects that limit by declaring invented composite values. Readers can substitute local measurements term by term. The structure, not the specific factors, is the contribution.\n\nThe theory also predicts where counting nodules fails worst. Failure is worst when many small ineffective nodules persist. Low phosphorus produces exactly that pattern in bean roots [1]. Count based credit then overstates fixation most where farmers are poorest. That distributional point deserves emphasis in any recommendation. Bad accounting is not neutral across income levels.\n\nSoil chemistry explains why phosphorus is so often the gate. Phosphate binds strongly to iron and aluminium oxides in weathered soils. It also precipitates with calcium in alkaline soils. Only a tiny fraction sits in soil solution at any moment. Roots deplete that fraction within millimetres of their surface. Diffusion resupplies it slowly, over days rather than minutes. A nodule forming far from phosphate waits for a slow supply line.\n\nRoot architecture is the plant answer to that chemistry. Shallow, branched roots explore the phosphorus rich topsoil layer. Root hairs extend the absorbing surface into small soil pores. Some genotypes exude organic acids that free bound phosphate. These traits vary among bean lines and can be selected [6]. They raise the mass factor by feeding early nodule growth. They cannot fully replace a missing phosphorus pool, however.\n\nCarbon supply links the shoot to the same gate. Phosphorus deficiency reduces photosynthesis and leaf expansion in bean. Less carbon reaches nodules just as their energy demand peaks. The plant then faces competing claims from roots, leaves and symbionts. Allocation decisions under scarcity are never free. Protecting nodules can starve the canopy that feeds them. The system balances on a narrowing margin.\n\nThis web of feedbacks warns against single factor thinking. Yet decisions still need a usable number each season. The ledger accepts that tension openly. It compresses feedbacks into three inspectable factors. Compression loses detail but preserves the multiplication. That trade is declared, so readers can judge it. Hidden compression inside a nodule count is worse.\n\nSeed phosphorus reserves add a brief early buffer. Large bean seeds carry phosphate for the first days of growth. That buffer can start roots and nodule initials before soil supply matters. Once reserves fade, the soil gate takes control. Early vigour can therefore mask coming phosphorus shortage. Assessments made too early will overrate the symbiosis. Timing of inspection belongs in every field protocol."
+    },
+    {
+      "title": "Approach",
+      "text": "The approach is a theoretical audit, not a field experiment. It combines published evidence with declared invented composite scenarios. No new plants were grown for this article. No field site, farmer or laboratory sample is reported. The method is transparent arithmetic applied to a stated mechanism. Its value lies in making assumptions replaceable.\n\nThe first step defines the reference crop. The reference is a nodulated common bean crop with sufficient phosphorus. Its seasonal fixation credit is set at sixty kilograms of nitrogen per hectare. That value is an invented composite for teaching arithmetic. It sits within the broad range reported for bean fixation. It is not presented as a measurement from any named trial.\n\nThe second step defines three dimensionless factors. The mass factor scales total nodule mass against the reference. The activity factor scales nitrogenase activity per unit mass. The duration factor scales the length of the active fixation window. Each factor equals one in the reference crop. Each falls below one when a gate closes.\n\nThe selection criteria for scenarios follow the rival explanations. One scenario must isolate low phosphorus with inoculation only. One must add a compatible mycorrhizal partner. One must add a small placed phosphorus dose instead. One must combine placement with mycorrhizas. One must test high nitrate with ample phosphorus. One must test a phosphorus tolerant genotype.\n\nA broadcast comparison completes the sample of scenarios. It applies the same small phosphorus dose spread over the surface. That scenario separates dose from placement geometry. Without it, placement benefits could be confused with dose benefits. The comparison is central to the practical recommendation. Farmers often control placement more easily than total dose.\n\nData sources for factor directions come from the cited literature. Phosphorus deficiency reduces nodule mass and specific activity [2][3]. Mycorrhizal inoculation can raise phosphorus uptake and fixation [10][11]. Placed phosphate can outperform row application at equal dose [12]. High nitrate blocks the phosphorus response in bean [7]. These directions constrain the invented factors.\n\nThe protocol assigns each factor a round, inspectable value. Round values invite challenge and easy recomputation. Hidden precision would imply knowledge that does not exist. Sensitivity checks then move each factor across a plausible range. If the verdict survives those moves, it earns confidence. If it flips, the article reports the flip.\n\nThe analysis compares three accounting methods side by side. The first method credits fixation from nodule count alone. The second credits it from nodule mass alone. The third uses the full multiplicative ledger. Comparing methods shows where simpler accounting breaks. The break point, not the exact credit, is the main result. Decision rules follow from that comparison.\n\nReview of the literature followed a simple inclusion rule. Studies had to concern common bean, phosphorus and fixation directly. Reviews were allowed for mechanism, not for scenario values. Each reference was checked for authors, year, title and identifier. No reference was invented to fill a gap. Gaps are handled by declared assumptions instead.\n\nSeveral exclusions keep the audit honest. Grain yield is not used as a proxy for fixation. Yield responds to many limits besides symbiotic nitrogen. Acetylene reduction values are not converted into seasonal credits. That conversion carries its own large uncertainties. The ledger works in relative factors to avoid false conversion.\n\nUncertainty is treated as a range, not a decoration. Each scenario factor could plausibly move by a fifth either way. The development section tests combined favourable and unfavourable moves. A conclusion that needs exact factors is marked fragile. A conclusion that survives wide moves is marked robust. Readers deserve that distinction in plain language.\n\nThe criteria for a defensible credit are stated before results. A credit is defensible when the ledger value stays within a third of truth. Count based credit fails that test under low phosphorus in advance. The test is applied uniformly to every scenario. No scenario receives a friendlier standard after the fact. Uniform criteria separate audit from advocacy.\n\nThe method also specifies how local data would replace assumptions. Nodule mass factor can come from dried nodules per plant. Activity can be proxied by pink interior share and size classes. Duration can be estimated from nodulation and senescence dates. Soil tests supply phosphorus and nitrate context before planting. Each measurement maps onto exactly one ledger term. That mapping keeps field protocols simple and comparable.\n\nA worked example shows the replacement procedure. Suppose a local trial finds mass at sixty percent of reference. Suppose pink active tissue suggests activity at fifty percent. Suppose the active window lasts eighty five percent as long. The credit becomes sixty times zero point six times zero point five times zero point eight five. That equals about fifteen point three kilograms per hectare. The arithmetic takes one minute and exposes every assumption.\n\nCost comparison enters only after the biological ledger. Placed phosphorus may cost labour rather than cash. Mycorrhizal inoculant may cost cash with uncertain compatibility. Genotype change may cost a season of seed multiplication. The audit ranks biological recovery first, on purpose. Local prices then decide among biologically credible options. Mixing price into factors would hide the biology again.\n\nReplication in this theoretical audit means recomputation by others. Every factor, product and comparison is stated in the open. A reader with different local evidence can rerun the ledger. Disagreement then focuses on named factors, not vague impressions. That focus is how theoretical work earns its keep. It turns argument into a list of measurable questions."
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "The reference crop fixes sixty kilograms of nitrogen per hectare. That number anchors every scenario that follows. It is an invented composite, declared again here for clarity. All other values are fractions of this anchor. The fractions carry the argument, not the anchor itself. Changing the anchor scales every result proportionally.\n\nConsider first the low phosphorus crop with inoculation only. Its nodule mass factor is set at zero point four five. Its specific activity factor is set at zero point three five. Its duration factor is set at zero point eight zero. Multiplying gives zero point one two six of the reference. The credit is about seven point six kilograms per hectare.\n\nThat result shows the compounding problem in one line. No single factor looks catastrophic on its own. Together they remove almost ninety percent of the credit. A farmer told that nodules are present hears a different story. The ledger says presence is nearly the weakest evidence available. Evidence of mass and activity would change the verdict.\n\nNow compare the count based method on the same crop. Suppose nodule number reaches seventy percent of the reference. Count based credit would award forty two kilograms per hectare. The ledger awards about seven point six kilograms. The overstatement is more than fivefold. This finding matches the ineffective nodule pattern in early work [1]. Green nodules were counted by presence and discounted by function.\n\nMass based accounting does better but still overstates. Crediting by nodule mass alone gives twenty seven kilograms. That is still more than three times the ledger value. The missing terms are activity per gram and duration. Phosphorus deficiency attacks exactly those hidden terms [3]. Weighing nodules is progress, not a solution.\n\nAdding a compatible mycorrhizal partner changes the picture partly. The mass factor rises to zero point six five in this scenario. The activity factor rises to zero point five five. Duration improves to zero point eight five. The product gives about eighteen point two kilograms per hectare. The credit more than doubles without any fertiliser phosphorus.\n\nThat improvement is consistent with the cited experiments. Mycorrhizal bean plants accumulated more phosphorus and fixed more nitrogen [10]. Combined inoculation improved phosphorus use efficiency for fixation [11]. The ledger simply converts those directions into arithmetic. It also keeps the warning from early competition work [9]. An incompatible fungus could leave the credit unchanged or worse.\n\nA small placed phosphorus dose does more in this audit. Placement in pits or near the seed row concentrates phosphate. The mass factor reaches zero point eight zero. Activity reaches zero point seven five and duration zero point nine zero. The credit becomes thirty two point four kilograms per hectare. That is over half the reference from a modest dose.\n\nThe placement result echoes the pit versus row trial. Equal phosphate amounts produced unequal bean yields by position [12]. The ledger interprets that geometry through the phosphorus gate. Roots encounter concentrated phosphate early, when nodules form. Early phosphorus may matter more than late phosphorus. Nodule initiation is a phosphorus hungry stage [4].\n\nCombining placement with mycorrhizas gives the strongest recovery. Mass, activity and duration factors reach zero point nine zero, zero point eight five and zero point nine five. Their product yields about forty three point six kilograms. That is roughly seventy three percent of the reference credit. Two partial remedies stack because they act on the same gate. Neither alone reaches the combined value.\n\nBroadcasting the same small dose performs far worse. Dilution and soil binding keep phosphate away from young roots. The factors fall to zero point five five, zero point four five and zero point eight zero. The credit is about eleven point nine kilograms per hectare. Dose on the bag therefore predicts little by itself. Position in the soil predicts much more.\n\nThe high nitrate scenario delivers the sharpest warning. Phosphorus is sufficient, yet fixation credit collapses. Mass, activity and duration factors are zero point four zero, zero point five zero and zero point seven zero. The credit is eight point four kilograms per hectare. That is barely above the low phosphorus inoculated crop. Two different closed gates produce similar empty ledgers.\n\nThis result follows directly from the nitrate interaction evidence. Extra phosphorus did not improve fixation at high nitrate in bean [7]. A phosphorus recommendation without a nitrate check wastes money. A nitrogen recommendation without a phosphorus check wastes fixation. Diagnosis order matters before any bag is opened. The ledger forces that order into the open.\n\nA phosphorus tolerant genotype sits between the extremes. Its factors are zero point six zero, zero point five zero and zero point eight five. The credit reaches fifteen point three kilograms per hectare. Tolerance roughly doubles the sensitive genotype credit. It still leaves three quarters of the reference unrealised. Breeding helps, but it does not repeal phosphorus chemistry.\n\nGenotype evidence supports giving tolerance real weight. Bean genotypes differed in phosphorus absorption, root investment and nodule mass [6]. Internal recycling through phosphatases also varied by line [8]. Selection could therefore raise the low phosphorus credit over time. The ledger shows how much room selection has to work in. Even doubling a small credit leaves a large gap.\n\nSensitivity checks test whether these rankings are fragile. Moving every factor up by a fifth lifts the low phosphorus credit. It rises from seven point six to about thirteen kilograms. Moving every factor down by a fifth cuts it near four kilograms. The range is wide, yet it stays far below count based credit. The main finding survives generous uncertainty.\n\nThe placement ranking also survives sensitivity checks. Placed phosphorus beats broadcast under all tested factor moves. The gap narrows only when broadcast factors rise and placed factors fall together. That joint move contradicts the placement evidence itself [12]. Rankings grounded in mechanism are sturdier than point values. The article therefore trusts rankings more than decimals.\n\nDuration deserves separate attention because it is often ignored. A crop that nodulates late fixes for fewer weeks. Phosphorus shortage delays early growth and nodule formation. The duration factor captures that lost time explicitly. Surveys at flowering miss the delay that already cost nitrogen. Timing is a term in the product, not a footnote.\n\nThe evidence also shows why specific activity must stay separate. Nodule mass can recover faster than nitrogenase function. Molecular reorganisation under phosphorus stress outlasts simple size changes [3]. Oxygen conductance differences add another hidden layer [5]. A heavy nodule is not automatically a working nodule. Cutting nodules to check pink interiors remains useful field evidence.\n\nPink colour indicates leghemoglobin and likely active tissue. Green or white interiors signal ineffective or senescent nodules. That simple check aligns with the earliest phosphorus findings [1]. It costs nothing and corrects the worst counting error. Extension advice should pair counts with colour and size. The ledger explains why that pairing matters quantitatively.\n\nWhat does this mean for fertiliser planning in poor soils? The first purchase should be diagnosis, not nitrogen. Soil phosphorus and nitrate status decide which gate is closed. If phosphorus is low and nitrate is low, placed phosphorus leads. If nitrate is high, fixation credit should be written down. If both are adequate, inoculation quality becomes the question.\n\nThe demonstration also reframes inoculant evaluation. An inoculant judged in phosphorus poor soil may look ineffective. The same strain may perform well once phosphorus is placed. Trials that ignore phosphorus misattribute failure to the bacteria. That misattribution can kill useful inoculants in the market. Factorial designs with phosphorus placement would prevent it.\n\nThere is an environmental side to the accounting. Overstated fixation credit leads to under fertilised, low yielding beans. Farmers then clear more land or abandon legumes altogether. Understated credit leads to excess nitrogen fertiliser and nitrate losses. Accurate gating protects both yield and water. Bookkeeping, done honestly, is an environmental practice.\n\nConsider what happens when advice ignores the gate entirely. A farmer inoculates seed, sees nodules, and applies no nitrogen. The crop yellows at flowering despite the promising roots. Neighbours conclude that inoculants do not work. The technology loses trust for a phosphorus reason. Next season the farmer buys nitrogen instead and skips inoculation. Fixation potential is abandoned, not defeated. Bad accounting thus shapes technology adoption for years.\n\nThe opposite error also carries a quiet cost. A farmer with ample phosphorus and high soil nitrate applies more nitrogen. Fixation shuts down further under the added nitrate [7]. Money leaves the farm while the symbiosis idles. Nitrate also risks leaching below the root zone after rain. The ledger high nitrate scenario warns against this waste. Sometimes the correct purchase is nothing at all.\n\nPlacement deserves one more practical reading. Pits and bands concentrate phosphate where roots proliferate. They also reduce contact between fertiliser and binding soil surfaces. Both effects raise early phosphorus uptake per unit applied [12]. Labour for pit digging is the main counterweight. Where labour is scarce, banding at sowing may fit better. The biology favours concentration either way.\n\nMycorrhizal advice needs equal care about context. Native fungal communities may already colonise bean roots well. Adding inoculant then changes little, whatever the label promises. Disturbed or fumigated soils are the likelier case for benefit. Compatibility with host genotype and rhizobial strain matters [11]. Early competition results warn against assuming harmony [9]. Testing on a small strip beats trusting a brochure.\n\nThe tolerant genotype scenario suggests a breeding target. Selection under low phosphorus should score fixation, not only yield. Nodule mass, pink share and duration are selectable readouts. Phosphatase activity offers a biochemical marker for recycling [8]. Root traits that forage topsoil phosphorus add another handle [6]. Combined selection could raise the low phosphorus credit steadily. It would still complement, not replace, placed phosphorus.\n\nUncertainty ranges should be reported with every credit. A credit of eight kilograms might honestly span four to thirteen. That range still excludes the count based forty two. Decision makers can act on ranges without false precision. Fertiliser plans can use the cautious end of the range. Research priorities can target the factor with widest uncertainty. Honest ranges make the ledger more useful, not less.\n\nThe residual nitrogen story follows the same multiplication. Residues from a well fixing crop return meaningful nitrogen to soil. Residues from a phosphorus starved crop return mostly carbon. Crediting both rotations equally repeats the original counting error. Rotation benefits should be scaled by the same gate factors. A bean crop that fixed eight kilograms cannot donate forty. Soil bookkeeping must respect conservation of nitrogen.\n\nThere is also a lesson for teaching plant nutrition. Students often meet fixation as a free gift of legumes. The phosphorus gate makes the gift conditional and therefore real. It connects biogeochemical cycles instead of isolating nitrogen. Phosphorus from rock, soil and fertiliser enables nitrogen from air. That connection is the deeper ecological point of this audit. Cycles interlock, and accounting must interlock with them."
+    },
+    {
+      "title": "Conclusion",
+      "text": "The central conclusion is simple to state. Nodule presence is not nitrogen income. Phosphorus supply gates how much of the symbiotic promise is paid. Mass, activity and duration each take their share of the loss. Multiplied together, modest losses become a collapsed credit. Counting nodules hides that multiplication completely.\n\nUnder low phosphorus, the invented composite credit fell near eight kilograms. Count based accounting awarded forty two kilograms for the same crop. That fivefold overstatement is the audit result that matters most. It survives wide sensitivity moves in every factor. It matches the ineffective nodule pattern reported decades ago [1]. Old evidence and new arithmetic agree.\n\nRemedies rank clearly within the stated assumptions. A small placed phosphorus dose beat the same dose broadcast. Mycorrhizal partnership helped when compatibility held [10][11]. Combining placement with mycorrhizas recovered most of the credit. Genotype tolerance helped but did not close the gap [6]. Each remedy works by opening the phosphorus gate earlier.\n\nNitrate stands outside that ranking as a veto. High nitrate suppressed the credit despite sufficient phosphorus [7]. No phosphorus strategy should be sold without a nitrate check. Likewise, no nitrogen strategy should ignore phosphorus status. The two gates must be read together before spending. That joint reading is the practical core of the framework.\n\nThe framework itself is the contribution offered here. It is a new framework only in its accounting discipline. The underlying mechanisms come from the cited literature [2][3][4]. Its factors are declared invented composites, ready for replacement. Local trials can supply measured mass, activity and duration terms. The product form will still force honest multiplication.\n\nLimitations must stay attached to every use of these numbers. Water shortage, acidity, salinity and disease were held aside. Rhizobial strain quality was assumed adequate throughout. Real fields will close additional gates beyond phosphorus. Credits from this ledger are therefore upper bounds in harsh conditions. They should be discounted, not inflated, when other stresses appear.\n\nFuture work should measure the three factors together in farmers fields. Nodule mass and colour can be scored at flowering. Soil phosphorus and nitrate can be tested before planting. Placement treatments can be compared at equal dose and cost. Such data would replace invented factors with local evidence. The ledger gives that data a structure to enter.\n\nFor now, the advice fits on one line of a notebook. Count nodules if you wish, then cut them open. Ask about phosphorus before trusting the count. Place scarce phosphorus where young roots will find it. Write the nitrogen credit only after the gate is checked. The bean root keeps honest books for those who read them.\n\nOne final distinction protects the whole argument. This audit does not claim phosphorus is always the main limit. It claims phosphorus must be checked before fixation is credited. Other limits may dominate in other fields and seasons. The ledger structure accepts those limits as extra factors. Multiplication remains the honest way to combine them. Presence based accounting remains the method to retire.\n\nThe bean plant already performs this accounting internally. It allocates phosphorus to nodules, senses nitrate, and adjusts investment. Human accounting should be at least as honest as the plant. Read the gate, multiply the factors, and credit only what survives. That discipline turns a hopeful count into dependable nitrogen. It also directs scarce phosphorus to where it unlocks most."
+    }
+  ],
+  "slug": "bean-nodule-phosphorus-gate-nitrogen-fixation-credit-audit",
+  "tables": [
+    {
+      "caption": "Declared invented composite phosphorus gate scenarios for common bean nitrogen fixation. Mass, activity and duration factors multiply against a sixty kilogram reference credit. Teaching calculations, not field measurements.",
+      "rows": [
+        [
+          "Scenario",
+          "Mass factor",
+          "Activity factor",
+          "Duration factor",
+          "Nitrogen credit kg per hectare"
+        ],
+        [
+          "Phosphorus sufficient reference",
+          "1.00",
+          "1.00",
+          "1.00",
+          "60.00"
+        ],
+        [
+          "Low phosphorus, inoculated only",
+          "0.45",
+          "0.35",
+          "0.80",
+          "7.56"
+        ],
+        [
+          "Low phosphorus plus mycorrhizas",
+          "0.65",
+          "0.55",
+          "0.85",
+          "18.23"
+        ],
+        [
+          "Low phosphorus, placed phosphate",
+          "0.80",
+          "0.75",
+          "0.90",
+          "32.40"
+        ],
+        [
+          "Placed phosphate plus mycorrhizas",
+          "0.90",
+          "0.85",
+          "0.95",
+          "43.61"
+        ],
+        [
+          "Broadcast small phosphate dose",
+          "0.55",
+          "0.45",
+          "0.80",
+          "11.88"
+        ],
+        [
+          "High nitrate, ample phosphorus",
+          "0.40",
+          "0.50",
+          "0.70",
+          "8.40"
+        ],
+        [
+          "Phosphorus tolerant genotype, low phosphorus",
+          "0.60",
+          "0.50",
+          "0.85",
+          "15.30"
+        ]
+      ],
+      "source": "Declared invented composite calculations stated in the Approach section"
+    },
+    {
+      "caption": "Declared invented composite accounting comparison for the low phosphorus bean crop. Simpler accounting methods overstate the nitrogen credit because they ignore hidden factor losses. Teaching calculations, not field measurements.",
+      "rows": [
+        [
+          "Accounting method",
+          "Basis",
+          "Credit kg per hectare",
+          "Overstatement versus ledger"
+        ],
+        [
+          "Nodule count",
+          "70 percent of reference count",
+          "42.00",
+          "about 5.6 times"
+        ],
+        [
+          "Nodule mass",
+          "45 percent of reference mass",
+          "27.00",
+          "about 3.6 times"
+        ],
+        [
+          "Full phosphorus gate ledger",
+          "Mass x activity x duration",
+          "7.56",
+          "reference for comparison"
+        ]
+      ],
+      "source": "Declared invented composite calculations stated in the Approach section"
+    }
+  ],
+  "title": "The Nodules Are Present, the Nitrogen Is Not: A Phosphorus Gate Ledger for Common Bean Fixation"
+}
