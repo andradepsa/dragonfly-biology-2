@@ -1,0 +1,283 @@
+{
+  "abstract": "Objective: this theoretical audit asks how many exotic grass founders cattle dung can deliver into native cerrado. Method: published evidence on cerrado invasion, seed dispersal and ruminant gut passage is combined with a declared invented composite cohort of one hundred thousand ripe seeds. Six gates are multiplied in sequence: intake, dung recovery, germinability, deposition in native ground, field emergence and first year survival. Baseline movement, three day delay, seven day quarantine, grazing before seed shed and wet or dry dung pat scenarios are compared. Result: immediate movement leaves nine established tussocks, while a three day delay leaves two point two five and seven day quarantine leaves zero point three. Grazing before seed shed leaves zero point nine, and wet pats raise the baseline to twenty two point five. About eleven thousand seeds on heads are needed per expected founder at baseline rates. Conclusion: most seed dies, yet large denominators and repeated movements can still supply founders, so quarantine timing, grazing sequence and inspection of dung concentration points are the practical controls.",
+  "article_type": "theoretical",
+  "author": "Paulo Sérgio de Andrade",
+  "bncc": "EM13CNT203",
+  "classification": [
+    "Biology"
+  ],
+  "declarations": {
+    "ai_use": "Artificial intelligence tools assisted with drafting, arithmetic checking and formatting under the author's direction; the author reviewed and takes responsibility for the final text.",
+    "author_contributions": "The author conceived the audit, reviewed the literature, built the declared invented composite calculations and wrote the article.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All published sources used are cited in the reference list and are publicly available; the declared invented composite values are fully stated in the text, tables and equations.",
+    "ethics": "No human participants, animals, field sites or personal data were involved in this article; it is a theoretical literature audit, and its numerical scenarios are declared invented composites for teaching, not measurements.",
+    "funding": "No external funding was received for this article.",
+    "license": "CC BY 4.0"
+  },
+  "discipline": "Biology",
+  "equations": [
+    "Baseline founders = 100,000 x 0.50 x 0.10 x 0.30 x 0.60 x 0.10 x 0.10 = 9 established tussocks",
+    "Seven day quarantine founders = 100,000 x 0.50 x 0.10 x 0.30 x 0.02 x 0.10 x 0.10 = 0.3; ratio = 9 / 0.3 = 30",
+    "Three day delay founders = 100,000 x 0.50 x 0.10 x 0.30 x 0.15 x 0.10 x 0.10 = 2.25 established tussocks",
+    "Pre shed grazing founders = 100,000 x 0.05 x 0.10 x 0.30 x 0.60 x 0.10 x 0.10 = 0.9 established tussocks",
+    "Seeds per expected founder at baseline = 100,000 / 9 = about 11,111 seeds on ripe heads",
+    "Favourable compound = 100,000 x 0.70 x 0.15 x 0.40 x 0.80 x 0.20 x 0.20 = 134.4; poor compound = 100,000 x 0.30 x 0.05 x 0.15 x 0.20 x 0.05 x 0.05 = 0.1125"
+  ],
+  "journal": "Dragonfly Journal of Biology",
+  "keywords": [
+    "exotic grass invasion",
+    "cerrado",
+    "cattle dung seed dispersal",
+    "endozoochory",
+    "seed germination",
+    "native grass establishment"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-30T03:48:19Z",
+  "references": [
+    {
+      "authors": "Pivello, V. R.; Carvalho, V. M. C.; Lopes, P. F.; Peccinini, A. A.; Rosso, S.",
+      "database": "crossref",
+      "source": "Biotropica",
+      "source_site": "doi.org",
+      "title": "Abundance and distribution of native and alien grasses in a \"Cerrado\" (Brazilian savanna) biological reserve",
+      "url": "https://doi.org/10.1111/j.1744-7429.1999.tb00117.x",
+      "year": 1999
+    },
+    {
+      "authors": "Rossi, R. D.; Martins, C. R.; Viana, P. L.; Rodrigues, E. L.; Figueira, J. E. C.",
+      "database": "scielo",
+      "source": "Acta Botanica Brasilica",
+      "source_site": "doi.org",
+      "title": "Impact of invasion by molasses grass (Melinis minutiflora P. Beauv.) on native species and on fires in areas of campo-cerrado in Brazil",
+      "url": "https://doi.org/10.1590/0102-33062014abb3390",
+      "year": 2014
+    },
+    {
+      "authors": "Hoffmann, W. A.; Haridasan, M.",
+      "database": "crossref",
+      "source": "Austral Ecology",
+      "source_site": "doi.org",
+      "title": "The invasive grass, Melinis minutiflora, inhibits tree regeneration in a Neotropical savanna",
+      "url": "https://doi.org/10.1111/j.1442-9993.2007.01787.x",
+      "year": 2008
+    },
+    {
+      "authors": "Damasceno, G.; Souza, L.; Pivello, V. R.; Gorgone-Barbosa, E.; Giroldo, P. Z.; Fidelis, A.",
+      "database": "crossref",
+      "source": "Biological Invasions",
+      "source_site": "doi.org",
+      "title": "Impact of invasive grasses on Cerrado under natural regeneration",
+      "url": "https://doi.org/10.1007/s10530-018-1800-6",
+      "year": 2018
+    },
+    {
+      "authors": "Xavier, R. O.; Christianini, A. V.; Pegler, G.; Leite, M. B.; Silva-Matos, D. M.",
+      "database": "crossref",
+      "source": "Oecologia",
+      "source_site": "doi.org",
+      "title": "Distinctive seed dispersal and seed bank patterns of invasive African grasses favour their invasion in a neotropical savanna",
+      "url": "https://doi.org/10.1007/s00442-021-04904-z",
+      "year": 2021
+    },
+    {
+      "authors": "Gardener, C. J.; McIvor, J. G.; Jansen, A.",
+      "database": "crossref",
+      "source": "Journal of Applied Ecology",
+      "source_site": "doi.org",
+      "title": "Passage of legume and grass seeds through the digestive tract of cattle and their survival in faeces",
+      "url": "https://doi.org/10.2307/2404271",
+      "year": 1993
+    },
+    {
+      "authors": "Schaedler, C. E.; Scalcon, R. M.; Viero, J. L. C.; Chiapinotto, D. M.; David, D. B.; Rosa, F. Q.; Azevedo, E. B.",
+      "database": "crossref",
+      "source": "The Journal of Agricultural Science",
+      "source_site": "doi.org",
+      "title": "Endozoochorous seed dispersal of glyphosate-resistant Lolium multiflorum by cattle",
+      "url": "https://doi.org/10.1017/S0021859621000484",
+      "year": 2021
+    },
+    {
+      "authors": "Viero, J. L. C.; Schaedler, C. E.; Azevedo, E. B.; Santos, J. V. A.; Scalcon, R. M.; David, D. B.; Rosa, F. Q.",
+      "database": "scielo",
+      "source": "Ciência Rural",
+      "source_site": "doi.org",
+      "title": "Endozoochorous dispersal of seeds of weedy rice (Oryza sativa L.) and barnyardgrass (Echinochloa crus-galli L.) by cattle",
+      "url": "https://doi.org/10.1590/0103-8478cr20170650",
+      "year": 2018
+    },
+    {
+      "authors": "Gökbulak, F.",
+      "database": "crossref",
+      "source": "OnLine Journal of Biological Sciences",
+      "source_site": "doi.org",
+      "title": "Recovery and germination of grass seeds ingested by cattle",
+      "url": "https://doi.org/10.3844/ojbsci.2006.23.27",
+      "year": 2006
+    },
+    {
+      "authors": "Rahimi, S.; Mashhadi, H. R.; Banadaky, M. D.; Mesgaran, M. B.",
+      "database": "crossref",
+      "source": "PLOS ONE",
+      "source_site": "doi.org",
+      "title": "Variation in weed seed fate fed to different Holstein cattle groups",
+      "url": "https://doi.org/10.1371/journal.pone.0154057",
+      "year": 2016
+    },
+    {
+      "authors": "Oveisi, M.; Ojaghi, A.; Rahimian Mashhadi, H.; Müller-Schärer, H.; Reza Yazdi, K.; Pourmorad Kaleibar, B.; Soltani, E.",
+      "database": "crossref",
+      "source": "Weed Research",
+      "source_site": "doi.org",
+      "title": "Potential for endozoochorous seed dispersal by sheep and goats: risk of weed seed transport via animal faeces",
+      "url": "https://doi.org/10.1111/wre.12461",
+      "year": 2021
+    },
+    {
+      "authors": "Gorgone-Barbosa, E.; Pivello, V. R.; Baeza, M. J.; Fidelis, A.",
+      "database": "scielo",
+      "source": "Acta Botanica Brasilica",
+      "source_site": "doi.org",
+      "title": "Disturbance as a factor in breaking dormancy and enhancing invasiveness of African grasses in a Neotropical savanna",
+      "url": "https://doi.org/10.1590/0102-33062015abb0317",
+      "year": 2016
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "A fence can separate a seeded exotic pasture from native cerrado on a map. It cannot separate them when cattle walk through the gate in the morning. The animals carry leaf in the rumen, mud on their hooves and seeds inside the gut. By afternoon, fresh dung pats may dot the native grassland near shade, water and resting places. Nothing in that scene looks like a sowing operation. Yet a dung pat can be a moving seedbed, delivered after the seed has survived chewing, rumen microbes and acid digestion.\n\nInvasion is often pictured as a slow front advancing from a road or pasture edge. Wind moves light seed a short distance, rain washes it downhill, and a new patch expands outward. That picture is real, but it is incomplete where livestock cross between production land and native vegetation. African forage grasses have spread widely in Brazilian savannas and can outcompete native herbaceous species [1]. A reserve boundary does not stop a vector that people deliberately move across it. The relevant question is therefore not only how far seed can blow. It is also how many seeds remain alive after an animal has eaten, travelled and defecated.\n\nArrival matters because an established exotic grass changes more than a species list. Molasses grass can accumulate heavy biomass, suppress native monocots and eudicots, and make fires more severe [2]. Its dense cover can also reduce the survival of native tree seedlings after emergence [3]. In regenerating cerrado, invasive grasses reduced the cover of native functional groups and increased dead cover [4]. One new tussock is not yet that outcome. Still, every invasion that later dominates a patch begins with propagules that arrive, germinate and survive a first dry season. Auditing that first step is different from auditing a mature invasion.\n\nSeed supply itself is uneven through the year and across the ground. Work on invasive African grasses compared vegetation, seed rain and soil seed banks in neotropical savanna sites [5]. Such patterns show why a single survey can miss the moment when propagules are actually moving. Cattle add a second timetable on top of seed shedding. Seeds of tropical pasture grasses can pass through the digestive tract and survive in faeces, although survival varies greatly among species [6]. The animal is therefore both a filter that destroys most seed and a vehicle for the fraction that remains.\n\nThe contribution of this article is a new framework for counting that fraction without exaggerating it. A gate ledger follows one declared cohort from ripe seed heads to established exotic tussocks in native cerrado. Intake, gut recovery, germinability, place of deposition, field emergence and first year survival are multiplied in sequence. This novel accounting separates three claims that are often merged. Cattle can carry viable seed, cattle do deposit that seed in native vegetation, and deposited seed becomes an established plant. Each claim needs its own denominator, and a large percentage at one gate cannot rescue a near zero value at another.\n\nThis is a theoretical audit, not a field measurement of any named farm or reserve. Its numerical cohort is a declared invented composite, built to test orders of magnitude and management timing. Examples are drawn from the ecology of grasses such as Urochloa and Melinis in cerrado landscapes [1][5]. The endpoint is an established tussock that has survived its first year, not a dominant stand. That boundary keeps the argument honest. If the ledger shows that quarantine or grazing before seed shed can cut establishment many fold, the result is a management hypothesis worth testing. If it shows that a tiny surviving fraction still matters, the reason will be visible in the arithmetic rather than hidden in a warning.\n\nScale and repetition complete the problem. One movement of one herd in one week may leave only a handful of founders, or none. The same movement repeated every dry season for a decade is a different exposure. Each year adds seed heads, dung pats and chances for a wet week to coincide with deposition. Native vegetation also changes between years, with fire, grazing and drought opening or closing safe sites. A ledger for a single cohort can be multiplied by years only with care, because founders may die or reproduce. Still, repetition explains why a low probability event deserves a routine rule rather than a case by case guess [5][7].\n\nThe article therefore treats the cow neither as villain nor as harmless fertiliser spreader. Grazing animals are part of cerrado livelihoods and can help manage grass biomass. The risk arises from sequence and timing, when ripe exotic seed, gut passage and entry to native ground line up in the same week [6][7]."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "The cerrado is a seasonally dry savanna where light reaches a rich herbaceous layer. Native grasses, forbs and shrubs share space with scattered trees, and fire is part of the system. African grasses brought to Brazil as cattle forage found open ground, strong sun and soils they could tolerate. In one biological reserve, alien grasses were already abundant and widely distributed rather than confined to a disturbed edge [1]. That history matters for dispersal. A pasture grass is not a rare ornamental escaping from a garden. It is planted, grazed, allowed to seed and moved around a working landscape at large scale.\n\nOnce established, exotic grasses can change the rules for neighbours. Molasses grass produced more biomass than most native herbaceous species in campo-cerrado and became the main fuel in invaded areas [2]. Native monocot biomass fell as molasses grass biomass rose, and eudicots declined in both individuals and species [2]. Fire then stops being only a background disturbance. Heavier fine fuel can raise fire severity, open more ground and favour the grass that supplied the fuel. This feedback is one reason early arrival deserves attention even when the first plants are few.\n\nThe effect reaches beyond the herb layer. In plots dominated by Melinis minutiflora, native tree seedlings emerged but then survived at less than half the rate seen under native grasses [3]. By the third growing season, invaded plots held only about forty four percent as many seedlings [3]. Competition for light was the likely mechanism, because grass biomass was more than twice as high in invaded plots. A similar warning comes from regenerating cerrado, where two invasive grasses reduced native graminoids, forbs and shrubs [4]. The lesson for a dispersal audit is plain. Establishment is a small event with a potentially long shadow, provided the plant reproduces and spreads.\n\nPropagule pressure connects the mature patch back to the seed. Xavier and colleagues compared standing vegetation, seed rain and seed banks for invasive African and native grasses [5]. Their study showed distinctive dispersal and seed bank patterns that can favour invasion in a neotropical savanna [5]. Seed rain describes what falls near parent plants during a season. A seed bank describes what waits in soil for a later opportunity. Neither compartment, by itself, describes seed that leaves in an animal and arrives somewhere new. Endozoochory, dispersal through the gut, adds that missing route.\n\nThe gut is a harsh filter before it is a vehicle. Gardener and colleagues placed seeds of ten legumes and eight tropical or subtropical pasture grasses into cattle rumens [6]. Survival after passage varied from zero to sixty four percent among grasses, with still wider variation among legumes [6]. Hard or impermeable coats helped many legume seeds, while soft seeds swelled, ruptured and fragmented. No single mechanism explained grass seed survival in that experiment. Species identity, seed size, density and coat traits therefore belong in any serious claim. A genus name alone cannot supply a survival rate.\n\nTiming is the second filter, and it is where management can act. Schaedler and colleagues fed glyphosate resistant Lolium multiflorum seed to cattle and recovered seed from faeces for six days [7]. Total recovery was nine point one percent, with the maximum two days after ingestion and almost none by day six [7]. Germination of recovered seed fell as recovery time increased. The authors recommended seven days of quarantine before moving animals from an infested area to another area [7]. That recommendation turns gut retention into a calendar. Moving animals on day one and moving them on day seven are different dispersal treatments.\n\nA Brazilian cattle study gives a similar timetable for two weed grasses. Viero and colleagues followed weedy rice and barnyardgrass seed after passage through cattle [8]. The largest recovery occurred forty eight hours after ingestion, and about ninety percent of recovered seed appeared in the first three days [8]. No weedy rice seed was found on day six, and no barnyardgrass seed was found on day seven [8]. Small seed can have a longer passage tail, so the last seed matters more than the average seed. A quarantine rule based only on the peak day would release animals while the tail was still passing.\n\nRecovery is not the same as germination. A seed can be found intact in dung and still be dead, dormant or too damaged to emerge. Gökbulak fed bluebunch wheatgrass and Sandberg bluegrass seed to Holstein heifers at several feeding levels [9]. Recovered seed germinated less well than seed that had not been ingested, and the pattern changed with seed size and days in the tract [9]. Mean germination of recovered seed was about ten percent for one species and twenty three percent for the other. Those values are not rates for cerrado invaders. They prove the accounting point that intact, viable and field emerged are three different states.\n\nThe animal also changes the result. Rahimi and colleagues compared weed seed fate in lactating cows, feedlot calves, dry cows and growing heifers [10]. Seed recovery was highest two days after intake, but average recovery differed strongly among cattle groups [10]. Estimated time to fifty percent viability loss ranged from about sixty five to seventy six hours across weed species [10]. Diet, rumen conditions and animal class can therefore move a gate value without any change in the plant. A ledger that treats cattle as identical tubes hides a real source of variation.\n\nOther ruminants widen the warning and sharpen the manure question. Oveisi and colleagues tested weed seed passage through sheep and goats and found viable seed in dung after several days [11]. They recommended a ninety six hour corral period for sheep and warned that some seed remained viable in goat dung at one hundred twenty hours [11]. Fresh manure can thus carry risk even when animals themselves do not enter native vegetation. Rotted manure was recommended to avoid transporting viable seed through fertiliser [11]. Sheep and goat values cannot be copied onto cattle, but the management principle travels well.\n\nThe dung pat is the final seedbed, and it can help or hinder. Fresh dung holds moisture and nutrients, yet a thick pat can dry into a crust, heat in the sun or smother small seedlings. Trampling can press seed into soil or bury it too deeply. Rain soon after deposition can wash seed to the pat edge, where light and soil contact improve. Disturbance also matters after arrival, because temperature fluctuation on bare soil can break dormancy in Urochloa decumbens and Urochloa brizantha [12]. Fire itself did not stimulate germination in that laboratory work, but the open, fluctuating surface after vegetation removal did [12]. A dung pat beside a track or water point combines several of those conditions in one small place.\n\nThese mechanisms support a multiplicative view of invasion by cattle. Seed must be present, eaten, recovered, still germinable, deposited in native ground, emerged in the field and alive after the first dry season. A weakness at any gate reduces the whole product, and a management action at a weak gate can be powerful. The same multiplication also creates uncertainty, because errors in six fractions compound. The Approach therefore states every invented value openly and tests which gates change the answer most.\n\nSeed traits decide which species can use the route at all. Small, dense seed may escape chewing and pass quickly, while large or fragile seed may be crushed or digested. A hard coat can protect an embryo in the rumen and later delay germination in soil. Dormancy is therefore both shield and brake. It can carry seed through the animal, then keep it waiting until rain, light or temperature fluctuation gives a cue [12]. That waiting period spreads risk for the plant and spreads the monitoring burden for people. A pat that shows no seedlings in the first month is not automatically clean.\n\nNative competition is the receiving filter that the gut studies do not measure. Intact cerrado turf shades the soil, roots occupy water and litter covers safe sites. A seedling in a dung pat begins with nutrients and moisture, but it must soon compete with established native grasses and forbs. Where invasive grass biomass is already high, native seedlings suffer; where native cover is intact, the advantage may run the other way [3][4]. Disturbance near gates and water points weakens that resistance exactly where dung is concentrated. Arrival, seedbed and competition should therefore be mapped together rather than treated as separate stories.\n\nFire can reset the receiving surface after seed has arrived. A burn removes litter, exposes soil and creates the temperature fluctuation that can break dormancy in invasive Urochloa [12]. It can also kill young seedlings if they have already emerged and lack reserves. The same fire can thus help dormant seed and harm emerged plants, depending on timing. Managers who burn invaded or recently grazed native ground should inspect dung concentration points in the following rains. Fire planning and livestock movement planning belong in one calendar, because both change safe sites for exotic grass [2][12]."
+    },
+    {
+      "title": "Approach",
+      "text": "The method is a theoretical audit built from published evidence and a declared invented composite cohort. No field sampling was performed, no farm was visited and no animal was fed for this article. The sample is a round denominator chosen so that every gate can be checked by hand. Source selection followed three criteria. First, cerrado studies had to concern exotic or invasive grasses and native vegetation. Second, gut passage studies had to report recovery, germination or timing in ruminants. Third, a source could anchor a mechanism or a range, but it could not silently become a species specific rate for Urochloa or Melinis. This review protocol keeps evidence and invented arithmetic in separate columns.\n\nStep one defines the starting sample as one hundred thousand ripe exotic grass seeds on seed heads in a grazed pasture strip. The denominator is seeds available to be eaten, not seeds already inside the animal. That choice matters because grazing before seed shed acts at intake, before the gut has any chance to filter seed. It also prevents a common exaggeration. A survival percentage measured from ingested seed sounds larger than the same outcome measured from all seed produced. Both denominators are reported in the discussion so that readers can compare them.\n\nStep two applies six gates in a fixed procedure. Intake is the fraction of available seed actually eaten. Recovery is the fraction of eaten seed later found intact in dung. Germinability is the fraction of recovered seed able to germinate under favourable conditions. Deposition is the fraction of germinable seed dropped on native cerrado rather than pasture, corral or track. Field emergence is the fraction of deposited germinable seed that produces a seedling in or beside a dung pat. First year survival is the fraction of seedlings alive as established tussocks after one dry season. The analysis multiplies the six fractions and the starting denominator.\n\nThe baseline protocol imagines cattle grazing ripe exotic pasture and moving into native cerrado the next morning. Intake is set at fifty percent, because animals eat leaf and some seed heads but also trample and refuse stemmy material. Recovery is set at ten percent of eaten seed, near the total recovery reported for Lolium seed in cattle [7] and inside the wide grass range found by Gardener and colleagues [6]. Germinability is set at thirty percent of recovered seed, above the mean recovered germination in one cattle grass study and close to the other [9]. These are composite teaching values, not measurements of a cerrado species.\n\nDeposition in the baseline is sixty percent, because most dung during the peak passage days falls after the move into native ground. Field emergence is ten percent, allowing for pat drying, burial, predation and seedlings trapped under crust. First year survival is also ten percent, allowing for dry season water stress and competition from native herbs. The product is deliberately plain. One hundred thousand seeds become fifty thousand eaten, five thousand recovered, one thousand five hundred germinable, nine hundred deposited in native cerrado, ninety emerged and nine established. Every later scenario changes stated gates from that baseline and no others, unless a compound case says so.\n\nFive management scenarios are compared against the baseline. A three day delay keeps cattle on the seeded pasture or a sacrifice area before entry to native ground, reducing deposition to fifteen percent. A seven day quarantine reduces deposition to two percent, reflecting the near disappearance of recovered seed by day six or seven in cattle studies [7][8]. Grazing before seed shed reduces intake to five percent, because few ripe seeds are present to be eaten. A wet pat scenario raises field emergence to twenty five percent after timely rain. A dry pat scenario lowers emergence to three percent when pats crust and seedlings desiccate. The comparison criteria are established tussocks, fold change from baseline and seeds required per established plant.\n\nSensitivity analysis then changes one gate at a time. Intake, recovery, germinability, deposition, emergence and survival are each raised to a favourable value while the other five stay at baseline. Two compound cases combine favourable or poor values across all gates. A per pat calculation spreads the nine hundred germinable seeds deposited in native ground over either two hundred scattered pats or twenty pats concentrated near shade and water. A per hectare calculation spreads nine established tussocks over ten hectares or over a one hectare entry strip. These extra denominators test whether a landscape average hides a local hotspot.\n\nThree checks guard the interpretation. First, recovery and germinability are never merged, because intact seed in dung is not proof of a future plant [9]. Second, animal class and species differences are treated as uncertainty, following the variation among cattle groups [10] and among grass species [6]. Third, manure moved by people is separated from dung dropped by grazing animals, because fresh manure can carry viable seed after animals have left [11]. The protocol also records a boundary for dormancy. Bare, temperature fluctuating soil can raise germination in invasive Urochloa, so a disturbed pat edge may outperform intact native turf [12].\n\nThe limits are explicit. The ledger does not estimate seed production per hectare, herd size, stocking rate or the area of any real reserve. It does not model dung beetles, ants, rodents, wind, vehicles or seed carried on coats and hooves. It stops at first year establishment and does not claim flowering, seed set or dominance. Density dependence inside a crowded pat is discussed but not fitted. The value of the method is comparative. It shows which gate a manager can move, how large the fold change could be, and what field data would be needed to replace each invented fraction with a measured one.\n\nRounding follows a simple rule so that the audit can be repeated from the text alone. Gate fractions are stated as percentages, cohort counts are whole seeds or plants where the product allows, and expected founders below one are kept as decimals. A value such as zero point three established tussocks means an expectation over repeated cohorts, not three tenths of a plant in one paddock. Fold changes are calculated from unrounded products. This convention prevents a small expectation from being rounded to zero and then misread as proof of safety [7][8]."
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "The baseline result is nine established exotic tussocks from one hundred thousand ripe seeds on pasture seed heads. The finding shows how a severe filter can still leave a visible outcome. Ninety one percent or more of the cohort is lost at several gates, yet the starting denominator is large enough for nine plants to remain. Expressed from seed heads, establishment is nine thousandths of one percent. Expressed from the fifty thousand seeds eaten, it is eighteen thousandths of one percent. Both statements are true, and neither is sufficient alone. A manager needs the absolute count, the area receiving it and the number of years the movement repeats.\n\nThe break even form makes the denominator easier to judge. At baseline rates, about eleven thousand one hundred eleven seeds on seed heads are required for one expected established tussock. A pasture strip producing far more seed than that can supply several founders even when gut survival is poor. This evidence does not prove that any particular herd founded any particular patch. It demonstrates why dismissing endozoochory because most seed dies is arithmetically weak. Grass seed output can be enormous, and invasion needs founders before it needs dominance [5]. Repeated annual input can also turn a low expectation into a cumulative risk.\n\nQuarantine is the strongest single management result in the ledger. Holding cattle for seven days before entry to native cerrado lowers deposition from sixty percent to two percent. Established tussocks fall from nine to zero point three, a thirty fold reduction. The result follows the passage timetable rather than a hope that the gut sterilises seed. Recovery peaks near day two and approaches zero by day six in the Lolium cattle study [7]. Weedy rice and barnyardgrass showed the same broad pattern, with no seed found by day six or seven [8]. A holding area must therefore receive the dung during those days, and that area should not drain or blow seed into native ground.\n\nA three day delay helps, but it does not finish the job. Deposition at fifteen percent leaves two point two five established tussocks, one quarter of the baseline. The reason is the tail of passage after the forty eight hour peak [8]. Viability also declines with time in the tract, with half loss estimated around sixty five to seventy six hours for several weed species [10]. Waiting three days therefore removes much seed and weakens some of what remains. It still releases animals while viable seed can pass. Where the receiving land is a reserve or restoration site, the safer rule is the full quarantine window, not the peak day.\n\nGrazing before seed shed attacks the first gate and gives a ten fold reduction. Intake at five percent leaves zero point nine established tussocks from the same seed head denominator. This scenario is powerful because seed that is never eaten cannot be carried in dung. It also has a practical tension. Cattle may prefer leaf over stemmy seed heads, so a pasture can look well grazed while ripe heads remain standing. Cutting, targeted grazing or resting decisions must be timed to seed development, not only to forage height. The ledger result supports a calendar rule. Do not move animals directly from ripe exotic seed heads to native ground when an earlier grazing sequence is possible.\n\nWeather at deposition can rival management timing. If timely rain raises field emergence from ten percent to twenty five percent, established tussocks rise from nine to twenty two point five. If pats dry and crust, emergence at three percent lowers the outcome to two point seven. The eight fold spread between wet and dry pats is larger than many arguments about small differences in gut survival. Recovered seed germination is already reduced after cattle passage [9], so the field step starts from a weakened cohort. Bare soil temperature fluctuation can then break dormancy in some invasive Urochloa seed [12]. A wet week after animals enter native ground is therefore a high risk window for pat monitoring.\n\nSensitivity analysis ranks the gates by leverage. Raising emergence or first year survival to twenty five percent each lifts the outcome to twenty two point five tussocks. Raising recovery from ten percent to twenty percent doubles the outcome to eighteen. Raising germinability from thirty percent to fifty percent gives fifteen, while intake at eighty percent gives fourteen point four. Deposition at ninety percent gives thirteen point five. The finding is not that emergence is always the most important biological process. It shows that, around this baseline, later gates have more room to move because their starting values are low. A field programme should measure the gates with both high leverage and high uncertainty.\n\nCompound cases show why single percentages can mislead. A favourable combination of intake, recovery, germinability, deposition, emergence and survival leaves about one hundred thirty four established tussocks. A poor combination leaves about zero point one one, roughly one expected founder from nine such cohorts. The ratio is about one thousand one hundred ninety five fold. That spread is not a prediction interval, because the values are invented composites. It is a warning against borrowing the best recovery from one species, the best germination from another and the best emergence from a wet year. Gardener and colleagues found grass survival from zero to sixty four percent [6], so species identity can dominate the product.\n\nPlace of deposition changes the meaning of nine plants. Spread over ten hectares, the baseline is zero point nine established tussocks per hectare. Concentrated in a one hectare entry strip, it is nine per hectare. The nine hundred germinable seeds deposited in native ground average four point five per pat across two hundred pats. Across twenty pats near shade, water or a gate, they average forty five germinable seeds per pat. Crowding inside a pat will kill many seedlings, so the per pat count is not a plant forecast. It is a search map. Monitoring should start where cattle rest and drink, not on a random line that averages the hotspot away.\n\nDistance is the other reason dung deserves separate treatment from seed rain. Seed falling from a parent plant mostly lands near that plant, and seed bank patterns reflect that local history [5]. A cow can eat in a seeded paddock, walk several kilometres and deposit seed after the forty eight hour peak [7][8]. The jump can cross fences, tracks, streams and uninvaded strips that would slow a ground front. It can also place seed inside a reserve rather than at its edge, where surveys usually concentrate. That spatial pattern is testable. New exotic tussocks clustered near gates, shade trees, water points and old resting places would support a livestock route more than a wind route.\n\nThe counterargument remains important. The gut destroys most seed, grazing can reduce seed production, and a dung pat can be a hostile seedbed. Cattle may also eat exotic grass before it seeds and thereby lower propagule pressure. Establishment is not invasion until plants reproduce, spread and affect native species. Tree seedling suppression [3] and native functional group losses [4] describe later stages, not the fate of every founder. A single tussock in intact native turf may die without issue. The ledger therefore argues for prevention and early removal, not for panic at every dung pat.\n\nA practical protocol follows from the gates. Graze native or clean areas before ripe exotic pasture, never in the reverse order on the same movement. Hold animals for seven days on a sacrifice area after grazing ripe seed heads, and keep that dung away from native ground [7][8]. Avoid spreading fresh manure from animals fed ripe exotic seed, because viable seed can persist in faeces and rotted manure is safer [11]. After entry to native ground, inspect pats near water, shade and gates during the first wet weeks. Remove exotic seedlings before they seed, and revisit the same points after disturbance opens bare soil [12].\n\nField evidence could replace each invented fraction in turn. Seed head counts before grazing would estimate intake opportunity, while dung samples on days one to seven would estimate recovery and germinability [7][9]. Mapped pats would measure deposition place, and marked pat plots would measure emergence and first year survival. Species identification matters because grass seed survival varies so widely [6]. Animal class, diet and movement records matter because cattle groups differ in seed fate [10]. Until those data exist for a site, the honest claim is conditional. If rates are near the baseline, quarantine and pre shed grazing cut founders many fold, and a small surviving fraction is still enough to matter.\n\nRepetition across years changes a small expectation into a planning number. Ten baseline cohorts would leave ninety expected founders if conditions repeated and founders neither died nor reproduced. Ten quarantine cohorts would leave three expected founders under the same simple multiplication. Real pastures will not repeat so neatly, because seed production, herd movements and rainfall vary. The comparison still shows why a routine rule beats occasional care. A manager who quarantines only when seed heads look abundant will miss years when seed is less visible but still viable [7]. Routine timing also protects against the tail of passage that no visual inspection can see [8].\n\nMonitoring cost belongs in the same ledger. Searching every hectare of native cerrado for exotic seedlings is expensive and mostly unrewarding. Searching dung concentration points after rain is cheaper and targets the highest seed density. Gates, shade trees, water troughs, mineral feeders and resting areas form a short list that a worker can revisit. Removing a seedling before seed set costs minutes, while controlling a mature invaded patch costs seasons of labour and can harm native plants. Early removal is therefore the economic partner of quarantine. Prevention lowers arrival, and targeted inspection catches the founders that prevention misses [11][12].\n\nA final comparison separates dung dispersal from deliberate sowing. Nobody would sow nine hundred germinable exotic seeds across a native entry strip and call the act harmless because most would die. Dung deposition does the same thing without a seed bag or a decision record. Naming the act as sowing by animal clarifies responsibility without blaming the animal. The decision points are human ones: when to graze, where to hold, where to spread manure and where to inspect. That framing also keeps the remedy proportionate, because changing sequence is easier than removing livestock from the landscape [5][11]."
+    },
+    {
+      "title": "Conclusion",
+      "text": "Cattle dung can carry exotic grass seed into native cerrado, but the route is a chain of losses rather than a simple yes or no. Alien grasses already threaten cerrado reserves [1], and their seed rain and seed bank patterns can favour invasion [5]. The gut adds a mobile route that crosses fences and deposits seed where animals rest. In the declared baseline, one hundred thousand seeds on ripe heads leave nine established tussocks after intake, gut passage, deposition, emergence and first year survival. That small percentage matters because seed denominators in pasture are large and movements repeat.\n\nTiming is the clearest management lever. Most recovered seed passes in the first three days, with peak recovery near forty eight hours and little or none by day six or seven [7][8]. A seven day quarantine on a sacrifice area cut the ledger outcome thirty fold, from nine founders to zero point three. Grazing before seed shed cut it ten fold by reducing intake. Fresh manure needs the same caution as the animal, because viable seed can remain in faeces and rotted manure lowers the risk [11]. These actions do not require proving that every dung pat founds a patch. They remove the cohort before it reaches native ground.\n\nThe conclusion is conditional because the numbers are invented composites, not site measurements. Species, animal class, season, pat moisture and native competition can move every gate. Disturbed bare soil can also help dormant Urochloa seed germinate after arrival [12]. Managers should therefore pair prevention with inspection of gates, shade and water points after wet weather, and remove exotic seedlings before seed set. Researchers should measure dung seed recovery, germinability and pat emergence for the actual grasses and herds involved. Counted gate by gate, the dung pat is neither harmless fertiliser nor certain invasion. It is a small, timed and manageable seedbed.\n\nThe wider lesson reaches beyond one grass or one reserve. Livestock connect production and conservation land through bodies, dung, manure and daily movement. A fence, a sign or a boundary line cannot audit that connection. Only a sequence of timed decisions can do so, from grazing before seed shed to holding animals after ripe pasture to inspecting the places where they rest. Each decision is ordinary farm work, which is why it can be repeated. Extraordinary campaigns after invasion are the expensive substitute for ordinary timing before arrival [1][4].\n\nFor teaching, the gate ledger also gives students a denominator they can challenge. They can ask whether intake is too high, whether recovery should be lower for a named species, or whether emergence in intact turf should fall below the baseline. Changing one fraction and watching the product move is a lesson in both ecology and arithmetic. The argument does not ask readers to trust a single invented number. It asks them to locate the gate where evidence or management can change the outcome, then measure that gate in the field [6][9]."
+    }
+  ],
+  "slug": "exotic-grass-cattle-dung-seed-dispersal-native-cerrado-establishment-audit",
+  "tables": [
+    {
+      "caption": "Declared invented composite cattle dung dispersal scenarios for one hundred thousand ripe exotic grass seeds on pasture seed heads. Gates are intake, dung recovery, germinability, deposition in native cerrado, field emergence and first year survival. Teaching calculations, not field measurements.",
+      "rows": [
+        [
+          "Scenario",
+          "Changed gate",
+          "Established tussocks",
+          "Fold change from baseline"
+        ],
+        [
+          "Immediate movement baseline",
+          "60 percent deposition",
+          "9",
+          "1"
+        ],
+        [
+          "Three day delay",
+          "15 percent deposition",
+          "2.25",
+          "0.25"
+        ],
+        [
+          "Seven day quarantine",
+          "2 percent deposition",
+          "0.3",
+          "about 0.033"
+        ],
+        [
+          "Grazing before seed shed",
+          "5 percent intake",
+          "0.9",
+          "0.1"
+        ],
+        [
+          "Wet dung pats",
+          "25 percent emergence",
+          "22.5",
+          "2.5"
+        ],
+        [
+          "Dry dung pats",
+          "3 percent emergence",
+          "2.7",
+          "0.3"
+        ]
+      ],
+      "source": "Declared invented composite calculations stated in the Approach section"
+    },
+    {
+      "caption": "Declared invented composite sensitivity cases around the baseline of nine established tussocks. Each row raises one gate, except the compound cases. Teaching calculations, not field measurements.",
+      "rows": [
+        [
+          "Case",
+          "Changed gate",
+          "Established tussocks",
+          "Change from baseline"
+        ],
+        [
+          "Intake raised",
+          "80 percent intake",
+          "14.4",
+          "plus 5.4"
+        ],
+        [
+          "Recovery raised",
+          "20 percent recovery",
+          "18",
+          "plus 9"
+        ],
+        [
+          "Germinability raised",
+          "50 percent germinability",
+          "15",
+          "plus 6"
+        ],
+        [
+          "Deposition raised",
+          "90 percent deposition",
+          "13.5",
+          "plus 4.5"
+        ],
+        [
+          "Emergence raised",
+          "25 percent emergence",
+          "22.5",
+          "plus 13.5"
+        ],
+        [
+          "Survival raised",
+          "25 percent survival",
+          "22.5",
+          "plus 13.5"
+        ],
+        [
+          "Favourable compound",
+          "all gates favourable",
+          "134.4",
+          "plus 125.4"
+        ],
+        [
+          "Poor compound",
+          "all gates poor",
+          "0.1125",
+          "minus 8.8875"
+        ]
+      ],
+      "source": "Declared invented composite calculations stated in the Approach section"
+    }
+  ],
+  "title": "The Dung Pat Is a Moving Seedbed: Exotic Grass Seed Dispersal by Cattle into Native Cerrado"
+}
