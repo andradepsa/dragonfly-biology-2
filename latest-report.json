@@ -1,30 +1,67 @@
 {
-  "approved": [],
-  "rejected": [
+  "approved": [
     {
-      "file": "biology-enzymes-heredity-maker-spaces-future-directions-36002195.json",
-      "reasons": [
-        "theme already published or too similar to published 'biology-heredity-evolution-maker-spaces-future-directions-36002719' title 'Heredity and Evolution in Maker Spaces: Future Directions' (title word overlap 83%/71%, must be under 40%; shared words: ['directions', 'future', 'heredity', 'maker', 'spaces']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper",
-        "abstract too similar to published 'biology-heredity-evolution-maker-spaces-future-directions-36002719' (abstract similarity 0.60, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper"
+      "slug": "mangrove-prop-root-spacing-juvenile-refuge-predator-access-audit",
+      "title": "Too Tight to Enter, Too Wide to Hide: A Prop Root Spacing Audit of Mangrove Nursery Refuge and Predator Access",
+      "discipline": "Biology",
+      "bncc": "EM13CNT202",
+      "article_type": "theoretical",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-30T02:37:03Z",
+      "published_long": "30 December 2026, 02:37 UTC (GMT)",
+      "abstract": "Objective: this theoretical audit asks whether denser mangrove prop roots always make a better nursery for juvenile fish. Method: published evidence on mangrove nursery function, structural complexity, shade, food and predation refuge is combined with a declared invented composite ledger. The ledger holds one thousand settling juveniles fixed and varies only the clear gap between neighbouring prop roots. Entry, predator access and food delivery each follow a simple stated rule, so every number can be checked by hand. Result: output rises from 327.8 recruits at an 8 centimetre gap to a broad peak of 423.0 at 25 centimetres. It then falls to 388.3 at 70 centimetres, even though entry and food delivery keep improving with wider spacing. Conclusion: nursery quality is a spacing window, not a density maximum. Roots packed too tightly exclude or starve the juveniles they should shelter, while roots spaced too widely admit the predators they should exclude. Restoration and protection should therefore audit gap size against juvenile and predator body size, not root counts or hectares alone.",
+      "keywords": [
+        "mangrove nursery",
+        "prop root spacing",
+        "juvenile fish refuge",
+        "predator access",
+        "structural complexity",
+        "coastal ecology"
       ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: biology-enzymes-heredity-maker-spaces-future-directions-36002195 | discipline: Biology | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. theme already published or too similar to published 'biology-heredity-evolution-maker-spaces-future-directions-36002719' title 'Heredity and Evolution in Maker Spaces: Future Directions' (title word overlap 83%/71%, must be under 40%; shared words: ['directions', 'future', 'heredity', 'maker', 'spaces']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper\n2. abstract too similar to published 'biology-heredity-evolution-maker-spaces-future-directions-36002719' (abstract similarity 0.60, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper\n=== END OF CORRECTION REPORT ==="
+      "code": "2CTrzitcyLuR"
     },
     {
-      "file": "biology-respiration-heredity-maker-spaces-future-directions-36002194.json",
+      "slug": "tawny-owl-grey-brown-morph-snow-cover-survival-hunting-audit",
+      "title": "Grey Tawny Owls, Brown Morphs and Snow Cover: A Camouflage and Survival Audit",
+      "discipline": "Biology",
+      "bncc": "EM13CNT201",
+      "article_type": "theoretical",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-29T21:06:00Z",
+      "published_long": "29 December 2026, 21:06 UTC (GMT)",
+      "abstract": "The objective of this audit is to separate three claims about grey tawny owls, brown morphs, snow cover, camouflage and survival. The method is a declared invented composite ledger, not a field study, with one hundred grey and one hundred brown adults entering each winter. Snow covers a stated fraction of that winter, from none to all of it, while survival, mobbing, hunting captures and allele frequencies follow explicit equations. The results show a crossover when snow covers one eighth of the winter, because the brown morph starts ahead in mild weather yet loses ground faster as snow persists. Under complete snow cover, seventy-six grey and sixty-two brown adults survive from each hundred. Mobbing and hunting gaps in the same ledger stay too small, by themselves, to explain that fourteen-bird survival gap. Brown dominance also slows allele removal, so phenotype frequencies rebound partly after selection. The conclusion is therefore narrow: pale plumage can help a roosting owl stay unseen in snow, without proving that camouflage alone causes every survival difference. This novel contribution extends snow camouflage teaching by pricing detection, energy, prey capture and inheritance in one checkable account.",
+      "keywords": [
+        "tawny owl",
+        "grey morph",
+        "brown morph",
+        "snow cover",
+        "camouflage",
+        "plumage colour"
+      ],
+      "code": "Yp1XaAM1BQD9"
+    }
+  ],
+  "rejected": [
+    {
+      "file": "biology-photosynthesis-heredity-maker-spaces-future-directions-36002193.json",
       "reasons": [
-        "theme already published or too similar to published 'biology-anatomy-respiration-rural-communities-future-directions-36014158' title 'Anatomy and Respiration in Rural Communities: Future Directions' (title word overlap 50%/33%, must be under 40%; shared words: ['directions', 'future', 'respiration']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper",
         "theme already published or too similar to published 'biology-heredity-evolution-maker-spaces-future-directions-36002719' title 'Heredity and Evolution in Maker Spaces: Future Directions' (title word overlap 83%/71%, must be under 40%; shared words: ['directions', 'future', 'heredity', 'maker', 'spaces']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper",
         "abstract too similar to published 'biology-heredity-evolution-maker-spaces-future-directions-36002719' (abstract similarity 0.60, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper"
       ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: biology-respiration-heredity-maker-spaces-future-directions-36002194 | discipline: Biology | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. theme already published or too similar to published 'biology-anatomy-respiration-rural-communities-future-directions-36014158' title 'Anatomy and Respiration in Rural Communities: Future Directions' (title word overlap 50%/33%, must be under 40%; shared words: ['directions', 'future', 'respiration']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper\n2. theme already published or too similar to published 'biology-heredity-evolution-maker-spaces-future-directions-36002719' title 'Heredity and Evolution in Maker Spaces: Future Directions' (title word overlap 83%/71%, must be under 40%; shared words: ['directions', 'future', 'heredity', 'maker', 'spaces']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper\n3. abstract too similar to published 'biology-heredity-evolution-maker-spaces-future-directions-36002719' (abstract similarity 0.60, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper\n=== END OF CORRECTION REPORT ==="
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: biology-photosynthesis-heredity-maker-spaces-future-directions-36002193 | discipline: Biology | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. theme already published or too similar to published 'biology-heredity-evolution-maker-spaces-future-directions-36002719' title 'Heredity and Evolution in Maker Spaces: Future Directions' (title word overlap 83%/71%, must be under 40%; shared words: ['directions', 'future', 'heredity', 'maker', 'spaces']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper\n2. abstract too similar to published 'biology-heredity-evolution-maker-spaces-future-directions-36002719' (abstract similarity 0.60, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper\n=== END OF CORRECTION REPORT ==="
     }
   ],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 94091,
+  "batch_inbox_bytes": 137256,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
-  "code_check": []
+  "code_check": [
+    "Dragonfly-2CTrzitcyLuR",
+    "Dragonfly-Yp1XaAM1BQD9"
+  ]
 }

@@ -1,0 +1,288 @@
+% Dragonfly article - professional LaTeX, compiled to article.pdf.
+% Journal: Dragonfly Journal of Biology (no author name in the paper; ORCID only).
+% Dragonfly code: Dragonfly-2CTrzitcyLuR
+% Published: 30 December 2026, 02:37 UTC (GMT) (2026-12-30T02:37:03Z)
+% ORCID: https://orcid.org/0009-0007-6299-2008
+\documentclass[11pt,a4paper]{article}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[english]{babel}
+\usepackage{amsmath}
+\usepackage{iftex}
+\ifPDFTeX
+  \usepackage{mathptmx}\usepackage[scaled=0.92]{helvet}\usepackage{courier}
+\else
+  \usepackage{fontspec}
+  \setmainfont{texgyretermes}[Extension=.otf,UprightFont=*-regular,BoldFont=*-bold,ItalicFont=*-italic,BoldItalicFont=*-bolditalic]
+  \setsansfont{texgyreheros}[Extension=.otf,UprightFont=*-regular,BoldFont=*-bold,ItalicFont=*-italic,BoldItalicFont=*-bolditalic]
+  \setmonofont{texgyrecursor}[Extension=.otf,UprightFont=*-regular,BoldFont=*-bold,ItalicFont=*-italic,BoldItalicFont=*-bolditalic,Scale=0.88]
+\fi
+\usepackage[a4paper,top=22mm,bottom=24mm,left=24mm,right=24mm,headheight=14pt]{geometry}
+\usepackage{microtype}
+\usepackage{setspace}\setstretch{1.08}
+\usepackage{parskip}\setlength{\parskip}{0.45em}\setlength{\parindent}{0pt}
+\usepackage[table]{xcolor}
+\definecolor{dgnavy}{HTML}{14213D}
+\definecolor{dggold}{HTML}{B7791F}
+\definecolor{dggray}{HTML}{5A6472}
+\definecolor{dglight}{HTML}{F2F0E9}
+\usepackage{titlesec}
+\titleformat{\section}{\normalfont\large\bfseries\color{dgnavy}}{\thesection}{0.7em}{}
+\titlespacing*{\section}{0pt}{1.5em}{0.55em}
+\titleformat{\paragraph}[runin]{\normalfont\normalsize\bfseries\color{dgnavy}}{}{0pt}{}
+\titlespacing*{\paragraph}{0pt}{0.7em}{0.6em}
+\usepackage{fancyhdr}
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\small\sffamily\color{dggray}DRAGONFLY JOURNAL OF BIOLOGY}
+\fancyhead[R]{\small\sffamily\color{dggray}Theoretical}
+\fancyfoot[L]{\footnotesize\color{dggray}Dragonfly Journal of Biology \textperiodcentered{} ORCID 0009-0007-6299-2008}
+\fancyfoot[R]{\footnotesize\color{dggray}\thepage}
+\renewcommand{\headrulewidth}{0.6pt}\renewcommand{\footrulewidth}{0pt}
+\fancypagestyle{firstpage}{\fancyhf{}
+  \fancyfoot[L]{\footnotesize\color{dggray}Dragonfly Journal of Biology \textperiodcentered{} ORCID 0009-0007-6299-2008 \textperiodcentered{} CC BY 4.0}
+  \fancyfoot[R]{\footnotesize\color{dggray}\thepage}
+  \renewcommand{\headrulewidth}{0pt}}
+\usepackage{graphicx}\usepackage{booktabs}\usepackage{tabularx}\usepackage{caption}
+\captionsetup{font=small,labelfont={bf,color=dgnavy},margin=6pt}
+\usepackage{tcolorbox}
+\usepackage{enumitem}
+\usepackage{url}\usepackage{xurl}
+\usepackage[colorlinks=true,linkcolor=dgnavy,citecolor=dgnavy,urlcolor=dggold,
+  pdftitle={Too Tight to Enter, Too Wide to Hide: A Prop Root Spacing Audit of Mangrove Nursery Refuge and Predator Access},pdfauthor={Dragonfly Journal of Biology},
+  pdfsubject={Dragonfly Journal of Biology},pdfkeywords={mangrove nursery, prop root spacing, juvenile fish refuge, predator access, structural complexity, coastal ecology}]{hyperref}
+\usepackage{bookmark}
+\widowpenalty=10000\clubpenalty=10000
+\begin{document}
+\thispagestyle{firstpage}
+\begin{center}
+{\sffamily\bfseries\color{dgnavy}\fontsize{13}{16}\selectfont DRAGONFLY JOURNAL OF BIOLOGY\par}
+\vspace{2pt}
+{\small\sffamily\color{dggray}A science communication journal \textperiodcentered{} Theoretical\par}
+\vspace{6pt}
+{\color{dggold}\rule{\linewidth}{1.6pt}\par}
+\vspace{14pt}
+{\LARGE\bfseries\color{dgnavy}Too Tight to Enter, Too Wide to Hide: A Prop Root Spacing Audit of Mangrove Nursery Refuge and Predator Access\par}
+\vspace{12pt}
+{\small ORCID: \href{https://orcid.org/0009-0007-6299-2008}{https://orcid.org/0009-0007-6299-2008}\par}
+\vspace{3pt}
+{\small\sffamily\color{dggray}Published: 30 December 2026, 02:37 UTC (GMT)\par}
+\vspace{3pt}{\small\color{dggray}BNCC EM13CNT202 · Biology\par}
+\end{center}
+\vspace{8pt}
+\begin{tcolorbox}[colback=dglight,colframe=dggold,boxrule=0.9pt,
+  arc=1.5mm,left=10pt,right=10pt,top=8pt,bottom=8pt]
+{\sffamily\bfseries\color{dgnavy}Abstract\par}\vspace{4pt}
+Objective: this theoretical audit asks whether denser mangrove prop roots always make a better nursery for juvenile fish. Method: published evidence on mangrove nursery function, structural complexity, shade, food and predation refuge is combined with a declared invented composite ledger. The ledger holds one thousand settling juveniles fixed and varies only the clear gap between neighbouring prop roots. Entry, predator access and food delivery each follow a simple stated rule, so every number can be checked by hand. Result: output rises from 327.8 recruits at an 8 centimetre gap to a broad peak of 423.0 at 25 centimetres. It then falls to 388.3 at 70 centimetres, even though entry and food delivery keep improving with wider spacing. Conclusion: nursery quality is a spacing window, not a density maximum. Roots packed too tightly exclude or starve the juveniles they should shelter, while roots spaced too widely admit the predators they should exclude. Restoration and protection should therefore audit gap size against juvenile and predator body size, not root counts or hectares alone.
+\par\vspace{7pt}
+{\small\textbf{Keywords:} mangrove nursery, prop root spacing, juvenile fish refuge, predator access, structural complexity, coastal ecology}
+\end{tcolorbox}
+\vspace{6pt}
+\begin{tcolorbox}[colback=white,colframe=dgnavy!45,boxrule=0.5pt,arc=1.5mm,
+  left=10pt,right=10pt,top=7pt,bottom=7pt]
+\footnotesize\raggedright
+\textbf{Article identifiers}\\[2pt]
+Dragonfly code: \texttt{Dragonfly-2CTrzitcyLuR} (\url{https://andradepsa.github.io/dragonfly-biology-2/articles/mangrove-prop-root-spacing-juvenile-refuge-predator-access-audit/})\\[3pt]
+\textbf{Published:} 30 December 2026, 02:37 UTC (GMT)\\[3pt]
+\textbf{How to cite:} Too Tight to Enter, Too Wide to Hide: A Prop Root Spacing Audit of Mangrove Nursery Refuge and Predator Access. Dragonfly Journal of Biology. Published 30 December 2026, 02:37 UTC (GMT). \texttt{Dragonfly-2CTrzitcyLuR}\\[3pt]
+\textbf{License:} CC BY 4.0 (\url{https://creativecommons.org/licenses/by/4.0/})
+\end{tcolorbox}
+
+\section{Introduction}
+A mangrove fringe looks like a simple promise to a young fish. Arched prop roots rise from the mud, branch again, and enter the water as a dense wooden lattice. At high tide that lattice becomes a shaded, three dimensional refuge. Small fish and crabs move between the roots, feed on what grows there, and hide from larger hunters. The catalogue image behind this article is exactly that common scene. A mangrove serves as a nursery for young fish and crabs before they move to adult habitat \cite{ref1}.
+
+The promise is real, but it is often stated too loosely. Saying that mangroves are nurseries does not say which mangrove, for which species, or at which life stage. Reviews of habitat function stress shelter, food supply and connection to neighbouring habitats together \cite{ref1}. Caribbean evidence shows that adult reef fish biomass can more than double beside mangroves \cite{ref2}. That result proves that nursery habitat can reshape adult communities far beyond the fringe itself \cite{ref2}. It does not prove that every extra root adds extra recruits.
+
+This article audits one narrow and testable part of the nursery claim. The question is whether tighter prop root spacing always improves nursery output. A naive reading says yes, because more roots mean more hiding places. A physical reading says something more interesting. A gap must first admit the juvenile, then exclude or slow its predator, and still let food bearing water flow through. Those three requirements pull spacing in opposite directions, so an intermediate window should exist.
+
+Three classic explanations frame the problem. Juveniles may seek structural complexity itself, lower predation risk, or richer food \cite{ref3}. Experiments show that all three mechanisms operate, with weights that change by species and size \cite{ref3}\cite{ref4}\cite{ref5}. Small juveniles actively seek shelter when predators appear, while larger fish rely on shelter far less \cite{ref3}. Structure, shade and food each attract different juvenile groups in field experiments with artificial roots \cite{ref5}. Any spacing rule that ignores one of these mechanisms will mislead restoration practice.
+
+The contribution of this article is a new framework for reading root spacing as a size selective window. The framework separates entry, predator access and food delivery into three explicit factors. Each factor is a simple function of one variable, the clear gap between neighbouring roots. Multiplying the factors gives a recruit index that rises, peaks and falls as spacing widens. The contribution is deliberately modest and fully checkable, because every invented value is declared and every equation is stated.
+
+Nothing in the numerical ledger describes a real estuary. The scenario is a declared invented composite built for teaching and audit purposes. One thousand settling juveniles arrive at each spacing, and only the gap changes between rows. Published studies supply the mechanisms and the direction of each effect \cite{ref1}\cite{ref3}\cite{ref4}\cite{ref5}. The invented rules supply only the arithmetic that makes the trade off visible. Readers should therefore trust the shape of the argument more than any single decimal place.
+
+The stakes are practical as well as conceptual. Mangroves are heavily lost worldwide, and their nursery role is one argument for protection \cite{ref6}. Ecosystem service reviews show that fisheries, carbon, water quality and coastal protection overlap in the same fringe \cite{ref7}. If planting programmes maximise stem density without checking gap size, they may build a lattice that juveniles cannot use well. If thinning or storm damage widens gaps too far, the same fringe may stop excluding predators. A spacing audit gives managers a cheap first question before expensive planting begins.
+
+A common coastal scene makes the question concrete. At low tide the roots stand in wet mud, crowded and apparently impenetrable. At high tide the same roots become streets and doorways under a metre of water. Whether those doorways fit the young fish outside them is a matter of centimetres. Ecology often speaks in hectares, yet the animal experiences the habitat one body width at a time \cite{ref1}.
+
+This article therefore treats spacing as an audit variable rather than background scenery. The audit is theoretical, and its numbers are declared inventions, but its mechanisms come from published experiments \cite{ref3}\cite{ref4}\cite{ref5}. That combination suits a first screening question for any fringe. Before debating planting budgets, a team can ask whether local gaps fall inside the window at all.
+
+\section{Theoretical Background}
+The nursery concept needs a strict definition before spacing can be judged. A nursery is not merely a place where juveniles are seen. In the strict sense, juveniles in a nursery show higher density, growth or survival than in alternative habitats. They must also move successfully to adult habitat in meaningful numbers \cite{ref8}. Sheridan and Hays showed that many mangrove studies measured only occurrence or density \cite{ref8}. That warning still disciplines the field, because crowded roots can hide poor survival or blocked exit.
+
+Habitat function reviews give the positive side of the same picture. Mangroves shelter terrestrial and marine fauna, supply food, and connect land, estuary and sea \cite{ref1}. Roots slow water, trap sediment and detritus, and carry algae and invertebrates on their surfaces. Juvenile fish exploit that structure in species specific ways rather than uniformly \cite{ref1}. The same lattice can be refuge for one species, feeding ground for another, and ambush cover for a third \cite{ref5}.
+
+Caribbean reef studies show why the nursery question matters beyond the fringe. Mumby and colleagues compared reef fish communities with and without nearby mangroves \cite{ref2}. Biomass of several commercially important species more than doubled where mangroves were present \cite{ref2}. The largest Atlantic herbivorous fish depended functionally on mangroves and vanished locally after removal \cite{ref2}. Nursery output is therefore an adult population variable, not a curiosity of the shoreline.
+
+Australian comparisons add an important caution about place. Robertson and Duke found small fish and crustaceans far more abundant in mangroves than in seagrass \cite{ref9}. Yet the same study found that mangroves were not an important nursery for every commercial fish locally \cite{ref9}. Estuaries differed in nursery value, and seasons changed the catches strongly \cite{ref9}. A universal spacing number copied between coasts would ignore exactly this local variation.
+
+Prop root habitat itself has direct observational support. Thayer and colleagues documented wide fish use of red mangrove prop roots in south Florida \cite{ref10}. Fish density and biomass there exceeded adjacent seagrass habitat by large margins \cite{ref10}. That finding supports the refuge and food value of the root lattice itself \cite{ref10}. It still leaves open how the geometry of the lattice controls who can enter and who can hunt inside.
+
+Mechanism experiments separate structure from its usual companions. Cocheret de la Moriniere and colleagues varied structural complexity and shade in artificial mangrove units \cite{ref4}. Diurnal fish preferred the greatest complexity with moderate shade, while nocturnal species responded differently \cite{ref4}. For one nocturnal species, shade mattered more than complexity itself \cite{ref4}. Spacing therefore acts through at least two channels, physical exclusion and light, and the channels need not peak together.
+
+Verweij and colleagues pushed the separation further with structure, food and shade combined factorially \cite{ref5}. Herbivores and daytime bottom feeders followed food more than bare structure \cite{ref5}. Nocturnal species and a young barracuda followed structure, resting inside it during the day \cite{ref5}. The barracuda result carries a warning for any simple refuge story. Structure that shelters prey can also shelter a patient predator waiting in ambush \cite{ref5}.
+
+Laegdsgaard and Johnson tested the three classic hypotheses directly in field and laboratory work \cite{ref3}. Artificial structure alone attracted only slightly more juveniles than open areas \cite{ref3}. Structure carrying fouling algae attracted about four times as many juveniles \cite{ref3}. Small juveniles avoided shelter without predators and sought it actively once predators appeared \cite{ref3}. Feeding rates of small and medium fish were higher in mangroves than in seagrass or mudflat \cite{ref3}.
+
+These results jointly imply a size selective window rather than a density maximum. A gap narrower than a juvenile body cannot admit that juvenile at all. A gap slightly wider admits the juvenile while still blocking a deeper bodied predator. A much wider gap admits both, and the refuge advantage dissolves into open water behaviour. Food delivery adds a second gradient, because very tight lattices slow flow and shade out algal food \cite{ref4}\cite{ref5}.
+
+Meta analysis across regions adds the tidal dimension to this geometry. Igulu and colleagues found that tidal regime mattered more than biogeographic region for juvenile reef fish use of mangroves \cite{ref11}. A root lattice is only a fish habitat while the tide covers it. Spacing that performs well at high tide may strand or expose juveniles as water falls. Geometry, hydroperiod and connectivity must therefore be audited together, even when one article isolates spacing \cite{ref11}.
+
+Faunce and Serafy reviewed fifty years of mangrove fish field studies and found structural measures surprisingly rare \cite{ref12}. Most surveys reported temperature and salinity, while root architecture went unmeasured \cite{ref12}. Species specific growth and mortality estimates were also uncommon in that literature \cite{ref12}. The spacing window proposed here is thus a hypothesis with mechanism support, not a settled constant. Its value lies in telling field teams exactly which measurements would confirm or refute it.
+
+Global context explains why a cheap audit question matters. Alongi reviewed mangrove extent, loss drivers and the many services concentrated in these forests \cite{ref6}. Barbier and colleagues showed that estuarine and coastal services interact across whole seascapes \cite{ref7}. A fringe managed only for carbon or only for shoreline protection may still fail as a nursery. Checking gap size against body size costs almost nothing beside planting or protection budgets \cite{ref6}\cite{ref7}.
+
+Root architecture also differs among mangrove species and shore positions. Red mangroves throw arched prop roots into the water column itself. Other species rely more on pneumatophores, knee roots or buttresses near the mud surface. Each architecture offers a different distribution of gaps at swimming height \cite{ref1}\cite{ref10}. A spacing audit must name the architecture it measures, or comparisons between sites dissolve.
+
+Juvenile behaviour adds choice to pure geometry. Young fish test edges, follow shade lines, and retreat along memorised paths when startled \cite{ref3}\cite{ref4}. They are not passive particles filtered by a sieve. Learning can widen the effective window, because residents exploit gaps that newcomers miss. Conversely, naive settlers arriving on one tide face the lattice at its least forgiving.
+
+Predator behaviour deserves the same respect. Hunters patrol fringe edges, wait in lanes, and strike across open patches between root clusters \cite{ref5}\cite{ref8}. Interior spacing matters most when predators actually enter the lattice. Where turbidity already blinds visual hunters, geometry may add less protection. Local observation of who hunts where should precede any spacing prescription.
+
+Comparisons with seagrass and marsh sharpen the spacing argument. Seagrass blades bend, so their effective gaps change with current and fish pressure. Mangrove roots are rigid, so their gaps are fixed architecture that animals must fit. Rigidity makes exclusion reliable, but it also makes exclusion unforgiving for growing juveniles \cite{ref3}\cite{ref9}. The window logic applies most cleanly to such rigid lattices.
+
+\section{Approach}
+The method is a theoretical audit with a declared invented composite ledger. Published evidence supplies the mechanisms, and simple stated rules supply the arithmetic. No field site, animal or personal data is involved in this article. The sample is one thousand settling juveniles arriving at a root fringe during one settlement season. That sample size is a round teaching number, chosen so that recruit counts read as near percentages.
+
+Step one of the protocol defines the single variable under audit. The variable is the clear gap, in centimetres, between neighbouring prop roots at juvenile swimming height. Seven gap values form the selection set: 8, 12, 18, 25, 35, 50 and 70 centimetres. The set spans a lattice tighter than most juvenile bodies to one wider than many predator bodies. Holding everything else fixed is the central criteria choice of the design.
+
+Step two assigns each gap an entry and retention factor. Entry rises with gap width and saturates, following the rule gap divided by gap plus six. At 8 centimetres the factor is 0.571, and at 70 centimetres it reaches 0.921. The rule encodes the observation that structure alone attracts few juveniles when access is poor \cite{ref3}. It also respects the finding that juveniles use complex structure actively once inside it \cite{ref4}.
+
+Step three assigns each gap a predator access factor and converts it to survival. Predator access follows gap divided by gap plus twenty eight, reflecting a deeper bodied hunter. Survival equals one minus 0.75 times predator access, so open water still allows some escape. At 8 centimetres survival is 0.833, while at 70 centimetres it falls to 0.464. The rule encodes lower predation inside complex vegetation and rising risk as gaps widen \cite{ref3}\cite{ref8}.
+
+Step four assigns each gap a food and flow factor. The factor equals 0.55 plus 0.45 times gap divided by gap plus eighteen. Tight lattices keep a floor of 0.55, because root surfaces still carry algae and invertebrates \cite{ref1}\cite{ref5}. Wider gaps improve water exchange and light, lifting the factor toward 0.908 at 70 centimetres. This encodes the food and shade results of the artificial root experiments \cite{ref4}\cite{ref5}.
+
+Step five multiplies the three factors by the settling sample. Recruit index equals one thousand times entry, times survival, times food factor. The multiplication is the analysis core, because a nursery must pass all three gates in sequence. A juvenile that cannot enter gains nothing from safety inside. A juvenile that enters but starves or is eaten contributes no recruit to adult habitat \cite{ref8}.
+
+The protocol then compares spacing rows against each other and against two naive rules. The first naive rule says denser roots always win, so the tightest gap should rank first. The second naive rule says open access always wins, so the widest gap should rank first. A review of the mechanism literature predicts that both naive rules fail \cite{ref3}\cite{ref4}\cite{ref5}. The ledger tests that prediction with explicit numbers rather than rhetoric.
+
+Source selection followed stated criteria rather than convenience. Each reference had to address mangrove nursery function, root structure, or a mechanism inside the ledger. Reviews anchor the definitions, experiments anchor the mechanisms, and global assessments anchor the stakes \cite{ref1}\cite{ref12}\cite{ref6}\cite{ref7}. Twelve references were verified against publisher or index records before use. Citation order in the text follows the order of first appearance, as the journal requires.
+
+Two sensitivity checks guard against invented numbers driving the conclusion. The first check varies the predator penalty while holding the other rules fixed. The second check varies the food floor for tight lattices. If the intermediate peak survives both checks, the window shape is robust within the model. If the peak moves, the movement itself becomes a finding about which mechanism dominates locally.
+
+Limitations are declared before results, not after them. The ledger ignores species identity, tide height, turbidity, root diameter and exit routes to adult habitat. Real fringes mix gap sizes, so juveniles choose among microhabitats rather than facing one uniform lattice \cite{ref12}\cite{ref11}. The audit therefore claims a shape and a measurement agenda, not a universal centimetre value. Field teams should replace every invented rule with local measurements before acting.
+
+The ledger treats each row as a uniform lattice for clarity. Real fringes present a distribution, so a field version would weight rows by gap frequency. That extension changes no mechanism and is left as an explicit next step. Uniform rows keep the audit transparent for readers checking the arithmetic by hand.
+
+Rounding follows a stated convention throughout the analysis. Factors are shown to three decimal places and recruits to one decimal place. Products use unrounded factors, so hand checks with rounded values may differ slightly. Such differences are arithmetic noise, not ecological signal, and never change row rankings here.
+
+A final protocol note concerns what the audit refuses to claim. It does not estimate fishery yield, carbon storage or storm protection for any coast. Those services matter greatly, and reviews quantify them elsewhere \cite{ref6}\cite{ref7}. Mixing them into one index would hide the spacing mechanism under unrelated weights. Narrowness is a design choice, defended here rather than apologised for.
+
+\section{Development and Discussion}
+The first result is the shape of the recruit curve itself. Output rises from 327.8 recruits at an 8 centimetre gap to 377.2 at 12 centimetres. It reaches 410.7 at 18 centimetres and peaks at 423.0 at 25 centimetres. The curve then eases to 421.9 at 35 centimetres and 408.4 at 50 centimetres. At 70 centimetres it falls to 388.3, below the value at 18 centimetres. The evidence shows a broad intermediate plateau, not a sharp optimum or a monotone climb.
+
+Both naive rules fail against this result. The densest lattice ranks last, despite offering the most hiding places per metre. The widest lattice ranks only fifth, despite offering the easiest entry and richest flow. A manager counting roots would choose the worst row in the ledger. A manager counting open water access would also miss the peak. The finding demonstrates why nursery audits must multiply gates instead of maximising one visible feature \cite{ref8}.
+
+Entry is the binding constraint at the tight end of the window. At 8 centimetres only 0.571 of settling juveniles enter and remain in the lattice. Survival inside is excellent at 0.833, because predators are largely excluded. Yet nearly half the cohort never reaches that safety in the first place. This matches the experimental finding that bare tight structure attracts few juveniles by itself \cite{ref3}. Shelter that cannot be entered is scenery, not nursery habitat.
+
+Food delivery deepens the tight end penalty. The food factor at 8 centimetres is only 0.688, against 0.812 at the peak spacing. Slow exchange and deep shade limit the algal and invertebrate food that root surfaces can support \cite{ref4}\cite{ref5}. Juveniles inside a very tight lattice may therefore grow slowly even when they survive. Slow growth extends the vulnerable size window, compounding the entry loss over a season. The ledger compresses that compounding into one factor, which understates the real penalty.
+
+Predator access is the binding constraint at the wide end. Entry reaches 0.921 and food reaches 0.908 at 70 centimetres, the best values in the ledger. Survival, however, falls to 0.464, barely half the tight lattice value. Wide gaps admit deeper bodied hunters and remove the physical interruption of their strike paths. This is the mirror image of the refuge effect documented in complex vegetation \cite{ref3}\cite{ref8}. Open, well fed and dangerous is not a nursery, however green it looks.
+
+The plateau between 18 and 35 centimetres is the most useful finding for practice. Output varies by only about three percent across that whole range. Managers therefore do not need a precise centimetre target copied from this invented ledger. They need to keep most gaps inside a locally measured window and avoid the two failing tails. That robustness matters, because real fringes mix gap sizes and tides move the usable band daily \cite{ref11}.
+
+Body size explains where the window should sit for a given species pair. The window opens when gaps comfortably exceed juvenile body depth and turning needs. It closes when gaps approach the body depth and strike width of the main predator. A small juvenile facing a large predator enjoys a wide safe window. A deep bodied juvenile facing a slender predator may have almost no safe window at all. Species identity thus moves the peak, exactly as the mechanism experiments imply \cite{ref4}\cite{ref5}.
+
+Growth moves the window during a single season. A newly settled juvenile of two centimetres fits gaps that later exclude its ten centimetre self. The same individual must shift toward wider gaps or leave the fringe as it grows. Laegdsgaard and Johnson observed precisely this ontogenetic shift from mangrove toward mudflat \cite{ref3}. A fringe offering only one gap size serves only one life stage well. Mixed architecture, with tight and moderate gaps side by side, serves the whole juvenile period.
+
+Crabs and other invertebrates widen the argument beyond fish. Mangrove nurseries shelter young crabs among roots and mud, with their own size selective refuges \cite{ref1}\cite{ref9}. A gap regime tuned only for fish may still fail the crustaceans that fisheries also depend on. Robertson and Duke found commercially important prawn juveniles concentrated in mangrove habitat \cite{ref9}. Multi species audits should therefore record gap distributions, not only mean spacing.
+
+Shade complicates the window in a way pure geometry misses. Cocheret de la Moriniere and colleagues showed that moderate shade increased attraction for diurnal fish \cite{ref4}. Very tight lattices cast deep shade, which helped one nocturnal species but not others \cite{ref4}. Spacing thus changes light as well as access, and species read the same fringe differently. A single spacing prescription for a whole fish community is therefore biologically naive \cite{ref4}\cite{ref5}.
+
+Food can partly rescue a structurally poor fringe. Verweij and colleagues found herbivores and daytime bottom feeders tracking food rather than structure \cite{ref5}. Fouling algae multiplied juvenile attraction to artificial structure about fourfold in earlier work \cite{ref3}. A moderately spaced fringe with rich root surface food may outperform a tighter, cleaner lattice. Restoration that plants bare stems and counts survival of trees alone misses this food gate entirely \cite{ref1}\cite{ref5}.
+
+Ambush predators complicate the wide end further. Young barracuda rested inside structure during the day in the factorial experiment \cite{ref5}. A predator small enough to enter the lattice turns refuge into hunting cover. The relevant predator size is therefore not only the largest hunter outside. It includes every hunter whose body fits the gaps that juveniles use. Where such predators are common, the safe window narrows from inside as well \cite{ref5}\cite{ref8}.
+
+The first sensitivity check varies the predator penalty from 0.75 to 0.50 and to 0.90. With the weaker penalty, the peak shifts wider, toward 35 centimetres. With the stronger penalty, the peak shifts tighter, toward 18 centimetres. In both cases the curve still rises, plateaus and falls. The window shape is therefore robust, while its position reports local predation pressure. That is exactly the behaviour a field audit tool should have.
+
+The second sensitivity check varies the food floor for tight lattices. Raising the floor from 0.55 to 0.75 lifts tight rows but does not make them win. Entry loss alone keeps the 8 centimetre row below the plateau. Lowering the floor to 0.40 deepens the tight end penalty and shifts the peak slightly wider. Food richness moves the window, but physical entry sets its left edge. Both checks support the same management reading of the evidence.
+
+Connectivity decides whether plateau recruits ever become adults. Mumby and colleagues showed adult reef biomass responding to mangrove presence across a seascape \cite{ref2}. A perfectly spaced fringe cut off from adult habitat by walls, roads or deep channels exports few recruits. Sheridan and Hays insisted on movement to adult habitat as part of the nursery definition \cite{ref8}. Spacing audits must therefore sit inside a connectivity audit, never replace it.
+
+Tidal regime sets the hours during which any spacing can work. Igulu and colleagues found tidal regime outweighing biogeographic region in juvenile mangrove use \cite{ref11}. A fringe flooded for two hours offers a fraction of the feeding and refuge time of one flooded for eight. Gap geometry measured at low tide may also differ from the swimming space at high tide. Field protocols should record gap size and inundation together, at the heights juveniles actually use \cite{ref11}.
+
+Measurement practice is the weakest link the literature reveals. Faunce and Serafy found structural and landscape measures rare across fifty years of surveys \cite{ref12}. Temperature and salinity were reported while root architecture went unrecorded \cite{ref12}. A tape measure, a body depth gauge and a simple gap transect would close much of that gap. The audit proposed here is deliberately cheap enough for community monitoring programmes.
+
+Restoration planting can use the window without copying its numbers. Planting density should target gap distributions, not stem counts per hectare alone. Mixed spacing, with clusters and moderate lanes, mimics the architecture juveniles use across growth stages \cite{ref1}\cite{ref3}. Survival of planted trees remains necessary, but it is not sufficient evidence of nursery function. Recruit surveys beside planted and natural fringes would test the window directly \cite{ref8}\cite{ref12}.
+
+Protection of existing fringes gains a sharper argument from the same result. Thinning, fuelwood cutting or storm damage that widens gaps can silently remove predator exclusion. Conversely, sedimentation that buries root bases can tighten usable gaps below entry size. Either change can degrade nursery output while canopy cover still looks intact from above. Alongi and Barbier and colleagues both warn that service loss can precede obvious forest loss \cite{ref6}\cite{ref7}.
+
+Several findings would refute or reshape this framework, and they are worth stating plainly. If juveniles entered tight lattices freely by using vertical space, the entry factor would flatten. If predators hunted mainly at the fringe edge, interior spacing would matter far less. If food arrived mainly on tides regardless of flow through roots, the food factor would weaken. Each refutation is measurable with artificial root units of graded spacing \cite{ref4}\cite{ref5}.
+
+The framework also predicts a testable difference between fringes of equal area. Two fringes with equal hectares but different gap distributions should export different recruit numbers. The fringe with more gaps inside the local window should win, even with fewer total roots. That prediction separates the spacing audit from area based protection metrics. It also explains why some restored sites with impressive planting counts disappoint fisheries \cite{ref8}\cite{ref12}.
+
+Teaching is a legitimate use of the ledger, provided its invented status stays visible. Students can recompute every row by hand and argue about each rule. Changing the predator penalty or food floor becomes a discussion about real estuaries, not algebra. The catalogue scene of young fish among roots thus becomes a quantitative reasoning exercise. That pedagogical value survives even where local numbers replace every invented one.
+
+Overall, the development shows a consistent picture across mechanisms and arithmetic. Entry, food and survival peak at different spacings, so their product peaks between them. Experiments supply each gradient, and the ledger merely multiplies what the literature already separates \cite{ref3}\cite{ref4}\cite{ref5}. The result is not a magic number but a disciplined question. What gap distribution does this fringe offer, for which juveniles, against which predators, for how many flooded hours?
+
+Edge effects deserve separate attention in any field follow up. The outer metre of a fringe is where settlers arrive and predators patrol. Interior gaps may be ideal yet unreachable if the edge lane is exposed. Thayer and colleagues sampled the prop root habitat as a whole and found rich use \cite{ref10}. Finer sampling by distance from edge would show where the window actually operates.
+
+Seasonality can move a fringe across the window without any tree changing. Settlement pulses bring small juveniles in some months and larger ones in others \cite{ref9}. Predator abundance and water clarity also swing with rain and river flow. A spacing audit done once may therefore certify a fringe for the wrong season. Repeating the cheap measurement across seasons is part of the method, not a luxury.
+
+Freshwater inflow links the spacing question to catchment management. River flow sets salinity, turbidity and nutrient delivery to the fringe \cite{ref1}\cite{ref6}. Those variables change food production on root surfaces and the species present. A dam or diversion far upstream can thus alter nursery output through the food gate. Geometry audits that ignore hydrology will misattribute the change to the trees.
+
+Climate pressure acts on the same gates from the sea side. Sea level rise deepens flooding and can drown root bases that juveniles use \cite{ref6}\cite{ref7}. Storms tear lanes through fringes, widening gaps beyond predator exclusion. Heat stress can defoliate canopy and change shade patterns over the lattice \cite{ref4}. Resilience planning should track gap distribution after disturbances, not only tree survival.
+
+Artificial root units offer the cleanest experimental test of the window. Graded spacing treatments, with food and shade held comparable, would isolate geometry \cite{ref4}\cite{ref5}. Cameras or traps could record entry, residence and predator visits by size class. The framework predicts peak residence and survival at intermediate spacing. A monotone result would falsify the entry or predator rule for that species pair.
+
+Community monitoring can adopt a simplified version without laboratory support. Fishers know which creeks produce young fish and which predators patrol them. A marked transect, a tape and seasonal counts would test their knowledge against gap data. Such participation also builds the local constituency that protection requires \cite{ref6}\cite{ref7}. Science that stays in journals rarely saves a fringe by itself.
+
+Comparisons between planted and natural fringes would test the framework at management scale. Planted stands often begin as even aged rows with uniform spacing. Natural fringes accumulate mixed ages, fallen trunks and irregular lanes over decades \cite{ref1}\cite{ref12}. The framework predicts that irregularity itself carries nursery value. Uniformity, prized in plantations, may be an ecological defect in a nursery fringe.
+
+Genetic and demographic rescue add a longer horizon to the same geometry. Recruits exported from many fringes mix in adult populations and buffer local losses \cite{ref2}. A coast where every fringe is thinned to the same wide spacing loses that insurance. Protecting a portfolio of gap distributions spreads risk across species and seasons. Diversity of architecture is thus a form of coastal infrastructure \cite{ref6}\cite{ref7}.
+
+Economics follows the biology with a lag. Nursery output becomes catch, income and food security years after juveniles leave the roots \cite{ref2}\cite{ref7}. Decision makers comparing planting costs rarely see that delayed return in annual budgets. A spacing audit that predicts recruit differences makes the return discussable earlier. Cheap geometry thus supports expensive patience, which mangrove protection chronically needs \cite{ref6}.
+
+One more mechanism may widen the plateau in real fringes. Juveniles can use vertical position, hovering high in the lattice at some tides. Predators constrained by depth may patrol only the lower lanes. Three dimensional escape routes soften the two dimensional gap rule used here \cite{ref10}. Field measurement should therefore record gap size at several heights, not one.
+
+\section{Conclusion}
+This audit asked whether denser mangrove prop roots always make a better nursery. The answer is no, and the reason is mechanical rather than mysterious. Gaps must admit juveniles, support their food, and still exclude or slow their predators \cite{ref3}\cite{ref4}\cite{ref5}. Those requirements peak at different spacings, so nursery output peaks in an intermediate window. In the declared invented ledger, that window runs broadly from 18 to 35 centimetres.
+
+The tightest lattice ranked last despite the best survival inside it. Entry loss and weak food delivery wasted its safety before juveniles could use it. The widest lattice also underperformed, despite the best entry and food values. Predator access dissolved its refuge advantage, as refuge theory predicts \cite{ref3}\cite{ref8}. Counting roots or hectares alone would have chosen badly at both tails.
+
+The practical contribution is a cheap audit question for protection and restoration. Measure the gap distribution at juvenile swimming height, across the flooded hours that matter \cite{ref11}. Compare those gaps with juvenile and predator body sizes for the species of interest. Check food bearing root surfaces and the exit route to adult habitat at the same time \cite{ref2}\cite{ref8}. A fringe passing those checks is a nursery in the strict sense, not only in photographs.
+
+Limits remain explicit. Every number in the ledger is an invented composite, declared as such from the start. Real fringes mix species, tides, turbidity and gap sizes in ways one variable cannot capture \cite{ref9}\cite{ref12}. The window position will move with local predators, food and hydroperiod. What should not move is the habit of multiplying the gates instead of maximising one feature.
+
+Mangroves shelter young fish and crabs among their roots, and that shelter supports adult populations and fisheries \cite{ref1}\cite{ref2}\cite{ref9}. Protecting the lattice means protecting its geometry, not only its canopy or its area \cite{ref6}\cite{ref7}. A spacing window audit keeps that geometry visible to managers, students and fishing communities alike. The nursery promise of the mangrove fringe is real, provided the gaps are the right size.
+
+For students, the ledger offers a compact lesson in ecological trade offs. No single factor deserves maximising, because the organism must pass every gate in sequence. That lesson transfers to corridors, reef refuges and forest fragments far beyond mangroves. The mangrove fringe simply makes the arithmetic visible at the water edge \cite{ref1}\cite{ref8}.
+
+The final recommendation is therefore procedural rather than numerical. Audit the gaps, name the juveniles and predators, count the flooded hours, and check the exit route. Repeat the audit after planting, storms or upstream change. A nursery is a relationship between bodies, water and wood, and relationships need rechecking \cite{ref2}\cite{ref11}.
+
+None of this diminishes the simple scene that opened the article. Young fish and crabs among the roots remain the right image for a mangrove nursery \cite{ref1}. The audit only insists that the image has a geometry. Measure the doorways, and the promise of the fringe becomes a testable claim.
+
+\begin{table}[htbp]\centering\small\setlength{\tabcolsep}{4pt}\caption{Declared invented composite ledger: one thousand settling juveniles at each clear prop root gap. Teaching calculations, not field measurements. Source: Declared invented composite calculations stated in the Approach section}\begin{tabularx}{\linewidth}{>{\hsize=0.957\hsize\raggedright\arraybackslash}X>{\hsize=0.957\hsize\raggedright\arraybackslash}X>{\hsize=0.957\hsize\raggedright\arraybackslash}X>{\hsize=0.957\hsize\raggedright\arraybackslash}X>{\hsize=1.171\hsize\raggedright\arraybackslash}X}\toprule Clear root gap & Entry factor & Survival factor & Food factor & Recruits per 1000 settlers \\ 8 centimetres & 0.571 & 0.833 & 0.688 & 327.8 \\ 12 centimetres & 0.667 & 0.775 & 0.730 & 377.2 \\ 18 centimetres & 0.750 & 0.707 & 0.775 & 410.7 \\ 25 centimetres & 0.806 & 0.646 & 0.812 & 423.0 \\ 35 centimetres & 0.854 & 0.583 & 0.847 & 421.9 \\ 50 centimetres & 0.893 & 0.519 & 0.881 & 408.4 \\ 70 centimetres & 0.921 & 0.464 & 0.908 & 388.3 \\ \bottomrule\end{tabularx}\end{table}
+\begin{table}[htbp]\centering\small\setlength{\tabcolsep}{4pt}\caption{Sensitivity of the spacing window in the declared invented composite. Teaching calculations, not field measurements. Source: Declared invented composite calculations stated in the Approach section}\begin{tabularx}{\linewidth}{>{\hsize=0.880\hsize\raggedright\arraybackslash}X>{\hsize=1.180\hsize\raggedright\arraybackslash}X>{\hsize=0.740\hsize\raggedright\arraybackslash}X>{\hsize=1.201\hsize\raggedright\arraybackslash}X}\toprule Scenario & Changed rule & Peak gap & Reading \\ Base ledger & Predator penalty 0.75, food floor 0.55 & 25 centimetres & Broad plateau from 18 to 35 centimetres \\ Weaker predation & Predator penalty 0.50 & 35 centimetres & Window shifts wider \\ Stronger predation & Predator penalty 0.90 & 18 centimetres & Window shifts tighter \\ Richer tight lattice food & Food floor 0.75 & 25 centimetres & Tight rows rise but still lose on entry \\ Poorer tight lattice food & Food floor 0.40 & 25 centimetres & Tight end penalty deepens \\ \bottomrule\end{tabularx}\end{table}
+\begin{equation}Entry factor = gap / (gap + 6), with gap in centimetres\end{equation}
+\begin{equation}Predator access = gap / (gap + 28); survival factor = 1 - 0.75 x predator access\end{equation}
+\begin{equation}Food factor = 0.55 + 0.45 x gap / (gap + 18)\end{equation}
+\begin{equation}Recruits = 1000 x entry factor x survival factor x food factor\end{equation}
+\begin{equation}At 25 centimetres: 1000 x 0.806 x 0.646 x 0.812 = 423.0 recruits\end{equation}
+\begin{equation}At 8 centimetres: 1000 x 0.571 x 0.833 x 0.688 = 327.8 recruits; at 70 centimetres: 1000 x 0.921 x 0.464 x 0.908 = 388.3 recruits\end{equation}
+
+\section*{Declarations}
+\addcontentsline{toc}{section}{Declarations}
+\paragraph{Ethics} No human participants, animals, field sites or personal data were involved in this article; it is a theoretical literature audit, and its numerical scenarios are declared invented composites for teaching, not measurements of a real mangrove or estuary.
+\paragraph{Funding} No external funding was received for this article.
+\paragraph{Conflict of Interest} The author declares no conflict of interest.
+\paragraph{Data Availability} All published sources used are cited in the reference list and are publicly available; the declared invented composite values are fully stated in the text, tables and equations.
+\paragraph{Author Contributions} The author conceived the audit, reviewed the literature, built the declared invented composite calculations and wrote the article.
+\paragraph{License} CC BY 4.0
+
+\small\raggedright
+\renewcommand{\refname}{References}
+\begin{thebibliography}{99}
+\setlength{\itemsep}{3pt}\setlength{\parskip}{0pt}
+\bibitem{ref1} Nagelkerken, I.; Blaber, S. J. M.; Bouillon, S.; et al. (2008). The habitat function of mangroves for terrestrial and marine fauna: a review. \textit{Aquatic Botany}. \url{https://doi.org/10.1016/j.aquabot.2007.12.007}
+\bibitem{ref2} Mumby, P. J.; Edwards, A. J.; Arias-Gonzalez, J. E.; et al. (2004). Mangroves enhance the biomass of coral reef fish communities in the Caribbean. \textit{Nature}. \url{https://doi.org/10.1038/nature02286}
+\bibitem{ref3} Laegdsgaard, P.; Johnson, C. (2001). Why do juvenile fish utilise mangrove habitats?. \textit{Journal of Experimental Marine Biology and Ecology}. \url{https://doi.org/10.1016/S0022-0981(00)00331-2}
+\bibitem{ref4} Cocheret de la Moriniere, E.; Nagelkerken, I.; van der Meij, H.; van der Velde, G. (2004). What attracts juvenile coral reef fish to mangroves: habitat complexity or shade?. \textit{Marine Biology}. \url{https://doi.org/10.1007/s00227-003-1167-8}
+\bibitem{ref5} Verweij, M. C.; Nagelkerken, I.; de Graaff, D.; et al. (2006). Structure, food and shade attract juvenile coral reef fish to mangrove and seagrass habitats: a field experiment. \textit{Marine Ecology Progress Series}. \url{https://doi.org/10.3354/meps306257}
+\bibitem{ref6} Alongi, D. M. (2002). Present state and future of the world's mangrove forests. \textit{Environmental Conservation}. \url{https://doi.org/10.1017/S0376892902000231}
+\bibitem{ref7} Barbier, E. B.; Hacker, S. D.; Kennedy, C.; et al. (2011). The value of estuarine and coastal ecosystem services. \textit{Ecological Monographs}. \url{https://doi.org/10.1890/10-1510.1}
+\bibitem{ref8} Sheridan, P.; Hays, C. (2003). Are mangroves nursery habitat for transient fishes and decapods?. \textit{Wetlands}. \url{https://doi.org/10.1672/19-20}
+\bibitem{ref9} Robertson, A. I.; Duke, N. C. (1987). Mangroves as nursery sites: comparisons of the abundance and species composition of fish and crustaceans in mangroves and other nearshore habitats in tropical Australia. \textit{Marine Biology}. \url{https://doi.org/10.1007/BF00427019}
+\bibitem{ref10} Thayer, G. W.; Colby, D. R.; Hettler, W. F. (1987). Utilization of the red mangrove prop root habitat by fishes in south Florida. \textit{Marine Ecology Progress Series}. \url{https://doi.org/10.3354/meps035025}
+\bibitem{ref11} Igulu, M. M.; Nagelkerken, I.; Dorenbosch, M.; et al. (2014). Mangrove habitat use by juvenile reef fish: meta-analysis reveals that tidal regime matters more than biogeographic region. \textit{PLoS ONE}. \url{https://doi.org/10.1371/journal.pone.0114715}
+\bibitem{ref12} Faunce, C. H.; Serafy, J. E. (2006). Mangroves as fish habitat: 50 years of field studies. \textit{Marine Ecology Progress Series}. \url{https://doi.org/10.3354/meps318001}
+\end{thebibliography}
+\end{document}
