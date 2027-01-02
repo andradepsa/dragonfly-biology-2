@@ -1,0 +1,295 @@
+{
+  "abstract": "The objective of this article is to audit how traffic headways, rather than mean vehicle counts alone, govern ground-crossing windows for monkey groups isolated by a paved road through forest. The method is a transparent theoretical ledger for a declared invented composite road, combining crossing-time arithmetic, a Poisson gap model, group-file delays and published evidence on primate road responses and canopy bridges. The results show that an eighteen-second adult crossing has a 0.407 probability of fitting a random traffic gap at 180 vehicles per hour, falling to 0.027 at 720 vehicles per hour. A slower animal needing 27.5 seconds and a twelve-animal file needing forty seconds face much steeper losses, so individual success can coexist with group isolation. Mean headway therefore hides the decisive denominator, because platoons, hesitation, juveniles and road widening change usable windows exponentially. The conclusion is that road audits should report gap distributions, approach-to-completion denominators and whole-group crossing times beside any canopy-bridge counts. This novel contribution reframes mitigation assessment around time windows that real groups can actually use. Therefore, a bridge, speed control or traffic pause deserves credit only when it measurably restores safe passage for the slowest members, not merely for one bold adult.",
+  "article_type": "theoretical",
+  "author": "Paulo Sérgio de Andrade",
+  "bncc": "EM13CNT203",
+  "classification": [
+    "Biology"
+  ],
+  "declarations": {
+    "ai_use": "Artificial intelligence tools assisted with drafting, arithmetic checking and formatting under the author's direction; the author reviewed and takes responsibility for the final text.",
+    "author_contributions": "The author conceived the audit, reviewed the literature, built the declared invented composite calculations and wrote the article.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All published sources used are cited in the reference list and are publicly available; the declared invented composite values are fully stated in the text, tables and equations.",
+    "ethics": "No human participants, animals, field sites or personal data were involved in this article; it is a theoretical literature audit, and its numerical scenarios are declared invented composites for teaching, not measurements of any real road, troop or bridge project.",
+    "funding": "No external funding was received for this article.",
+    "license": "CC BY 4.0"
+  },
+  "discipline": "Biology",
+  "equations": [
+    "Required window t = exposed distance / crossing speed + hesitation time",
+    "Adult window = 18 / 1.2 + 3 = 18.0 seconds; slow window = 18 / 0.8 + 5 = 27.5 seconds",
+    "Group-file window = leader window + (group size - 1) x follower interval = 18 + 11 x 2 = 40 seconds",
+    "Gap probability P(gap > t) = exp(-lambda t), where lambda = vehicles per hour / 3600",
+    "At 180 vehicles per hour, adult P = exp(-0.05 x 18) = 0.407; group-file P = exp(-0.05 x 40) = 0.135",
+    "Expected wait for a sufficient gap = (exp(lambda t) - 1) / lambda - t"
+  ],
+  "journal": "Dragonfly Journal of Biology",
+  "keywords": [
+    "traffic headway",
+    "monkey groups",
+    "paved road",
+    "canopy bridge",
+    "road ecology",
+    "crossing window"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-29T21:30:00Z",
+  "references": [
+    {
+      "authors": "Forman, Richard T. T.; Alexander, Lauren E.",
+      "database": "annual reviews",
+      "source": "Annual Review of Ecology and Systematics",
+      "source_site": "annualreviews.org",
+      "title": "Roads and their major ecological effects",
+      "url": "https://doi.org/10.1146/annurev.ecolsys.29.1.207",
+      "year": 1998
+    },
+    {
+      "authors": "Laurance, William F.; Goosem, Miriam; Laurance, Susan G. W.",
+      "database": "elsevier",
+      "source": "Trends in Ecology and Evolution",
+      "source_site": "sciencedirect.com",
+      "title": "Impacts of roads and linear clearings on tropical forests",
+      "url": "https://doi.org/10.1016/j.tree.2009.06.009",
+      "year": 2009
+    },
+    {
+      "authors": "van Langevelde, Frank; Jaarsma, Catharinus F.",
+      "database": "springer",
+      "source": "Landscape Ecology",
+      "source_site": "link.springer.com",
+      "title": "Using traffic flow theory to model traffic mortality in mammals",
+      "url": "https://doi.org/10.1007/s10980-004-0464-z",
+      "year": 2004
+    },
+    {
+      "authors": "Coffin, Alisa W.",
+      "database": "elsevier",
+      "source": "Journal of Transport Geography",
+      "source_site": "sciencedirect.com",
+      "title": "From roadkill to road ecology: a review of the ecological effects of roads",
+      "url": "https://doi.org/10.1016/j.jtrangeo.2006.11.006",
+      "year": 2007
+    },
+    {
+      "authors": "Asensio, Norberto; Murillo-Chacon, Elvin; Schaffner, Colleen M.; Aureli, Filippo",
+      "database": "wiley",
+      "source": "Biotropica",
+      "source_site": "onlinelibrary.wiley.com",
+      "title": "The effect of roads on spider monkeys' home range and mobility in a heterogeneous regenerating forest",
+      "url": "https://doi.org/10.1111/btp.12441",
+      "year": 2017
+    },
+    {
+      "authors": "Lucas, Priscila da Silva; Alves-Eigenheer, Milene; Francisco, Talitha Mayumi; Dietz, James M.; Ruiz-Miranda, Carlos Ramón",
+      "database": "mdpi",
+      "source": "Diversity",
+      "source_site": "mdpi.com",
+      "title": "Spatial response to linear infrastructures by the endangered golden lion tamarin",
+      "url": "https://doi.org/10.3390/d11070100",
+      "year": 2019
+    },
+    {
+      "authors": "Gregory, Tremaine; Carrasco-Rueda, Farah; Alonso, Alfonso; Kolowski, Joseph; Deichmann, Jessica L.",
+      "database": "nature",
+      "source": "Scientific Reports",
+      "source_site": "nature.com",
+      "title": "Natural canopy bridges effectively mitigate tropical forest fragmentation for arboreal mammals",
+      "url": "https://doi.org/10.1038/s41598-017-04112-x",
+      "year": 2017
+    },
+    {
+      "authors": "Teixeira, Fernanda Zimmermann; Printes, Rodrigo Cambará; Fagundes, João Cláudio Godoy; Alonso, André Chein; Kindel, Andreas",
+      "database": "scielo",
+      "source": "Biota Neotropica",
+      "source_site": "scielo.br",
+      "title": "Canopy bridges as road overpasses for wildlife in urban fragmented landscapes",
+      "url": "https://doi.org/10.1590/S1676-06032013000100013",
+      "year": 2013
+    },
+    {
+      "authors": "Linden, B.; Foord, S.; Horta-Lacueva, Q. J. B.; Taylor, P. J.",
+      "database": "elsevier",
+      "source": "Biological Conservation",
+      "source_site": "sciencedirect.com",
+      "title": "Bridging the gap: how to design canopy bridges for arboreal guenons to mitigate road collisions",
+      "url": "https://doi.org/10.1016/j.biocon.2020.108560",
+      "year": 2020
+    },
+    {
+      "authors": "Cunneyworth, Pamela M. K.; Donaldson, Andrea; Onyancha, Fredrick",
+      "database": "brill",
+      "source": "Folia Primatologica",
+      "source_site": "brill.com",
+      "title": "Canopy bridges are an economical mitigation reducing the road barrier effect for three of four species of monkeys in Diani, Kenya",
+      "url": "https://doi.org/10.1163/14219980-bja10002",
+      "year": 2022
+    },
+    {
+      "authors": "Garcia, Francini de Oliveira; Culot, Laurence; Carvalho, Rafaela Endrika Wolf Ferreira de; Rocha, Vlamir José",
+      "database": "springer",
+      "source": "European Journal of Wildlife Research",
+      "source_site": "link.springer.com",
+      "title": "Functionality of two canopy bridge designs: successful trials for the endangered black lion tamarin and other arboreal species",
+      "url": "https://doi.org/10.1007/s10344-022-01569-8",
+      "year": 2022
+    },
+    {
+      "authors": "Yap, Jo Leen; Nik Rosely, Nik Fadzly; Mahadzir, Mazrul; Benedict, Mark Louis; Muniandy, Vikneswaran; Ruppert, Nadine",
+      "database": "brill",
+      "source": "Folia Primatologica",
+      "source_site": "brill.com",
+      "title": "Ah Lai's Crossing: Malaysia's first artificial road canopy bridge to facilitate safer arboreal wildlife crossings",
+      "url": "https://doi.org/10.1163/14219980-20211105",
+      "year": 2022
+    },
+    {
+      "authors": "Maria, Marjan; Al-Razi, Hassan; Akbar, Ali; Muzaffar, Sabir Bin; Nekaris, K. A. I.",
+      "database": "brill",
+      "source": "Folia Primatologica",
+      "source_site": "brill.com",
+      "title": "Artificial canopy bridge use by primates and other arboreal mammals in a fragmented tropical forest of northeast Bangladesh",
+      "url": "https://doi.org/10.1163/14219980-20211201",
+      "year": 2022
+    },
+    {
+      "authors": "Aureli, Filippo; Hutschenreiter, Anja; Gamboa, Daniela Araya; Arévalo-Huezo, Esmeralda; Atagua, Tamara Avila; Boiledieu, Colline; Gallina, Alberto González; Lindshield, Stacy; Rivera, Giselle M. Narváez; Rufray, Vincent; Thurber, Mark; Spaan, Denise",
+      "database": "brill",
+      "source": "Folia Primatologica",
+      "source_site": "brill.com",
+      "title": "Do spider monkeys use artificial canopy bridges to cross linear infrastructure?",
+      "url": "https://doi.org/10.1163/14219980-20211204",
+      "year": 2022
+    },
+    {
+      "authors": "Teixeira, Fernanda Zimmermann; Silva, Lucas Gonçalves da; Abra, Fernanda; Rosa, Clarissa; Buss, Gerson; Guerreiro, Marcello; Costa, Edson Rodrigues; Medeiros, Aline Souza de Menezes; Gordo, Marcelo; Secco, Helio",
+      "database": "brill",
+      "source": "Folia Primatologica",
+      "source_site": "brill.com",
+      "title": "A review of the application of canopy bridges in the conservation of primates and other arboreal animals across Brazil",
+      "url": "https://doi.org/10.1163/14219980-20211210",
+      "year": 2022
+    },
+    {
+      "authors": "Buss, Gerson; Ludwig, Gabriela; Beltrão-Mendes, Raone; Valença-Montenegro, Mônica Mafra; Martins, Amely Branquinho; Alonso, André Chein",
+      "database": "brill",
+      "source": "Folia Primatologica",
+      "source_site": "brill.com",
+      "title": "Installation and monitoring of a canopy bridge connecting Atlantic Forest fragments containing endangered species in Northeastern Brazil",
+      "url": "https://doi.org/10.1163/14219980-20211207",
+      "year": 2022
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "A paved road through forest looks like a thin line on a map. For monkeys travelling through connected crowns, that line can divide one home range into two islands. Asphalt is only part of the obstacle. Shoulders, ditches, trimmed verges, noise, headlights and moving vehicles widen the functional gap. A branch that once met another branch may now end above an exposed and dangerous surface. The animals must then choose among three costly options. They can leap or climb across a broken canopy. They can descend and cross on the ground. They can also turn back and lose access to food, mates or sleeping trees.\n\nRoads affect wildlife through mortality, avoidance, habitat loss and altered movement [1]. Those effects are especially severe in tropical forests. Many tropical species avoid even narrow clearings and forest edges [2]. Arboreal specialists face an additional problem because their normal travel substrate disappears above the road. A gap that seems trivial to a person can therefore become a behavioural barrier. The barrier may operate even when no carcass is ever found. Absence of roadkill can mean successful avoidance rather than safe connectivity.\n\nThis distinction matters for monkey groups. A group is not a single average animal moving at a constant speed. It contains infants, juveniles, pregnant females, old individuals and animals carrying young. Some members hesitate at edges. Others follow a leader only after a delay. A crossing that fits one adult may split the group across the road. The last animal may still be exposed when the next vehicle arrives. Social cohesion thus converts a short individual dash into a much longer group event.\n\nTraffic descriptions often hide that conversion. Reports may state vehicles per day, mean speed or a speed limit. Those numbers describe the road from a driver perspective. They do not state how often a usable silent interval occurs. A monkey needs a gap between vehicles that exceeds its full exposure time. Traffic-flow theory has long linked mammal crossing success to pavement width, traffic volume and traversing speed [3]. The present audit extends that logic to the social file of a monkey group. It asks how headway distribution changes the denominator of possible crossings.\n\nThe research problem is therefore precise. When does a paved road stop being crossable on the ground for a whole monkey group, even though occasional adults still cross? Which quantities should an audit report before claiming that isolation has been mitigated? How do road widening, traffic growth, platooning and hesitation alter the answer? Can a canopy bridge be credited without measuring whether slow members use it? These questions expose a gap between visible crossing events and functional reconnection.\n\nThe objective is to build a small, reproducible audit ledger. The ledger uses declared invented composite values, not field measurements. It separates approach, decision, exposure, completion and group reunion. It then compares ground windows with the different logic of a canopy bridge. Published studies supply mechanisms and cautionary evidence. Arithmetic supplies the consequences of stated assumptions. No invented number is presented as an observation of a real troop or road.\n\nThe contribution is a new approach to denominators in primate road audits. Instead of asking only how many crossings were photographed, the audit asks how many approaches found a usable window. It also asks whose crossing time defines success. The slowest relevant member, not the boldest adult, sets the conservation threshold. This advance matters because mitigation can look effective while family groups remain separated. A novel framework based on headways makes that hidden failure visible before money is spent.\n\nThree claims organize the argument. First, usable gaps decline exponentially as required crossing time rises. Second, group-file delay can erase most windows at traffic levels that still permit adults. Third, mean headway is a weak summary when vehicles travel in platoons. Each claim can be checked with simple equations. Each also has limits that field studies must test. Behavioural perception, vehicle speed, visibility and driver braking are not reducible to one probability.\n\nThe article proceeds from theory to method and then to numerical cases. It treats canopy bridges as valuable tools, not as automatic proof of reconnection. It also treats traffic management as a biological intervention. A short traffic pause, a lower volume period or a narrower crossing point can change the window structure. The final standard is demanding but clear. Isolation ends only when the group can move, reunite, survive and exchange breeders across the road.\n\nA simple scene shows why the denominator matters. A leader crosses during a long silence and calls from the far trees. Two adults follow quickly, but a juvenile freezes at the verge. Vehicles return before the juvenile commits to the asphalt. The group is now split by noise and speed. Adults may recross to retrieve the youngster, doubling their exposure. A report counting three crossings would call the event movement. A group audit would call it a failed reunion with added risk. That difference is not semantic decoration. It determines whether mitigation protects social life or merely produces reassuring photographs. The headway framework keeps attention on the animal still waiting at the edge."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "Road ecology began by counting collisions and habitat destroyed by construction. Forman and Alexander broadened that view to movement, avoidance, edge effects and landscape fragmentation [1]. Coffin later described roads as active ecological agents rather than inert lines [4]. Traffic introduces noise, light, vibration, pollutants and repeated disturbance. The road surface also changes drainage, temperature and vegetation beside the forest. A monkey approaching the verge encounters all those cues together. Its decision cannot be inferred from asphalt width alone.\n\nTropical forest species may be unusually sensitive to linear clearings. Laurance, Goosem and Laurance emphasized specialists that avoid narrow openings and edges [2]. They also noted roadkill, hunting access and colonization following new roads. A paved road can therefore isolate groups before traffic becomes heavy. Edge trees may die or be pruned for visibility. Fruiting crowns retreat from the corridor. The canopy gap widens gradually even when the pavement stays fixed. Structural separation and behavioural separation reinforce each other over time.\n\nPrimate evidence supports that caution. Spider monkeys crossed roads at many locations in a regenerating forest, yet canopy opening size strongly affected crossing probability [5]. Smaller openings were crossed more readily. Roadside forest structure also mattered. Golden lion tamarins avoided paved roads at close proximity, especially where adjacent forest was inadequate [6]. These findings reject a simple species-level label such as road tolerant. The same animal may cross at one point and refuse another. Local canopy continuity, cover and disturbance shape the choice.\n\nNatural canopy connections can restore movement dramatically. Gregory and colleagues found arboreal mammal use rates far higher on natural canopy bridges than on the ground [7]. Their result shows why preserving connecting branches is powerful mitigation. It also shows the cost of removing those branches during road maintenance. A single retained crown connection may carry more biological value than a wider verge. Conversely, a newly planted bridge may need years to function like mature canopy. Time since installation belongs in every effectiveness claim.\n\nArtificial bridges have a growing evidence base. Rope overpasses in southern Brazil were used by brown howler monkeys and other arboreal mammals [8]. Bridges surrounded by more forest cover tended to record more species. That study honestly noted that survival, demography and gene flow were not measured. Linden and colleagues examined design features for arboreal guenons crossing roads in South Africa [9]. Their work linked bridge structure to collision mitigation and animal behaviour. Design details such as stability, cover and entry points can decide whether animals trust a structure.\n\nTraffic volume adds a temporal barrier above the spatial barrier. Van Langevelde and Jaarsma modelled mammal traffic mortality from road width, traffic volume, traversing speed and body length [3]. Their central insight is that exposure time interacts with vehicle arrival. A wider road keeps an animal in danger longer. Faster traversing reduces that exposure. Higher traffic volume raises the chance that a vehicle arrives during exposure. The model therefore predicts nonlinear losses rather than a gentle proportional decline.\n\nHeadway is the time between successive vehicles passing a point. Mean headway equals one hour divided by hourly volume in a simple summary. At 180 vehicles per hour, the mean headway is twenty seconds. That average sounds compatible with an eighteen-second crossing. Yet half or more of individual gaps may be shorter than the mean. Vehicles also bunch behind slow trucks, buses and turning traffic. Platoons create long empty intervals between clusters, but those intervals may occur when monkeys are absent. A daily mean cannot reveal whether usable gaps coincide with animal activity.\n\nThe Poisson model offers a transparent first approximation. It assumes vehicles arrive independently at a constant average rate. Under that assumption, the probability that a gap exceeds time t is exp(-lambda t). Here lambda is vehicles per second and t is required exposure in seconds. The exponential form is the key theoretical point. Every extra second of hesitation multiplies success by the same factor. Juvenile slowness and group delay therefore compound rather than merely add small penalties.\n\nBehaviour complicates the mathematics in both directions. Monkeys may listen, watch and choose unusually long gaps. Skilled gap selection can beat random-gap probability. Fear can also waste long gaps through freezing or retreat. A leader may cross, call from the far side and draw followers into a closing window. Drivers may brake, swerve or accelerate unpredictably. Vehicle speed changes detection distance and collision severity. The Poisson ledger is thus an audit baseline, not a behavioural prediction for any named species.\n\nGroup movement introduces another theoretical layer. Many primates travel in files, subgroups or loose waves. Infants cling to mothers and cannot choose an independent gap. Juveniles may pause midway or return toward a calling adult. A dominant animal may cross first while subordinates wait for social permission. The relevant event ends only when the last member reaches cover. If the group splits, animals on both sides may attempt risky reunions. Counting the first crossing as success would misclassify that dangerous outcome.\n\nConnectivity theory also distinguishes movement from effective migration. An animal that crosses but dies, returns or never breeds contributes little gene flow. A bridge used repeatedly by one male may not reconnect breeding groups. Females, juveniles and dispersing individuals matter for demographic rescue. Food trees and sleeping sites on both sides affect whether crossing becomes residence. The audit must therefore follow outcomes beyond the road edge. Crossing windows are necessary evidence, but they are not sufficient evidence.\n\nThese theories converge on a denominator problem. Approaches that end in retreat are usually harder to record than completed crossings. Camera traps on bridges count users, not animals that approached and refused. Roadkill surveys count failures, not safe passages or avoided attempts. Traffic counters record vehicles, not gaps during monkey activity. Each instrument sees one slice of the process. A credible audit aligns those slices by time, place and individual identity whenever possible.\n\nSocial learning adds a further mechanism. Young monkeys learn routes by following experienced adults. If adults stop using a crossing point, route knowledge can disappear within one generation. Later traffic reductions may not restore movement immediately. The group must rediscover the route and rebuild confidence at the edge. Conversely, a successful bridge can become a learned tradition. Juveniles that cross safely with mothers may use the structure as adults. Mitigation therefore has a memory effect. Early design quality matters because first experiences teach the group whether a structure is safe. A frightening first attempt can suppress use long after engineering defects are repaired."
+    },
+    {
+      "title": "Approach",
+      "text": "The method is a theoretical audit, not a field study. No real road, troop or bridge was measured for this article. All numerical scenarios are declared invented composites built for transparent calculation. Literature provides mechanisms, comparative evidence and warnings about interpretation. The composite values were selected to be plausible, round and easy to recalculate. They must not be quoted as observations from Brazil, Kenya, Malaysia or any other study site.\n\nThe composite road has an eighteen-metre exposed crossing distance. That distance includes asphalt, shoulders and open verge between usable cover on both sides. A confident adult crosses at 1.2 metres per second. Its movement time is therefore fifteen seconds. Three seconds are added for final hesitation and entry into cover. The adult required window is eighteen seconds. A slower animal, such as a juvenile or an adult carrying an infant, moves at 0.8 metres per second. Its movement time is 22.5 seconds, plus five seconds of hesitation. The slow required window is 27.5 seconds.\n\nThe group case contains twelve animals crossing in a file. Each follower starts two seconds after the animal ahead. Eleven intervals add twenty-two seconds to the leader event. An adult-led file therefore needs forty seconds from first entry to last exit. A slow-led file would need 49.5 seconds under the same spacing. These values are deliberately simple. Real groups may bunch, pause, split or cross in parallel. The audit uses the file because it exposes the social delay hidden by individual counts.\n\nTraffic scenarios use 60, 180, 360, 720 and 1080 vehicles per hour. Both directions are combined because an animal on the pavement is exposed to either lane. The arrival rate lambda equals hourly volume divided by 3600. Gap probability equals exp(-lambda t) for required window t. Expected waiting time for an acceptable Poisson gap equals (exp(lambda t)-1)/lambda - t. That waiting formula assumes the animal can recognize and use the first sufficient gap. It is an optimistic benchmark when fear or poor visibility causes missed opportunities.\n\nRoad-width sensitivity varies exposed distance from twelve to thirty metres. Adult speed and hesitation remain fixed in that comparison. Traffic is held at 360 and 720 vehicles per hour. This design isolates the effect of widening from traffic growth. A second sensitivity discussion considers platooning without changing hourly volume. Platooning violates independent arrivals, so the Poisson result becomes a reference rather than a direct estimate. The comparison shows why auditors need the empirical headway distribution.\n\nEvidence selection followed explicit inclusion and exclusion criteria. Included sources studied roads, linear infrastructure, primate movement or canopy bridges. Preference went to peer-reviewed articles with DOI records and clear study systems. Reviews supplied broad mechanisms, while field studies supplied species and design evidence. Sources about unrelated taxa were used only when they framed general road ecology. No source was treated as proof that the composite numbers occur in nature. Each citation supports a mechanism, a caution or a comparison.\n\nThe analysis procedure has five steps. First, define the exposed distance and the animal whose crossing counts. Second, convert speed and hesitation into a required window. Third, compare that window with traffic-gap probabilities across volumes. Fourth, repeat the calculation for slow members and whole-group files. Fifth, ask whether mitigation changes exposure, acceptance or both. This protocol prevents a common audit error. It stops the analyst from changing the denominator after seeing an attractive crossing count.\n\nA canopy bridge changes the problem rather than deleting it. Traffic exposure above the road becomes small if the structure is safe and trusted. The limiting factors become discovery, entry, stability, cover, detour distance and social learning. Bridge monitoring should therefore record approaches, refusals, partial crossings and completed crossings. Individual identity, age class and direction should be recorded when feasible. Cunneyworth and colleagues compared ground and bridge crossings across traffic volumes for four monkey species in Kenya [10]. Their species differences warn against assuming one bridge design fits every primate.\n\nQuality control used arithmetic checks and boundary tests. Probabilities remain between zero and one in every scenario. Longer windows always produce lower gap probabilities. Higher traffic always produces lower probabilities at fixed window length. Waiting time rises faster than traffic volume because the exponential term dominates. Table values were rounded only after calculation. Equations state every input needed for replication. Any reader can replace the composite speed, width or volume with local measurements.\n\nThe approach also declares what it cannot do. It cannot estimate collision probability after a vehicle enters the gap. It cannot model driver braking, animal escape direction or night visibility. It cannot infer gene flow from crossing windows. It cannot rank bridge designs without species-specific behaviour data. Those limits are strengths when stated plainly. They mark the boundary between a screening audit and a full ecological assessment. Field validation should measure headways and animal decisions at the same crossing points.\n\nReplication should also vary the composite inputs systematically. Crossing speeds from 0.6 to 1.6 metres per second would cover cautious and confident animals. Hesitation from zero to ten seconds would test edge behaviour. Group sizes from four to thirty would reveal social scaling. Follower intervals from one to four seconds would test file cohesion. Reporting a surface of outcomes is better than defending one point estimate. Managers can then see which local measurement would most reduce uncertainty. That guidance turns a teaching ledger into a fieldwork design tool."
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "The first result is the steepness of the traffic effect. At sixty vehicles per hour, an adult window of eighteen seconds fits a random gap with probability 0.741. At 180 vehicles per hour, that probability falls to 0.407. At 360 vehicles per hour, it falls to 0.165. At 720 vehicles per hour, only 0.027 of random gaps are long enough. The road has not changed physically across those scenarios. Time alone has converted a crossable road into a near barrier. This finding supports the traffic-flow logic of van Langevelde and Jaarsma [3].\n\nThe slow animal loses usable windows much earlier. A 27.5-second window has probability 0.632 at sixty vehicles per hour. The value drops to 0.253 at 180 vehicles per hour. It reaches 0.064 at 360 vehicles per hour and 0.004 at 720. A manager watching only confident adults could miss this exclusion. Juveniles and infant carriers may be confined while adults still appear mobile. That pattern can fragment care, feeding and learning even without immediate deaths. Age-specific denominators are therefore conservation data, not decorative detail.\n\nThe whole-group file is more fragile still. Forty seconds fits a random gap with probability 0.513 at sixty vehicles per hour. At 180 vehicles per hour, the probability is 0.135. At 360, it is only 0.018. At 720, it rounds to zero at three decimal places. A slow-led file needing 49.5 seconds has probability 0.084 at 180 vehicles per hour. These results show why occasional crossings cannot prove group connectivity. The social unit needs a rare long silence, not merely a brief lull.\n\nExpected waiting time makes the same point in minutes and seconds. At 180 vehicles per hour, an adult waits about eleven seconds for a sufficient gap under ideal recognition. A slow animal waits about thirty-two seconds. A twelve-animal file waits about eighty-eight seconds. At 360 vehicles per hour, those waits rise to about thirty-three seconds, 119 seconds and 496 seconds. The group wait exceeds eight minutes before hesitation or missed gaps are considered. During that wait, animals may leave, feed elsewhere or attempt a risky partial crossing.\n\nAt 720 vehicles per hour, waiting becomes prohibitive for slow and group crossings. The adult benchmark wait is about 160 seconds. The slow benchmark exceeds nineteen minutes. The group benchmark exceeds four hours under the Poisson assumptions. Such a wait is not a realistic daily travel strategy. It signals that ground crossing has effectively closed for the group. Animals may still dash during unusual lulls or traffic incidents. Those exceptions should not be mistaken for a functioning corridor.\n\nRoad widening produces a similar exponential penalty. At 360 vehicles per hour, a twelve-metre exposure gives an adult gap probability of 0.273. Eighteen metres reduce it to 0.165. Twenty-four metres reduce it to 0.100. Thirty metres reduce it to 0.061. At 720 vehicles per hour, the same widths give 0.074, 0.027, 0.010 and 0.004. Each six-metre widening looks modest in an engineering drawing. Biologically, it multiplies failure because exposure time enters an exponent.\n\nNarrowing the exposed distance can therefore be powerful mitigation. Retained canopy, planted cover near crossing points and reduced verge clearing shorten the dangerous segment. A median refuge could split one long exposure into two shorter decisions. Such a refuge must be safe, vegetated and protected from vehicles. A bare concrete island may trap animals between lanes. Design must consider escape routes and predator exposure. The arithmetic identifies leverage, but field behaviour decides whether animals accept the refuge.\n\nPlatooning changes the meaning of average volume. Suppose vehicles arrive in tight clusters separated by long silences. The hourly count may match a Poisson scenario, yet usable gaps may be more common. Monkeys that learn traffic rhythms could exploit those silences. Conversely, steady traffic with few long gaps can be worse than the average suggests. Auditors should report the proportion of headways exceeding eighteen, 27.5 and forty seconds. Those thresholds should be measured during monkey activity periods. Night traffic data cannot substitute for dawn or late-afternoon movement windows.\n\nSpeed requires separate treatment. In the gap model, volume determines how often vehicles arrive. Speed determines how quickly a vehicle reaches the crossing point after becoming visible. It also affects braking distance, noise, turbulence and injury severity. A low-volume road with fast vehicles may offer long gaps but little reaction time. A slow urban road may offer short gaps with more driver control. Cunneyworth and colleagues recorded different traffic-volume patterns for bridge and ground crossings among monkey species [10]. Species behaviour and road context jointly shaped the outcome.\n\nCanopy bridges remove the animal from the traffic stream. Garcia and colleagues found higher crossing probability on a wood-pole bridge than on a rope bridge for black lion tamarins and other species [11]. Design preference shows that structure quality matters after installation. Yap and colleagues recorded dusky langurs, macaques and squirrels using Malaysia's first artificial road canopy bridge [12]. Primate roadkill near that bridge dropped to zero after construction in their report. Maria and colleagues recorded five primate species using rope bridges in Bangladesh [13]. These studies support bridges as practical tools across very different forests.\n\nYet bridge use can still hide exclusion. Aureli and colleagues reported five monitored cases without evidence that spider monkeys used artificial canopy bridges [14]. Large-bodied, canopy-dependent species may reject narrow or unstable structures. A bridge crossed by squirrels and small monkeys may not serve the target group. Teixeira and colleagues mapped 151 canopy bridges across Brazil and found confirmed use by twenty-two taxa [15]. That national review also exposes uneven monitoring. Installation counts alone cannot reveal which groups remain isolated.\n\nBuss and colleagues monitored a canopy bridge connecting Atlantic Forest fragments with endangered blond capuchins and common marmosets [16]. Their camera records show the value of continuous monitoring after construction. Activity patterns, group sizes and social interactions become visible over time. Such data can test whether juveniles cross and whether groups reunite. A single photograph cannot answer those questions. Monitoring duration matters because animals may need months to trust a new structure. Early absence of use is not final proof of failure.\n\nThe audit therefore compares two different bottlenecks. Ground crossing is limited by traffic windows and exposure time. Bridge crossing is limited by acceptance, design and placement. Traffic calming can improve the first bottleneck without solving canopy loss. A bridge can solve canopy loss without reducing noise or edge effects. Combined mitigation may be necessary where traffic is heavy and forest is fragmented. The correct intervention depends on which denominator is failing.\n\nA practical field audit should begin before mitigation is installed. Observers should map approach points, canopy gaps, food trees and roadkill locations. Traffic loggers should record headways by direction, speed and time of day. Cameras should face both the road edge and any bridge entrance. Individual recognition should distinguish leaders, juveniles and infant carriers. Approach, retreat, partial crossing and completion should be separate codes. Without those categories, success rates will be inflated by missing refusals.\n\nAfter mitigation, the same protocol should continue across seasons. Rain, fruiting, school traffic and tourism can change both animal and vehicle patterns. Bridge use may rise as animals learn, or fall as vegetation changes. Road widening can silently erase earlier gains. Maintenance crews can prune the very branches that make a bridge reachable. Audit reports should state monitoring effort beside every count. Crossings per camera-day are more interpretable than raw totals from unequal periods.\n\nDecision thresholds should be declared before results are celebrated. One threshold could require regular whole-group crossings in both directions. Another could require juvenile and infant-carrier use, not only adult males. A third could require no increase in roadkill near bridge ends. Genetic or demographic evidence would strengthen long-term claims. If thresholds fail, managers can add cover, move the bridge, calm traffic or create another crossing. Adaptive management needs failure criteria as much as success stories.\n\nThe composite ledger also warns against false precision. Probabilities such as 0.407 depend on invented speed, hesitation and independence assumptions. Their value lies in comparison, not prediction for a named troop. Local measurement could replace every input. A slower species would shift all curves downward. Better gap selection would shift realized success upward. Platooning could create usable windows that the Poisson model misses. Sensitivity analysis is therefore part of the result, not an appendix afterthought.\n\nEquity among road users enters the discussion as well. Traffic pauses or lower speeds impose costs on drivers and local residents. Those costs should be measured honestly and minimized by design. Short, predictable crossing windows may be safer than constant conflict. Wildlife warning systems can target periods of animal activity. Canopy bridges can reduce the need for traffic interruption. The biological audit does not dictate transport policy by itself. It supplies the missing time-window evidence for a balanced decision.\n\nThe strongest implication is methodological. Road impact assessment should report distributions, not only averages. Mean vehicles per hour, mean speed and mean crossing count all hide decisive tails. Monkeys live in those tails: the rare long gap, the slow juvenile and the last follower. Conservation succeeds or fails at those margins. An audit built around headways makes the margins visible. It also gives engineers a measurable target. Increase the frequency of safe windows, or remove the need to use them.\n\nOne further implication concerns maintenance schedules. Pruning, mowing and verge clearing are often treated as routine road operations. For arboreal animals, those operations can lengthen exposure overnight. A branch removed for visibility may erase a natural bridge. Freshly cut cover may expose approach paths to predators and people. Maintenance teams therefore belong inside the ecological audit. Their calendars, instructions and training affect connectivity as surely as bridge design. Protecting approach vegetation is inexpensive compared with building new structures. It also preserves routes that animals already know and trust."
+    },
+    {
+      "title": "Conclusion",
+      "text": "A paved road isolates monkey groups through space and time together. The canopy gap forces descent or retreat. Traffic then rations the silent intervals in which descent can succeed. Adult crossings may continue after group crossing has become impractical. That hidden transition is the central warning of this audit. Managers should not wait for carcasses before recognizing isolation. Avoidance and exclusion are already biological effects [1][2].\n\nThe numerical ledger shows exponential losses from small delays. Eighteen seconds, 27.5 seconds and forty seconds produce radically different gap probabilities. Juveniles, infant carriers and followers define the real threshold. Road widening and traffic growth multiply each other's harm. Mean headway cannot summarize those interactions. Audits should report usable-gap proportions during animal activity periods.\n\nCanopy bridges remain promising and evidence-backed tools [11][12][13]. Their value rises when design, placement and monitoring match the target species. Their value falls when counts ignore refusals, age classes and group reunion. Spider monkey evidence warns that some primates may not accept artificial structures [14]. Brazil-wide experience shows many bridges but uneven knowledge of outcomes [15]. Installation is the start of evaluation, not its conclusion.\n\nThe contribution of this article is a headway-based audit framework. It converts crossing time, hesitation and social file delay into comparable probabilities. It also separates ground-window failure from bridge-acceptance failure. That separation helps choose between traffic calming, narrower exposure, better cover and new structures. Future field studies should measure headways and animal decisions simultaneously. Individual identity and whole-group completion should become standard reporting fields.\n\nTherefore, mitigation deserves credit only when safe passage returns for the slowest members. A novel approach is useful only if it changes decisions on real roads. The practical test is simple to state and hard to fake. Can the group approach, cross, reunite and breed across the road over years? If the answer is unknown, the audit is unfinished. If the answer is yes, the road has stopped being an island boundary.\n\nThe audit also gives local communities a clearer basis for negotiation. Residents can see why a short speed reduction at dawn may matter more than a costly structure elsewhere. Road agencies can compare options using the same biological denominator. Conservation teams can explain why one photographed crossing does not end the project. Funders can require approach and refusal data before paying for expansion. Each party gains a shared language of windows, denominators and group completion. That shared language does not remove conflict over land, speed or money. It does prevent conflict from being settled by misleading averages. Evidence becomes easier to challenge because assumptions are stated in seconds and vehicles per hour.\n\nFuture work should test the framework against synchronized field data. Traffic loggers, canopy cameras and focal follows can share one clock. Researchers can then model gap acceptance by age, sex, group position and vehicle speed. Bridge approaches can be compared with ground approaches at the same site. Genetic sampling can test whether movement becomes breeding exchange. Long-term demographic records can reveal whether reconnected groups persist. Those studies would refine or replace the Poisson baseline. They would also honour the central lesson of the ledger. The silence between cars is a habitat feature, and it can be measured, protected or destroyed.\n\nThat final point returns the argument to the forest edge. A monkey group waiting beside asphalt is reading time as carefully as space. It listens for engines, watches for headlights and judges whether followers can keep up. Human auditors should learn to read the same interval. When they do, traffic data become ecological data. Bridge counts become behavioural evidence rather than publicity. Road design becomes a negotiation with animal time. The group either receives enough silence to remain one society, or it learns to live as two."
+    }
+  ],
+  "slug": "paved-road-monkey-traffic-headway-crossing-window-audit",
+  "tables": [
+    {
+      "caption": "Declared invented composite gap probabilities for an eighteen-metre exposed road crossing. Adult window eighteen seconds, slow window 27.5 seconds and twelve-animal file window forty seconds. Values use exp(-lambda t) and are teaching calculations, not field measurements.",
+      "rows": [
+        [
+          "Traffic (vehicles/hour)",
+          "Mean headway (s)",
+          "Adult gap probability",
+          "Slow gap probability",
+          "Group-file gap probability"
+        ],
+        [
+          "60",
+          "60.0",
+          "0.741",
+          "0.632",
+          "0.513"
+        ],
+        [
+          "180",
+          "20.0",
+          "0.407",
+          "0.253",
+          "0.135"
+        ],
+        [
+          "360",
+          "10.0",
+          "0.165",
+          "0.064",
+          "0.018"
+        ],
+        [
+          "720",
+          "5.0",
+          "0.027",
+          "0.004",
+          "0.000"
+        ],
+        [
+          "1080",
+          "3.3",
+          "0.005",
+          "0.000",
+          "0.000"
+        ]
+      ],
+      "source": "Declared invented composite calculations stated in the Approach section"
+    },
+    {
+      "caption": "Declared invented composite expected waiting times for the first sufficient Poisson gap, assuming perfect gap recognition. Real waiting can be longer when animals hesitate or miss usable intervals.",
+      "rows": [
+        [
+          "Traffic (vehicles/hour)",
+          "Adult wait (s)",
+          "Slow wait (s)",
+          "Group-file wait (s)"
+        ],
+        [
+          "60",
+          "3.0",
+          "7.4",
+          "16.9"
+        ],
+        [
+          "180",
+          "11.2",
+          "31.6",
+          "87.8"
+        ],
+        [
+          "360",
+          "32.5",
+          "118.9",
+          "496.0"
+        ],
+        [
+          "720",
+          "160.0",
+          "1191.0",
+          "14859.8"
+        ]
+      ],
+      "source": "Declared invented composite calculations stated in the Approach section"
+    }
+  ],
+  "title": "The Silence Between Cars: Traffic Headways and Monkey Group Crossing Windows"
+}
