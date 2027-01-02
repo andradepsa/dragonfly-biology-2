@@ -1,0 +1,275 @@
+{
+  "abstract": "Objective: this theoretical audit asks how much pollinator support a planted forest corridor deserves when vegetation is continuous but flowering is concentrated in one short season. Method: published evidence on corridors, flowering phenology, floral resources and refuge is combined with declared invented composite scenarios in a multiplicative forage continuity ledger. The ledger separates spatial continuity, flowering continuity, floral quality and refuge against one hundred units of potential support. Result: a balanced corridor with staggered flowering retains about sixty nine units, while the same corridor with a flowering gap retains about twenty seven. Stepping stones and a narrow flower rich hedgerow outperform the wide gap corridor, and a single species mass bloom falls to about fifteen units. Restoring a staggered native understory raises support to about sixty two units without widening the corridor. Conclusion: corridor width and planted area are not pollinator forage, and credit should be written only after flowering continuity, floral quality and refuge are checked across the season.",
+  "article_type": "theoretical",
+  "author": "Paulo Sérgio de Andrade",
+  "bncc": "EM13CNT203",
+  "classification": [
+    "Biology"
+  ],
+  "declarations": {
+    "ai_use": "Artificial intelligence tools assisted with drafting, arithmetic checking and formatting under the author's direction; the author reviewed and takes responsibility for the final text.",
+    "author_contributions": "The author conceived the audit, reviewed the literature, built the declared invented composite calculations and wrote the article.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All published sources used are cited in the reference list and are publicly available; the declared invented composite values are fully stated in the text, tables and equations.",
+    "ethics": "No human participants, animals, field sites or personal data were involved in this article; it is a theoretical literature audit, and its numerical scenarios are declared invented composites for teaching, not measurements.",
+    "funding": "No external funding was received for this article.",
+    "license": "CC BY 4.0"
+  },
+  "discipline": "Biology",
+  "equations": [
+    "Pollinator support credited = 100 x spatial continuity x flowering continuity x floral quality x refuge",
+    "Balanced staggered corridor = 100 x 0.95 x 0.90 x 0.90 x 0.90 = about 69.25 units",
+    "Same corridor with flowering gap = 100 x 0.95 x 0.35 x 0.90 x 0.90 = about 26.93 units",
+    "Stepping stones with staggered flowering = 100 x 0.60 x 0.90 x 0.90 x 0.90 = 43.74 units; narrow hedgerow = 100 x 0.70 x 0.90 x 0.85 x 0.80 = 42.84 units",
+    "Single species mass bloom = 100 x 0.95 x 0.30 x 0.60 x 0.85 = about 14.53 units; mowing during bloom = 100 x 0.90 x 0.45 x 0.70 x 0.80 = 22.68 units",
+    "Restored staggered understory = 100 x 0.90 x 0.85 x 0.90 x 0.90 = about 61.97 units"
+  ],
+  "journal": "Dragonfly Journal of Biology",
+  "keywords": [
+    "ecological corridor",
+    "pollinator forage",
+    "flowering phenology",
+    "forest fragmentation",
+    "floral resources",
+    "habitat restoration"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-30T04:24:47Z",
+  "references": [
+    {
+      "authors": "Damschen, E. I.; Haddad, N. M.; Orrock, J. L.; Tewksbury, J. J.; Levey, D. J.",
+      "database": "europepmc",
+      "source": "Science",
+      "source_site": "doi.org",
+      "title": "Corridors increase plant species richness at large scales",
+      "url": "https://doi.org/10.1126/science.1130098",
+      "year": 2006
+    },
+    {
+      "authors": "Hobbs, R. J.",
+      "database": "europepmc",
+      "source": "Trends in Ecology and Evolution",
+      "source_site": "doi.org",
+      "title": "The role of corridors in conservation: solution or bandwagon?",
+      "url": "https://doi.org/10.1016/0169-5347(92)90010-9",
+      "year": 1992
+    },
+    {
+      "authors": "Haddad, N. M.; Brudvig, L. A.; Clobert, J.; Davies, K. F.; Gonzalez, A.; Holt, R. D.; Lovejoy, T. E.; Sexton, J. O.; Austin, M. P.; Collins, C. D.",
+      "database": "europepmc",
+      "source": "Science Advances",
+      "source_site": "doi.org",
+      "title": "Habitat fragmentation and its lasting impact on Earth's ecosystems",
+      "url": "https://doi.org/10.1126/sciadv.1500052",
+      "year": 2015
+    },
+    {
+      "authors": "Glaum, P.; Wood, T. J.; Morris, J. R.; Valdovinos, F. S.",
+      "database": "europepmc",
+      "source": "Ecology Letters",
+      "source_site": "doi.org",
+      "title": "Phenology and flowering overlap drive specialisation in plant-pollinator networks",
+      "url": "https://doi.org/10.1111/ele.13884",
+      "year": 2021
+    },
+    {
+      "authors": "Hegland, S. J.; Nielsen, A.; Lazaro, A.; Bjerknes, A. L.; Totland, O.",
+      "database": "europepmc",
+      "source": "Ecology Letters",
+      "source_site": "doi.org",
+      "title": "How does climate warming affect plant-pollinator interactions?",
+      "url": "https://doi.org/10.1111/j.1461-0248.2008.01269.x",
+      "year": 2009
+    },
+    {
+      "authors": "Vaudo, A. D.; Tooker, J. F.; Grozinger, C. M.; Patch, H. M.",
+      "database": "europepmc",
+      "source": "Current Opinion in Insect Science",
+      "source_site": "doi.org",
+      "title": "Bee nutrition and floral resource restoration",
+      "url": "https://doi.org/10.1016/j.cois.2015.05.008",
+      "year": 2015
+    },
+    {
+      "authors": "Baude, M.; Kunin, W. E.; Boatman, N. D.; Conyers, S.; Davies, N.; Gillespie, M. A.; Morton, R. D.; Smart, S. M.; Memmott, J.",
+      "database": "europepmc",
+      "source": "Nature",
+      "source_site": "doi.org",
+      "title": "Historical nectar assessment reveals the fall and rise of floral resources in Britain",
+      "url": "https://doi.org/10.1038/nature16532",
+      "year": 2016
+    },
+    {
+      "authors": "Albrecht, M.; Kleijn, D.; Williams, N. M.; Tschumi, M.; Blaauw, B. R.; Bommarco, R.; Campbell, A. J.; Dainese, M.; Drummond, F. A.; Entling, M. H.",
+      "database": "europepmc",
+      "source": "Ecology Letters",
+      "source_site": "doi.org",
+      "title": "The effectiveness of flower strips and hedgerows on pest control, pollination services and crop yield: a quantitative synthesis",
+      "url": "https://doi.org/10.1111/ele.13576",
+      "year": 2020
+    },
+    {
+      "authors": "Kennedy, C. M.; Lonsdorf, E.; Neel, M. C.; Williams, N. M.; Ricketts, T. H.; Winfree, R.; Bommarco, R.; Brittain, C.; Burley, A. L.; Cariveau, D.",
+      "database": "europepmc",
+      "source": "Ecology Letters",
+      "source_site": "doi.org",
+      "title": "A global quantitative synthesis of local and landscape effects on wild bee pollinators in agroecosystems",
+      "url": "https://doi.org/10.1111/ele.12082",
+      "year": 2013
+    },
+    {
+      "authors": "Wagner, D. L.; Metzler, K. J.; Frye, H.",
+      "database": "europepmc",
+      "source": "Biological Conservation",
+      "source_site": "doi.org",
+      "title": "Importance of transmission line corridors for conservation of native bees and other wildlife",
+      "url": "https://doi.org/10.1016/j.biocon.2019.03.042",
+      "year": 2019
+    },
+    {
+      "authors": "Klein, A. M.; Vaissiere, B. E.; Cane, J. H.; Steffan-Dewenter, I.; Cunningham, S. A.; Kremen, C.; Tscharntke, T.",
+      "database": "europepmc",
+      "source": "Proceedings of the Royal Society B",
+      "source_site": "doi.org",
+      "title": "Importance of pollinators in changing landscapes for world crops",
+      "url": "https://doi.org/10.1098/rspb.2006.3721",
+      "year": 2007
+    },
+    {
+      "authors": "Hulting, K. A.; Smith, T. A. H.; Haddad, N. M.",
+      "database": "europepmc",
+      "source": "Ecology",
+      "source_site": "doi.org",
+      "title": "Habitat fragmentation affects plant-arthropod interactions through connectivity loss and edge effects",
+      "url": "https://doi.org/10.1002/ecy.70322",
+      "year": 2026
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "A planted forest corridor is usually judged on a map. Two fragments appear, a green line joins them, and the line is counted as connection restored. The map is not wrong, but it is silent about time. A corridor can be spatially continuous in every month and still be empty of flowers for most of the year. For a pollinator that must feed, reproduce and move between fragments, a green line without forage is a road without fuel stations. The question of this audit is therefore narrow and practical. How much pollinator support should a planted corridor be credited with when its trees flower together in one short season and leave a long flowering gap?\n\nThe concern is grounded in established ecology rather than in a preference for tidy accounting. Corridors can raise plant species richness at large scales, which shows that connection changes biological outcomes and not only cartography [1]. Yet the role of corridors in conservation was debated early, precisely because a strip of vegetation does not automatically deliver every function attributed to it [2]. Habitat fragmentation has lasting effects on ecosystems, so reconnecting fragments matters, but the form of reconnection decides which organisms actually benefit [3]. A corridor designed for a forest bird, a mammal or a wind dispersed tree may fail a bee that needs flowers in sequence.\n\nPollinators make the temporal problem impossible to ignore. Flowering phenology and flowering overlap shape specialisation in plant pollinator networks, so when plants flower is part of who can interact with whom [4]. Climate warming can shift plant and pollinator timing, which makes fixed planting calendars still more fragile [5]. Bee nutrition depends on floral resources, and restoring those resources is a recognised route to supporting bees [6]. Historical nectar assessment shows that floral resources can fall and rise over decades, so a landscape can look vegetated while offering little food [7]. These findings point to one audit rule. Vegetation cover is not forage, and forage in one month is not forage continuity.\n\nThis article makes a specific contribution. It proposes a new framework, a forage continuity ledger, for auditing planted corridors that link forest fragments. The ledger separates four things that planting reports often merge. Spatial continuity asks whether vegetation physically connects the fragments. Flowering continuity asks whether usable flowers are present across the active season. Floral quality asks whether the flowers offer varied and adequate nectar and pollen. Refuge asks whether nesting sites, shelter and low disturbance allow pollinators to persist near the corridor. Each factor is scored between zero and one, and the scores multiply against one hundred declared units of potential pollinator support.\n\nMultiplication is the heart of the argument. In an additive score, a wide corridor can compensate for a flowering gap by earning points for area, tree number or canopy cover. In nature, compensation has limits. A bee cannot eat canopy cover in a month without flowers. It cannot store a spectacular mass flowering event from one month as fresh forage for the whole season. Some storage exists in colonies and in body reserves, but it is partial and uneven among species. A multiplicative ledger represents that bottleneck honestly. When one factor collapses, credited support collapses with it, however impressive the other factors look.\n\nThe scenarios used here are declared invented composites, not field measurements. They are teaching calculations built to expose an accounting error. A reference corridor with continuous vegetation, staggered flowering, diverse flowers and good refuge is compared with the same corridor under a flowering gap. Stepping stone plantings, a narrow hedgerow, a single species mass bloom, mowing during flowering and a restored understory are also compared. The numbers are transparent so that any reader can change a factor and see the consequence. The claim is not that nature uses these exact coefficients. The claim is that crediting a corridor without checking flowering continuity overstates its value for pollinators.\n\nThree audiences should care about that overstatement. Restoration projects report hectares planted and seedlings surviving, and both measures can rise while pollinator forage remains seasonal. Municipal and farm programmes plant flower strips and hedgerows, whose effectiveness for pollination has quantitative support, but placement and timing still matter [8]. Landscape studies of wild bees show that local and landscape effects combine, so a corridor cannot be judged only inside its fence line [9]. An audit that separates space, time, quality and refuge gives each audience a common language. It also prevents a familiar disappointment, in which a corridor is declared finished at planting and only years later found to be biologically quiet.\n\nThe article proceeds in a deliberate order. The theoretical background explains corridors, phenology, floral resources and refuge. The approach states the ledger, its criteria and its limits. The development compares scenarios, tests sensitivity and discusses design remedies. The conclusion states the crediting rule plainly. Throughout, published evidence supports the mechanisms, while the numerical scenarios remain declared inventions. That separation is essential. Evidence tells us that timing matters. Arithmetic shows how badly an account can err when timing is ignored.\n\nA concrete planting scene makes the problem visible. A project plants fast growing native trees between two fragments and reports survival after the first rainy season. The trees flower together in one bright month, bees arrive in numbers and photographs suggest triumph. Then the flowers fall, the understory is cleaned for access, and the corridor becomes a shaded path with little food. Nothing in the planting report was false. Survival was real, area was real and the flowering display was real. The error lies in treating those facts as proof of season long pollinator support. This audit separates what was planted from what pollinators can actually use, month by month [4][6]."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "Ecological corridors rest on a simple idea with complicated consequences. Fragmentation isolates populations, interrupts movement and exposes edges to harsher conditions. A corridor reduces isolation by giving organisms a route or a chain of habitats between fragments. Experiments and syntheses show that corridors can increase plant species richness at large scales, partly by moving seeds and pollen and partly by changing how species accumulate across a landscape [1]. Habitat fragmentation and its lasting impact on ecosystems explain why such reconnection is attempted at all [3]. The corridor is therefore not decoration. It is an intervention in movement, reproduction and persistence.\n\nEarly caution remains instructive. Hobbs asked whether corridors were a solution or a bandwagon, warning against adopting a fashionable structure without specifying the process it should serve [2]. That warning fits pollinator planting exactly. A corridor may serve seed dispersal by birds while offering bees almost nothing. It may serve shade tolerant seedlings while its flowers are inaccessible, scarce or simultaneous. Specifying the beneficiary forces better design. For pollinators, the process is not only crossing from one fragment to another. It is feeding along the way, finding mates and nesting sites, and returning across weeks and generations.\n\nMovement itself is resource dependent. A small bee does not cross a landscape as an abstract point on a least cost path. It flies, lands, feeds, avoids predators and weather, and may need to provision offspring. Transmission line corridors illustrate the point from another setting, because open linear habitats can matter for native bees when they contain suitable plants and nesting conditions [10]. The lesson transfers to planted forest corridors. Linear shape helps only when the strip contains resources at the right places and times. A shaded tunnel of young trees may be excellent future forest and poor present bee habitat.\n\nFlowering phenology converts that lesson into a calendar. Plants differ in when they open flowers, how long flowering lasts and how strongly they overlap with other species. Phenology and flowering overlap drive specialisation in plant pollinator networks, meaning that temporal matching structures interactions [4]. If corridor trees were selected for fast growth, timber form or a single nursery availability window, their flowering may cluster. The result is a feast followed by famine. Generalist pollinators may switch to other plants outside the corridor, if any exist. Specialists and short lived species may simply miss their opportunity.\n\nClimate change adds drift to the calendar. Warming can advance flowering, alter pollinator emergence and create mismatches between partners that once coincided [5]. A corridor planted as a fixed list of species is therefore a bet on future timing. Diversity of flowering periods is insurance against that drift. Species that flower early, in the middle of the season and late do not merely add beauty. They spread risk across weather patterns and across pollinator life histories. In ledger terms, phenological diversity raises flowering continuity and makes that factor less fragile.\n\nFloral quantity is not the same as floral quality. Bees need nectar for energy and pollen for protein, lipids and micronutrients, and floral resource restoration is discussed precisely because nutrition limits bee health [6]. A mass flowering exotic tree may offer abundant nectar for two weeks and little suitable pollen. A diverse native understory may offer smaller amounts across many weeks, with varied pollen chemistry. Historical nectar assessment in Britain shows that total nectar supply can change greatly with land use, even where vegetation remains widespread [7]. Counting flowers without asking what they provide repeats the map error at a smaller scale.\n\nFlower strips and hedgerows provide a useful comparison because they are planted explicitly for ecological function. A quantitative synthesis found that flower strips and hedgerows can support pest control, pollination services and crop yield, with effects depending on context [8]. That evidence does not guarantee that any strip works. It shows that designed floral habitat can work when resources are present. A forest corridor should be held to the same standard. If a narrow hedgerow with staggered flowers can outperform a wide tree corridor for pollinators, width alone is a poor crediting basis.\n\nLandscape context decides whether a gap is survivable. A global synthesis of wild bee pollinators in agroecosystems found combined local and landscape effects, so nearby habitat can buffer or expose local management [9]. If fragments at both ends contain rich sequential flowering, a corridor gap may be crossed by well fed pollinators. If the whole landscape flowers at once and then stops, the corridor gap coincides with regional scarcity. The same planting then has different value. Audits should therefore record surrounding forage, not as an excuse for a poor corridor, but as a condition that changes risk.\n\nPollinators also matter beyond the corridor fence. Their importance in changing landscapes for world crops is well established, and wild pollinators contribute alongside managed bees [11]. A corridor between forest fragments may support crop pollination in adjacent fields, seed production in native plants and food for birds and other animals. Those benefits depend on pollinator populations persisting, not only visiting. Persistence requires refuge. Bare or sparsely vegetated soil, hollow stems, dead wood, undisturbed banks and shelter from wind can be as decisive as flowers. Mowing, herbicide use and frequent disturbance can remove both forage and nesting opportunities in one operation.\n\nFragmentation research warns against treating any single interaction as the whole system. Habitat fragmentation affects plant arthropod interactions through connectivity loss and edge effects, so edges, isolation and movement act together [12]. A planted corridor is mostly edge when young. Edge light may favour flowers, while edge wind, pesticides and exotic grasses may suppress them. The corridor can thus be an opportunity and a trap. If it attracts pollinators with a brief mass bloom and then offers no food or safe nesting, it may draw them away from better habitat. The ledger must therefore penalise discontinuity rather than reward attraction alone.\n\nThese mechanisms justify four separate factors. Spatial continuity captures connection and crossing opportunity. Flowering continuity captures time. Floral quality captures nutritional and diversity value. Refuge captures persistence conditions. None is a proxy for the others. A corridor can score highly on space and poorly on time, as synchronous planting shows. It can score moderately on space and highly on time, as stepping stones with staggered flowers show. It can flower continuously but poorly if one low quality species dominates. It can feed visitors yet fail residents if nesting sites are destroyed. Separation is the theoretical contribution, and multiplication is its arithmetic expression.\n\nPlant life history adds another layer. Many corridor trees are planted as juveniles and may not flower for years, while shrubs and herbs can flower in the first seasons. A corridor judged only by its future canopy therefore postpones pollinator function to an uncertain maturity date. Early flowering understory is not a cosmetic extra during that wait. It is the bridge that feeds pollinators while the forest structure develops. Conversely, dense shade after canopy closure can suppress understory flowers unless gaps and edges are managed. The same corridor can thus pass through a flower rich youth, a shaded hungry middle age and a mature phase with canopy bloom. Auditing once at planting misses that trajectory entirely [3][12].\n\nPollinator life history is equally varied. Social bees need resources across colony growth, solitary bees need them during short nesting windows, and butterflies, flies, beetles and hummingbirds use flowers differently. A single flowering peak cannot serve all these schedules. Sequential flowering is therefore a form of temporal habitat diversity, comparable to structural diversity in space. Just as a forest with only one tree layer supports fewer species than a layered forest, a corridor with only one flowering moment supports fewer pollinator schedules. Diversity in time deserves the same design attention as diversity in species lists [4][9]."
+    },
+    {
+      "title": "Approach",
+      "text": "The approach is a theoretical audit, not a field experiment. Its method combines a structured review of published evidence with declared invented composite scenarios. The review supplies mechanisms and direction of effect. The scenarios supply transparent arithmetic. No scenario is presented as a measurement from a named site. That distinction is stated in every table and equation so that teaching numbers cannot be mistaken for observations.\n\nThe first step was to define the unit of account. Potential pollinator support was set at one hundred units for a corridor linking two forest fragments over one active season. One hundred is a denominator, not a claim about bee numbers. It allows scenarios to be compared as shares of an idealised potential. A result of sixty nine units means that the combined factors retain about sixty nine percent of that potential under the stated assumptions. It does not mean sixty nine bees, sixty nine visits or sixty nine percent seed set.\n\nThe second step was to select four factors from the literature. Spatial continuity reflects corridor connection and movement opportunity [1][3]. Flowering continuity reflects phenological overlap and seasonal availability [4][5]. Floral quality reflects nectar, pollen and diversity considerations [6][7]. Refuge reflects nesting, shelter and disturbance conditions implied by bee habitat research [9][10]. Each factor was scored from zero to one. A score near one means the factor imposes little limitation. A score near zero means it nearly blocks credited support.\n\nThe third step was to build scenarios by changing one or two factors at a time. The reference scenario uses spatial continuity of 0.95, flowering continuity of 0.90, floral quality of 0.90 and refuge of 0.90. The flowering gap scenario keeps the same corridor but reduces flowering continuity to 0.35. Stepping stones reduce spatial continuity to 0.60 while keeping staggered flowering. A single species mass bloom combines high spatial continuity with low flowering continuity and moderate quality. A narrow hedgerow, mowing during bloom and restored understory complete the comparison.\n\nSelection criteria were explicit. Scenarios had to represent decisions that planters actually face, such as species choice, spacing, mowing date and understory restoration. They also had to isolate the flowering gap from width and area. The reference and gap scenarios therefore share the same physical corridor. Only timing changes. If credited support falls sharply, the fall cannot be attributed to a smaller planting. It is the price of discontinuity in time.\n\nThe analysis used multiplication because the factors act as sequential filters. Pollinators must be able to reach the corridor, find flowers when active, obtain adequate food and persist or reproduce nearby. Failure at one filter reduces the value of success at the others. This is a simplification. Real pollinators can commute, store food, switch plants and use surrounding habitat. The ledger handles those behaviours only through factor scores and sensitivity checks, not through individual based simulation.\n\nData sources were published studies rather than new sampling. Corridor and fragmentation evidence came from corridor experiments, fragmentation synthesis and corridor critique [1][2][3]. Phenology and climate timing came from network and warming studies [4][5]. Nutrition and nectar supply came from floral resource research [6][7]. Flower strips, hedgerows, landscape effects and crop pollination provided applied context [8][9][11]. Edge and connectivity effects on plant arthropod interactions completed the source set [12].\n\nThe protocol for assigning scores was conservative and comparative. Scores were not fitted to a dataset. They were chosen to represent clear qualitative states, such as continuous staggered flowering versus one short bloom. Sensitivity analysis then varied the flowering factor to test whether conclusions depended on one exact value. A separate accounting comparison asked what width only and area only crediting would report for the gap corridor. That comparison exposes the institutional error, not only the ecological one.\n\nSeveral limits must be declared. The ledger does not distinguish bee species, body size, tongue length or sociality. It does not model weather, pesticide exposure, disease or competition with managed bees. It treats one season as the accounting period, although tree corridors mature over years. It also assumes that factors multiply independently, while real flowering, quality and refuge interact. These limits argue for field validation before regulatory use. They do not remove the central warning, because the warning depends on bottleneck logic rather than precise coefficients.\n\nThe procedure for using the ledger in practice is simple. First, map spatial continuity and gaps. Second, record flowering by month for every planted species and for spontaneous understory. Third, assess floral quality through diversity, native status and known nectar or pollen value. Fourth, inspect nesting substrate, shelter and disturbance. Fifth, multiply the scores and report the weakest factor beside the total. A project that reports only the total hides the remedy. A project that reports the bottleneck knows whether to plant, replant, stop mowing or protect soil.\n\nScore anchors were defined before scenarios were compared, to avoid adjusting values after seeing results. Flowering continuity near 0.90 means usable flowers in almost every active month, with no long empty interval. A value near 0.50 means roughly half the season is poorly supplied. A value near 0.35 means one main bloom and a long gap. A value near 0.30 means a brief mass display. Spatial continuity near 0.95 means an almost unbroken vegetated route, while 0.60 means separated stepping stones. These anchors make the invented scores inspectable. A field team can replace them with monthly flower counts and repeat the same arithmetic without changing the framework [8]."
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "The reference corridor shows what balanced design can claim under the declared assumptions. Spatial continuity of 0.95, flowering continuity of 0.90, floral quality of 0.90 and refuge of 0.90 multiply to about 69.25 units from one hundred. The result is not perfection. Even a good corridor loses potential through imperfect connection, some seasonal thinness and incomplete refuge. That honesty is useful. Restoration credit often begins at one hundred percent when seedlings are planted, then discovers mortality and function later. The ledger begins with filters and earns credit only where each filter is passed.\n\nThe flowering gap scenario is the central finding. The same physical corridor, with flowering continuity reduced from 0.90 to 0.35, falls to about 26.93 units. Nothing about the map has changed. The trees still stand, the fragments still appear connected and the planted area is identical. Yet credited pollinator support drops by more than sixty percent. The evidence from phenology explains why this is plausible rather than theatrical. Interactions depend on temporal overlap, so absence in time is absence for the organisms active then [4]. A corridor that flowers briefly is a seasonal bridge with the drawbridge raised for most of the year.\n\nComparison with stepping stones sharpens the point. Stepping stone plantings with spatial continuity of only 0.60, but staggered flowering, good quality and good refuge, reach about 43.74 units. They outperform the continuous gap corridor by a wide margin. This result does not prove that stepping stones are generally superior. Forest interior species may need continuous cover, and some pollinators may not cross open gaps. It shows that spatial continuity is not a trump card for every beneficiary. For mobile pollinators, well timed resources at intervals can beat an unbroken line of seasonal emptiness.\n\nThe narrow hedgerow scenario reaches about 42.84 units. Its spatial continuity is 0.70, flowering continuity 0.90, floral quality 0.85 and refuge 0.80. A narrow but flower rich hedgerow therefore rivals stepping stones and far exceeds the wide gap corridor. This finding aligns with evidence that flower strips and hedgerows can deliver pollination related benefits when designed as floral habitat [8]. Width still matters for shade, wind protection, forest species and future canopy. It does not rescue a corridor whose flowers are absent when pollinators need them.\n\nThe single species mass bloom is the weakest design, at about 14.53 units. Spatial continuity is high at 0.95, but flowering continuity is 0.30, floral quality 0.60 and refuge 0.85. A spectacular flowering week can mislead observers, photographers and project reports. Bees may crowd the trees, creating an impression of success. After petal fall, the corridor offers little. Bee nutrition research warns that resource restoration must consider what bees need across their activity, not only peak attraction [6]. Nectar history likewise shows that supply over time, not a single display, determines landscape value [7].\n\nMowing during bloom produces about 22.68 units. Spatial continuity remains 0.90, but flowering continuity falls to 0.45, floral quality to 0.70 and refuge to 0.80. Management timing can therefore undo planting investment without removing a single tree. This matters because corridors are often maintained for access, fire breaks or tidiness. A mowing calendar set by machinery schedules may cut understory flowers at peak value and destroy nesting stems. The remedy is cheap compared with replanting. Mow after key flowering, mow in rotation and leave refuge strips uncut each year.\n\nRestoring the understory with staggered native flowering raises the gap corridor to about 61.97 units. Spatial continuity is 0.90, flowering continuity 0.85, floral quality 0.90 and refuge 0.90. The improvement does not require widening the corridor. It requires noticing the layer beneath the trees. Young corridors often have light at ground level before canopy closure. That light is a temporary asset for flowers. If exotic grasses occupy it, pollinators gain little. If native herbs and shrubs with sequential flowering occupy it, the corridor feeds pollinators while trees mature.\n\nSensitivity checks show that the conclusion is not a knife edge artefact. If flowering continuity in the gap corridor improves from 0.35 to 0.50, credited support rises only to about 38.48 units. It remains far below the reference value of 69.25. If flowering continuity falls to 0.25, support drops to about 19.24 units. The exact coefficient changes the total, but the ordering survives. A moderate gap is still costly, and a severe gap is ruinous for credit. Decision makers do not need false precision to act on that pattern.\n\nAccounting method changes the story told to funders. Width only crediting might award the gap corridor seventy five units because it is wide and continuous. Area only crediting might award seventy units because many hectares were planted. The ledger awards about 26.93 units. The simpler methods overstate pollinator support by roughly two and a half to three times. That overstatement has consequences. It directs money toward visible planting and away from species selection, understory care and monitoring. It also creates false assurance that fragments are functionally connected for pollinators.\n\nThe result demonstrates a broader principle for restoration audits. Structure is easier to count than function, so structure becomes the reported success. Seedlings, hectares and canopy cover are necessary records, but they are not sufficient evidence of ecological service. Corridor science has long separated the existence of a strip from the process it is meant to restore [2]. Fragmentation science likewise shows lasting effects that planting alone does not erase [3]. A function first audit asks which organism, which process, which season and which bottleneck.\n\nDesign remedies follow directly from the weakest factor. If flowering continuity is low, add species that flower before and after the main bloom. Choose plants by calendar as carefully as by soil and growth rate. Include shrubs and herbs, not only canopy trees. Protect spontaneous native flowers instead of treating every non tree as a weed. Where nursery stock is limited, phase planting so that later cohorts fill phenological gaps. The aim is a relay, not a chorus that sings once and stops.\n\nIf floral quality is low, diversify plant families and flower shapes. Different pollinators access different corollas and need different pollen. Native plants often support specialised relationships, although the ledger does not assume that every exotic flower is useless. The audit question is empirical. Which visitors come, what do they collect and does the resource persist? Flower strip and hedgerow evidence supports designed floral diversity, while landscape evidence warns that local planting interacts with surrounding habitat [8][9]. Quality should be observed, not inferred from flower colour.\n\nIf refuge is low, protect nesting and shelter. Leave some bare soil, dead stems, logs and undisturbed banks. Reduce insecticide exposure from adjacent land where possible. Avoid uniform mowing and burning across the whole corridor at once. Transmission line corridor research on native bees reinforces that open linear habitats gain value from suitable plants and nesting conditions together [10]. A corridor that feeds visitors but prevents reproduction may import pollinators from fragments without sustaining them.\n\nMonitoring should match the ledger. Monthly flowering records are more informative than one annual visit at peak bloom. Pollinator observations should span early, middle and late season. Seed set in selected native plants can test whether visits become reproduction. Nesting evidence can test persistence. Such monitoring need not be expensive to be decisive. A simple calendar showing zero corridor flowers for four active months already falsifies a high continuity claim.\n\nClimate drift makes monitoring a continuing duty rather than a final inspection. Warming can shift flowering and emergence, so a planting that was staggered at design may bunch together later [5]. Phenological diversity provides buffer, but only records reveal whether the buffer remains. Adaptive management can add species for emerging gaps. Without records, managers may keep crediting a calendar that no longer exists.\n\nThere are counterarguments. Some pollinators are highly mobile and may use the corridor only as a flight line. Some forest plants are wind pollinated or self compatible and gain little from bee forage. Some corridors are planted primarily for mammals, birds, erosion control or carbon, and pollinator support is a secondary aim. The ledger does not demote those aims. It prevents secondary benefits from being claimed without evidence. If pollinator support is not an objective, do not credit it. If it is an objective, audit it in time.\n\nAnother counterargument is that young tree corridors will improve as canopy species mature and flower more heavily. That may be true, and credit can rise with evidence. Future flowering should not be spent as present credit. A corridor can be reported as promising, with projected mature function separated from current function. Honest staging protects both funders and planters. It also creates an incentive to manage the understory during the long wait for canopy maturity.\n\nThe evidence assembled here shows a consistent pattern across corridor ecology, phenology, nutrition and landscape studies. Connection matters [1], structure alone is not function [2], fragmentation effects persist [3], timing structures interactions [4], warming shifts timing [5], nutrition depends on floral resources [6][7], designed floral habitat can help [8][9], and linear habitats need resources plus refuge [10][12]. The ledger simply forces those findings into one account. Its novelty is not a new ecological law. Its contribution is an audit discipline that makes a common overclaim visible before money and credit are committed.\n\nThe trajectory problem deserves emphasis because corridors age. In the first years, open light may allow herbs and shrubs to flower beneath young trees. As canopy closes, shade deepens and those flowers can vanish, even as the corridor looks more like forest. Later, mature canopy trees may flower heavily, but often in synchrony. Pollinator support can therefore rise, fall and rise again across decades. A credit issued at planting and never revisited cannot capture that curve. Periodic re-auditing, with flowering calendars updated as vegetation changes, is the honest alternative. It also rewards managers who maintain sunny edges, gaps and understory refuges instead of pursuing uniform shade [10][12].\n\nEquity among beneficiaries also matters. A corridor designed only around honey bees may favour mass nectar flows and neglect solitary bees that need specific pollen and nesting soil. A corridor designed only around charismatic butterflies may neglect flies and beetles that pollinate many plants. The ledger does not solve that choice, but it forces it into the open. Managers must state which pollinators the credit claims to support, then show flowering and refuge for their schedules. Vague claims to support biodiversity in general are exactly what bottleneck accounting is meant to retire [9][11].\n\nCosts argue for early correction. Changing a species list before planting is cheap. Adding staggered shrubs and herbs during establishment is moderately cheap. Retrofitting a mature, shaded, synchronous corridor is slower and more expensive, although understory restoration still helps in the scenario tested here. The cheapest flowering gap is the one prevented on paper. Nursery contracts, planting plans and maintenance calendars should therefore carry a flowering calendar as a required annex. If no one can state what flowers in each active month, the pollinator claim is not ready for credit."
+    },
+    {
+      "title": "Conclusion",
+      "text": "A planted corridor can connect two fragments on a map while leaving pollinators hungry for most of the season. That is the central conclusion of this audit. Spatial continuity, flowering continuity, floral quality and refuge must be checked separately, because success in one does not cancel failure in another. Under the declared composite scenarios, a balanced corridor retains about 69.25 of one hundred units of potential pollinator support. The same corridor with a flowering gap retains only about 26.93 units. Width only and area only accounting overstate that gap corridor by roughly three times.\n\nThe practical rule is clear. Do not credit pollinator support from hectares, seedling counts or canopy lines alone. Record flowering by month, inspect floral quality, protect nesting refuge and report the weakest factor beside the total. Plant for a relay of flowers across the active season, including shrubs and understory herbs beneath young trees. Time mowing and other disturbance around flowering and nesting, not only around machinery availability.\n\nThis conclusion is consistent with published evidence on corridors, fragmentation, phenology, floral resources and landscape effects [1][3][4][6][8][9]. The numerical scenarios are declared invented composites, so their exact values should not be quoted as field measurements. Their ordering and bottleneck logic are the durable result. Future field studies can replace the illustrative factors with measured flowering calendars, visitation, seed set and nesting data.\n\nRestoration deserves credit for real function, not for hopeful structure. A corridor that feeds pollinators in sequence is more than a green line. It is a living connection in space and time. Planting programmes should aim for that standard and audit themselves against it. When the flowers stop, the connection may stop too, however continuous the trees appear.\n\nFor planting teams, the next step is a calendar, not another hectare target. List every corridor species, mark its expected flowering months, identify the empty intervals and fill them before planting or during establishment. For funders, the next step is to ask for that calendar and for the weakest ledger factor before accepting pollinator credit. For researchers, the next step is field validation across seasons, comparing ledger scores with visitation, nesting and seed set. Each step is modest, and together they convert a hopeful green line into an accountable ecological connection [1][4][8].\n\nThe corridor remains worth planting. Fragmented forests need connection, and pollinators need habitat that works in time as well as in space. The argument here is not against corridors, trees or restoration ambition. It is against crediting a season of hunger as if it were a season of support. Plant the corridor, stagger the flowers, protect the refuge and audit the result. Then the green line on the map will also be a living route for the animals that carry pollen between fragments."
+    }
+  ],
+  "slug": "planted-corridor-flowering-gap-pollinator-forage-continuity-audit",
+  "tables": [
+    {
+      "caption": "Declared invented composite forage continuity scenarios for a planted forest corridor. Spatial continuity, flowering continuity, floral quality and refuge multiply against one hundred units of potential pollinator support. Teaching calculations, not field measurements.",
+      "rows": [
+        [
+          "Scenario",
+          "Spatial",
+          "Flowering",
+          "Quality",
+          "Refuge",
+          "Units credited"
+        ],
+        [
+          "Balanced staggered corridor",
+          "0.95",
+          "0.90",
+          "0.90",
+          "0.90",
+          "69.25"
+        ],
+        [
+          "Same corridor, flowering gap",
+          "0.95",
+          "0.35",
+          "0.90",
+          "0.90",
+          "26.93"
+        ],
+        [
+          "Stepping stones, staggered",
+          "0.60",
+          "0.90",
+          "0.90",
+          "0.90",
+          "43.74"
+        ],
+        [
+          "Narrow flower rich hedgerow",
+          "0.70",
+          "0.90",
+          "0.85",
+          "0.80",
+          "42.84"
+        ],
+        [
+          "Single species mass bloom",
+          "0.95",
+          "0.30",
+          "0.60",
+          "0.85",
+          "14.53"
+        ],
+        [
+          "Mowing during bloom",
+          "0.90",
+          "0.45",
+          "0.70",
+          "0.80",
+          "22.68"
+        ],
+        [
+          "Restored staggered understory",
+          "0.90",
+          "0.85",
+          "0.90",
+          "0.90",
+          "61.97"
+        ]
+      ],
+      "source": "Declared invented composite calculations stated in the Approach section"
+    },
+    {
+      "caption": "Declared invented composite accounting comparison for the corridor with a flowering gap. Simpler accounting methods overstate pollinator support because they ignore flowering continuity. Teaching calculations, not field measurements.",
+      "rows": [
+        [
+          "Accounting method",
+          "Basis",
+          "Units credited",
+          "Overstatement versus ledger"
+        ],
+        [
+          "Width only credit",
+          "Wide continuous strip",
+          "75.00",
+          "about 2.8 times"
+        ],
+        [
+          "Area only credit",
+          "Planted hectares",
+          "70.00",
+          "about 2.6 times"
+        ],
+        [
+          "Full forage continuity ledger",
+          "Spatial x flowering x quality x refuge",
+          "26.93",
+          "reference for comparison"
+        ]
+      ],
+      "source": "Declared invented composite calculations stated in the Approach section"
+    }
+  ],
+  "title": "Green All Year, Hungry Most of It: A Forage Continuity Ledger for Planted Forest Corridors and Pollinators"
+}
