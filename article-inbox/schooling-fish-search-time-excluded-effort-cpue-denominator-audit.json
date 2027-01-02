@@ -1,0 +1,275 @@
+{
+  "abstract": "The objective of this article is to audit how search time excluded from fishing effort distorts catch rates for a schooling fish stock harvested beyond replacement. The method is a theoretical ledger for a declared invented composite purse-seine fishery, comparing catch per set hour with catch per total hour across five declining abundance stages. Search hours per successful set rise as schools become scarcer, while catch per set falls only mildly because remaining schools stay dense. The results show that set-hour catch rates decline by one third, whereas total-hour catch rates decline by about three quarters, close to the imposed abundance decline. Excluding search therefore overstates final relative abundance by a factor near 2.8 in the base case. Sensitivity cases show that weaker search responses soften, but do not erase, the denominator bias. The conclusion is that effort records for schooling fish must report searching, chasing and setting time separately. A stable catch per set is therefore not evidence of a stable stock. The novel contribution is a simple denominator audit that any logbook programme can apply before quotas are defended with catch rates.",
+  "article_type": "theoretical",
+  "author": "Paulo Sérgio de Andrade",
+  "bncc": "EM13CNT309",
+  "classification": [
+    "Biology"
+  ],
+  "declarations": {
+    "ai_use": "Artificial intelligence tools assisted with drafting, arithmetic checking and formatting under the author's direction; the author reviewed and takes responsibility for the final text.",
+    "author_contributions": "The author conceived the audit, reviewed the literature, built the declared invented composite calculations and wrote the article.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All published sources used are cited in the reference list and are publicly available; the declared invented composite values are fully stated in the text, tables and equations.",
+    "ethics": "No human participants, animals, field sites or personal data were involved in this article; it is a theoretical literature audit, and its numerical scenarios are declared invented composites for teaching, not measurements of any real fishery, vessel or stock.",
+    "funding": "No external funding was received for this article.",
+    "license": "CC BY 4.0"
+  },
+  "discipline": "Biology",
+  "equations": [
+    "Search hours per set = 2 x 100 / abundance index",
+    "Catch per set hour = catch per set / 1.5 setting hours",
+    "Catch per total hour = catch per set / (search hours + 1.5 setting hours)",
+    "Search share = search hours / (search hours + 1.5 setting hours)",
+    "Scarcest stage: 12.0 / (8.33 + 1.5) = 1.22 tonnes per total hour",
+    "Bias factor = (8.0 / 12.0) / 0.24 = 2.78"
+  ],
+  "journal": "Dragonfly Journal of Biology",
+  "keywords": [
+    "schooling fish",
+    "catch per unit effort",
+    "search time",
+    "hyperstability",
+    "stock decline",
+    "fishing effort"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-29T20:40:00Z",
+  "references": [
+    {
+      "authors": "Food and Agriculture Organization of the United Nations",
+      "database": "fao",
+      "source": "Food and Agriculture Organization of the United Nations",
+      "source_site": "fao.org",
+      "title": "The State of World Fisheries and Aquaculture 2024: Blue Transformation in action",
+      "url": "https://doi.org/10.4060/cd0683en",
+      "year": 2024
+    },
+    {
+      "authors": "Harley, Shelton J.; Myers, Ransom A.; Dunn, Alistair",
+      "database": "crossref",
+      "source": "Canadian Journal of Fisheries and Aquatic Sciences",
+      "source_site": "cdnsciencepub.com",
+      "title": "Is catch-per-unit-effort proportional to abundance?",
+      "url": "https://doi.org/10.1139/f01-112",
+      "year": 2001
+    },
+    {
+      "authors": "Rose, George A.; Kulka, David W.",
+      "database": "canadian science publishing",
+      "source": "Canadian Journal of Fisheries and Aquatic Sciences",
+      "source_site": "cdnsciencepub.com",
+      "title": "Hyperaggregation of fish and fisheries: how catch-per-unit-effort increased as the northern cod (Gadus morhua) declined",
+      "url": "https://doi.org/10.1139/f99-207",
+      "year": 1999
+    },
+    {
+      "authors": "Gaertner, Daniel; Pagavino, Mauricio; Marcano, Jesus",
+      "database": "crossref",
+      "source": "Canadian Journal of Fisheries and Aquatic Sciences",
+      "source_site": "cdnsciencepub.com",
+      "title": "Influence of fishers' behaviour on the catchability of surface tuna schools in the Venezuelan purse-seiner fishery in the Caribbean Sea",
+      "url": "https://doi.org/10.1139/f98-191",
+      "year": 1999
+    },
+    {
+      "authors": "Clark, Colin W.; Mangel, Marc",
+      "database": "noaa",
+      "source": "Fishery Bulletin",
+      "source_site": "spo.nmfs.noaa.gov",
+      "title": "Aggregation and fishery dynamics: a theoretical study of schooling and the purse seine tuna fisheries",
+      "url": "https://spo.nmfs.noaa.gov/sites/default/files/pdf-content/1979/772/clark.pdf",
+      "year": 1979
+    },
+    {
+      "authors": "Maunder, Mark N.; Punt, Andre E.",
+      "database": "elsevier",
+      "source": "Fisheries Research",
+      "source_site": "sciencedirect.com",
+      "title": "Standardizing catch and effort data: a review of recent approaches",
+      "url": "https://doi.org/10.1016/j.fishres.2004.08.002",
+      "year": 2004
+    },
+    {
+      "authors": "Hoyle, Simon D.; Campbell, Robert A.; Ducharme-Barth, Nicholas D.; Gruss, Arnaud; Moore, Bradley R.; Thorson, James T.; Tremblay-Boyer, Laura; Winker, Henning; Zhou, Shijie; Maunder, Mark N.",
+      "database": "sciencedirect",
+      "source": "Fisheries Research",
+      "source_site": "sciencedirect.com",
+      "title": "Catch per unit effort modelling for stock assessment: a summary of good practices",
+      "url": "https://doi.org/10.1016/j.fishres.2023.106860",
+      "year": 2024
+    },
+    {
+      "authors": "Erisman, Brad E.; Allen, Larry G.; Claisse, Jeremy T.; Pondella, Daniel J.; Miller, Eric F.; Murray, Jason H.",
+      "database": "canadian science publishing",
+      "source": "Canadian Journal of Fisheries and Aquatic Sciences",
+      "source_site": "cdnsciencepub.com",
+      "title": "The illusion of plenty: hyperstability masks collapses in two recreational fisheries that target fish spawning aggregations",
+      "url": "https://doi.org/10.1139/f2011-090",
+      "year": 2011
+    },
+    {
+      "authors": "Myers, Ransom A.; Worm, Boris",
+      "database": "nature",
+      "source": "Nature",
+      "source_site": "nature.com",
+      "title": "Rapid worldwide depletion of predatory fish communities",
+      "url": "https://doi.org/10.1038/nature01610",
+      "year": 2003
+    },
+    {
+      "authors": "Worm, Boris; Hilborn, Ray; Baum, Julia K.; Branch, Trevor A.; Collie, Jeremy S.; Costello, Christopher; Fogarty, Michael J.; Fulton, Elizabeth A.; Hutchings, Jeffrey A.; Jennings, Simon",
+      "database": "science",
+      "source": "Science",
+      "source_site": "science.org",
+      "title": "Rebuilding global fisheries",
+      "url": "https://doi.org/10.1126/science.1173146",
+      "year": 2009
+    },
+    {
+      "authors": "Costello, Christopher; Ovando, Daniel; Clavelle, Tyler; Strauss, C. Kent; Hilborn, Ray; Melnychuk, Michael C.; Branch, Trevor A.; Gaines, Steven D.; Szuwalski, Cody S.; Cabral, Reniel B.",
+      "database": "pnas",
+      "source": "Proceedings of the National Academy of Sciences",
+      "source_site": "pnas.org",
+      "title": "Global fishery prospects under contrasting management regimes",
+      "url": "https://doi.org/10.1073/pnas.1520420113",
+      "year": 2016
+    },
+    {
+      "authors": "Hilborn, Ray; Amoroso, Ricardo Oscar; Anderson, Christopher M.; Baum, Julia K.; Branch, Trevor A.; Costello, Christopher; de Moor, Carryn L.; Faraj, Abdelmalek; Hively, Daniel; Jensen, Olaf P.",
+      "database": "pubmed",
+      "source": "Proceedings of the National Academy of Sciences",
+      "source_site": "pubmed.ncbi.nlm.nih.gov",
+      "title": "Effective fisheries management instrumental in improving fish stock status",
+      "url": "https://doi.org/10.1073/pnas.1909726116",
+      "year": 2020
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "A fishing boat can return with a full hold from a shrinking stock. The crew may simply have searched much longer for the school. If the logbook counts only the hour spent hauling the net, that extra searching vanishes. The recorded catch rate then looks calm while the sea empties. This denominator problem is the subject of this audit.\n\nSchooling fish make the problem especially sharp. Sardines, anchovies, mackerels and tunas gather in dense moving groups. A purse seine does not sample the ocean at random. It encircles one located school at a time. Catch per set therefore measures school size and capture skill more than total abundance.\n\nThe wider context leaves little room for comforting errors. The Food and Agriculture Organization reported that only 62.3 percent of assessed marine fish stocks were fished within biologically sustainable levels in its 2024 assessment [1]. A stock harvested beyond replacement can decline for several seasons before landings collapse. Managers need indicators that move early, not late. Catch rates are often asked to provide that early warning.\n\nYet catch per unit effort is not automatically proportional to abundance. Harley, Myers and Dunn compiled 297 catch-rate series with independent survey estimates [2]. They found strong evidence that catch rates often remained high while abundance declined. That pattern is called hyperstability in fisheries science. It biases assessments toward optimism exactly when caution is needed.\n\nAggregation is one proven route to hyperstability. Rose and Kulka documented northern cod concentrating into a migration corridor as the stock collapsed [3]. Local densities stayed high, and catch rates even increased, while regional abundance fell about fivefold. The fleet followed the fish into the shrinking area. A local density index was mistaken for a stock index.\n\nSearch time is a second, quieter route. Before any set occurs, a vessel scans sonar, watches birds and steams between signs. Gaertner, Pagavino and Marcano showed that purse-seine skippers reject small or low-value tuna schools before setting [4]. Their observer data separated searching activity from setting activity during the fishing day. Decisions made during search therefore shape every recorded catch rate.\n\nWhen schools are plentiful, search is short and easily forgotten. When schools become scarce, search stretches across most of the trip. The set itself may still fill the net, because surviving schools remain dense. A denominator that excludes search deletes precisely the part of effort that responds to scarcity. The indicator is then blind to its own warning signal.\n\nThe problem can be stated as a direct question. How large is the bias when effort means set hours alone, rather than searching plus setting hours? The question matters for quota debates, because stable catch rates are persuasive in public. Fishers honestly report good sets, while scientists warn about decline. Both observations can be true at once.\n\nThis article separates those two truths with transparent arithmetic. A declared invented composite fishery supplies the numbers, not a real fleet. Abundance falls in five stages, from an index of 100 to 24. Search time rises as encounters become rarer, while catch per set declines only mildly. Every result can be recalculated by hand from stated inputs.\n\nThe contribution is a novel denominator audit for schooling-fish catch rates. It does not replace stock assessment, surveys or age-structured models. Instead, it tests whether an effort definition is even capable of seeing decline. That test should precede any claim that stable catch rates prove a stable stock. A new approach to reading logbooks follows from the arithmetic.\n\nThree distinctions organise the argument. First, catch per set hour and catch per total hour answer different questions. Second, school density and stock abundance are different quantities. Third, searching is fishing effort, even when no net enters the water. Confusing any of these pairs produces false reassurance.\n\nThe audit also respects a limit. Search time responds to weather, technology, information sharing and skipper skill, not abundance alone. Sonar, satellite data and radio networks can shorten search as stocks fall. The ledger therefore includes sensitivity cases with weaker and stronger search responses. Bias magnitude changes, but the direction survives plausible variation.\n\nReaders should not mistake the composite for a disguised real fishery. No vessel, port, species or season is represented by the invented values. Literature supplies mechanisms, magnitudes of concern and management context. Invented inputs supply a controlled comparison between two denominators. Keeping those sources separate is part of the method.\n\nConsider a harbour conversation after a difficult season. One skipper reports that every successful set still filled the net well. Another reports spending whole mornings searching without a single set. A set-based spreadsheet records the first report and erases the second. Policy then hears confidence where the fleet experienced scarcity.\n\nThat erasure is not dishonesty by any individual. It is a form design that asks the wrong effort question. Forms inherited from simpler fisheries may count trips or sets only. Schooling fisheries need phase-level effort because searching is the variable margin. Updating the form is cheaper than rebuilding a collapsed stock.\n\nThe stakes extend beyond one fleet or one coast. Small pelagic fish support food security, bait fisheries and predator communities. Their schools also attract industrial fleets capable of rapid removal. A biased indicator can therefore mislead at ecosystem scale, not only vessel scale. Denominator honesty protects both livelihoods and food webs.\n\nReaders familiar with hyperstability may ask what is new here. Aggregation and fleet concentration are established mechanisms in the literature [2][3]. The present audit isolates the bookkeeping step that deletes search hours. That step is correctable immediately, without waiting for new survey technology. Practical correctability is the heart of the contribution."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "Classical catch-rate theory begins with a simple proportionality. Catch equals catchability multiplied by effort and abundance. If catchability stays constant, catch per unit effort tracks abundance. The equation is elegant, memorable and frequently misused. Its assumptions, not its algebra, decide whether it informs or deceives.\n\nRandom search is one hidden assumption behind proportionality. Fish must be encountered in proportion to their overall abundance. Schooling violates that picture in a systematic way. Most water contains no school, while a located school contains many fish. Encounter rate and school size can move in opposite directions during decline.\n\nClark and Mangel modelled this aggregation problem for purse-seine tuna fisheries [5]. Only part of the stock is available in surface schools at any moment. That available fraction changes dynamically as schools form and disperse. Yield and catch-rate relationships then differ from simple production models. Aggregation alone can weaken the link between catch rates and abundance.\n\nCatchability is the second hidden assumption. It bundles gear efficiency, vessel power, electronics, crew skill and fish behaviour. Maunder and Punt reviewed methods for standardising catch and effort data [6]. Standardisation tries to remove catchability changes unrelated to abundance. Without it, raw catch rates mix biology with technology and behaviour.\n\nEffort definition is the third assumption, and the least discussed. Effort may mean trips, days, sets, searching hours or net-hauling hours. Each denominator samples a different slice of the fishing process. Hoyle and colleagues warned that coarse effort units can mask population decline [7]. Their good-practice review explicitly noted changing search time within a fishing day.\n\nThat warning deserves emphasis because it is mechanical, not statistical. If searching doubles while setting stays constant, total effort rises. Dividing catch by set hours alone hides the doubling completely. No regression can recover hours that were never recorded. Data collection design therefore determines what later analysis can possibly discover.\n\nSpawning aggregations provide empirical evidence for related masking. Erisman and colleagues studied barred sand bass and kelp bass in southern California [8]. Fishery catch rates stayed elevated while independent data showed severe stock declines. Persistent targeting of predictable aggregations created an illusion of plenty. Aggregation behaviour, not data fabrication, produced the misleading signal.\n\nSchooling pelagic fish add mobility to predictability. Schools follow fronts, prey layers, temperature breaks and spawning routes. Experienced skippers learn those patterns and share information quickly. Search is therefore skilled work, not random wandering. As abundance falls, skill concentrates effort on the remaining concentrations.\n\nHistorical depletion shows why late signals are costly. Myers and Worm reconstructed trajectories for large predatory fish communities [9]. Industrialised fisheries typically reduced community biomass by about 80 percent within fifteen years. Waiting for catch rates to collapse means waiting until most biomass is gone. Early indicators must respond while recovery remains comparatively cheap.\n\nRebuilding is possible, but it requires lower exploitation. Worm and colleagues found that many assessed stocks still required rebuilding in 2009 [10]. Closed areas, gear restrictions, effort limits and catch allocations all contributed to successes. None of those measures can be tuned well with a biased abundance index. Measurement quality is thus a management intervention in itself.\n\nEconomic projections sharpen the same point. Costello and colleagues analysed 4,713 fisheries representing most reported global catch [11]. Sound reforms could raise catch, profit and biomass relative to business as usual. Those gains depend on recognising depleted status early enough to act. Optimistic catch rates delay reform and shrink the eventual reward.\n\nManagement intensity also changes stock trajectories. Hilborn and colleagues assembled assessed stocks covering about half of reported marine catch [12]. Intensively managed regions had lower harvest rates and higher abundance than less-managed regions. Assessment itself is part of that management intensity. A denominator audit belongs inside assessment, before advice reaches decision makers.\n\nThe theoretical expectation is now clear. As a schooling stock declines, encounters should become rarer and search longer. Catch per set may fall slowly if school size is conserved by aggregation. Catch per set hour will therefore decline more slowly than abundance. Catch per total hour should decline faster, because its denominator grows.\n\nTwo quantities must not be conflated in that expectation. The first is hyperstability caused by aggregation and fleet concentration. The second is denominator truncation caused by excluding search hours. They often occur together, but they are separable in an audit. This article isolates denominator truncation while holding school-size decline mild.\n\nA useful audit needs explicit criteria. The effort denominator must include all time spent obtaining the catch. The abundance comparison must use the same stages for both indicators. Search response must be stated as a formula, not hidden in prose. Sensitivity cases must show when the conclusion would weaken or fail.\n\nEncounter processes deserve a closer theoretical look. A school is a patch, and patches have size, spacing and persistence. As abundance falls, patch number may fall faster than patch size. Search time then rises while catch per patch stays high. This patch logic predicts exactly the divergence tested in the ledger.\n\nFleet behaviour responds to patchiness with information. Skippers remember locations, follow birds and share positions with trusted partners. Information networks effectively enlarge the searching sensorium of each vessel. They can delay the rise in search time during early decline. Once patches become truly rare, information cannot manufacture encounters.\n\nSelectivity adds another layer to catchability. Mesh size, school depth and fish size decide which encounters become sets. Rejecting small schools raises recorded catch per set, as observer work showed [4]. The rejected encounters still consumed searching time and fuel. A complete effort record should count rejected schools as search outcomes.\n\nReference points inherit indicator bias silently. If apparent abundance is overstated, estimated fishing mortality is understated. Quotas set from that estimate remove a larger fraction than intended. The stock then declines faster, while the indicator again reports calm. Bias becomes a feedback loop, not a one-time measurement error.\n\nIndependent surveys break that loop when they exist. Acoustic surveys can estimate schooling biomass without relying on fleet search. Research vessels follow designed transects rather than chasing located schools. Comparing survey trends with phase-specific catch rates tests denominator bias directly. Divergence between them should trigger investigation, not dismissal of either source."
+    },
+    {
+      "title": "Approach",
+      "text": "The method is a theoretical ledger, not a field study. No vessel was observed and no logbook was analysed. The composite fishery is declared invented from the first step. Literature supplies mechanisms and context for the audit. Invented values supply arithmetic that readers can verify.\n\nThe procedure follows five explicit steps. First, define five abundance stages for a schooling stock. Second, state search hours and catch for each successful set. Third, calculate catch rates under two effort denominators. Fourth, compare each indicator with the imposed abundance decline. Fifth, vary the search response and school catch in sensitivity cases.\n\nSelection criteria for the composite are deliberately simple. The gear is a purse seine targeting dense schools. Each successful set requires searching, then one and a half hours of setting and hauling. Catch per set starts at eighteen tonnes in the abundant stage. It falls to twelve tonnes in the scarcest stage.\n\nAbundance stages use an index rather than tonnes. The values are 100, 70, 49, 34 and 24 across five stages. Each step removes roughly thirty percent of the previous abundance. The final stock is therefore about one quarter of its starting size. This represents sustained harvest beyond replacement, not a single bad season.\n\nSearch time follows an encounter-rate rule in the base case. Search hours per set equal two multiplied by 100 divided by the abundance index. At abundance 100, searching takes two hours per set. At abundance 24, searching takes about 8.33 hours per set. Rarer schools thus take proportionally longer to find.\n\nThat rule is a modelling choice, not a natural law. It assumes encounter rate falls in direct proportion to abundance. Aggregation, information sharing and electronics could soften the response. Habitat contraction could also make encounters fall faster than abundance. Sensitivity exponents of one half and three halves test both directions.\n\nCatch per set declines mildly by design. The sequence is 18.0, 16.5, 15.0, 13.5 and 12.0 tonnes. School size therefore falls by one third while abundance falls by three quarters. This encodes the aggregation mechanism described in the literature [3][8]. It is favourable to the set-hour indicator, not stacked against it.\n\nTwo catch-rate definitions are compared throughout. Set-hour catch rate divides catch per set by 1.5 setting hours. Total-hour catch rate divides catch per set by search plus setting hours. Both use the same catch numerator at every stage. Only the effort denominator differs between the two indicators.\n\nDaily outcomes use a twelve-hour operating day. Sets per day equal twelve divided by total hours per set. Daily catch equals sets per day multiplied by catch per set. Fractional sets represent averages across many days, not partial net hauls. This convention keeps the ledger smooth and easy to audit.\n\nSearch share is calculated as search hours divided by total hours. It shows how much of the working day the truncated denominator deletes. In the abundant stage, search already exceeds setting time. In the scarcest stage, search dominates the trip. The deleted fraction grows exactly when the stock needs attention.\n\nBias is measured as a ratio of ratios. Final indicator value divided by initial indicator value gives apparent relative abundance. That apparent value is then divided by true final relative abundance, 0.24. A bias factor above one means the indicator overstates remaining abundance. A factor near one means the indicator tracks decline faithfully.\n\nInclusion and exclusion rules are stated before results. Searching, chasing and setting time count as total effort. Steaming to port, unloading and repairs are excluded from both denominators. Unsuccessful days are discussed separately, because dropping them adds another bias. Weather delays are excluded to isolate the abundance signal.\n\nThe analysis compares indicators, not management policies. It does not estimate a quota, a reference point or a recovery time. It asks whether an effort definition can see a known decline. Standardisation guidance supports that prior question about data structure [6][7]. A biased denominator should be repaired before modelling begins.\n\nData sources for mechanisms are the cited literature. Numerical inputs are invented and labelled as such in tables and equations. No unpublished data, personal information or animal sampling is involved. The protocol can be repeated with real logbooks by replacing invented inputs. Search, chase and set timestamps are the essential field data.\n\nThree sensitivity cases bound the base result. A square-root search response represents technology and aggregation softening encounters. A three-halves exponent represents encounter collapse faster than abundance. Constant catch per set represents perfectly conserved school size. Together they show which assumptions drive the bias magnitude.\n\nStage labels are neutral to avoid implying calendar years. A real stock might pass through these stages in three years or ten. Recruitment pulses could temporarily reverse one step. The audit concerns indicator behaviour during decline, whenever it occurs. Time scale does not change the denominator arithmetic.\n\nRounding follows a consistent rule in tables. Search hours and catch rates show two decimal places where useful. Percentages show whole numbers, because invented inputs do not justify false precision. Bias factor shows two decimal places for comparison across cases. Recalculation from unrounded inputs may differ in the last digit.\n\nA second check uses ratios rather than absolute values. Each indicator is divided by its abundant-stage value. Abundance ratios are 1.00, 0.70, 0.49, 0.34 and 0.24. Set-hour ratios decline far more slowly than those values. Total-hour ratios track them closely in the base case.\n\nThe review component selected sources by mechanism, not by convenience. Aggregation, catchability, standardisation and rebuilding each required a source. Recent guidance was included so recommendations match current practice [7][12]. Classic studies were retained where they established the mechanism. Twelve references keep the audit focused on the exact theme."
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "The ledger produces its first result immediately. Set-hour catch rate falls from 12.0 to 8.0 tonnes per hour. That is a decline of one third across the five stages. A manager watching only set hours sees a moderate reduction. The imposed abundance decline, by contrast, reaches seventy-six percent.\n\nTotal-hour catch rate tells a different story. It falls from 5.14 to 1.22 tonnes per total hour. That decline is about seventy-six percent, matching the abundance index. The match is partly constructed by the encounter rule, and should not be oversold. Its value lies in showing what the deleted hours contained.\n\nSearch share explains the divergence between indicators. Searching occupies fifty-seven percent of total time in the abundant stage. By the scarcest stage, searching occupies eighty-five percent of total time. The truncated denominator deletes most of the working day at the end. It deletes the portion that grew because fish became scarce.\n\nDaily catch confirms that the fleet is not imagining hardship. Average daily catch falls from about 61.7 tonnes to 14.6 tonnes. Sets per twelve-hour day fall from 3.43 to 1.22. Crews experience longer searches and fewer sets, even when each set looks respectable. Their lived experience contains information the set-hour indicator discards.\n\nThe bias factor quantifies the false reassurance. Apparent final relative abundance from set hours is 0.667. True final relative abundance is 0.24 by construction. Dividing the first by the second gives a bias factor near 2.78. Set-hour catch rates overstate remaining abundance almost threefold.\n\nThat factor would matter in a quota meeting. A stock believed to retain two thirds of its abundance invites modest restraint. A stock retaining one quarter invites rebuilding measures and catch cuts. The difference is not a rounding error or a modelling taste. It is the difference between trimming effort and changing course.\n\nIntermediate stages show the bias growing gradually. At abundance 70, set-hour catch rate still stands at 11.0 tonnes. Total-hour catch rate has already fallen to 3.79 tonnes. At abundance 49, set hours suggest ten tonnes per hour. Total hours reveal 2.69 tonnes, less than half the starting rate.\n\nEarly warning therefore arrives sooner with total hours. By the second stage, total-hour catch rate has fallen twenty-six percent. Set-hour catch rate has fallen only eight percent at that point. By the third stage, the total-hour decline reaches forty-eight percent. Set hours still show a decline of only seventeen percent.\n\nThese results align with the empirical hyperstability literature. Harley and colleagues found catch rates remaining high as abundance fell [2]. Rose and Kulka showed concentration sustaining local density during collapse [3]. Erisman and colleagues documented an illusion of plenty at aggregations [8]. The ledger adds search-time truncation as a measurable companion mechanism.\n\nSkippers' decisions can amplify the effect further. Gaertner and colleagues found small tuna schools were disregarded before setting [4]. Rejecting small schools raises average catch per recorded set. It also lengthens search, because more encounters are passed over. Excluding that search hides both the rejection and its cost.\n\nUnsuccessful trips create an additional selection problem. A day with eight searching hours and no set may never enter a set-based logbook. Dropping zero-catch days removes the strongest scarcity signal from the data. Standardisation reviews warn about zero observations and effort definition [6]. A denominator audit should count blank searching days explicitly.\n\nTechnology can mask search growth without removing bias. Better sonar, drones, satellite fronts and shared positions shorten search. If technology improves while abundance falls, search time may stay flat. Total-hour catch rate then also becomes hyperstable. Effort creep must therefore be recorded alongside hours, not assumed away.\n\nThe square-root sensitivity case tests that softer world. Search time then rises only to about 4.08 hours in the scarcest stage. Total-hour catch rate ends near 2.15 tonnes per hour. Its decline is about fifty-eight percent, still far beyond the set-hour decline. Weaker search response reduces bias, but does not abolish it.\n\nThe three-halves sensitivity case tests encounter collapse. Search time reaches about 17.0 hours per successful set. Total-hour catch rate falls to roughly 0.65 tonnes per hour. That decline overshoots abundance, reaching about eighty-seven percent. Total hours can thus become pessimistic when encounters collapse faster than stock size.\n\nConstant school size is the starkest case. If catch per set stays at eighteen tonnes, set-hour catch rate never moves. It remains twelve tonnes per set hour at every abundance stage. Total-hour catch rate still falls from 5.14 to 1.83 tonnes. Perfectly conserved schools make set-based indicators completely blind.\n\nThat extreme is not fanciful for aggregating species. Clark and Mangel showed how available school biomass can decouple from total stock [5]. Aggregation vulnerability is echoed in spawning-fishery evidence [8]. A fleet can keep finding dense remnants while the wider stock thins. School size alone cannot certify stock health.\n\nSearch time also carries economic information. Fuel, wages and opportunity cost accumulate during searching. A trip that needs eight search hours earns less per day than one needing two. Profit per total hour therefore falls even when hold contents look similar. Economic distress may signal scarcity before set catch rates do.\n\nManagement advice should separate three reported quantities. Catch per set describes school size and capture success. Search hours per set describe encounter scarcity. Catch per total hour combines both into an effort-based indicator. Reporting all three prevents any single number from impersonating abundance.\n\nLogbook design follows directly from that separation. Vessels should timestamp departure, first searching, each chase, each set and return. Electronic monitoring and vessel tracking can validate those phases. Hoyle and colleagues emphasise recording how gear is deployed [7]. Phase timestamps are cheap compared with a collapsed stock.\n\nAssessment models should then test denominator choices openly. Analysts can fit indices using set hours, total hours and search hours separately. Divergence among those indices is diagnostic information, not inconvenience. Maunder and Punt's standardisation framework can incorporate phase covariates [6]. Sensitivity to effort definition belongs in assessment uncertainty.\n\nQuota debates need the same transparency in plain language. A stable catch per set should be reported beside rising search time. Fishers' knowledge of longer searches deserves formal standing in that discussion. Dismissing it because set rates look stable wastes observational evidence. Including it can rebuild trust between fleet and scientists.\n\nRebuilding evidence shows why acting on early signals pays. Worm and colleagues documented recovery where exploitation was reduced [10]. Costello and colleagues projected large gains from sound reform [11]. Hilborn and colleagues linked intensive management with healthier stocks [12]. Early, honest indicators make those reforms timely rather than desperate.\n\nLimits of the ledger must remain visible. Encounter rate may not fall proportionally with abundance in any real fishery. School size, distribution and behaviour vary by species and season. Search technology and information networks change over time. The invented composite proves a denominator mechanism, not a universal magnitude.\n\nEven with those limits, the direction of bias is robust. Deleting a growing search component must flatter catch rates during decline. The only escape is search time that does not grow as schools scarcer. That escape requires evidence, such as technology records or stable encounter data. Assuming it silently is not evidence.\n\nA practical audit threshold can be proposed for logbook programmes. If search share rises by ten percentage points while set catch rate is stable, investigate. If blank searching days increase, include them before defending quotas. If search hours per set double, treat stable set rates as suspect. These triggers convert arithmetic into routine vigilance.\n\nStage-by-stage reading prevents a common misinterpretation. The bias does not appear suddenly at the final stage. It accumulates as soon as search share begins rising. Managers therefore need not wait for collapse to detect denominator trouble. Rising search share beside stable set rates is itself the alarm.\n\nFuel use per tonne makes the same point physically. Longer searching burns diesel before any fish are caught. Carbon emissions per tonne landed rise as schools become scarcer. A set-hour indicator hides that environmental cost as thoroughly as abundance decline. Total-hour accounting aligns biological and carbon ledgers.\n\nCrew income follows total hours, not set hours. Wages, food and vessel costs accumulate during searching. A season of good sets separated by long searches may still lose money. Economic exit of vessels can then be misread as reduced pressure. In reality, remaining vessels may search even harder for remnants.\n\nSmall-scale fleets face the bias with fewer buffers. A canoe or small boat cannot search indefinitely or travel far. Its catch per trip may fall earlier than industrial set rates. Comparing fleets by set-based indicators alone can favour industrial optimism. Phase-level data would make small-scale scarcity visible sooner.\n\nClimate-driven distribution shifts complicate search interpretation. Warming can move schools farther from port or deeper in the water column. Search time then rises for environmental reasons beside abundance decline. That complication argues for covariates, not for deleting search hours. Recorded search can be modelled; unrecorded search cannot.\n\nMarine protected areas interact with search patterns too. Closures may concentrate schools near boundaries and fleets along edges. Search time near a boundary may fall while wider abundance declines. Spatial effort records are needed beside phase timestamps. Hoyle and colleagues' guidance on spatial structure supports that caution [7].\n\nData quality checks can detect implausible effort records. Search hours that never change across seasons deserve scrutiny. Sets recorded without preceding search suggest copied or default values. Blank days missing from logbooks suggest selection at reporting stage. Auditing the denominator includes auditing its paperwork.\n\nNone of these complications rescues set-hour-only indicators. Each one identifies a covariate that should be recorded and modelled. Deleting search time removes the variable that carries the signal. Keeping it allows analysts to separate abundance, technology and environment. Measurement first, modelling second, is the correct order."
+    },
+    {
+      "title": "Conclusion",
+      "text": "The objective was to audit search time excluded from fishing effort. The method compared catch per set hour with catch per total hour. A declared invented schooling-fish ledger supplied five declining abundance stages. Literature supplied aggregation, hyperstability and standardisation mechanisms. The comparison isolated the denominator as the source of bias.\n\nThe results show a clear divergence between indicators. Set-hour catch rate fell by one third, from 12.0 to 8.0 tonnes. Total-hour catch rate fell by about seventy-six percent, matching imposed abundance. Search share rose from fifty-seven to eighty-five percent of total time. Excluding search over-stated final relative abundance by a factor near 2.8.\n\nSensitivity cases bound, but do not erase, that conclusion. Softer search responses reduced the total-hour decline to about fifty-eight percent. Stronger encounter collapse pushed it beyond the abundance decline. Constant school size made set-hour catch rate completely flat. Denominator choice therefore matters across plausible behavioural worlds.\n\nThe contribution is a novel, simple audit for logbook programmes. It extends hyperstability thinking from aggregation to effort definition. It also gives fishers' longer searches a formal place in evidence. A new approach follows: report searching, chasing and setting time separately. Catch per set, search per set and catch per total hour should travel together.\n\nManagement should act on that reporting standard before quotas are defended. Hoyle and colleagues' good-practice guidance supports recording deployment details [7]. Intensive, assessment-based management is associated with healthier stocks [12]. Stable catch per set is therefore not evidence of a stable stock. The hours nobody counts may be the hours that tell the truth.\n\nThe practical recommendation fits on one logbook page. Record departure, searching start, each chase, each set and return. Count blank searching days with the same care as successful sets. Report catch per set, search hours per set and catch per total hour together. Review divergence among those three numbers every season.\n\nAssessment teams should publish denominator sensitivity as routine. Indices built from set hours and total hours should appear side by side. Large divergence should widen uncertainty and trigger survey comparison. Quota advice should state which effort definition supports it. Hidden denominators should no longer carry public decisions.\n\nFishers gain from that transparency as well. Their searching labour becomes visible in official evidence. Longer searches stop being dismissed as anecdote beside stable set rates. Early restraint, when needed, can be explained with numbers crews recognise. Trust improves when measurement matches lived experience at sea.\n\nFuture work should test the audit on real phase-level logbooks. Purse-seine observer programmes already record searching and setting activity [4]. Reanalysing those records by denominator would estimate real bias magnitudes. Acoustic survey trends could validate which indicator tracks abundance better. The invented ledger predicts the direction such studies should examine.\n\nUntil then, the safe conclusion is modest and firm. Search time is fishing effort, and deleting it flatters declining stocks. A full net after a long search is not the same signal as a full net found quickly. Count the searching hours, and the sea's warning becomes audible earlier.\n\nThat earlier warning is the real prize of the audit. It arrives while schools still exist to protect and fleets still exist to adjust. It costs timestamps, honest forms and willingness to read divergence. Compared with rebuilding a collapsed schooling stock, that price is remarkably small. The denominator, once repaired, becomes an ally of both fish and fishers."
+    }
+  ],
+  "slug": "schooling-fish-search-time-excluded-effort-cpue-denominator-audit",
+  "tables": [
+    {
+      "caption": "Declared invented composite schooling-fish ledger. Abundance index falls from 100 to 24, search hours per set equal 2 x 100 / abundance index, setting takes 1.5 hours, and catch per set falls mildly from 18.0 to 12.0 tonnes. Values are teaching calculations, not measurements of any real fishery, vessel or stock.",
+      "rows": [
+        [
+          "Abundance index",
+          "Search h per set",
+          "Catch per set (t)",
+          "Catch per set hour (t)",
+          "Catch per total hour (t)",
+          "Search share"
+        ],
+        [
+          "100",
+          "2.00",
+          "18.0",
+          "12.0",
+          "5.14",
+          "57%"
+        ],
+        [
+          "70",
+          "2.86",
+          "16.5",
+          "11.0",
+          "3.79",
+          "66%"
+        ],
+        [
+          "49",
+          "4.08",
+          "15.0",
+          "10.0",
+          "2.69",
+          "73%"
+        ],
+        [
+          "34",
+          "5.88",
+          "13.5",
+          "9.0",
+          "1.83",
+          "80%"
+        ],
+        [
+          "24",
+          "8.33",
+          "12.0",
+          "8.0",
+          "1.22",
+          "85%"
+        ]
+      ],
+      "source": "Declared invented composite calculations stated in the Approach section"
+    },
+    {
+      "caption": "Declared invented composite sensitivity ledger for the scarcest stage, abundance index 24, compared with the abundant stage. Search response exponent and catch per set vary; setting time stays at 1.5 hours. Values are teaching calculations, not field observations.",
+      "rows": [
+        [
+          "Case at abundance 24",
+          "Search h per set",
+          "Catch per set (t)",
+          "Catch per set hour (t)",
+          "Catch per total hour (t)",
+          "Total-hour decline"
+        ],
+        [
+          "Base case, exponent 1",
+          "8.33",
+          "12.0",
+          "8.0",
+          "1.22",
+          "76%"
+        ],
+        [
+          "Soft search, exponent 0.5",
+          "4.08",
+          "12.0",
+          "8.0",
+          "2.15",
+          "58%"
+        ],
+        [
+          "Encounter collapse, exponent 1.5",
+          "17.01",
+          "12.0",
+          "8.0",
+          "0.65",
+          "87%"
+        ],
+        [
+          "Constant school size",
+          "8.33",
+          "18.0",
+          "12.0",
+          "1.83",
+          "64%"
+        ]
+      ],
+      "source": "Declared invented composite calculations stated in the Approach section"
+    }
+  ],
+  "title": "The Hours Nobody Counts: Search Time Excluded from Effort in Schooling-Fish Catch Rates"
+}
